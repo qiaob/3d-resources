@@ -1,6 +1,6 @@
 # 设施
 
-共 284 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 286 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -88,6 +88,7 @@
 | <a href="../../game/facilities/escalator"><img src="../../game/facilities/escalator/preview/thumbs/escalator.jpg" width="120" alt="自动扶梯"></a> | [自动扶梯](../../game/facilities/escalator) | 卡通渲染 | 5,864 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/ev-charger"><img src="../../game/facilities/ev-charger/preview/thumbs/ev-charger.jpg" width="120" alt="充电桩"></a> | [充电桩](../../game/facilities/ev-charger) | 卡通渲染 | 1,624 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/exercise-bike"><img src="../../game/facilities/exercise-bike/preview/thumbs/exercise-bike.jpg" width="120" alt="动感单车"></a> | [动感单车](../../game/facilities/exercise-bike) | 卡通渲染 | 3,608 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/eye-chart-optician"><img src="../../game/facilities/eye-chart-optician/preview/thumbs/eye-chart-optician.jpg" width="120" alt="验光镜架"></a> | [验光镜架](../../game/facilities/eye-chart-optician) | 卡通渲染 | 7,464 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/fair-balloon-cart"><img src="../../game/facilities/fair-balloon-cart/preview/thumbs/fair-balloon-cart.jpg" width="120" alt="气球车"></a> | [气球车](../../game/facilities/fair-balloon-cart) | 卡通渲染 | 10,984 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/fair-cannon-human"><img src="../../game/facilities/fair-cannon-human/preview/thumbs/fair-cannon-human.jpg" width="120" alt="人体大炮"></a> | [人体大炮](../../game/facilities/fair-cannon-human) | 卡通渲染 | 4,712 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/fair-flying-elephant"><img src="../../game/facilities/fair-flying-elephant/preview/thumbs/fair-flying-elephant.jpg" width="120" alt="旋转小飞象"></a> | [旋转小飞象](../../game/facilities/fair-flying-elephant) | 卡通渲染 | 14,820 | FBX / GLB | 可用，未在引擎实测 |
@@ -258,6 +259,7 @@
 | <a href="../../game/facilities/tennis-net"><img src="../../game/facilities/tennis-net/preview/thumbs/tennis-net.jpg" width="120" alt="网球网"></a> | [网球网](../../game/facilities/tennis-net) | 卡通渲染 | 1,848 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/tesla-coil"><img src="../../game/facilities/tesla-coil/preview/thumbs/tesla-coil.jpg" width="120" alt="特斯拉线圈"></a> | [特斯拉线圈](../../game/facilities/tesla-coil) | 卡通渲染 | 10,584 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/ticket-booth"><img src="../../game/facilities/ticket-booth/preview/thumbs/ticket-booth.jpg" width="120" alt="售票亭"></a> | [售票亭](../../game/facilities/ticket-booth) | 卡通渲染 | 1,788 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/ticket-machine-touch"><img src="../../game/facilities/ticket-machine-touch/preview/thumbs/ticket-machine-touch.jpg" width="120" alt="自助取票机"></a> | [自助取票机](../../game/facilities/ticket-machine-touch) | 卡通渲染 | 864 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/totem-pole"><img src="../../game/facilities/totem-pole/preview/thumbs/totem-pole.jpg" width="120" alt="图腾柱"></a> | [图腾柱](../../game/facilities/totem-pole) | 卡通渲染 | 6,264 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/traffic-cone"><img src="../../game/facilities/traffic-cone/preview/thumbs/traffic-cone.jpg" width="120" alt="路锥"></a> | [路锥](../../game/facilities/traffic-cone) | 卡通渲染 | 564 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/traffic-light"><img src="../../game/facilities/traffic-light/preview/thumbs/traffic-light.jpg" width="120" alt="红绿灯"></a> | [红绿灯](../../game/facilities/traffic-light) | 卡通渲染 | 5,120 | FBX / GLB | 可用，未在引擎实测 |

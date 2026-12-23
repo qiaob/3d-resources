@@ -1,6 +1,6 @@
 # 载具
 
-共 132 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 133 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -69,6 +69,7 @@
 | <a href="../../game/vehicles/jet-ski"><img src="../../game/vehicles/jet-ski/preview/thumbs/jet-ski.jpg" width="120" alt="水上摩托"></a> | [水上摩托](../../game/vehicles/jet-ski) | 卡通渲染 | 2,028 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/kick-scooter"><img src="../../game/vehicles/kick-scooter/preview/thumbs/kick-scooter.jpg" width="120" alt="滑板车"></a> | [滑板车](../../game/vehicles/kick-scooter) | 卡通渲染 | 3,656 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/limousine"><img src="../../game/vehicles/limousine/preview/thumbs/limousine.jpg" width="120" alt="加长礼车"></a> | [加长礼车](../../game/vehicles/limousine) | 卡通渲染 | 3,656 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/vehicles/luggage-cart-bellhop"><img src="../../game/vehicles/luggage-cart-bellhop/preview/thumbs/luggage-cart-bellhop.jpg" width="120" alt="行李车"></a> | [行李车](../../game/vehicles/luggage-cart-bellhop) | 卡通渲染 | 5,900 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/lunar-lander"><img src="../../game/vehicles/lunar-lander/preview/thumbs/lunar-lander.jpg" width="120" alt="登月舱"></a> | [登月舱](../../game/vehicles/lunar-lander) | 卡通渲染 | 2,256 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/magic-sleigh"><img src="../../game/vehicles/magic-sleigh/preview/thumbs/magic-sleigh.jpg" width="120" alt="圣诞雪橇"></a> | [圣诞雪橇](../../game/vehicles/magic-sleigh) | 卡通渲染 | 6,616 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/mail-van"><img src="../../game/vehicles/mail-van/preview/thumbs/mail-van.jpg" width="120" alt="邮政车"></a> | [邮政车](../../game/vehicles/mail-van) | 卡通渲染 | 3,520 | FBX / GLB | 可用，未在引擎实测 |

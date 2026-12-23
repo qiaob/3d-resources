@@ -1,0 +1,33 @@
+{
+  "name": "药房柜台 Pharmacy Counter",
+  "summary": "绿十字药房柜台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "诊所"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pharmacy-counter.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 208.0 × 高 135.5 × 深 62.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "pharmacy-counter",
+      "name": "药房柜台",
+      "file": "model/PharmacyCounter.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

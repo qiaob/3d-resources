@@ -1,0 +1,33 @@
+{
+  "name": "肉铺挂钩柜 Butcher Counter",
+  "summary": "挂着火腿香肠的肉铺台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "餐饮"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/butcher-counter-hooks.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 166.0 × 高 217.0 × 深 71.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "butcher-counter-hooks",
+      "name": "肉铺挂钩柜",
+      "file": "model/ButcherCounterHooks.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

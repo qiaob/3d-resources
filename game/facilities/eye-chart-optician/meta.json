@@ -1,0 +1,33 @@
+{
+  "name": "验光镜架 Optician Display",
+  "summary": "视力表和眼镜展架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "诊所"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/eye-chart-optician.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 180.0 × 高 172.0 × 深 36.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "eye-chart-optician",
+      "name": "验光镜架",
+      "file": "model/EyeChartOptician.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

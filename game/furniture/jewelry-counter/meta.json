@@ -1,0 +1,33 @@
+{
+  "name": "珠宝柜台 Jewelry Counter",
+  "summary": "带射灯的玻璃珠宝柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "服装"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/jewelry-counter.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 143.0 × 高 100.0 × 深 51.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "jewelry-counter",
+      "name": "珠宝柜台",
+      "file": "model/JewelryCounter.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

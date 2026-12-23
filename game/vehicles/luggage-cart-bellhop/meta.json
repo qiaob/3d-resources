@@ -1,0 +1,33 @@
+{
+  "name": "行李车 Bellhop Luggage Cart",
+  "summary": "金色拱架行李车，装着行李",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "酒店"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/luggage-cart-bellhop.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 156.5 × 高 178.5 × 深 86.8 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "luggage-cart-bellhop",
+      "name": "行李车",
+      "file": "model/LuggageCartBellhop.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
