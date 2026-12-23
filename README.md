@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-2868-d9822b" alt="资源 2868"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-2895-d9822b" alt="模型 2895"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-2932-d9822b" alt="资源 2932"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-2959-d9822b" alt="模型 2959"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -88,14 +88,14 @@
 
 [查看全部 1078 个](docs/catalog/props.md)
 
-### 武器（185）
+### 武器（249）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/weapons/anchor-weapon"><img src="game/weapons/anchor-weapon/preview/thumbs/anchor-weapon.jpg" width="100%" alt="船锚重锤"><br>船锚重锤</a></td><td align="center" width="20%"><a href="game/weapons/arrow"><img src="game/weapons/arrow/preview/thumbs/arrow.jpg" width="100%" alt="箭"><br>箭</a></td><td align="center" width="20%"><a href="game/weapons/arrow-bundle"><img src="game/weapons/arrow-bundle/preview/thumbs/arrow-bundle.jpg" width="100%" alt="箭束"><br>箭束</a></td><td align="center" width="20%"><a href="game/weapons/arrow-fire"><img src="game/weapons/arrow-fire/preview/thumbs/arrow-fire.jpg" width="100%" alt="火箭矢"><br>火箭矢</a></td><td align="center" width="20%"><a href="game/weapons/axe-double-moon"><img src="game/weapons/axe-double-moon/preview/thumbs/axe-double-moon.jpg" width="100%" alt="双月斧"><br>双月斧</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/weapons/axe-lava"><img src="game/weapons/axe-lava/preview/thumbs/axe-lava.jpg" width="100%" alt="熔岩斧"><br>熔岩斧</a></td><td align="center" width="20%"><a href="game/weapons/banana-boomerang"><img src="game/weapons/banana-boomerang/preview/thumbs/banana-boomerang.jpg" width="100%" alt="香蕉回旋镖"><br>香蕉回旋镖</a></td><td align="center" width="20%"><a href="game/weapons/baseball-bat"><img src="game/weapons/baseball-bat/preview/thumbs/baseball-bat.jpg" width="100%" alt="棒球棍"><br>棒球棍</a></td><td align="center" width="20%"><a href="game/weapons/baton-police"><img src="game/weapons/baton-police/preview/thumbs/baton-police.jpg" width="100%" alt="警棍"><br>警棍</a></td><td align="center" width="20%"><a href="game/weapons/battle-axe"><img src="game/weapons/battle-axe/preview/thumbs/battle-axe.jpg" width="100%" alt="双刃战斧"><br>双刃战斧</a></td></tr>
 </table>
 
-[查看全部 185 个](docs/catalog/weapons.md)
+[查看全部 249 个](docs/catalog/weapons.md)
 
 ### 家具（284）
 

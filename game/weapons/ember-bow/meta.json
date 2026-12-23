@@ -1,0 +1,33 @@
+{
+  "name": "烈焰长弓 Ember Bow",
+  "summary": "烈焰元素长弓",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "烈焰"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ember-bow.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.3 × 高 140.7 × 深 6.1 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "ember-bow",
+      "name": "烈焰长弓",
+      "file": "model/EmberBow.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

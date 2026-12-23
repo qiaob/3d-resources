@@ -1,0 +1,33 @@
+{
+  "name": "烈焰盾牌 Ember Shield",
+  "summary": "烈焰元素盾牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "烈焰"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ember-shield.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 58.0 × 高 78.0 × 深 28.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "ember-shield",
+      "name": "烈焰盾牌",
+      "file": "model/EmberShield.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

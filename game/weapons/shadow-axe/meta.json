@@ -1,0 +1,33 @@
+{
+  "name": "暗影战斧 Shadow Axe",
+  "summary": "暗影元素战斧",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "暗影"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shadow-axe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 40.4 × 高 104.0 × 深 8.5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "shadow-axe",
+      "name": "暗影战斧",
+      "file": "model/ShadowAxe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

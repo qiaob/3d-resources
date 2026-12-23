@@ -1,0 +1,33 @@
+{
+  "name": "烈焰匕首 Ember Dagger",
+  "summary": "烈焰元素匕首",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "烈焰"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ember-dagger.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 12.9 × 高 39.4 × 深 4.1 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "ember-dagger",
+      "name": "烈焰匕首",
+      "file": "model/EmberDagger.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

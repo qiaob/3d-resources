@@ -1,0 +1,33 @@
+{
+  "name": "森灵长矛 Verdant Spear",
+  "summary": "森灵元素长矛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "森灵"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/verdant-spear.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 18.2 × 高 224.0 × 深 9.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "verdant-spear",
+      "name": "森灵长矛",
+      "file": "model/VerdantSpear.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

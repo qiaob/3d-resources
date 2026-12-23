@@ -1,0 +1,33 @@
+{
+  "name": "圣光匕首 Radiant Dagger",
+  "summary": "圣光元素匕首",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "圣光"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/radiant-dagger.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 13.5 × 高 41.0 × 深 3.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "radiant-dagger",
+      "name": "圣光匕首",
+      "file": "model/RadiantDagger.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
