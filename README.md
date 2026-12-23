@@ -4,7 +4,9 @@
 
 ## 素材列表
 
-点预览图进入资源目录。想旋转查看全部模型，在仓库目录运行 `python3 -m http.server`，再打开 <http://localhost:8000>。
+**[打开 3D 素材库](https://qiaob.github.io/3d-resources/)**，可以旋转查看全部模型。
+
+点下面的预览图进入资源目录。本地查看素材库：在仓库目录运行 `python3 -m http.server`，再打开 <http://localhost:8000>。
 
 <!-- catalog:start -->
 
