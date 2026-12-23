@@ -1,0 +1,33 @@
+{
+  "name": "双人床 Double Bed",
+  "summary": "木架双人床，双枕头",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/double-bed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 164.0 × 高 92.0 × 深 210.5 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "double-bed",
+      "name": "双人床",
+      "file": "model/DoubleBed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

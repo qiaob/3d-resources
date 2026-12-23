@@ -1,0 +1,33 @@
+{
+  "name": "餐桌 Dining Table",
+  "summary": "四人长方形木餐桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dining-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 140.0 × 高 75.0 × 深 79.7 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "dining-table",
+      "name": "餐桌",
+      "file": "model/DiningTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

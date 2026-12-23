@@ -1,0 +1,33 @@
+{
+  "name": "太师椅 Taishi Chair",
+  "summary": "中式太师椅，靠背镶石板",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/master-chair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 62.0 × 高 103.0 × 深 48.0 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "master-chair",
+      "name": "太师椅",
+      "file": "model/MasterChair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

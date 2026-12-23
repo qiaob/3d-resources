@@ -1,0 +1,33 @@
+{
+  "name": "衣帽架 Coat Rack",
+  "summary": "立式衣帽架，挂着帽子和围巾",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/coat-rack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 48.0 × 高 179.0 × 深 40.6 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "coat-rack",
+      "name": "衣帽架",
+      "file": "model/CoatRack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
