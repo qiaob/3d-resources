@@ -1,0 +1,33 @@
+{
+  "name": "筒仓 Silo",
+  "summary": "粮仓筒仓和扶梯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/silo.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.44 × 高 5.62 × 深 2.47 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "silo",
+      "name": "筒仓",
+      "file": "model/Silo.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

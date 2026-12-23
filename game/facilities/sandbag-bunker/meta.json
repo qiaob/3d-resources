@@ -1,0 +1,33 @@
+{
+  "name": "沙袋机枪位 Sandbag Bunker",
+  "summary": "沙袋围成的半圆掩体",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "军事",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sandbag-bunker.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 280.0 × 高 69.4 × 深 234.4 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "sandbag-bunker",
+      "name": "沙袋机枪位",
+      "file": "model/SandbagBunker.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

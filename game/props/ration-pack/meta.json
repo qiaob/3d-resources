@@ -1,0 +1,33 @@
+{
+  "name": "军用口粮 Field Rations",
+  "summary": "口粮包、罐头和水壶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "军事",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ration-pack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 48.5 × 高 23.0 × 深 27.9 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "ration-pack",
+      "name": "军用口粮",
+      "file": "model/RationPack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

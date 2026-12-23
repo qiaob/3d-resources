@@ -1,0 +1,33 @@
+{
+  "name": "外星卵 Alien Eggs",
+  "summary": "黏液中的发光外星卵",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科幻",
+    "太空"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/alien-egg-cluster.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 132.5 × 高 57.6 × 深 136.4 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "alien-egg-cluster",
+      "name": "外星卵",
+      "file": "model/AlienEggCluster.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
