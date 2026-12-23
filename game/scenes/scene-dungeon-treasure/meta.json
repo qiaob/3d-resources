@@ -1,0 +1,33 @@
+{
+  "name": "地牢宝库 Dungeon Treasure Room",
+  "summary": "火把、宝箱和骷髅的地牢",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "室内",
+    "地牢"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-dungeon-treasure.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.30 × 高 2.99 × 深 4.30 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-dungeon-treasure",
+      "name": "地牢宝库",
+      "file": "model/SceneDungeonTreasure.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

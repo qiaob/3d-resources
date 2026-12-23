@@ -1,0 +1,33 @@
+{
+  "name": "雪夜小屋 Snowy Cabin",
+  "summary": "木屋、雪人和圣诞松",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "雪地"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-snow-village.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.24 × 高 2.86 × 深 5.51 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-snow-village",
+      "name": "雪夜小屋",
+      "file": "model/SceneSnowVillage.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
