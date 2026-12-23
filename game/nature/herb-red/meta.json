@@ -1,0 +1,33 @@
+{
+  "name": "红色草药 Red Herb",
+  "summary": "恢复生命用的红花草药，可采集",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/herb-red.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 35.4 × 高 26.1 × 深 34.6 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "herb-red",
+      "name": "红色草药",
+      "file": "model/HerbRed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

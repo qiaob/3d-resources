@@ -1,0 +1,33 @@
+{
+  "name": "音符 Music Notes",
+  "summary": "跳动的音符",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标记",
+    "关卡"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/music-notes.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 48.9 × 高 47.8 × 深 4.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "music-notes",
+      "name": "音符",
+      "file": "model/MusicNotes.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "捕虫网 Butterfly Net",
+  "summary": "抓昆虫的网兜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "工具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tool-butterfly-net.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 31.2 × 高 115.6 × 深 37.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tool-butterfly-net",
+      "name": "捕虫网",
+      "file": "model/ToolButterflyNet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
