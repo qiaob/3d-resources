@@ -1,0 +1,33 @@
+{
+  "name": "秋白桦 Autumn Birch",
+  "summary": "金叶白桦",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "秋季"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/birch-autumn.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.81 × 高 3.69 × 深 2.20 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "birch-autumn",
+      "name": "秋白桦",
+      "file": "model/BirchAutumn.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

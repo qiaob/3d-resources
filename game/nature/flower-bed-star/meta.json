@@ -1,0 +1,33 @@
+{
+  "name": "星形花坛 Star Flower Bed",
+  "summary": "五角星花坛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花坛"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flower-bed-star.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 235.1 × 高 43.9 × 深 223.6 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "flower-bed-star",
+      "name": "星形花坛",
+      "file": "model/FlowerBedStar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

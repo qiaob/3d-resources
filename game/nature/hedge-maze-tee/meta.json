@@ -1,0 +1,33 @@
+{
+  "name": "迷宫树篱三岔 Maze Hedge Tee",
+  "summary": "树篱三岔口",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "庭院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hedge-maze-tee.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 202.8 × 高 191.4 × 深 132.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "hedge-maze-tee",
+      "name": "迷宫树篱三岔",
+      "file": "model/HedgeMazeTee.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "花架廊 Pergola",
+  "summary": "紫藤缠绕的木花架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "庭院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pergola.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 280.0 × 高 259.3 × 深 200.0 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "pergola",
+      "name": "花架廊",
+      "file": "model/Pergola.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

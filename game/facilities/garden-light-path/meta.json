@@ -1,0 +1,33 @@
+{
+  "name": "草坪灯 Path Lights",
+  "summary": "三盏太阳能草坪灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "庭院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/garden-light-path.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 106.6 × 高 45.5 × 深 27.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "garden-light-path",
+      "name": "草坪灯",
+      "file": "model/GardenLightPath.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

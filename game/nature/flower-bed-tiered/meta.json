@@ -1,0 +1,33 @@
+{
+  "name": "三层花坛 Tiered Flower Bed",
+  "summary": "蛋糕一样的三层花坛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花坛"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flower-bed-tiered.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 218.8 × 高 106.7 × 深 220.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "flower-bed-tiered",
+      "name": "三层花坛",
+      "file": "model/FlowerBedTiered.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

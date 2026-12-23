@@ -1,0 +1,33 @@
+{
+  "name": "樱桃树 Cherry Fruit Tree",
+  "summary": "红樱桃成串的果树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "果树"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cherry-tree-fruit.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 268.6 × 高 298.3 × 深 250.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "cherry-tree-fruit",
+      "name": "樱桃树",
+      "file": "model/CherryTreeFruit.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
