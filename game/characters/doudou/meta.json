@@ -1,0 +1,48 @@
+{
+  "name": "豆豆 DouDou",
+  "summary": "幼儿男角色，3 岁，条纹上衣配背带裤；动漫和 Q 版两种比例",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "人物",
+    "现代",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/preview.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "身份": "幼儿男",
+    "身高": "97 cm",
+    "头身比": "动漫 4.0，Q 版 2.9",
+    "三角面": "约 4.8 万，含描边",
+    "骨骼": "54 根，VRM 人形命名",
+    "表情": "13 个，另有胖、瘦",
+    "动作": "见人体动作库"
+  },
+  "models": [
+    {
+      "id": "doudou-anime",
+      "name": "豆豆 动漫",
+      "file": "model/AnimeDouDou.glb",
+      "note": "",
+      "orbit": "20deg 82deg auto"
+    },
+    {
+      "id": "doudou-chibi",
+      "name": "豆豆 Q版",
+      "file": "model/ChibiDouDou.glb",
+      "note": "",
+      "orbit": "20deg 82deg auto"
+    }
+  ]
+}

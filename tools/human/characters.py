@@ -1,0 +1,47 @@
+"""10 个完整角色：5 个年龄段 × 男女。用法：python characters.py --style anime|chibi [--vrm] -o out [id ...]"""
+import argparse,json
+from pathlib import Path
+import numpy as np
+import make,bodies,hair,anims
+from outfit import Wear,LIFT
+def doudou(w):  # 幼儿男
+    w.top('#f6d365',sleeve=.42,stripes=('#f6d365','#fff3cf'),v1=.88,ease=0,flare=0,v0=.20); w.pants('#4f79a8',v1=.50,off=(.026,.022,.022),waist=.38,cuff='#d9e4ef'); w.bib('#4f79a8',.022,v0=.33,buckle='#f2c14e'); w.socks('#ffffff',v0=.48); w.shoes('#d9583f',toe='#fff6ea',lace='#ffffff')
+def nuonuo(w):  # 幼儿女
+    w.top('#fff7f0',sleeve=.55,v0=.27,v1=.88,cuff='#f3b6bd',ease=0,flare=0); w.top('#ef9aa6',sleeve=0,off=.018,v0=.24,v1=.80,cover=False,flare=0); w.skirt('#ef9aa6',.60,flare=.055,off=.022,trim='#fff1f0'); w.socks('#fff7f0',v0=.10); w.shoes('#c8566a',top=.66); w.collar('#f3b6bd',gap=.02); w.buttons('#fff7f0',(.52,.62,.72),.021)
+    for p in hair.make.ties: w.bow('#e25d72',0,w=.042,head=lambda P,N,p=p:p)
+def xiaoman(w):  # 儿童男
+    w.pants('#b79a6a',v1=.31,off=(.014,.018,.026),cuff='#a5885a'); w.top('#3f9b8c',sleeve=.40,cuff='#f3f0e6',v1=.875,hemc='#f3f0e6',ease=.014); w.shell(w.tor&(w.v>.36)&(w.v<.46),.0275,'#f3f0e6',smooth=2,cover=False,hem=.003); w.socks('#ffffff',v0=.44,band='#3f9b8c'); w.shoes('#2f4858',toe='#ffffff',lace='#ffffff')
+def duoduo(w):  # 儿童女
+    w.top('#ffffff',sleeve=.60,cuff='#e8edf5',v1=.875,ease=0,flare=0,v0=.315); w.collar('#ffffff',gap=.03); w.skirt('#4a6fa5',.56,flare=.060,off=.024,v0=.34,band='#3a5a8a'); w.bib('#4a6fa5',.019,v0=.25,v1=.60,buckle='#f2c14e'); w.bow('#e8504f',.026,v=.85,w=.045); w.socks('#ffffff',v0=.40); w.shoes('#5a2f2a',top=.70)
+    for p in hair.make.ties: w.ball(lambda P,N,p=p:p,.017,'#e8504f',head=1)
+def ache(w):  # 少年男
+    w.pants('#5d6470',off=(.010,.015,.020)); w.top('#ffffff',sleeve=.985,cuff='#eef1f5',v1=.875,cuffw=.06); w.collar('#ffffff'); w.tie('#a33b45',.019); w.top('#27344d',sleeve=.90,off=.021,open=.040,v0=.085,v1=.885,ease=.006); w.shell(w.tor&(w.v>.42)&(w.v<.885)&(w.fc>.040)&(w.fc<.090),.0245,'#1b2538',smooth=1,cover=False,hem=.004); w.socks('#2b2f38',v0=.52); w.shoes('#4a3026',sole='#2c211d',top=.66,chunk=.6)
+def xiaoyu(w):  # 少年女
+    w.top('#ffffff',sleeve=.985,cuff='#ffffff',v1=.875,ease=0,flare=0,v0=.22); w.collar('#ffffff'); w.skirt('#3d4f73',.53,flare=.072,off=.006,v0=.27,pleat=.8,color2='#33425f'); w.top('#e9d8b4',sleeve=0,off=.019,flare=.018,ease=.012,v0=.135,v1=.86,vneck=.075,hemc='#7d3b46'); w.bow('#a8394a',.024,v=.83,w=.050); w.socks('#2d3550',v0=.335); w.shoes('#4b2c25',sole='#2c1d19',top=.69,chunk=.6)
+    for p in hair.make.ties: w.bow('#a8394a',0,w=.045,head=lambda P,N,p=p:p)
+def chenyu(w):  # 成年男
+    w.pants('#38506e',off=(.009,.013,.019),cuff='#5f7c9e'); w.top('#f1efe9',sleeve=.45,v1=.875); w.top('#7c5a3c',sleeve=.96,off=.024,open=.055,v0=.115,v1=.895,ease=.010,hemc='#5e432c',cuff='#5e432c',cuffw=.06); w.collar('#5e432c',v0=.87,v1=.95,gap=.055,off=(.024,.034)); w.shoes('#5b4030',sole='#e9dfcf',top=.50,off=.012,lace='#e9dfcf')
+def linwan(w):  # 成年女
+    w.top('#f3e7d3',sleeve=.97,off=.014,v0=.30,v1=.99,cuff='#e6d5ba',ease=.0,flare=0); w.skirt('#8a5a44',.42,flare=.088,off=.022,v0=.325,band='#5a382a'); w.socks('#4a3230',v0=.20,off=.0035); w.shoes('#4a2f28',sole='#2c1d19',top=.42,off=.010,chunk=.6)
+    for p in hair.make.ties: w.ball(lambda P,N,p=p:p,.020,'#c98a4b',head=1)
+def laozhou(w):  # 老年男
+    w.pants('#5a5148',off=(.011,.016,.021)); w.top('#dfe6ea',sleeve=.985,v1=.875,cuffw=.06,cuff='#dfe6ea'); w.collar('#dfe6ea'); w.top('#6f7f5c',sleeve=.93,off=.022,open=.0,vneck=.105,v0=.085,v1=.885,hemc='#5a6849',cuff='#5a6849',ease=.010); w.buttons('#e8dcc0',(.18,.30,.42,.54),.035); w.shoes('#3c3029',sole='#26201c',top=.66,chunk=.6); w.glasses('#5b4a3c')
+def qiupopo(w):  # 老年女
+    w.skirt('#5c4a5e',.40,flare=.075,off=.006,v0=.27); w.top('#f5ece2',sleeve=.985,v1=.875,ease=0,flare=0,v0=.2); w.top('#a14d63',sleeve=.90,off=.023,open=.035,v0=.095,flare=.026,v1=.885,hemc='#7f3a4d',cuff='#7f3a4d',ease=.010); w.neckring('#e3b85c',[.020,.024,.028,.024,.020],.010,y=.90,drop=.030,flat=.8); w.socks('#cdb8a8',v0=.25,off=.0035); w.shoes('#3f2d2b',sole='#26201c',top=.68,chunk=.6); w.glasses('#8a5a44',.95)
+    for p in hair.make.ties: w.ball(lambda P,N,p=p:p,.012,'#a14d63',head=1)
+# id: 体型, 中文名, 英文文件名, 身份, 发型, 发色, 胡子, 穿着函数, 介绍
+CAST={'doudou':('toddler-boy','豆豆','DouDou','幼儿男','tuft','#7a4f33',0,doudou,'3 岁，条纹上衣配背带裤'),'nuonuo':('toddler-girl','糯糯','NuoNuo','幼儿女','puffs','#5b3b30',0,nuonuo,'3 岁，粉色背心裙，扎两个小揪揪'),
+ 'xiaoman':('child-boy','小满','XiaoMan','儿童男','spiky','#3b2f2c',0,xiaoman,'7 岁，T 恤短裤，运动鞋'),'duoduo':('child-girl','朵朵','DuoDuo','儿童女','twin','#8a5533',0,duoduo,'7 岁，白衬衫配背带裙，双马尾'),
+ 'ache':('teen-male','阿澈','ACheng','少年男','short','#4a4e5e',0,ache,'14 岁，西装校服，打领带'),'xiaoyu':('teen-female','小雨','XiaoYu','少年女','ponytail','#4a3444',0,xiaoyu,'14 岁，针织背心配百褶裙，高马尾'),
+ 'chenyu':('adult-male','陈屿','ChenYu','成年男','sidepart','#3d3330',0,chenyu,'棕色夹克配牛仔裤，短靴'),'linwan':('adult-female','林晚','LinWan','成年女','lowtail','#7b4a35',0,linwan,'高领毛衣配长裙，低马尾'),
+ 'laozhou':('elder-male','老周','LaoZhou','老年男','receding','#d2cec8',1,laozhou,'V 领开衫配衬衫，戴眼镜，留胡子'),'qiupopo':('elder-female','秋婆婆','QiuPoPo','老年女','oldbun','#c6c1be',0,qiupopo,'玫红外套配长裙，围巾和圆眼镜')}
+CAST['ache']=CAST['ache'][:2]+('AChe',)+CAST['ache'][3:]
+def build(i,style):
+    b,zh,en,who,hs,hc,beard,fn,_=CAST[i]; B=bodies.get(b,style=style); m=make.assemble(B); h=hair.make(m['C'],B,hs,hc,bool(beard)); w=Wear(m,make); fn(w); fit=w.finish(); sc=m['sc']; up=np.array([0,LIFT,0.]); m['fit']=fit
+    fit['V']=fit['V']+up; m['hair']=((h[0]+up)*sc,h[1],h[2]); m['P']=m['P']+up*sc; m['O']=m['O']+up*sc; m['J']={k:(p,x+up*sc) for k,(p,x) in m['J'].items()}; return m,B
+if __name__=='__main__':
+    ap=argparse.ArgumentParser(); ap.add_argument('ids',nargs='*'); ap.add_argument('--style',default='anime'); ap.add_argument('--vrm',action='store_true'); ap.add_argument('-o',default='out'); a=ap.parse_args(); o=Path(a.o); o.mkdir(exist_ok=True,parents=True)
+    for i in a.ids or CAST:
+        m,B=build(i,a.style); n=a.style.title()+CAST[i][2]; b,t,v=make.write(m,n,None); (o/f'{n}.glb').write_bytes(b)
+        if a.vrm: (o/f'{n}.vrm').write_bytes(make.write(m,n,None,vrm=True)[0])
+        g=json.loads(b[20:20+int.from_bytes(b[12:16],'little')]); tr={q['name'].replace(n,''):g['accessors'][q['primitives'][0]['indices']]['count']//3 for q in g['meshes']}; H=float(m['P'][:,1].max()); print(json.dumps(dict(id=i,style=a.style,name=n,height=round(H*100),hips=round(float(m['J']['hips'][1][1]),4),tris={k or 'body':x for k,x in tr.items()},total=sum(tr.values()),mb=round(len(b)/1e6,1))),flush=True)
