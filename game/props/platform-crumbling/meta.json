@@ -1,0 +1,33 @@
+{
+  "name": "碎裂平台 Crumbling Platform",
+  "summary": "快要塌掉的石头平台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "机关"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/platform-crumbling.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 179.4 × 高 57.9 × 深 162.0 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "platform-crumbling",
+      "name": "碎裂平台",
+      "file": "model/PlatformCrumbling.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

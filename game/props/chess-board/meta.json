@@ -1,0 +1,33 @@
+{
+  "name": "国际象棋盘 Chess Board",
+  "summary": "木质棋盘，每格 5 cm，棋子格心间距一致",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "玩具",
+    "棋类"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chess-board.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 46.0 × 高 2.0 × 深 46.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "chess-board",
+      "name": "国际象棋盘",
+      "file": "model/ChessBoard.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

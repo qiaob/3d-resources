@@ -1,0 +1,33 @@
+{
+  "name": "银行 Bank",
+  "summary": "四根石柱的古典银行",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/building-bank.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 10.20 × 高 7.70 × 深 11.68 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "building-bank",
+      "name": "银行",
+      "file": "model/BuildingBank.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

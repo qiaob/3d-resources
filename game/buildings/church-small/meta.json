@@ -1,0 +1,33 @@
+{
+  "name": "小教堂 Small Church",
+  "summary": "尖塔白色小教堂",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/church-small.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.53 × 高 15.25 × 深 10.80 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "church-small",
+      "name": "小教堂",
+      "file": "model/ChurchSmall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

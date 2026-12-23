@@ -1,0 +1,33 @@
+{
+  "name": "面包店 Bakery",
+  "summary": "屋顶大面包招牌的面包店",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/building-bakery.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.50 × 高 6.98 × 深 5.80 m",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "building-bakery",
+      "name": "面包店",
+      "file": "model/BuildingBakery.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

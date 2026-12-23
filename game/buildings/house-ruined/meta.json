@@ -1,0 +1,33 @@
+{
+  "name": "废弃小屋 Ruined House",
+  "summary": "破墙残瓦的废弃小屋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "废墟"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/house-ruined.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.26 × 高 3.61 × 深 5.57 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "house-ruined",
+      "name": "废弃小屋",
+      "file": "model/HouseRuined.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
