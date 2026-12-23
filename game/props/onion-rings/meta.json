@@ -1,0 +1,33 @@
+{
+  "name": "洋葱圈 Onion Rings",
+  "summary": "一筐洋葱圈",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "小吃"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/onion-rings.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 17.7 × 高 11.1 × 深 18.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "onion-rings",
+      "name": "洋葱圈",
+      "file": "model/OnionRings.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

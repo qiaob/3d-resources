@@ -1,0 +1,33 @@
+{
+  "name": "外卖面盒 Takeaway Noodle Box",
+  "summary": "外卖盒炒面",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "小吃"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/takeaway-noodle-box.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 10.8 × 高 23.2 × 深 10.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "takeaway-noodle-box",
+      "name": "外卖面盒",
+      "file": "model/TakeawayNoodleBox.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "口香糖球机 Gumball Machine",
+  "summary": "彩球口香糖机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "小吃"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gumball-machine.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 16.7 × 高 30.0 × 深 16.9 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "gumball-machine",
+      "name": "口香糖球机",
+      "file": "model/GumballMachine.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

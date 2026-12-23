@@ -1,0 +1,33 @@
+{
+  "name": "清蒸鱼 Steamed Fish",
+  "summary": "葱丝清蒸鱼",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "中餐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/steamed-fish-plate.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 39.1 × 高 6.2 × 深 25.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "steamed-fish-plate",
+      "name": "清蒸鱼",
+      "file": "model/SteamedFishPlate.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

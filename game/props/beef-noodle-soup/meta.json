@@ -1,0 +1,33 @@
+{
+  "name": "红烧牛肉面 Beef Noodle Soup",
+  "summary": "红烧牛肉面",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "中餐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beef-noodle-soup.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.0 × 高 9.7 × 深 21.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "beef-noodle-soup",
+      "name": "红烧牛肉面",
+      "file": "model/BeefNoodleSoup.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

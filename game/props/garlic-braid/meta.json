@@ -1,0 +1,33 @@
+{
+  "name": "蒜辫 Garlic Braid",
+  "summary": "挂着的一串大蒜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "食材"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/garlic-braid.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 10.1 × 高 38.2 × 深 6.8 cm",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "garlic-braid",
+      "name": "蒜辫",
+      "file": "model/GarlicBraid.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

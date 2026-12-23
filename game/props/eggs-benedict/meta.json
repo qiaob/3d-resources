@@ -1,0 +1,33 @@
+{
+  "name": "班尼迪克蛋 Eggs Benedict",
+  "summary": "淋酱班尼迪克蛋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "早餐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/eggs-benedict.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 26.0 × 高 7.6 × 深 26.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "eggs-benedict",
+      "name": "班尼迪克蛋",
+      "file": "model/EggsBenedict.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
