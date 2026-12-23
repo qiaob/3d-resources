@@ -1,0 +1,38 @@
+{
+  "name": "火精灵 Fire Elemental",
+  "summary": "跳动的火焰精灵，4 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "怪物",
+    "元素"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 52.0 × 高 72.0 × 长 30.1 cm",
+    "骨骼": "8 根",
+    "动作": "待机、移动、攻击、倒地",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "elemental-fire",
+      "name": "火精灵",
+      "file": "model/ElementalFire.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}
