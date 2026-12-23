@@ -1,0 +1,33 @@
+{
+  "name": "大闸蟹 Steamed Crab",
+  "summary": "蒸熟的橙红螃蟹",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "海鲜生鲜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/steamed-crab.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 29.8 × 高 6.2 × 深 30.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "steamed-crab",
+      "name": "大闸蟹",
+      "file": "model/SteamedCrab.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

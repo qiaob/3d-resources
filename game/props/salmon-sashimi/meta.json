@@ -1,0 +1,33 @@
+{
+  "name": "三文鱼刺身 Salmon Sashimi",
+  "summary": "冰上的三文鱼刺身",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "海鲜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/salmon-sashimi.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 24.2 × 高 7.1 × 深 13.0 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "salmon-sashimi",
+      "name": "三文鱼刺身",
+      "file": "model/SalmonSashimi.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

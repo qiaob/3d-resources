@@ -1,0 +1,33 @@
+{
+  "name": "铁锅炒菜 Stir-fry Wok",
+  "summary": "正在翻炒的铁锅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "中餐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stir-fry-wok.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 51.1 × 高 23.4 × 深 34.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "stir-fry-wok",
+      "name": "铁锅炒菜",
+      "file": "model/StirFryWok.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

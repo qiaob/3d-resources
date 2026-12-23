@@ -1,0 +1,33 @@
+{
+  "name": "啤酒瓶 Beer Bottle",
+  "summary": "棕色啤酒瓶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "饮料"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beer-bottle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.4 × 高 23.6 × 深 6.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "beer-bottle",
+      "name": "啤酒瓶",
+      "file": "model/BeerBottle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

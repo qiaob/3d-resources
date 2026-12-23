@@ -1,0 +1,33 @@
+{
+  "name": "蛋炒饭 Fried Rice",
+  "summary": "扣成圆顶的蛋炒饭",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "中餐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fried-rice.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 32.3 × 高 6.8 × 深 28.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "fried-rice",
+      "name": "蛋炒饭",
+      "file": "model/FriedRice.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

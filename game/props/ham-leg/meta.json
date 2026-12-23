@@ -1,0 +1,33 @@
+{
+  "name": "火腿 Ham Leg",
+  "summary": "带骨火腿",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "海鲜生鲜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ham-leg.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 33.0 × 高 15.0 × 深 15.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "ham-leg",
+      "name": "火腿",
+      "file": "model/HamLeg.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
