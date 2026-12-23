@@ -1,0 +1,38 @@
+{
+  "name": "霸王龙 T-Rex",
+  "summary": "短手大头小霸王龙，7 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "怪物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 48.1 × 高 109.0 × 长 124.3 cm",
+    "骨骼": "22 根",
+    "动作": "待机、走、跑、攻击、受击、倒地、吼叫",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "dino-trex",
+      "name": "霸王龙",
+      "file": "model/DinoTrex.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}

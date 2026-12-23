@@ -1,0 +1,38 @@
+{
+  "name": "鲸鱼 Whale",
+  "summary": "圆头蓝鲸，头顶喷水，5 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "海洋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.78 × 高 1.99 × 长 3.89 m",
+    "骨骼": "9 根",
+    "动作": "游、快速游、待机、攻击、倒地",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "whale",
+      "name": "鲸鱼",
+      "file": "model/Whale.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}

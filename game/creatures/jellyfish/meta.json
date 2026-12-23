@@ -1,0 +1,38 @@
+{
+  "name": "水母 Jellyfish",
+  "summary": "半透明发光水母，2 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "海洋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 25.5 × 高 33.8 × 长 24.7 cm",
+    "骨骼": "28 根",
+    "动作": "游、待机",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "jellyfish",
+      "name": "水母",
+      "file": "model/Jellyfish.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}

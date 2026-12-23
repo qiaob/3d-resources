@@ -1,0 +1,38 @@
+{
+  "name": "海龟 Sea Turtle",
+  "summary": "划水的绿海龟，3 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "海洋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 82.4 × 高 22.6 × 长 71.1 cm",
+    "骨骼": "13 根",
+    "动作": "游、待机、爬行",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "turtle-sea",
+      "name": "海龟",
+      "file": "model/TurtleSea.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}
