@@ -1,0 +1,33 @@
+{
+  "name": "扫地机器人 Robot Vacuum",
+  "summary": "圆盘扫地机器人",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "现代",
+    "家电"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/robot-vacuum.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 37.1 × 高 10.2 × 深 35.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "robot-vacuum",
+      "name": "扫地机器人",
+      "file": "model/RobotVacuum.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

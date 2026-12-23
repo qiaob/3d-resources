@@ -1,0 +1,33 @@
+{
+  "name": "平板电视 Flat TV",
+  "summary": "亮屏的大电视",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "现代",
+    "家电"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tv-flat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 125.0 × 高 82.0 × 深 22.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "tv-flat",
+      "name": "平板电视",
+      "file": "model/TvFlat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

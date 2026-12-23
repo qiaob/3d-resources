@@ -1,0 +1,33 @@
+{
+  "name": "能量盾 Energy Shield",
+  "summary": "半透明能量护盾，六边形纹",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科幻",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shield-energy.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 61.8 × 高 94.6 × 深 8.7 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "shield-energy",
+      "name": "能量盾",
+      "file": "model/ShieldEnergy.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

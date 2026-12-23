@@ -1,0 +1,33 @@
+{
+  "name": "龙鳞盾 Dragonscale Shield",
+  "summary": "红色龙鳞纹盾牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shield-dragon.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 54.0 × 高 77.6 × 深 7.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "shield-dragon",
+      "name": "龙鳞盾",
+      "file": "model/ShieldDragon.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

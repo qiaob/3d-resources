@@ -1,0 +1,33 @@
+{
+  "name": "豆角架 Bean Poles",
+  "summary": "三脚竹架爬豆角",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crop-bean-poles.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 81.6 × 高 164.3 × 深 88.3 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "crop-bean-poles",
+      "name": "豆角架",
+      "file": "model/CropBeanPoles.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

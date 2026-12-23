@@ -1,0 +1,33 @@
+{
+  "name": "橱柜水槽 Kitchen Counter",
+  "summary": "带水槽和龙头的橱柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "现代",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kitchen-counter.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 124.0 × 高 123.2 × 深 64.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "kitchen-counter",
+      "name": "橱柜水槽",
+      "file": "model/KitchenCounter.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

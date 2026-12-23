@@ -1,0 +1,33 @@
+{
+  "name": "骨剑 Bone Sword",
+  "summary": "兽骨打磨的锯齿剑",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sword-bone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 19.1 × 高 89.0 × 深 4.3 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "sword-bone",
+      "name": "骨剑",
+      "file": "model/SwordBone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
