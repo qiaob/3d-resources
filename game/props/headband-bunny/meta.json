@@ -1,0 +1,33 @@
+{
+  "name": "兔耳发箍 Bunny Ear Headband",
+  "summary": "粉色兔耳发箍",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "配饰"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/headband-bunny.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 17.1 × 高 23.4 × 深 2.5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "headband-bunny",
+      "name": "兔耳发箍",
+      "file": "model/HeadbandBunny.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

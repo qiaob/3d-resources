@@ -1,0 +1,33 @@
+{
+  "name": "罗马凉鞋 Roman Sandals",
+  "summary": "绑带罗马凉鞋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "鞋子"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shoes-roman-sandals.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 17.7 × 高 9.9 × 深 19.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "shoes-roman-sandals",
+      "name": "罗马凉鞋",
+      "file": "model/ShoesRomanSandals.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

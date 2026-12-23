@@ -1,0 +1,33 @@
+{
+  "name": "3D 眼镜 3D Glasses",
+  "summary": "红蓝 3D 眼镜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "眼镜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/glasses-3d.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 14.8 × 高 5.4 × 深 11.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "glasses-3d",
+      "name": "3D 眼镜",
+      "file": "model/Glasses3d.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

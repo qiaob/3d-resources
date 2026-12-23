@@ -1,0 +1,33 @@
+{
+  "name": "领结 Bow Tie",
+  "summary": "波点领结",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "配饰"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bow-tie.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 15.4 × 高 5.0 × 深 2.7 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "bow-tie",
+      "name": "领结",
+      "file": "model/BowTie.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

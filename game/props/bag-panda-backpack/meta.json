@@ -1,0 +1,33 @@
+{
+  "name": "熊猫背包 Panda Backpack",
+  "summary": "熊猫造型小书包",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "包"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bag-panda-backpack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 25.8 × 高 29.3 × 深 21.9 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "bag-panda-backpack",
+      "name": "熊猫背包",
+      "file": "model/BagPandaBackpack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

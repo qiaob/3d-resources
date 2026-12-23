@@ -1,0 +1,33 @@
+{
+  "name": "威尼斯面具 Venetian Mask",
+  "summary": "金紫羽毛半脸面具",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "面具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mask-venetian.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 19.0 × 高 18.7 × 深 5.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mask-venetian",
+      "name": "威尼斯面具",
+      "file": "model/MaskVenetian.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
