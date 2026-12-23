@@ -1,0 +1,33 @@
+{
+  "name": "闹鬼房间 Haunted Room",
+  "summary": "立棺、鬼影镜子和蛛网",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "室内",
+    "恐怖"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-haunted-room.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.26 × 高 2.88 × 深 4.22 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-haunted-room",
+      "name": "闹鬼房间",
+      "file": "model/SceneHauntedRoom.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

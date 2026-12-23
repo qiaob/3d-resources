@@ -1,0 +1,33 @@
+{
+  "name": "糖果国 Candy Land",
+  "summary": "巧克力河旁的糖果小镇",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "糖果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-candy-land.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.05 × 高 2.99 × 深 4.98 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-candy-land",
+      "name": "糖果国",
+      "file": "model/SceneCandyLand.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

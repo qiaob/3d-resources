@@ -1,0 +1,33 @@
+{
+  "name": "儿童房 Kids Room",
+  "summary": "帐篷、高架床和玩具厨房",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "室内",
+    "儿童"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-kids-room.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.26 × 高 2.85 × 深 4.23 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-kids-room",
+      "name": "儿童房",
+      "file": "model/SceneKidsRoom.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

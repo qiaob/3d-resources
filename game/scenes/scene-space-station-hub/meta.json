@@ -1,0 +1,33 @@
+{
+  "name": "空间站大厅 Space Station Hub",
+  "summary": "节点舱、对接口和悬浮桌椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "室内",
+    "太空"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-space-station-hub.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.70 × 高 2.68 × 深 2.61 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-space-station-hub",
+      "name": "空间站大厅",
+      "file": "model/SceneSpaceStationHub.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
