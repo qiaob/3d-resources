@@ -102,8 +102,10 @@ for f in tracked:
         if u and not re.match(r'[a-z][a-z0-9+.-]*:|//', u) and not ((ROOT / f).parent / u).exists(): err(f, f'链接失效：{u}')
 
 # 5. 自动生成的文件是否最新
-before = {g: (ROOT / g).read_bytes() if (ROOT / g).exists() else b'' for g in GENERATED}
+gen = lambda: GENERATED + sorted(f.relative_to(ROOT).as_posix() for f in (ROOT / 'docs/catalog').glob('*.md'))
+before = {g: (ROOT / g).read_bytes() if (ROOT / g).exists() else b'' for g in gen()}
 r = subprocess.run([sys.executable, str(ROOT / 'tools/build_catalog.py')], capture_output=True, text=True, encoding='utf8', env={**os.environ, 'PYTHONIOENCODING': 'utf8'})
+before = {**{g: b'' for g in gen()}, **before}
 if r.returncode and not errors: err('tools/build_catalog.py', (r.stdout + r.stderr).strip().replace('\n', ' '))
 for g, old in before.items():
     new = (ROOT / g).read_bytes() if (ROOT / g).exists() else b''
