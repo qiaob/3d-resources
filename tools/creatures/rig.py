@@ -46,6 +46,8 @@ class Cr(Item):
     def weights(s,key,P):
         b,r=s.spec[key]; W=np.zeros((len(P),len(b))); H=[s.bones[x][1] for x in b]; n=len(b)
         if n==1: W[:]=1; return b,W
+        if isinstance(r,tuple):   # 衣摆：b=(Hips,左大腿,右大腿)，r=(腰高,下沿高)，越靠下越跟着同侧大腿走
+            t=sm(np.clip(1.5*(r[0]-P[:,1])/(r[0]-r[1]),0,1)); q=sm(P[:,0]/.14+.5); W[:,0]=1-t; W[:,1]=t*q; W[:,2]=t*(1-q); return b,W
         T=[np.ones(len(P))]
         for i in range(1,n):
             a=H[i]-H[i-1]; a/=np.linalg.norm(a); c=(H[i+1]-H[i]) if i+1<n else a; c=c/np.linalg.norm(c); d=a+c; d=d/np.linalg.norm(d) if np.linalg.norm(d)>.3 else a; w=r or .38*np.linalg.norm(H[i]-H[i-1]); T.append(sm(((P-H[i])@d)/(2*w)+.5))
