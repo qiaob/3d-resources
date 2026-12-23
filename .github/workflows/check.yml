@@ -1,0 +1,36 @@
+name: 检查
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: 资源检查
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: 目录、说明、清单和链接
+        run: python tools/check.py
+      - uses: actions/setup-node@v7
+        if: ${{ !cancelled() }}
+        with:
+          node-version: '22'
+      - name: 用 Khronos 校验器检查 GLB
+        if: ${{ !cancelled() }}
+        run: |
+          npm install --no-save --no-audit --no-fund gltf-validator@2.0.0-dev.3.10
+          node tools/validate_glb.cjs

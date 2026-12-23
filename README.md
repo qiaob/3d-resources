@@ -8,6 +8,7 @@
 
 <p align="center">
 <!-- badges:start -->
+<a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
 <a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-48-d9822b" alt="资源 48"></a>
 <a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-50-d9822b" alt="模型 50"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
@@ -134,7 +135,8 @@ scene.add(apple); // 单位是米，苹果直径约 0.07
 ## 参与贡献
 
 - **发现问题**：[提交 Issue](https://github.com/qiaob/3d-resources/issues)，写明模型名称、使用的软件和版本，最好附截图。
-- **添加资源**：先看[收录规范](docs/conventions.md)，按[模板](docs/templates)填写说明，再提交 Pull Request。
+- **添加资源**：先看[收录规范](docs/conventions.md)，按[模板](docs/templates)填写说明，再提交 Pull Request，CI 会自动检查。
+- **用 AI 助手添加**：让它先读 [AGENTS.md](AGENTS.md)，里面有完整的上传步骤。
 
 <details>
 <summary>提交前要运行的命令</summary>
@@ -142,7 +144,8 @@ scene.add(apple); // 单位是米，苹果直径约 0.07
 ```sh
 pip install playwright && playwright install chromium
 python tools/thumbs.py          # 生成缺少的缩略图
-python tools/build_catalog.py   # 更新清单和首页，并检查缺漏
+python tools/build_catalog.py   # 更新清单和首页
+python tools/check.py           # 提交前检查，和 CI 相同
 ```
 
 本地查看素材库：运行 `python -m http.server`，再打开 <http://localhost:8000>。

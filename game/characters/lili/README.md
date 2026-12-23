@@ -48,6 +48,10 @@ python export.py baobox    # Baobox 版 -> baobox/lili/model.glb
 python conv.py             # out/Lili.glb -> FBX / Blend
 ```
 
+## 来源
+
+原创，由 `source/` 里的脚本生成。
+
 ## 许可
 
 [MIT](../../../LICENSE)。

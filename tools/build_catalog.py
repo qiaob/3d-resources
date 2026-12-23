@@ -88,7 +88,8 @@ for k, v in groups.items():
     for i in range(0, len(v), COLS): grid.append('<tr>' + ''.join(map(cell, v[i:i + COLS])) + '</tr>')
     grid += ['</table>', '']
 badge = lambda label, value, color: f'<img src="https://img.shields.io/badge/{quote(label)}-{quote(value)}-{color}" alt="{label} {value}">'
-badges = [f'<a href="docs/catalog.md">{badge("资源", str(n_assets), "d9822b")}</a>', f'<a href="docs/catalog.md">{badge("模型", str(len(rows)), "d9822b")}</a>', badge('格式', 'GLB | FBX | STL | 3MF', '4a7c59'), f'<a href="LICENSE">{badge("协议", "MIT", "3b6ea5")}</a>']
+CHECK = 'https://github.com/qiaob/3d-resources/actions/workflows/check.yml'
+badges = [f'<a href="{CHECK}"><img src="{CHECK}/badge.svg?branch=main" alt="检查"></a>', f'<a href="docs/catalog.md">{badge("资源", str(n_assets), "d9822b")}</a>', f'<a href="docs/catalog.md">{badge("模型", str(len(rows)), "d9822b")}</a>', badge('格式', 'GLB | FBX | STL | 3MF', '4a7c59'), f'<a href="LICENSE">{badge("协议", "MIT", "3b6ea5")}</a>']
 p = ROOT / 'README.md'; s = p.read_text('utf8')
 def put(s, key, body):
     a, b = f'<!-- {key}:start -->', f'<!-- {key}:end -->'

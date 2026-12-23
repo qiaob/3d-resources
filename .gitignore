@@ -1,4 +1,5 @@
 .DS_Store
+node_modules/
 Thumbs.db
 __pycache__/
 *.blend[0-9]
