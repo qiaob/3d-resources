@@ -1,0 +1,35 @@
+{
+  "name": "货运无人机 Cargo Drone",
+  "summary": "四旋翼货运无人机，旋翼可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科幻",
+    "太空",
+    "设备"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cargo-drone-pallet.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 195.2 × 高 96.2 × 深 172.0 cm",
+    "碰撞体": "6 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "cargo-drone-pallet",
+      "name": "货运无人机",
+      "file": "model/CargoDronePallet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

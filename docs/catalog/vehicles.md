@@ -1,6 +1,6 @@
 # 载具
 
-共 158 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 159 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -28,6 +28,7 @@
 | <a href="../../game/vehicles/canoe"><img src="../../game/vehicles/canoe/preview/thumbs/canoe.jpg" width="120" alt="独木舟"></a> | [独木舟](../../game/vehicles/canoe) | 卡通渲染 | 2,848 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/car-mini"><img src="../../game/vehicles/car-mini/preview/thumbs/car-mini.jpg" width="120" alt="小型两厢车"></a> | [小型两厢车](../../game/vehicles/car-mini) | 卡通渲染 | 8,520 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/car-sedan"><img src="../../game/vehicles/car-sedan/preview/thumbs/car-sedan.jpg" width="120" alt="轿车"></a> | [轿车](../../game/vehicles/car-sedan) | 卡通渲染 | 8,208 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/vehicles/cargo-drone-pallet"><img src="../../game/vehicles/cargo-drone-pallet/preview/thumbs/cargo-drone-pallet.jpg" width="120" alt="货运无人机"></a> | [货运无人机](../../game/vehicles/cargo-drone-pallet) | 卡通渲染 | 2,552 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/cargo-ship"><img src="../../game/vehicles/cargo-ship/preview/thumbs/cargo-ship.jpg" width="120" alt="集装箱货轮"></a> | [集装箱货轮](../../game/vehicles/cargo-ship) | 卡通渲染 | 2,616 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/carriage-royal"><img src="../../game/vehicles/carriage-royal/preview/thumbs/carriage-royal.jpg" width="120" alt="南瓜马车"></a> | [南瓜马车](../../game/vehicles/carriage-royal) | 卡通渲染 | 12,892 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/catapult"><img src="../../game/vehicles/catapult/preview/thumbs/catapult.jpg" width="120" alt="投石车"></a> | [投石车](../../game/vehicles/catapult) | 卡通渲染 | 5,956 | FBX / GLB | 可用，未在引擎实测 |

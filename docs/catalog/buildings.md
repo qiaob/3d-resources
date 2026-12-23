@@ -1,6 +1,6 @@
 # 建筑
 
-共 334 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 349 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -13,6 +13,21 @@
 | <a href="../../game/buildings/atlantis-gate"><img src="../../game/buildings/atlantis-gate/preview/thumbs/atlantis-gate.jpg" width="120" alt="海底城门"></a> | [海底城门](../../game/buildings/atlantis-gate) | 卡通渲染 | 3,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/awning-striped"><img src="../../game/buildings/awning-striped/preview/thumbs/awning-striped.jpg" width="120" alt="条纹遮阳篷"></a> | [条纹遮阳篷](../../game/buildings/awning-striped) | 卡通渲染 | 784 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/barn-red"><img src="../../game/buildings/barn-red/preview/thumbs/barn-red.jpg" width="120" alt="红色谷仓"></a> | [红色谷仓](../../game/buildings/barn-red) | 卡通渲染 | 5,544 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-ceiling-light"><img src="../../game/buildings/base-ceiling-light/preview/thumbs/base-ceiling-light.jpg" width="120" alt="基地顶板"></a> | [基地顶板](../../game/buildings/base-ceiling-light) | 卡通渲染 | 400 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-corridor-tube"><img src="../../game/buildings/base-corridor-tube/preview/thumbs/base-corridor-tube.jpg" width="120" alt="玻璃走廊"></a> | [玻璃走廊](../../game/buildings/base-corridor-tube) | 卡通渲染 | 2,228 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-door-blast"><img src="../../game/buildings/base-door-blast/preview/thumbs/base-door-blast.jpg" width="120" alt="防爆门"></a> | [防爆门](../../game/buildings/base-door-blast) | 卡通渲染 | 1,136 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-door-sliding"><img src="../../game/buildings/base-door-sliding/preview/thumbs/base-door-sliding.jpg" width="120" alt="基地滑门"></a> | [基地滑门](../../game/buildings/base-door-sliding) | 卡通渲染 | 848 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-floor-grate"><img src="../../game/buildings/base-floor-grate/preview/thumbs/base-floor-grate.jpg" width="120" alt="格栅地板"></a> | [格栅地板](../../game/buildings/base-floor-grate) | 卡通渲染 | 1,096 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-floor-hazard"><img src="../../game/buildings/base-floor-hazard/preview/thumbs/base-floor-hazard.jpg" width="120" alt="警戒地板"></a> | [警戒地板](../../game/buildings/base-floor-hazard) | 卡通渲染 | 1,040 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-floor-light-strip"><img src="../../game/buildings/base-floor-light-strip/preview/thumbs/base-floor-light-strip.jpg" width="120" alt="灯带地板"></a> | [灯带地板](../../game/buildings/base-floor-light-strip) | 卡通渲染 | 512 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-floor-plate"><img src="../../game/buildings/base-floor-plate/preview/thumbs/base-floor-plate.jpg" width="120" alt="基地地板"></a> | [基地地板](../../game/buildings/base-floor-plate) | 卡通渲染 | 2,552 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-pillar"><img src="../../game/buildings/base-pillar/preview/thumbs/base-pillar.jpg" width="120" alt="基地立柱"></a> | [基地立柱](../../game/buildings/base-pillar) | 卡通渲染 | 528 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-railing"><img src="../../game/buildings/base-railing/preview/thumbs/base-railing.jpg" width="120" alt="基地护栏"></a> | [基地护栏](../../game/buildings/base-railing) | 卡通渲染 | 400 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-stairs-metal"><img src="../../game/buildings/base-stairs-metal/preview/thumbs/base-stairs-metal.jpg" width="120" alt="基地楼梯"></a> | [基地楼梯](../../game/buildings/base-stairs-metal) | 卡通渲染 | 1,152 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-wall-panel"><img src="../../game/buildings/base-wall-panel/preview/thumbs/base-wall-panel.jpg" width="120" alt="基地墙板"></a> | [基地墙板](../../game/buildings/base-wall-panel) | 卡通渲染 | 640 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-wall-pipes"><img src="../../game/buildings/base-wall-pipes/preview/thumbs/base-wall-pipes.jpg" width="120" alt="管线墙"></a> | [管线墙](../../game/buildings/base-wall-pipes) | 卡通渲染 | 3,736 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-wall-screen"><img src="../../game/buildings/base-wall-screen/preview/thumbs/base-wall-screen.jpg" width="120" alt="显示墙"></a> | [显示墙](../../game/buildings/base-wall-screen) | 卡通渲染 | 2,432 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/base-wall-window"><img src="../../game/buildings/base-wall-window/preview/thumbs/base-wall-window.jpg" width="120" alt="基地观景窗"></a> | [基地观景窗](../../game/buildings/base-wall-window) | 卡通渲染 | 852 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/blacksmith-hut"><img src="../../game/buildings/blacksmith-hut/preview/thumbs/blacksmith-hut.jpg" width="120" alt="铁匠铺"></a> | [铁匠铺](../../game/buildings/blacksmith-hut) | 卡通渲染 | 10,060 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/bridge-chinese-red"><img src="../../game/buildings/bridge-chinese-red/preview/thumbs/bridge-chinese-red.jpg" width="120" alt="朱栏拱桥"></a> | [朱栏拱桥](../../game/buildings/bridge-chinese-red) | 卡通渲染 | 6,632 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/bridge-log-simple"><img src="../../game/buildings/bridge-log-simple/preview/thumbs/bridge-log-simple.jpg" width="120" alt="独木桥"></a> | [独木桥](../../game/buildings/bridge-log-simple) | 卡通渲染 | 1,832 | FBX / GLB | 可用，未在引擎实测 |
