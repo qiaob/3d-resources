@@ -1,0 +1,27 @@
+partdown 2
+part "尾节（银色）" {
+  material "PETG"
+  color "#b9c0c8"
+  made by print(walls: 4, infill: 60, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  // 前端的圆球
+  sketch ball_half on xz { ball = path([0, -2.5], arc([0, 2.5], through: [2.5, 0])) }
+  ball = revolve(ball_half, axis: y)
+  sketch stem_plan on xy { stem = circle(d: 2.9) }
+  stem = extrude(stem_plan, 4.5)
+  // 八角护甲，向后张开
+  sketch low_plan on xy(3.4) { low = ngon(8, across: 5.4) }
+  sketch mid_plan on xy(5.4) { mid = ngon(8, across: 8.4) }
+  sketch top_plan on xy(10.9) { top = ngon(8, across: 7.8) }
+  flare = loft([low_plan, mid_plan])
+  sleeve = loft([mid_plan, top_plan])
+  // 后端的球窝，四条缝让它能弹开
+  sketch cup_half on xz { cup = path([0, 7.5], arc([0, 12.5], through: [2.5, 10])) }
+  cup = cut(cup_half, axis: y)
+  sketch slit_plan on xy(12) { cross = rect(12, 0.8) + rect(0.8, 12) }
+  slits = cut(slit_plan, depth: 6.6)
+  frame ball_center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame cup_center = place(origin: [0, 0, 10], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(origin: [3, 0, 10.9], z: [0, 0, 1])
+}

@@ -1,0 +1,15 @@
+partdown 2
+part "铜活塞" {
+  material "PLA"
+  color "#c57f4c"
+  made by print(walls: 4, infill: 100, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  param length: length = 24.4 in 20..30 "总长"
+  // 粗的缸筒、细的活塞杆和两道箍，一次车削轮廓
+  sketch profile on xz { half = polygon([[0, 0], [1.6, 0], [1.6, 11], [1.9, 11], [1.9, 12.5], [1.1, 12.5], [1.1, length - 5], [1.6, length - 5], [1.6, length], [0, length]]) }
+  rod = revolve(profile, axis: y)
+  frame foot = place(rod.bottom, at: [0, 0])
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1])
+}

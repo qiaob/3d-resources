@@ -1,0 +1,17 @@
+partdown 2
+part "发光眼睛" {
+  material "PLA"
+  color "#28dcf0"
+  made by print(walls: 3, infill: 100, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  // 与眼缝同形，四周留胶水间隙
+  sketch eye_plan on xz(13) { eye = offset(polygon([[2.2, 0.6], [6.6, 2.2], [5.9, 3.4], [2.6, 2.3]]), -0.12) }
+  eye = extrude(eye_plan, 10)
+  // 外表面顺着脸的斜面，略微凸出
+  sketch brow on xz(12.9) { outline = polygon([[4.65, 6.45], [8.45, 2.225], [8.45, -3], [4.95, -6.05], [-4.95, -6.05], [-8.45, -3], [-8.45, 2.225], [-4.65, 6.45]]) }
+  sketch nose on xz(24) { outline = polygon([[2.45, 0.25], [3.75, -0.375], [3.75, -3.5], [2.45, -5.05], [-2.45, -5.05], [-3.75, -3.5], [-3.75, -0.375], [-2.45, 0.25]]) }
+  face = cut(loft: [brow, nose], outside: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame print_bed = place(origin: [4.4, -13, 2.2], z: [0, 1, 0])
+}

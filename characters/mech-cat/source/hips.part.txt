@@ -1,0 +1,49 @@
+partdown 2
+part "胯甲" {
+  material "PLA"
+  color "#626b76"
+  made by print(walls: 3, infill: 25, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  param bolt_hole: length = 2.3 in 2.1..2.6 "M2 螺丝孔"
+  // 三段多面体拼出胯部
+  sketch front_edge on xz(-11) { outline = polygon([[3.4, 54.6], [6.4, 50.5], [6.4, 42.5], [5, 38.5], [-5, 38.5], [-6.4, 42.5], [-6.4, 50.5], [-3.4, 54.6]]) }
+  sketch hip_a on xz(-20) { outline = polygon([[5, 57], [7.9, 51.5], [7.9, 39.5], [6.2, 35.5], [-6.2, 35.5], [-7.9, 39.5], [-7.9, 51.5], [-5, 57]]) }
+  sketch hip_b on xz(-33) { outline = polygon([[5, 57], [7.9, 51.5], [7.9, 39.5], [6.2, 35.5], [-6.2, 35.5], [-7.9, 39.5], [-7.9, 51.5], [-5, 57]]) }
+  sketch rear_edge on xz(-41) { outline = polygon([[2.8, 53], [5, 50.5], [5, 45], [2.4, 42.6], [-2.4, 42.6], [-5, 45], [-5, 50.5], [-2.8, 53]]) }
+  bow = loft([front_edge, hip_a])
+  middle = loft([hip_a, hip_b])
+  stern = loft([hip_b, rear_edge])
+  // 髋关节的平台
+  sketch hip_plan on yz { disc = circle(d: 9.6, center: [27, 44]) }
+  hip_bosses = extrude(hip_plan, 16.4, both: true)
+  // 尾巴的球窝：开四条缝，球可以卡进去
+  sketch tail_plan on xz(-46.9) { ring = move(ngon(8, across: 8.4), by: [0, 48]) }
+  tail_cup = extrude(tail_plan, 9)
+  sketch ball_half on xy(48) { half = path([0, 43.5], arc([0, 48.5], through: [2.5, 46])) }
+  tail_socket = cut(ball_half, axis: y)
+  sketch slit_plan on xz(-41.1) { cross = move(rect(12, 0.8) + rect(0.8, 12), by: [0, 48]) }
+  tail_slits = cut(slit_plan, depth: 10)
+  // 髋部螺丝孔和螺母槽
+  sketch hip_bore on yz(12) { bore = circle(d: bolt_hole, center: [27, 44]) }
+  hip_bolt = cut(hip_bore, depth: 10.2)
+  other_hip_bolt = mirror(hip_bolt, across: yz)
+  sketch nut_plan on xy(46.4) { slots = rect(1.85, 4.3, center: [3.83, 27]) + rect(1.85, 4.3, center: [-3.83, 27]) }
+  nut_slots = cut(nut_plan, depth: 20)
+  // 腰椎和活塞的插座
+  sketch spine_plan on xz(-9) { socket = move(ngon(8, across: 6), by: [0, 49]) }
+  spine_socket = cut(spine_plan, depth: 7.7)
+  sketch rod_plan on xz(-9) { holes = circle(d: 3.6, center: [2.6, 41.5]) + circle(d: 3.6, center: [-2.6, 41.5]) }
+  rod_sockets = cut(rod_plan, depth: 5)
+  // 背上发光条的槽
+  sketch strip_plan on xy(57) { groove = slot(from: [0, 23.75], to: [0, 29.25], width: 2) }
+  strip_slot = cut(strip_plan, depth: 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame hip_l = place(origin: [13.5, 27, 44], z: [1, 0, 0], x: [0, 0, 1])
+  frame hip_r = place(origin: [-13.5, 27, 44], z: [-1, 0, 0], x: [0, 0, 1])
+  frame nut_l = place(origin: [4.65, 27, 44], z: [-1, 0, 0], x: [0, 0, 1])
+  frame nut_r = place(origin: [-4.65, 27, 44], z: [1, 0, 0], x: [0, 0, 1])
+  frame strip = place(origin: [0, 26.5, 56], z: [0, 0, 1], x: [0, 1, 0])
+  frame tail = place(origin: [0, 46, 48], z: [0, 1, 0], x: [1, 0, 0])
+  frame print_bed = place(origin: [0, 11, 48], z: [0, -1, 0])
+}

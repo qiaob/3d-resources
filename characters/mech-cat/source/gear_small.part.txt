@@ -1,0 +1,16 @@
+partdown 2
+part "小铜齿轮" {
+  material "PLA"
+  color "#c57f4c"
+  made by print(walls: 4, infill: 100, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  param teeth: count = 14 "齿数"
+  param thick: length = 1.5 in 1.2..2 "厚度"
+  // 装饰齿轮，同时当螺丝的垫片
+  sketch plan on xy { body = gear(teeth, module: 0.6, pressure_angle: 25 deg) - circle(d: 2.3) }
+  body = extrude(plan, thick)
+  frame back = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame front = place(origin: [0, 0, thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1])
+}

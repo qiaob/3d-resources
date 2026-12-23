@@ -1,0 +1,18 @@
+partdown 2
+part "脖子" {
+  material "PLA"
+  color "#b9c0c8"
+  made by print(walls: 4, infill: 60, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  param length: length = 15 in 14.5..18 "两个转轴的距离"
+  // 两端是舌片，中间是一圈八角护环
+  sketch link_plan on yz { link = slot(from: [0, 0], to: [-length, 0], width: 8) }
+  link = extrude(link_plan, 2.4, both: true)
+  sketch ring_plan on xz(5.5) { ring = ngon(8, across: 9.4) }
+  ring = extrude(ring_plan, length - 11)
+  holes = hole(link.right, at: [[0, 0], [-length, 0]], d: 2.3)
+  frame low = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+  frame high = place(origin: [0, -length, 0], z: [1, 0, 0], x: [0, 0, 1])
+  frame print_bed = place(origin: [-1.2, 0, 0], z: [-1, 0, 0])
+}

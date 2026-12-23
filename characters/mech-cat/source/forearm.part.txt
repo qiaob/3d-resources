@@ -1,0 +1,41 @@
+partdown 2
+part "小臂骨架" {
+  material "PLA"
+  color "#b9c0c8"
+  made by print(walls: 4, infill: 50, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  param bolt_hole: length = 2.3 in 2.1..2.6 "M2 螺丝孔"
+  // 露在外面的金属骨架
+  sketch shaft_plan on yz(-5.2) { shaft = polygon([[-3, -5.7], [3, -5.7], [3.8, -9], [2.8, -20], [-2.8, -20], [-3.6, -9]]) }
+  shaft = extrude(shaft_plan, 7.6)
+  shaft_edge = chamfer(edges(shaft.end, shaft.sides), 0.3)
+  sketch knuckle_plan on yz(-5.2) { knuckle = circle(r: 4.2, center: [0, -23]) }
+  knuckle = extrude(knuckle_plan, 8.6)
+  sketch tongue_plan on yz { tongue = circle(r: 4) + stroke([[0, 0], [0, -8]], width: 4.6) }
+  tongue = extrude(tongue_plan, 2.4, both: true)
+  tongue_bore = hole(tongue.right.near([1.2, 0, 3.4]), at: [0, 0], d: bolt_hole)
+  // 后侧的液压缸造型
+  sketch cylinder_plan on xy(-7) { barrel = circle(d: 2.8, center: [-0.6, 4]) }
+  cylinder = extrude(cylinder_plan, 6, down: true)
+  sketch rod_plan on xy(-7) { rod = circle(d: 1.7, center: [-0.6, 3.3]) }
+  rod = extrude(rod_plan, 9.8, down: true)
+  // 减重长孔
+  sketch window_plan on yz { window = slot(from: [-0.4, -10], to: [-0.4, -14], width: 2) }
+  window = cut(window_plan)
+  // 上端舌片
+  // 叉形关节：中间夹住下一节的舌片
+  sketch fork_gap on yz { gap = circle(r: 5.9, center: [0, -23]) + rect(9.8, 10.7, center: [0, -25.65]) }
+  fork_slot = cut(fork_gap, depth: 2.7, both: true)
+  sketch low_bore_plan on yz { bore = circle(d: bolt_hole, center: [0, -23]) }
+  low_bore = cut(low_bore_plan, depth: 20, both: true)
+  sketch low_nut_plan on yz(-3.2) { hex = move(ngon(6, across: 4.25), by: [0, -23]) }
+  low_nut = cut(low_nut_plan, depth: 4)
+  sketch low_seat_plan on yz(6) { seat = circle(d: 4.4, center: [0, -23]) }
+  low_seat = cut(low_seat_plan, depth: 3.1)
+  frame top = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+  frame low = place(origin: [0, 0, -23], z: [1, 0, 0], x: [0, 0, 1])
+  frame head_low = place(origin: [2.9, 0, -23], z: [1, 0, 0], x: [0, 0, 1])
+  frame nut_low = place(origin: [-3.2, 0, -23], z: [-1, 0, 0], x: [0, 1, 0])
+  frame print_bed = place(origin: [-5.2, 0, -15], z: [-1, 0, 0])
+}

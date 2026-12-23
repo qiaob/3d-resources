@@ -1,0 +1,34 @@
+partdown 2
+part "机械翅膀" {
+  material "PLA"
+  color "#b9c0c8"
+  made by print(walls: 3, infill: 40, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  param bolt_hole: length = 2.3 in 2.1..2.6 "M2 螺丝孔"
+  // 翼臂
+  sketch arm_plan on xy(-3) { arm = polygon([[4.4, -4.6], [18, -6.4], [26, -3], [22, 3.4], [10, 8.4], [4.4, 5]], corner: 0.8) }
+  arm = extrude(arm_plan, 3.4)
+  arm_edge = chamfer(edges(arm.end, arm.sides), 0.7)
+  // 四片羽刃，一片比一片薄，像瓦片一样错开
+  sketch feather_plan_1 on xy(-3) { feather = polygon([[18.54, -4.14], [49.92, 10.11], [59.62, 20.78], [57.5, 22.38], [15.46, 2.14]], corner: 0.9) }
+  feather_1 = extrude(feather_plan_1, 2.4)
+  sketch feather_plan_2 on xy(-3) { feather = polygon([[16.03, -1.04], [43.27, 19.44], [50.49, 31.64], [48.15, 32.64], [11.97, 4.04]], corner: 0.9) }
+  feather_2 = extrude(feather_plan_2, 2.0)
+  sketch feather_plan_3 on xy(-3) { feather = polygon([[13.3, 2.07], [34.56, 25.93], [38.91, 38.49], [36.52, 38.93], [8.7, 5.93]], corner: 0.9) }
+  feather_3 = extrude(feather_plan_3, 1.6)
+  sketch feather_plan_4 on xy(-3) { feather = polygon([[11, 4.26], [24.68, 28.68], [25.88, 40.32], [23.63, 40.14], [6.2, 6.74]], corner: 0.9) }
+  feather_4 = extrude(feather_plan_4, 1.3)
+  // 与背部铰接的舌片，底面削平，方便平放打印
+  sketch tongue_plan on xz(-1.2) { tongue = circle(r: 3.4) + rect(6, 3.4, center: [3, -1.3]) }
+  tongue = extrude(tongue_plan, 2.4)
+  flat_base = cut(below: xy(-3))
+  sketch bore_plan on xz(-8) { bore = circle(d: bolt_hole) }
+  bore = cut(bore_plan, depth: 16, from: -16)
+  // 发光条的槽
+  sketch strip_plan on xy(0.4) { groove = slot(from: [10.25, -0.6], to: [15.75, -0.6], width: 2) }
+  strip_slot = cut(strip_plan, depth: 1)
+  frame hinge = place(origin: [0, 0, 0], z: [0, 1, 0], x: [0, 0, 1])
+  frame strip = place(origin: [13, -0.6, -0.6], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(origin: [12, 0, -3], z: [0, 0, -1])
+}

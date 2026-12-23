@@ -1,0 +1,13 @@
+partdown 2
+part "发光圆盖" {
+  material "PLA"
+  color "#28dcf0"
+  made by print(walls: 3, infill: 100, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  // 实心圆顶，粘在造型舱平整的前端
+  sketch half on xz { dome = path([0, 0], line([2.4, 0]), line([2.4, 0.6]), arc([0, 2], radius: 2.8, way: ccw)) }
+  dome = revolve(half, axis: y)
+  frame back = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1])
+}

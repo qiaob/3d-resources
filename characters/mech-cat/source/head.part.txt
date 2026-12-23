@@ -1,0 +1,50 @@
+partdown 2
+part "猫头" {
+  material "PLA"
+  color "#626b76"
+  made by print(walls: 3, infill: 30, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  param bolt_hole: length = 2.3 in 2.1..2.6 "M2 螺丝孔"
+  // 从后脑到鼻尖的多面体头壳
+  sketch nape on xz(-4.2) { outline = polygon([[3.5, 4.2], [6, 2], [6, -2.5], [4, -4.2], [-4, -4.2], [-6, -2.5], [-6, 2], [-3.5, 4.2]]) }
+  sketch crown on xz(6) { outline = polygon([[5.5, 8], [9.5, 3], [9.5, -4], [5, -6], [-5, -6], [-9.5, -4], [-9.5, 3], [-5.5, 8]]) }
+  sketch brow on xz(13) { outline = polygon([[4.2, 6], [8, 2], [8, -3], [4.5, -5.6], [-4.5, -5.6], [-8, -3], [-8, 2], [-4.2, 6]]) }
+  sketch nose on xz(21.5) { outline = polygon([[2.4, 1.2], [3.8, 0], [3.8, -3.4], [2.4, -4.8], [-2.4, -4.8], [-3.8, -3.4], [-3.8, 0], [-2.4, 1.2]]) }
+  back_skull = loft([nape, crown])
+  mid_skull = loft([crown, brow])
+  muzzle = loft([brow, nose])
+  // 尖耳朵，前面有浅凹
+  sketch ear_plan on xz(3) { ear = polygon([[3.4, 4], [8.6, 2.5], [8.4, 15.5]], corner: 0.6) }
+  ear = extrude(ear_plan, 2.8)
+  sketch ear_dent on xz(5.8) { dent = polygon([[5.6, 7.6], [7.5, 7], [7.4, 12]]) }
+  ear_hollow = cut(ear_dent, depth: 0.8)
+  other_ear = mirror(ear, across: yz)
+  other_hollow = mirror(ear_hollow, across: yz)
+  // 下巴的粘接平台
+  sketch pad_plan on xy(-6.4) { pad = rect(6.6, 5, center: [0, -8.1]) }
+  jaw_pad = extrude(pad_plan, 3)
+  sketch jaw_socket_plan on xy(-6.4) { slot = rect(3.4, 2.4, center: [0, -8.1]) }
+  jaw_socket = cut(jaw_socket_plan, depth: 1.4, from: -1.4)
+  // 斜眼缝，嵌入发光的眼睛
+  sketch eye_plan on xz(30) { eyes = polygon([[2.2, 0.6], [6.6, 2.2], [5.9, 3.4], [2.6, 2.3]]) + polygon([[-2.2, 0.6], [-6.6, 2.2], [-5.9, 3.4], [-2.6, 2.3]]) }
+  eye_slits = cut(eye_plan, depth: 17)
+  // 脸颊的散热缝
+  sketch gill_plan on yz(12) { gills = polygon([[-7.4, -3.4], [-6.6, -3.4], [-5.2, 1.6], [-6, 1.6]]) + polygon([[-9.4, -3.4], [-8.6, -3.4], [-7.2, 1.6], [-8, 1.6]]) }
+  gills = cut(gill_plan, depth: 3.4)
+  other_gills = mirror(gills, across: yz)
+  // 脖子舌片的缺口、螺丝和螺母座
+  sketch neck_gap on yz { gap = circle(r: 4.9) + rect(8, 14, center: [5.5, 0]) + rect(13, 6, center: [3, -7]) }
+  neck_slot = cut(neck_gap, depth: 2.7, both: true)
+  sketch bore_plan on yz { bore = circle(d: bolt_hole) }
+  bore = cut(bore_plan, depth: 24, both: true)
+  sketch seat_plan on yz(14) { seat = circle(d: 4.4) }
+  seat = cut(seat_plan, depth: 9.1)
+  sketch nut_plan on yz(-3.2) { hex = ngon(6, across: 4.25) }
+  nut_pocket = cut(nut_plan, depth: 9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame neck = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+  frame bolt_seat = place(origin: [4.9, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+  frame nut_seat = place(origin: [-3.2, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame print_bed = place(origin: [0, 4.2, 0], z: [0, 1, 0])
+}

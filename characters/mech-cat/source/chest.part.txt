@@ -1,0 +1,81 @@
+partdown 2
+part "胸甲" {
+  material "PLA"
+  color "#626b76"
+  made by print(walls: 3, infill: 25, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  param bolt_hole: length = 2.3 in 2.1..2.6 "M2 螺丝孔"
+  // 四段多面体拼出有棱角的胸甲
+  sketch front_edge on xz(43) { outline = polygon([[3.8, 56.5], [6, 53], [6, 45], [3.4, 41.5], [-3.4, 41.5], [-6, 45], [-6, 53], [-3.8, 56.5]]) }
+  sketch chest_a on xz(34) { outline = polygon([[5, 59], [8, 53], [8, 41.5], [6.4, 34.5], [-6.4, 34.5], [-8, 41.5], [-8, 53], [-5, 59]]) }
+  sketch chest_b on xz(17) { outline = polygon([[5, 59], [8, 53], [8, 41.5], [6.4, 34.5], [-6.4, 34.5], [-8, 41.5], [-8, 53], [-5, 59]]) }
+  sketch waist_edge on xz(8) { outline = polygon([[3.4, 54.6], [6.4, 50.5], [6.4, 42.5], [5, 38.5], [-5, 38.5], [-6.4, 42.5], [-6.4, 50.5], [-3.4, 54.6]]) }
+  bow = loft([front_edge, chest_a])
+  ribs = loft([chest_a, chest_b])
+  stern = loft([chest_b, waist_edge])
+  // 肩关节的平台，前腿贴在这里转动
+  sketch shoulder_plan on yz { disc = circle(d: 9.6, center: [-26, 43]) }
+  shoulders = extrude(shoulder_plan, 16.4, both: true)
+  // 脖子的叉形铰座
+  sketch neck_plan on yz(-5.2) { knuckle = slot(from: [-47.5, 49], to: [-41, 49], width: 8.4) }
+  neck_fork = extrude(neck_plan, 10.1)
+  // 背上的实心科幻造型舱：没有孔，也没有可动机构
+  sketch pylon_plan on xy(56) { feet = rect(3.4, 10, center: [6, -28.9]) + rect(3.4, 10, center: [-6, -28.9]) }
+  pylons = extrude(pylon_plan, 8)
+  sketch pod_plan on xz(20) { pods = move(ngon(8, across: 7.6), by: [6.2, 66]) + move(ngon(8, across: 7.6), by: [-6.2, 66]) }
+  pods = extrude(pod_plan, 18)
+  pod_edges = chamfer(edges(pods.start, pods.sides) + edges(pods.end, pods.sides), 0.9)
+  sketch nose_plan on xz(36) { noses = circle(d: 5, center: [6.2, 66]) + circle(d: 5, center: [-6.2, 66]) }
+  pod_noses = extrude(nose_plan, 13)
+  sketch collar_plan on xz(45) { collars = move(ngon(8, across: 6.4), by: [6.2, 66]) + move(ngon(8, across: 6.4), by: [-6.2, 66]) }
+  pod_collars = extrude(collar_plan, 4)
+  // 翅膀的铰座
+  sketch wing_plan on xz(8.6) { lug = circle(r: 3.6, center: [6.5, 62.5]) + polygon([[2.9, 62.5], [2.9, 52], [7.8, 52], [7.8, 55], [10.1, 61], [10.1, 62.5]]) + circle(r: 3.6, center: [-6.5, 62.5]) + polygon([[-2.9, 62.5], [-2.9, 52], [-7.8, 52], [-7.8, 55], [-10.1, 61], [-10.1, 62.5]]) }
+  wing_lugs = extrude(wing_plan, 10.1)
+  // 翅膀舌片的缺口
+  sketch wing_gap on xz(14.85) { gap = rect(8.8, 13, center: [7.1, 65.2]) + rect(8.8, 13, center: [-7.1, 65.2]) }
+  wing_slots = cut(wing_gap, depth: 2.7)
+  // 翅膀螺丝：后面进，螺母从上方落进前面的方槽
+  sketch wing_bore on xz(19.5) { bores = circle(d: bolt_hole, center: [6.5, 62.5]) + circle(d: bolt_hole, center: [-6.5, 62.5]) }
+  wing_bolts = cut(wing_bore, depth: 14)
+  sketch wing_nut on xz(19.5) { slots = rect(4.25, 7, center: [6.5, 63.7]) + rect(4.25, 7, center: [-6.5, 63.7]) }
+  wing_nuts = cut(wing_nut, depth: 2.8)
+  // 脖子舌片的缺口和螺丝
+  sketch neck_gap on yz { gap = circle(r: 4.9, center: [-47.5, 49]) + rect(8, 9.8, center: [-51.5, 49]) }
+  neck_slot = cut(neck_gap, depth: 2.7, both: true)
+  sketch neck_bore on yz { bore = circle(d: bolt_hole, center: [-47.5, 49]) }
+  neck_bolt = cut(neck_bore, depth: 20, both: true)
+  sketch neck_nut on yz(-3.2) { hex = move(ngon(6, across: 4.25), by: [-47.5, 49]) }
+  neck_nut_pocket = cut(neck_nut, depth: 5)
+  // 肩部螺丝孔，和从下面塞入螺母的槽
+  sketch shoulder_bore on yz(12) { bore = circle(d: bolt_hole, center: [-26, 43]) }
+  shoulder_bolt = cut(shoulder_bore, depth: 10.2)
+  other_shoulder_bolt = mirror(shoulder_bolt, across: yz)
+  sketch nut_plan on xy(45.4) { slots = rect(1.85, 4.3, center: [3.83, -26]) + rect(1.85, 4.3, center: [-3.83, -26]) }
+  nut_slots = cut(nut_plan, depth: 20)
+  // 腰椎的八角插座，以及两根活塞的圆孔
+  sketch spine_plan on xz(13.7) { socket = move(ngon(8, across: 6), by: [0, 49]) }
+  spine_socket = cut(spine_plan, depth: 8)
+  sketch rod_plan on xz(10.8) { holes = circle(d: 3.6, center: [2.6, 41.5]) + circle(d: 3.6, center: [-2.6, 41.5]) }
+  rod_sockets = cut(rod_plan, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame shoulder_l = place(origin: [13.5, -26, 43], z: [1, 0, 0], x: [0, 0, 1])
+  frame shoulder_r = place(origin: [-13.5, -26, 43], z: [-1, 0, 0], x: [0, 0, 1])
+  frame nut_l = place(origin: [4.65, -26, 43], z: [-1, 0, 0], x: [0, 0, 1])
+  frame nut_r = place(origin: [-4.65, -26, 43], z: [1, 0, 0], x: [0, 0, 1])
+  frame neck = place(origin: [0, -47.5, 49], z: [1, 0, 0], x: [0, 0, 1])
+  frame neck_head = place(origin: [4.9, -47.5, 49], z: [1, 0, 0], x: [0, 0, 1])
+  frame neck_nut_seat = place(origin: [-3.2, -47.5, 49], z: [-1, 0, 0], x: [0, 1, 0])
+  frame wing_l = place(origin: [6.5, -13.5, 62.5], z: [0, 1, 0], x: [0, 0, 1])
+  frame wing_head_l = place(origin: [6.5, -8.6, 62.5], z: [0, 1, 0], x: [0, 0, 1])
+  frame wing_nut_l = place(origin: [6.5, -16.7, 62.5], z: [0, -1, 0], x: [0, 0, 1])
+  frame cap_l = place(origin: [6.2, -49, 66], z: [0, -1, 0], x: [0, 0, 1])
+  frame rod_l = place(origin: [2.6, -10.8, 41.5], z: [0, 1, 0], x: [0, 0, 1])
+  frame wing_r = place(origin: [-6.5, -13.5, 62.5], z: [0, 1, 0], x: [0, 0, 1])
+  frame wing_head_r = place(origin: [-6.5, -8.6, 62.5], z: [0, 1, 0], x: [0, 0, 1])
+  frame wing_nut_r = place(origin: [-6.5, -16.7, 62.5], z: [0, -1, 0], x: [0, 0, 1])
+  frame cap_r = place(origin: [-6.2, -49, 66], z: [0, -1, 0], x: [0, 0, 1])
+  frame rod_r = place(origin: [-2.6, -10.8, 41.5], z: [0, 1, 0], x: [0, 0, 1])
+  frame print_bed = place(origin: [0, 0, 34.5], z: [0, 0, -1])
+}

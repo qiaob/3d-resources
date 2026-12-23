@@ -1,0 +1,18 @@
+partdown 2
+part "尾尖" {
+  material "PETG"
+  color "#28dcf0"
+  made by print(walls: 4, infill: 100, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  // 卡进最后一节的圆球
+  sketch ball_half on xz { ball = path([0, -2.5], arc([0, 2.5], through: [2.5, 0])) }
+  ball = revolve(ball_half, axis: y)
+  sketch stem_plan on xy { stem = circle(d: 2.9) }
+  stem = extrude(stem_plan, 5)
+  // 圆钝的叶形尾尖
+  sketch leaf_plan on yz { leaf = polygon([[-2, 3.4], [2, 3.4], [4, 7.4], [1, 17], [-1, 17], [-3.2, 7.4]], corner: 0.7) }
+  leaf = extrude(leaf_plan, 2.6, both: true)
+  frame ball_center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(origin: [0, 0, 17], z: [0, 0, 1])
+}

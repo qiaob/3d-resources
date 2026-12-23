@@ -1,0 +1,14 @@
+partdown 2
+part "M2x10 螺丝" {
+  material "304 stainless"
+  color "#d5d9de"
+  bought
+  designation "ISO 4762 M2 x 10"
+  sketch shank_plan on xy { shank = circle(d: 2) }
+  shank = extrude(shank_plan, 10, down: true)
+  sketch head_plan on xy { head = circle(d: 3.8) }
+  head = extrude(head_plan, 2)
+  sketch socket_plan on head.top { socket = ngon(6, across: 1.5) }
+  socket = cut(socket_plan, depth: 1)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,707 @@
+{
+ "title": "Build it",
+ "about": "打印、上螺丝、粘接的完整步骤",
+ "show": "build",
+ "format": "2.127",
+ "buy": [
+  {
+   "name": "PLA 耗材，深灰色",
+   "note": "约 {chest.grams + hips.grams + head.grams + upper_arm.grams + thigh.grams + paw.grams as mass}，另加支撑和损耗"
+  },
+  {
+   "name": "PLA 耗材，银色",
+   "note": "约 {spine.grams + neck.grams + jaw.grams + forearm.grams + hind_shank.grams + wing.grams as mass}，另加支撑和损耗"
+  },
+  {
+   "name": "PLA 耗材，铜色",
+   "note": "约 {gear_big.grams + gear_small.grams + piston.grams as mass}，另加支撑和损耗"
+  },
+  {
+   "name": "PLA 耗材，青色",
+   "note": "约 {eye.grams + glow_cap.grams + glow_strip.grams as mass}，另加支撑和损耗"
+  },
+  {
+   "name": "PETG 耗材，用于尾巴",
+   "note": "约 {tail_dark.grams + tail_light.grams + tail_tip.grams as mass}。球窝要能弹开，别换成 PLA。只买一种颜色也可以"
+  },
+  {
+   "name": "快干胶（凝胶型）",
+   "count": 1
+  },
+  {
+   "name": "指甲油，透明",
+   "note": "固定螺丝尾端",
+   "count": 1
+  },
+  {
+   "name": "砂纸，240 目和 400 目"
+  }
+ ],
+ "tools": [
+  "1.5 mm 内六角扳手",
+  "尖头镊子",
+  "2 mm 钻头和手捻钻",
+  "小刀",
+  "护目镜",
+  "牙签"
+ ],
+ "before": [
+  {
+   "title": "先试印一个关节和两节尾巴",
+   "note": "先打印一只猫爪、一个小臂骨架和两节尾巴。\n试装一颗 M2×8 螺丝和螺母，再把两节尾巴卡在一起。\n孔太紧就把零件的“M2 螺丝孔”调大 0.1 mm，合适后再打印其余零件。"
+  },
+  {
+   "title": "用胶水时注意",
+   "note": "快干胶会粘住皮肤，气味刺激。\n开窗操作，戴护目镜，别用手指抹胶。\n这些步骤按 PLA 和 PETG 线材写。若改用光固化树脂，未固化前要戴丁腈手套，清洗并完全固化后再组装。"
+  }
+ ],
+ "steps": [
+  {
+   "title": "清理孔、叉口和球窝",
+   "note": "戴上护目镜再拆支撑，碎屑会弹起来。\n用小刀刮净叉口和六角槽，刀口别朝手指。\n用手捻 2 mm 钻头把螺丝孔通一遍，螺丝应能顺畅穿过。\n把翅膀和耳朵的尖端磨圆一点，免得扎手。",
+   "show": [
+    "chest",
+    "hips",
+    "front_l_upper",
+    "front_l_lower",
+    "wing_l"
+   ]
+  },
+  {
+   "title": "腰椎和铜活塞粘进胸甲",
+   "note": "先不涂胶试插一遍，确认都能插到底。\n腰椎带小脊的一面朝上。\n在插座里点少量快干胶，插入腰椎和两根活塞。",
+   "moves": [
+    {
+     "add": "spine",
+     "on": "chest",
+     "from": "+y",
+     "glue": true
+    },
+    {
+     "add": "rods",
+     "on": "chest",
+     "from": "+y",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "把胯甲推到腰椎上",
+   "note": "趁胶没干，三处插口同时对准，推到底。\n从正后方看，胯甲和胸甲不能扭歪。\n扶住一分钟，放置到胶水干透。",
+   "moves": [
+    {
+     "add": "hips",
+     "on": "spine",
+     "from": "+y",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "把眼睛和下巴粘到猫头",
+   "note": "眼睛从正面放进眼缝，左右是镜像的，斜面要和脸平齐。\n下巴的小凸台对准头底的方槽。\n用牙签点胶，别让胶流到脖子的叉口里。",
+   "moves": [
+    {
+     "add": [
+      "eye_l",
+      "eye_r"
+     ],
+     "on": "head",
+     "from": "-y",
+     "glue": true
+    },
+    {
+     "add": "jaw",
+     "on": "head",
+     "from": "-z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "把脖子装到胸甲",
+   "note": "脖子的舌片插进胸甲前面的叉口。\n螺母放进右侧六角槽，M2×10 螺丝从左侧拧入。",
+   "moves": [
+    {
+     "add": "neck",
+     "on": "chest",
+     "from": "-y"
+    },
+    {
+     "add": "nuts[12]",
+     "on": "chest",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "mid_screws[4]",
+     "on": "chest",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "把猫头装到脖子",
+   "note": "猫头套到脖子前端，螺母放进右侧深槽，用镊子推到底。\nM2×10 螺丝从左侧深孔拧入。\n松紧以头不会自己垂下为准。",
+   "moves": [
+    {
+     "add": "head",
+     "on": "neck",
+     "from": "-y"
+    },
+    {
+     "add": "nuts[13]",
+     "on": "head",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "mid_screws[5]",
+     "on": "head",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "左前腿：装上猫爪",
+   "note": "把猫爪的舌片插进小臂骨架下端的叉口。\n螺母压进内侧的六角槽，用镊子扶住。\nM2×8 螺丝从外侧穿入，拧到能摆动但不松垮。",
+   "moves": [
+    {
+     "add": "front_l_paw",
+     "on": "front_l_lower",
+     "from": [
+      0,
+      -0.866,
+      -0.5
+     ]
+    },
+    {
+     "add": "nuts[2]",
+     "on": "front_l_lower",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "short_screws[0]",
+     "on": "front_l_lower",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "左前腿：接上护甲",
+   "note": "把小臂骨架的舌片插进上臂护甲的叉口，螺母压进内侧六角槽。\n小铜齿轮套在 M2×10 螺丝上当垫片，再从外侧拧入。",
+   "moves": [
+    {
+     "add": "front_l_lower",
+     "on": "front_l_upper",
+     "from": [
+      0,
+      0.04,
+      -1
+     ]
+    },
+    {
+     "add": "nuts[1]",
+     "on": "front_l_upper",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "small_gears[0]",
+     "on": "front_l_upper",
+     "from": "+x"
+    },
+    {
+     "add": "mid_screws[0]",
+     "on": "small_gears[0]",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "右前腿：装上猫爪",
+   "note": "把猫爪的舌片插进小臂骨架下端的叉口。\n螺母压进内侧的六角槽，用镊子扶住。\nM2×8 螺丝从外侧穿入，拧到能摆动但不松垮。",
+   "moves": [
+    {
+     "add": "front_r_paw",
+     "on": "front_r_lower",
+     "from": [
+      0,
+      -0.43,
+      -0.9
+     ]
+    },
+    {
+     "add": "nuts[5]",
+     "on": "front_r_lower",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "short_screws[1]",
+     "on": "front_r_lower",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "右前腿：接上护甲",
+   "note": "把小臂骨架的舌片插进上臂护甲的叉口，螺母压进内侧六角槽。\n小铜齿轮套在 M2×10 螺丝上当垫片，再从外侧拧入。",
+   "moves": [
+    {
+     "add": "front_r_lower",
+     "on": "front_r_upper",
+     "from": [
+      0,
+      0.814,
+      -0.58
+     ]
+    },
+    {
+     "add": "nuts[4]",
+     "on": "front_r_upper",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "small_gears[1]",
+     "on": "front_r_upper",
+     "from": "-x"
+    },
+    {
+     "add": "mid_screws[1]",
+     "on": "small_gears[1]",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "左后腿：装上猫爪",
+   "note": "把猫爪的舌片插进后小腿骨架下端的叉口。\n螺母压进内侧的六角槽，用镊子扶住。\nM2×8 螺丝从外侧穿入，拧到能摆动但不松垮。",
+   "moves": [
+    {
+     "add": "rear_l_paw",
+     "on": "rear_l_lower",
+     "from": [
+      0,
+      0.895,
+      -0.446
+     ]
+    },
+    {
+     "add": "nuts[8]",
+     "on": "rear_l_lower",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "short_screws[2]",
+     "on": "rear_l_lower",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "左后腿：接上护甲",
+   "note": "把后小腿骨架的舌片插进大腿护甲的叉口，螺母压进内侧六角槽。\n小铜齿轮套在 M2×10 螺丝上当垫片，再从外侧拧入。",
+   "moves": [
+    {
+     "add": "rear_l_lower",
+     "on": "rear_l_upper",
+     "from": [
+      0,
+      -0.377,
+      -0.926
+     ]
+    },
+    {
+     "add": "nuts[7]",
+     "on": "rear_l_upper",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "small_gears[2]",
+     "on": "rear_l_upper",
+     "from": "+x"
+    },
+    {
+     "add": "mid_screws[2]",
+     "on": "small_gears[2]",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "右后腿：装上猫爪",
+   "note": "把猫爪的舌片插进后小腿骨架下端的叉口。\n螺母压进内侧的六角槽，用镊子扶住。\nM2×8 螺丝从外侧穿入，拧到能摆动但不松垮。",
+   "moves": [
+    {
+     "add": "rear_r_paw",
+     "on": "rear_r_lower",
+     "from": [
+      0,
+      0.243,
+      -0.97
+     ]
+    },
+    {
+     "add": "nuts[11]",
+     "on": "rear_r_lower",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "short_screws[3]",
+     "on": "rear_r_lower",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "右后腿：接上护甲",
+   "note": "把后小腿骨架的舌片插进大腿护甲的叉口，螺母压进内侧六角槽。\n小铜齿轮套在 M2×10 螺丝上当垫片，再从外侧拧入。",
+   "moves": [
+    {
+     "add": "rear_r_lower",
+     "on": "rear_r_upper",
+     "from": [
+      0,
+      -0.985,
+      -0.174
+     ]
+    },
+    {
+     "add": "nuts[10]",
+     "on": "rear_r_upper",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "small_gears[3]",
+     "on": "rear_r_upper",
+     "from": "-x"
+    },
+    {
+     "add": "mid_screws[3]",
+     "on": "small_gears[3]",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "身体翻过来，放入四颗螺母",
+   "note": "让肚子朝上。\n胸甲和胯甲底面各有两条窄缝，每条放一颗螺母，尖角朝里，推到底。\n装完腿之前保持肚子朝上，螺母才不会掉出来。",
+   "moves": [
+    {
+     "on": "chest",
+     "up": "-z"
+    },
+    {
+     "add": [
+      "nuts[0]",
+      "nuts[3]"
+     ],
+     "on": "chest",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "nuts[6]",
+      "nuts[9]"
+     ],
+     "on": "hips",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "两条前腿装到胸甲",
+   "note": "大铜齿轮套在 M2×16 螺丝上，穿过护甲上端的孔。\n用手指对准缝里的螺母，慢慢拧入。\n螺丝碰不到螺母时，用镊子轻推螺母。",
+   "moves": [
+    {
+     "add": "front_l_upper",
+     "on": "chest",
+     "from": "+x"
+    },
+    {
+     "add": "big_gears[0]",
+     "on": "front_l_upper",
+     "from": "+x"
+    },
+    {
+     "add": "long_screws[0]",
+     "on": "big_gears[0]",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "front_r_upper",
+     "on": "chest",
+     "from": "-x"
+    },
+    {
+     "add": "big_gears[1]",
+     "on": "front_r_upper",
+     "from": "-x"
+    },
+    {
+     "add": "long_screws[1]",
+     "on": "big_gears[1]",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "两条后腿装到胯甲",
+   "note": "大铜齿轮套在 M2×16 螺丝上，穿过护甲上端的孔。\n用手指对准缝里的螺母，慢慢拧入。\n螺丝碰不到螺母时，用镊子轻推螺母。",
+   "moves": [
+    {
+     "add": "rear_l_upper",
+     "on": "hips",
+     "from": "+x"
+    },
+    {
+     "add": "big_gears[2]",
+     "on": "rear_l_upper",
+     "from": "+x"
+    },
+    {
+     "add": "long_screws[2]",
+     "on": "big_gears[2]",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "rear_r_upper",
+     "on": "hips",
+     "from": "-x"
+    },
+    {
+     "add": "big_gears[3]",
+     "on": "rear_r_upper",
+     "from": "-x"
+    },
+    {
+     "add": "long_screws[3]",
+     "on": "big_gears[3]",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "把七节尾巴逐节卡上",
+   "note": "从胯甲后面开始：深色、银色交替，最后是青色尾尖。\n每节的圆球对准前一节的球窝，直着推，听到咔哒一声。\n太紧就先把球磨光一点，不要斜着撬。",
+   "moves": [
+    {
+     "on": "hips",
+     "up": "+z"
+    },
+    {
+     "add": "dark[0]",
+     "on": "hips",
+     "from": [
+      0,
+      0.961,
+      0.276
+     ],
+     "by": "snap"
+    },
+    {
+     "add": "light[0]",
+     "on": "dark[0]",
+     "from": [
+      0,
+      0.829,
+      0.559
+     ],
+     "by": "snap"
+    },
+    {
+     "add": "dark[1]",
+     "on": "light[0]",
+     "from": [
+      0,
+      0.616,
+      0.788
+     ],
+     "by": "snap"
+    },
+    {
+     "add": "light[1]",
+     "on": "dark[1]",
+     "from": [
+      0,
+      0.342,
+      0.94
+     ],
+     "by": "snap"
+    },
+    {
+     "add": "dark[2]",
+     "on": "light[1]",
+     "from": [
+      0,
+      0.035,
+      0.999
+     ],
+     "by": "snap"
+    },
+    {
+     "add": "light[2]",
+     "on": "dark[2]",
+     "from": [
+      0,
+      -0.276,
+      0.961
+     ],
+     "by": "snap"
+    },
+    {
+     "add": "tip",
+     "on": "light[2]",
+     "from": [
+      0,
+      -0.53,
+      0.848
+     ],
+     "by": "snap"
+    }
+   ]
+  },
+  {
+   "title": "装上两只翅膀",
+   "note": "翅膀羽刃朝后，舌片插进背上的铰座。\n螺母从上方落进铰座前面的方槽，尖角朝上，用镊子扶正。\nM2×10 螺丝从后面拧入，拧到翅膀能停在任意角度。",
+   "moves": [
+    {
+     "add": [
+      "nuts[14]",
+      "nuts[15]"
+     ],
+     "on": "chest",
+     "from": "+z"
+    },
+    {
+     "add": "wing_l",
+     "on": "chest",
+     "from": "+z"
+    },
+    {
+     "add": "wing_r",
+     "on": "chest",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "mid_screws[6]",
+      "mid_screws[7]"
+     ],
+     "on": "chest",
+     "from": "+y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "粘上发光条和圆盖",
+   "note": "七根发光条：四条腿各一根，胯背一根，两只翅膀各一根。\n两个圆盖粘在背上造型舱的前端。\n每处只点一小滴胶。",
+   "moves": [
+    {
+     "add": [
+      "strips[0]",
+      "strips[2]"
+     ],
+     "on": "front_l_upper",
+     "from": "+x",
+     "glue": true
+    },
+    {
+     "add": [
+      "strips[1]",
+      "strips[3]"
+     ],
+     "on": "front_r_upper",
+     "from": "-x",
+     "glue": true
+    },
+    {
+     "add": "strips[4]",
+     "on": "hips",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "strips[5]",
+     "on": "wing_l",
+     "from": [
+      -0.669,
+      0,
+      0.743
+     ],
+     "glue": true
+    },
+    {
+     "add": "strips[6]",
+     "on": "wing_r",
+     "from": [
+      0.669,
+      0,
+      0.743
+     ],
+     "glue": true
+    },
+    {
+     "add": "caps",
+     "on": "chest",
+     "from": "-y",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "调松紧，摆出潜行姿势",
+   "note": "四只脚都平放在桌上，再逐个微调螺丝。\n摆好后在露出的螺丝尾端点一点指甲油，防止松动。\n零件很小，请放在幼儿和宠物够不到的地方。",
+   "show": [
+    "chest"
+   ]
+  }
+ ]
+}

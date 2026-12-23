@@ -1,0 +1,13 @@
+partdown 2
+part "发光条" {
+  material "PLA"
+  color "#28dcf0"
+  made by print(walls: 3, infill: 100, layer: 0.12)
+  or made by print(process: "SLA"), material "Resin" (density: 0.00118 g/mm3)
+  or made by print(process: "SLS"), material "PA12"
+  // 嵌进护甲槽里，略微凸出
+  sketch plan on xy { bar = slot(from: [-2.75, 0], to: [2.75, 0], width: 1.7) }
+  bar = extrude(plan, 1.5)
+  frame back = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1])
+}
