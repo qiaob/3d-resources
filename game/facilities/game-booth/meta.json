@@ -1,0 +1,33 @@
+{
+  "name": "射击摊位 Game Booth",
+  "summary": "挂着毛绒奖品的射击摊位",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "游乐园",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/game-booth.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 280.0 × 高 268.0 × 深 187.6 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "game-booth",
+      "name": "射击摊位",
+      "file": "model/GameBooth.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

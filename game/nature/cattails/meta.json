@@ -1,0 +1,33 @@
+{
+  "name": "香蒲 Cattails",
+  "summary": "水边的香蒲",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "沼泽",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cattails.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 165.3 × 高 157.8 × 深 159.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "cattails",
+      "name": "香蒲",
+      "file": "model/Cattails.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

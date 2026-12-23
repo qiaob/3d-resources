@@ -1,0 +1,34 @@
+{
+  "name": "摩天轮 Ferris Wheel",
+  "summary": "十二舱摩天轮，转轮可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "游乐园",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ferris-wheel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 11.04 × 高 11.34 × 深 3.20 m",
+    "碰撞体": "6 个凸包",
+    "可动部件": "13 个"
+  },
+  "models": [
+    {
+      "id": "ferris-wheel",
+      "name": "摩天轮",
+      "file": "model/FerrisWheel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

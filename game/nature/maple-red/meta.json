@@ -1,0 +1,33 @@
+{
+  "name": "红枫树 Red Maple",
+  "summary": "火红的枫树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "秋天",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/maple-red.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.76 × 高 3.20 × 深 2.38 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "maple-red",
+      "name": "红枫树",
+      "file": "model/MapleRed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

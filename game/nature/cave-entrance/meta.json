@@ -1,0 +1,33 @@
+{
+  "name": "洞口 Cave Entrance",
+  "summary": "岩石围成的山洞口",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "洞穴",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cave-entrance.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.72 × 高 3.26 × 深 3.57 m",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "cave-entrance",
+      "name": "洞口",
+      "file": "model/CaveEntrance.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

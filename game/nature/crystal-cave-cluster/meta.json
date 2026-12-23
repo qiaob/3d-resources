@@ -1,0 +1,33 @@
+{
+  "name": "彩晶丛 Rainbow Crystal Cluster",
+  "summary": "彩色发光水晶丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "洞穴",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crystal-cave-cluster.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 77.3 × 高 90.0 × 深 61.1 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "crystal-cave-cluster",
+      "name": "彩晶丛",
+      "file": "model/CrystalCaveCluster.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

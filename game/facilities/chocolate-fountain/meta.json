@@ -1,0 +1,33 @@
+{
+  "name": "巧克力喷泉 Chocolate Fountain",
+  "summary": "三层巧克力喷泉",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "糖果",
+    "童话"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chocolate-fountain.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 214.8 × 高 186.0 × 深 216.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "chocolate-fountain",
+      "name": "巧克力喷泉",
+      "file": "model/ChocolateFountain.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

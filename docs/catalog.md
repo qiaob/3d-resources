@@ -1,6 +1,6 @@
 # 完整清单
 
-共 1121 个资源、1148 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1182 个资源、1209 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -65,6 +65,7 @@
 | <a href="../game/buildings/ladder-wood"><img src="../game/buildings/ladder-wood/preview/thumbs/ladder-wood.jpg" width="120" alt="木梯子"></a> | [木梯子](../game/buildings/ladder-wood) | 建筑 | 卡通渲染 | 2,056 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/lighthouse"><img src="../game/buildings/lighthouse/preview/thumbs/lighthouse.jpg" width="120" alt="灯塔"></a> | [灯塔](../game/buildings/lighthouse) | 建筑 | 卡通渲染 | 5,496 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/log-cabin"><img src="../game/buildings/log-cabin/preview/thumbs/log-cabin.jpg" width="120" alt="原木小屋"></a> | [原木小屋](../game/buildings/log-cabin) | 建筑 | 卡通渲染 | 15,544 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/buildings/mine-entrance"><img src="../game/buildings/mine-entrance/preview/thumbs/mine-entrance.jpg" width="120" alt="矿洞入口"></a> | [矿洞入口](../game/buildings/mine-entrance) | 建筑 | 卡通渲染 | 5,084 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/mushroom-house"><img src="../game/buildings/mushroom-house/preview/thumbs/mushroom-house.jpg" width="120" alt="蘑菇屋"></a> | [蘑菇屋](../game/buildings/mushroom-house) | 建筑 | 卡通渲染 | 7,400 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/pagoda-pavilion"><img src="../game/buildings/pagoda-pavilion/preview/thumbs/pagoda-pavilion.jpg" width="120" alt="中式亭子"></a> | [中式亭子](../game/buildings/pagoda-pavilion) | 建筑 | 卡通渲染 | 9,700 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/pipe-corner"><img src="../game/buildings/pipe-corner/preview/thumbs/pipe-corner.jpg" width="120" alt="管道（弯头）"></a> | [管道（弯头）](../game/buildings/pipe-corner) | 建筑 | 卡通渲染 | 3,720 | FBX / GLB | 可用，未在引擎实测 |
@@ -72,6 +73,7 @@
 | <a href="../game/buildings/pipe-tee"><img src="../game/buildings/pipe-tee/preview/thumbs/pipe-tee.jpg" width="120" alt="管道（三通）"></a> | [管道（三通）](../game/buildings/pipe-tee) | 建筑 | 卡通渲染 | 3,016 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/pipe-valve"><img src="../game/buildings/pipe-valve/preview/thumbs/pipe-valve.jpg" width="120" alt="管道（阀门）"></a> | [管道（阀门）](../game/buildings/pipe-valve) | 建筑 | 卡通渲染 | 3,904 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/portcullis"><img src="../game/buildings/portcullis/preview/thumbs/portcullis.jpg" width="120" alt="铁闸门"></a> | [铁闸门](../game/buildings/portcullis) | 建筑 | 卡通渲染 | 5,620 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/buildings/pyramid"><img src="../game/buildings/pyramid/preview/thumbs/pyramid.jpg" width="120" alt="金字塔"></a> | [金字塔](../game/buildings/pyramid) | 建筑 | 卡通渲染 | 1,052 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/road-corner"><img src="../game/buildings/road-corner/preview/thumbs/road-corner.jpg" width="120" alt="弯路"></a> | [弯路](../game/buildings/road-corner) | 建筑 | 卡通渲染 | 640 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/road-cross"><img src="../game/buildings/road-cross/preview/thumbs/road-cross.jpg" width="120" alt="十字路口"></a> | [十字路口](../game/buildings/road-cross) | 建筑 | 卡通渲染 | 600 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/road-crosswalk"><img src="../game/buildings/road-crosswalk/preview/thumbs/road-crosswalk.jpg" width="120" alt="斑马线"></a> | [斑马线](../game/buildings/road-crosswalk) | 建筑 | 卡通渲染 | 624 | FBX / GLB | 可用，未在引擎实测 |
@@ -87,6 +89,7 @@
 | <a href="../game/buildings/scifi-wall-panel"><img src="../game/buildings/scifi-wall-panel/preview/thumbs/scifi-wall-panel.jpg" width="120" alt="科幻墙板"></a> | [科幻墙板](../game/buildings/scifi-wall-panel) | 建筑 | 卡通渲染 | 1,128 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/sidewalk-tile"><img src="../game/buildings/sidewalk-tile/preview/thumbs/sidewalk-tile.jpg" width="120" alt="人行道"></a> | [人行道](../game/buildings/sidewalk-tile) | 建筑 | 卡通渲染 | 624 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/sliding-door"><img src="../game/buildings/sliding-door/preview/thumbs/sliding-door.jpg" width="120" alt="日式推拉门"></a> | [日式推拉门](../game/buildings/sliding-door) | 建筑 | 卡通渲染 | 1,808 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/buildings/sphinx-statue"><img src="../game/buildings/sphinx-statue/preview/thumbs/sphinx-statue.jpg" width="120" alt="狮身人面像"></a> | [狮身人面像](../game/buildings/sphinx-statue) | 建筑 | 卡通渲染 | 3,216 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/stained-glass"><img src="../game/buildings/stained-glass/preview/thumbs/stained-glass.jpg" width="120" alt="彩色玻璃窗"></a> | [彩色玻璃窗](../game/buildings/stained-glass) | 建筑 | 卡通渲染 | 3,644 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/stairs-spiral"><img src="../game/buildings/stairs-spiral/preview/thumbs/stairs-spiral.jpg" width="120" alt="旋转楼梯"></a> | [旋转楼梯](../game/buildings/stairs-spiral) | 建筑 | 卡通渲染 | 3,584 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/stairs-stone"><img src="../game/buildings/stairs-stone/preview/thumbs/stairs-stone.jpg" width="120" alt="石台阶"></a> | [石台阶](../game/buildings/stairs-stone) | 建筑 | 卡通渲染 | 880 | FBX / GLB | 可用，未在引擎实测 |
@@ -101,6 +104,7 @@
 | <a href="../game/buildings/windmill-dutch"><img src="../game/buildings/windmill-dutch/preview/thumbs/windmill-dutch.jpg" width="120" alt="风车磨坊"></a> | [风车磨坊](../game/buildings/windmill-dutch) | 建筑 | 卡通渲染 | 4,356 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/window-round"><img src="../game/buildings/window-round/preview/thumbs/window-round.jpg" width="120" alt="圆窗"></a> | [圆窗](../game/buildings/window-round) | 建筑 | 卡通渲染 | 1,252 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/buildings/window-shutter"><img src="../game/buildings/window-shutter/preview/thumbs/window-shutter.jpg" width="120" alt="百叶窗"></a> | [百叶窗](../game/buildings/window-shutter) | 建筑 | 卡通渲染 | 3,092 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/buildings/witch-hut"><img src="../game/buildings/witch-hut/preview/thumbs/witch-hut.jpg" width="120" alt="女巫小屋"></a> | [女巫小屋](../game/buildings/witch-hut) | 建筑 | 卡通渲染 | 5,548 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/characters/ache"><img src="../game/characters/ache/preview/thumbs/ache-anime.jpg" width="120" alt="阿澈 动漫"></a> | [阿澈 动漫](../game/characters/ache)<br>属于 阿澈 | 角色 | 卡通渲染、Q 版 | 54,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/characters/ache"><img src="../game/characters/ache/preview/thumbs/ache-chibi.jpg" width="120" alt="阿澈 Q版"></a> | [阿澈 Q版](../game/characters/ache)<br>属于 阿澈 | 角色 | 卡通渲染、Q 版 | 54,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/characters/chenyu"><img src="../game/characters/chenyu/preview/thumbs/chenyu-anime.jpg" width="120" alt="陈屿 动漫"></a> | [陈屿 动漫](../game/characters/chenyu)<br>属于 陈屿 | 角色 | 卡通渲染、Q 版 | 49,008 | FBX / GLB / VRM | 可用，未在引擎实测 |
@@ -215,7 +219,10 @@
 | <a href="../game/facilities/bus-stop-sign"><img src="../game/facilities/bus-stop-sign/preview/thumbs/bus-stop-sign.jpg" width="120" alt="公交站牌"></a> | [公交站牌](../game/facilities/bus-stop-sign) | 设施 | 卡通渲染 | 2,384 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/campfire"><img src="../game/facilities/campfire/preview/thumbs/campfire.jpg" width="120" alt="篝火"></a> | [篝火](../game/facilities/campfire) | 设施 | 卡通渲染 | 2,800 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/camping-tent"><img src="../game/facilities/camping-tent/preview/thumbs/camping-tent.jpg" width="120" alt="帐篷"></a> | [帐篷](../game/facilities/camping-tent) | 设施 | 卡通渲染 | 3,080 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/facilities/carousel"><img src="../game/facilities/carousel/preview/thumbs/carousel.jpg" width="120" alt="旋转木马"></a> | [旋转木马](../game/facilities/carousel) | 设施 | 卡通渲染 | 33,188 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/chain-link-fence"><img src="../game/facilities/chain-link-fence/preview/thumbs/chain-link-fence.jpg" width="120" alt="铁丝网"></a> | [铁丝网](../game/facilities/chain-link-fence) | 设施 | 卡通渲染 | 1,440 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/facilities/chocolate-fountain"><img src="../game/facilities/chocolate-fountain/preview/thumbs/chocolate-fountain.jpg" width="120" alt="巧克力喷泉"></a> | [巧克力喷泉](../game/facilities/chocolate-fountain) | 设施 | 卡通渲染 | 9,956 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/facilities/circus-tent"><img src="../game/facilities/circus-tent/preview/thumbs/circus-tent.jpg" width="120" alt="马戏团帐篷"></a> | [马戏团帐篷](../game/facilities/circus-tent) | 设施 | 卡通渲染 | 2,520 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/climbing-dome"><img src="../game/facilities/climbing-dome/preview/thumbs/climbing-dome.jpg" width="120" alt="攀爬架"></a> | [攀爬架](../game/facilities/climbing-dome) | 设施 | 卡通渲染 | 10,992 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/clothesline"><img src="../game/facilities/clothesline/preview/thumbs/clothesline.jpg" width="120" alt="晾衣绳"></a> | [晾衣绳](../game/facilities/clothesline) | 设施 | 卡通渲染 | 1,984 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/conveyor-belt"><img src="../game/facilities/conveyor-belt/preview/thumbs/conveyor-belt.jpg" width="120" alt="传送带"></a> | [传送带](../game/facilities/conveyor-belt) | 设施 | 卡通渲染 | 1,664 | FBX / GLB | 可用，未在引擎实测 |
@@ -224,9 +231,11 @@
 | <a href="../game/facilities/electrical-box"><img src="../game/facilities/electrical-box/preview/thumbs/electrical-box.jpg" width="120" alt="配电箱"></a> | [配电箱](../game/facilities/electrical-box) | 设施 | 卡通渲染 | 1,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/ev-charger"><img src="../game/facilities/ev-charger/preview/thumbs/ev-charger.jpg" width="120" alt="充电桩"></a> | [充电桩](../game/facilities/ev-charger) | 设施 | 卡通渲染 | 1,624 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/fence-gate"><img src="../game/facilities/fence-gate/preview/thumbs/fence-gate.jpg" width="120" alt="木栅栏门"></a> | [木栅栏门](../game/facilities/fence-gate) | 设施 | 卡通渲染 | 1,408 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/facilities/ferris-wheel"><img src="../game/facilities/ferris-wheel/preview/thumbs/ferris-wheel.jpg" width="120" alt="摩天轮"></a> | [摩天轮](../game/facilities/ferris-wheel) | 设施 | 卡通渲染 | 20,112 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/fire-hydrant"><img src="../game/facilities/fire-hydrant/preview/thumbs/fire-hydrant.jpg" width="120" alt="消防栓"></a> | [消防栓](../game/facilities/fire-hydrant) | 设施 | 卡通渲染 | 2,340 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/flagpole"><img src="../game/facilities/flagpole/preview/thumbs/flagpole.jpg" width="120" alt="旗杆"></a> | [旗杆](../game/facilities/flagpole) | 设施 | 卡通渲染 | 2,072 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/fountain"><img src="../game/facilities/fountain/preview/thumbs/fountain.jpg" width="120" alt="喷泉"></a> | [喷泉](../game/facilities/fountain) | 设施 | 卡通渲染 | 6,728 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/facilities/game-booth"><img src="../game/facilities/game-booth/preview/thumbs/game-booth.jpg" width="120" alt="射击摊位"></a> | [射击摊位](../game/facilities/game-booth) | 设施 | 卡通渲染 | 10,696 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/generator"><img src="../game/facilities/generator/preview/thumbs/generator.jpg" width="120" alt="发电机"></a> | [发电机](../game/facilities/generator) | 设施 | 卡通渲染 | 4,192 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/gravestone"><img src="../game/facilities/gravestone/preview/thumbs/gravestone.jpg" width="120" alt="墓碑"></a> | [墓碑](../game/facilities/gravestone) | 设施 | 卡通渲染 | 2,824 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/hand-pump"><img src="../game/facilities/hand-pump/preview/thumbs/hand-pump.jpg" width="120" alt="手压水泵"></a> | [手压水泵](../game/facilities/hand-pump) | 设施 | 卡通渲染 | 3,376 | FBX / GLB | 可用，未在引擎实测 |
@@ -240,6 +249,7 @@
 | <a href="../game/facilities/oil-pump"><img src="../game/facilities/oil-pump/preview/thumbs/oil-pump.jpg" width="120" alt="抽油机"></a> | [抽油机](../game/facilities/oil-pump) | 设施 | 卡通渲染 | 1,656 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/parasol-set"><img src="../game/facilities/parasol-set/preview/thumbs/parasol-set.jpg" width="120" alt="遮阳伞"></a> | [遮阳伞](../game/facilities/parasol-set) | 设施 | 卡通渲染 | 1,704 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/park-bench"><img src="../game/facilities/park-bench/preview/thumbs/park-bench.jpg" width="120" alt="公园长椅"></a> | [公园长椅](../game/facilities/park-bench) | 设施 | 卡通渲染 | 2,744 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/facilities/pendulum-ship"><img src="../game/facilities/pendulum-ship/preview/thumbs/pendulum-ship.jpg" width="120" alt="海盗船"></a> | [海盗船](../game/facilities/pendulum-ship) | 设施 | 卡通渲染 | 1,696 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/phone-booth"><img src="../game/facilities/phone-booth/preview/thumbs/phone-booth.jpg" width="120" alt="电话亭"></a> | [电话亭](../game/facilities/phone-booth) | 设施 | 卡通渲染 | 4,756 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/picket-fence"><img src="../game/facilities/picket-fence/preview/thumbs/picket-fence.jpg" width="120" alt="白色尖桩栅栏"></a> | [白色尖桩栅栏](../game/facilities/picket-fence) | 设施 | 卡通渲染 | 1,432 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/picnic-table"><img src="../game/facilities/picnic-table/preview/thumbs/picnic-table.jpg" width="120" alt="野餐桌"></a> | [野餐桌](../game/facilities/picnic-table) | 设施 | 卡通渲染 | 1,240 | FBX / GLB | 可用，未在引擎实测 |
@@ -250,6 +260,7 @@
 | <a href="../game/facilities/punching-bag"><img src="../game/facilities/punching-bag/preview/thumbs/punching-bag.jpg" width="120" alt="沙袋"></a> | [沙袋](../game/facilities/punching-bag) | 设施 | 卡通渲染 | 1,896 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/recycling-bins"><img src="../game/facilities/recycling-bins/preview/thumbs/recycling-bins.jpg" width="120" alt="分类垃圾桶"></a> | [分类垃圾桶](../game/facilities/recycling-bins) | 设施 | 卡通渲染 | 3,584 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/road-barrier"><img src="../game/facilities/road-barrier/preview/thumbs/road-barrier.jpg" width="120" alt="路障"></a> | [路障](../game/facilities/road-barrier) | 设施 | 卡通渲染 | 1,384 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/facilities/roller-coaster"><img src="../game/facilities/roller-coaster/preview/thumbs/roller-coaster.jpg" width="120" alt="过山车"></a> | [过山车](../game/facilities/roller-coaster) | 设施 | 卡通渲染 | 8,632 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/sandbag-wall"><img src="../game/facilities/sandbag-wall/preview/thumbs/sandbag-wall.jpg" width="120" alt="沙袋掩体"></a> | [沙袋掩体](../game/facilities/sandbag-wall) | 设施 | 卡通渲染 | 12,328 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/sandbox"><img src="../game/facilities/sandbox/preview/thumbs/sandbox.jpg" width="120" alt="沙坑"></a> | [沙坑](../game/facilities/sandbox) | 设施 | 卡通渲染 | 3,328 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/satellite-dish"><img src="../game/facilities/satellite-dish/preview/thumbs/satellite-dish.jpg" width="120" alt="卫星天线"></a> | [卫星天线](../game/facilities/satellite-dish) | 设施 | 卡通渲染 | 1,696 | FBX / GLB | 可用，未在引擎实测 |
@@ -267,6 +278,7 @@
 | <a href="../game/facilities/street-lamp"><img src="../game/facilities/street-lamp/preview/thumbs/street-lamp.jpg" width="120" alt="路灯"></a> | [路灯](../game/facilities/street-lamp) | 设施 | 卡通渲染 | 1,296 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/sundial"><img src="../game/facilities/sundial/preview/thumbs/sundial.jpg" width="120" alt="日晷"></a> | [日晷](../game/facilities/sundial) | 设施 | 卡通渲染 | 1,744 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/swing-set"><img src="../game/facilities/swing-set/preview/thumbs/swing-set.jpg" width="120" alt="秋千"></a> | [秋千](../game/facilities/swing-set) | 设施 | 卡通渲染 | 2,200 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/facilities/ticket-booth"><img src="../game/facilities/ticket-booth/preview/thumbs/ticket-booth.jpg" width="120" alt="售票亭"></a> | [售票亭](../game/facilities/ticket-booth) | 设施 | 卡通渲染 | 1,788 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/traffic-cone"><img src="../game/facilities/traffic-cone/preview/thumbs/traffic-cone.jpg" width="120" alt="路锥"></a> | [路锥](../game/facilities/traffic-cone) | 设施 | 卡通渲染 | 564 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/traffic-light"><img src="../game/facilities/traffic-light/preview/thumbs/traffic-light.jpg" width="120" alt="红绿灯"></a> | [红绿灯](../game/facilities/traffic-light) | 设施 | 卡通渲染 | 5,120 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/facilities/trampoline"><img src="../game/facilities/trampoline/preview/thumbs/trampoline.jpg" width="120" alt="蹦床"></a> | [蹦床](../game/facilities/trampoline) | 设施 | 卡通渲染 | 6,312 | FBX / GLB | 可用，未在引擎实测 |
@@ -347,6 +359,7 @@
 | <a href="../game/furniture/bookshelf"><img src="../game/furniture/bookshelf/preview/thumbs/bookshelf.jpg" width="120" alt="书架"></a> | [书架](../game/furniture/bookshelf) | 家具 | 卡通渲染 | 10,124 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/furniture/bookshelf-ladder"><img src="../game/furniture/bookshelf-ladder/preview/thumbs/bookshelf-ladder.jpg" width="120" alt="梯形置物架"></a> | [梯形置物架](../game/furniture/bookshelf-ladder) | 家具 | 卡通渲染 | 4,656 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/furniture/bunk-bed"><img src="../game/furniture/bunk-bed/preview/thumbs/bunk-bed.jpg" width="120" alt="上下铺"></a> | [上下铺](../game/furniture/bunk-bed) | 家具 | 卡通渲染 | 9,960 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/furniture/camping-chair"><img src="../game/furniture/camping-chair/preview/thumbs/camping-chair.jpg" width="120" alt="露营折叠椅"></a> | [露营折叠椅](../game/furniture/camping-chair) | 家具 | 卡通渲染 | 3,008 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/furniture/candelabra"><img src="../game/furniture/candelabra/preview/thumbs/candelabra.jpg" width="120" alt="烛台"></a> | [烛台](../game/furniture/candelabra) | 家具 | 卡通渲染 | 2,588 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/furniture/candle"><img src="../game/furniture/candle/preview/thumbs/candle.jpg" width="120" alt="蜡烛"></a> | [蜡烛](../game/furniture/candle) | 家具 | 卡通渲染 | 1,232 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/furniture/canopy-bed-chinese"><img src="../game/furniture/canopy-bed-chinese/preview/thumbs/canopy-bed-chinese.jpg" width="120" alt="架子床"></a> | [架子床](../game/furniture/canopy-bed-chinese) | 家具 | 卡通渲染 | 3,880 | FBX / GLB | 可用，未在引擎实测 |
@@ -424,7 +437,10 @@
 | <a href="../game/furniture/wooden-chair"><img src="../game/furniture/wooden-chair/preview/thumbs/wooden-chair.jpg" width="120" alt="木椅"></a> | [木椅](../game/furniture/wooden-chair) | 家具 | 卡通渲染 | 1,376 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/furniture/writing-desk"><img src="../game/furniture/writing-desk/preview/thumbs/writing-desk.jpg" width="120" alt="书桌"></a> | [书桌](../game/furniture/writing-desk) | 家具 | 卡通渲染 | 2,400 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/alien-plant"><img src="../game/nature/alien-plant/preview/thumbs/alien-plant.jpg" width="120" alt="外星植物"></a> | [外星植物](../game/nature/alien-plant) | 自然 | 卡通渲染 | 6,272 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/anemone"><img src="../game/nature/anemone/preview/thumbs/anemone.jpg" width="120" alt="海葵"></a> | [海葵](../game/nature/anemone) | 自然 | 卡通渲染 | 8,916 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/animal-skull"><img src="../game/nature/animal-skull/preview/thumbs/animal-skull.jpg" width="120" alt="兽骨头颅"></a> | [兽骨头颅](../game/nature/animal-skull) | 自然 | 卡通渲染 | 3,640 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/apple-tree"><img src="../game/nature/apple-tree/preview/thumbs/apple-tree.jpg" width="120" alt="苹果树"></a> | [苹果树](../game/nature/apple-tree) | 自然 | 卡通渲染 | 10,120 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/ash-tree"><img src="../game/nature/ash-tree/preview/thumbs/ash-tree.jpg" width="120" alt="焦枯树"></a> | [焦枯树](../game/nature/ash-tree) | 自然 | 卡通渲染 | 2,888 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/bamboo-clump"><img src="../game/nature/bamboo-clump/preview/thumbs/bamboo-clump.jpg" width="120" alt="竹丛"></a> | [竹丛](../game/nature/bamboo-clump) | 自然 | 卡通渲染 | 39,800 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/barrel-cactus"><img src="../game/nature/barrel-cactus/preview/thumbs/barrel-cactus.jpg" width="120" alt="金琥仙人球"></a> | [金琥仙人球](../game/nature/barrel-cactus) | 自然 | 卡通渲染 | 5,792 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/berry-bush"><img src="../game/nature/berry-bush/preview/thumbs/berry-bush.jpg" width="120" alt="浆果丛"></a> | [浆果丛](../game/nature/berry-bush) | 自然 | 卡通渲染 | 11,776 | FBX / GLB | 可用，未在引擎实测 |
@@ -433,9 +449,17 @@
 | <a href="../game/nature/bonsai-pine"><img src="../game/nature/bonsai-pine/preview/thumbs/bonsai-pine.jpg" width="120" alt="迎客松盆景"></a> | [迎客松盆景](../game/nature/bonsai-pine) | 自然 | 卡通渲染 | 8,824 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/boulder"><img src="../game/nature/boulder/preview/thumbs/boulder.jpg" width="120" alt="大石头"></a> | [大石头](../game/nature/boulder) | 自然 | 卡通渲染 | 1,336 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/bush"><img src="../game/nature/bush/preview/thumbs/bush.jpg" width="120" alt="灌木丛"></a> | [灌木丛](../game/nature/bush) | 自然 | 卡通渲染 | 3,200 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/candy-cane-arch"><img src="../game/nature/candy-cane-arch/preview/thumbs/candy-cane-arch.jpg" width="120" alt="拐杖糖拱门"></a> | [拐杖糖拱门](../game/nature/candy-cane-arch) | 自然 | 卡通渲染 | 8,264 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/candy-tree-lollipop"><img src="../game/nature/candy-tree-lollipop/preview/thumbs/candy-tree-lollipop.jpg" width="120" alt="棒棒糖树"></a> | [棒棒糖树](../game/nature/candy-tree-lollipop) | 自然 | 卡通渲染 | 8,624 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/cattails"><img src="../game/nature/cattails/preview/thumbs/cattails.jpg" width="120" alt="香蒲"></a> | [香蒲](../game/nature/cattails) | 自然 | 卡通渲染 | 6,136 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/cave-entrance"><img src="../game/nature/cave-entrance/preview/thumbs/cave-entrance.jpg" width="120" alt="洞口"></a> | [洞口](../game/nature/cave-entrance) | 自然 | 卡通渲染 | 6,336 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/cherry-blossom"><img src="../game/nature/cherry-blossom/preview/thumbs/cherry-blossom.jpg" width="120" alt="樱花树"></a> | [樱花树](../game/nature/cherry-blossom) | 自然 | 卡通渲染 | 9,120 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/coconut-palm"><img src="../game/nature/coconut-palm/preview/thumbs/coconut-palm.jpg" width="120" alt="椰子树"></a> | [椰子树](../game/nature/coconut-palm) | 自然 | 卡通渲染 | 21,616 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/coral"><img src="../game/nature/coral/preview/thumbs/coral.jpg" width="120" alt="珊瑚"></a> | [珊瑚](../game/nature/coral) | 自然 | 卡通渲染 | 8,360 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/coral-brain"><img src="../game/nature/coral-brain/preview/thumbs/coral-brain.jpg" width="120" alt="脑珊瑚"></a> | [脑珊瑚](../game/nature/coral-brain) | 自然 | 卡通渲染 | 9,312 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/coral-fan"><img src="../game/nature/coral-fan/preview/thumbs/coral-fan.jpg" width="120" alt="扇珊瑚"></a> | [扇珊瑚](../game/nature/coral-fan) | 自然 | 卡通渲染 | 12,800 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/coral-tube"><img src="../game/nature/coral-tube/preview/thumbs/coral-tube.jpg" width="120" alt="管珊瑚"></a> | [管珊瑚](../game/nature/coral-tube) | 自然 | 卡通渲染 | 2,020 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/cotton-candy-tree"><img src="../game/nature/cotton-candy-tree/preview/thumbs/cotton-candy-tree.jpg" width="120" alt="棉花糖树"></a> | [棉花糖树](../game/nature/cotton-candy-tree) | 自然 | 卡通渲染 | 13,464 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/crop-bean-poles"><img src="../game/nature/crop-bean-poles/preview/thumbs/crop-bean-poles.jpg" width="120" alt="豆角架"></a> | [豆角架](../game/nature/crop-bean-poles) | 自然 | 卡通渲染 | 11,320 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/crop-cabbage"><img src="../game/nature/crop-cabbage/preview/thumbs/crop-cabbage.jpg" width="120" alt="卷心菜"></a> | [卷心菜](../game/nature/crop-cabbage) | 自然 | 卡通渲染 | 6,080 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/crop-carrot"><img src="../game/nature/crop-carrot/preview/thumbs/crop-carrot.jpg" width="120" alt="胡萝卜地"></a> | [胡萝卜地](../game/nature/crop-carrot) | 自然 | 卡通渲染 | 3,368 | FBX / GLB | 可用，未在引擎实测 |
@@ -450,38 +474,53 @@
 | <a href="../game/nature/crop-strawberry"><img src="../game/nature/crop-strawberry/preview/thumbs/crop-strawberry.jpg" width="120" alt="草莓丛"></a> | [草莓丛](../game/nature/crop-strawberry) | 自然 | 卡通渲染 | 6,504 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/crop-tomato"><img src="../game/nature/crop-tomato/preview/thumbs/crop-tomato.jpg" width="120" alt="番茄架"></a> | [番茄架](../game/nature/crop-tomato) | 自然 | 卡通渲染 | 5,320 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/crop-wheat"><img src="../game/nature/crop-wheat/preview/thumbs/crop-wheat.jpg" width="120" alt="小麦"></a> | [小麦](../game/nature/crop-wheat) | 自然 | 卡通渲染 | 21,584 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/crystal-cave-cluster"><img src="../game/nature/crystal-cave-cluster/preview/thumbs/crystal-cave-cluster.jpg" width="120" alt="彩晶丛"></a> | [彩晶丛](../game/nature/crystal-cave-cluster) | 自然 | 卡通渲染 | 376 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/crystal-cluster"><img src="../game/nature/crystal-cluster/preview/thumbs/crystal-cluster.jpg" width="120" alt="水晶簇"></a> | [水晶簇](../game/nature/crystal-cluster) | 自然 | 卡通渲染 | 416 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/cypress-tree"><img src="../game/nature/cypress-tree/preview/thumbs/cypress-tree.jpg" width="120" alt="柏树"></a> | [柏树](../game/nature/cypress-tree) | 自然 | 卡通渲染 | 3,020 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/daisies"><img src="../game/nature/daisies/preview/thumbs/daisies.jpg" width="120" alt="雏菊"></a> | [雏菊](../game/nature/daisies) | 自然 | 卡通渲染 | 12,488 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/dead-tree"><img src="../game/nature/dead-tree/preview/thumbs/dead-tree.jpg" width="120" alt="枯树"></a> | [枯树](../game/nature/dead-tree) | 自然 | 卡通渲染 | 12,920 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/desert-rock-arch"><img src="../game/nature/desert-rock-arch/preview/thumbs/desert-rock-arch.jpg" width="120" alt="风蚀拱岩"></a> | [风蚀拱岩](../game/nature/desert-rock-arch) | 自然 | 卡通渲染 | 2,536 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/desert-shrub"><img src="../game/nature/desert-shrub/preview/thumbs/desert-shrub.jpg" width="120" alt="沙漠灌木"></a> | [沙漠灌木](../game/nature/desert-shrub) | 自然 | 卡通渲染 | 6,080 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/donut-ring-gate"><img src="../game/nature/donut-ring-gate/preview/thumbs/donut-ring-gate.jpg" width="120" alt="甜甜圈门"></a> | [甜甜圈门](../game/nature/donut-ring-gate) | 自然 | 卡通渲染 | 6,544 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/fallen-log"><img src="../game/nature/fallen-log/preview/thumbs/fallen-log.jpg" width="120" alt="倒木"></a> | [倒木](../game/nature/fallen-log) | 自然 | 卡通渲染 | 2,568 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/fern"><img src="../game/nature/fern/preview/thumbs/fern.jpg" width="120" alt="蕨类"></a> | [蕨类](../game/nature/fern) | 自然 | 卡通渲染 | 19,520 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/floating-island"><img src="../game/nature/floating-island/preview/thumbs/floating-island.jpg" width="120" alt="浮空岛"></a> | [浮空岛](../game/nature/floating-island) | 自然 | 卡通渲染 | 8,888 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/flower-pot"><img src="../game/nature/flower-pot/preview/thumbs/flower-pot.jpg" width="120" alt="陶花盆"></a> | [陶花盆](../game/nature/flower-pot) | 自然 | 卡通渲染 | 1,108 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/flowering-bush"><img src="../game/nature/flowering-bush/preview/thumbs/flowering-bush.jpg" width="120" alt="开花灌木"></a> | [开花灌木](../game/nature/flowering-bush) | 自然 | 卡通渲染 | 21,872 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/giant-clam"><img src="../game/nature/giant-clam/preview/thumbs/giant-clam.jpg" width="120" alt="大砗磲"></a> | [大砗磲](../game/nature/giant-clam) | 自然 | 卡通渲染 | 2,304 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/giant-mushroom"><img src="../game/nature/giant-mushroom/preview/thumbs/giant-mushroom.jpg" width="120" alt="巨型蘑菇"></a> | [巨型蘑菇](../game/nature/giant-mushroom) | 自然 | 卡通渲染 | 4,048 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/ginkgo-tree"><img src="../game/nature/ginkgo-tree/preview/thumbs/ginkgo-tree.jpg" width="120" alt="银杏树"></a> | [银杏树](../game/nature/ginkgo-tree) | 自然 | 卡通渲染 | 8,728 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/gold-ore"><img src="../game/nature/gold-ore/preview/thumbs/gold-ore.jpg" width="120" alt="金矿石"></a> | [金矿石](../game/nature/gold-ore) | 自然 | 卡通渲染 | 2,088 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/grass-tile"><img src="../game/nature/grass-tile/preview/thumbs/grass-tile.jpg" width="120" alt="草坪块"></a> | [草坪块](../game/nature/grass-tile) | 自然 | 卡通渲染 | 8,880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/grass-tuft"><img src="../game/nature/grass-tuft/preview/thumbs/grass-tuft.jpg" width="120" alt="草丛"></a> | [草丛](../game/nature/grass-tuft) | 自然 | 卡通渲染 | 2,912 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/gumdrop-hills"><img src="../game/nature/gumdrop-hills/preview/thumbs/gumdrop-hills.jpg" width="120" alt="软糖山"></a> | [软糖山](../game/nature/gumdrop-hills) | 自然 | 卡通渲染 | 5,424 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/hedge"><img src="../game/nature/hedge/preview/thumbs/hedge.jpg" width="120" alt="树篱"></a> | [树篱](../game/nature/hedge) | 自然 | 卡通渲染 | 11,288 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/herb-blue"><img src="../game/nature/herb-blue/preview/thumbs/herb-blue.jpg" width="120" alt="蓝色草药"></a> | [蓝色草药](../game/nature/herb-blue) | 自然 | 卡通渲染 | 4,184 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/herb-red"><img src="../game/nature/herb-red/preview/thumbs/herb-red.jpg" width="120" alt="红色草药"></a> | [红色草药](../game/nature/herb-red) | 自然 | 卡通渲染 | 4,184 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/ice-cream-mountain"><img src="../game/nature/ice-cream-mountain/preview/thumbs/ice-cream-mountain.jpg" width="120" alt="冰淇淋山"></a> | [冰淇淋山](../game/nature/ice-cream-mountain) | 自然 | 卡通渲染 | 9,328 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/ice-rock"><img src="../game/nature/ice-rock/preview/thumbs/ice-rock.jpg" width="120" alt="冰块"></a> | [冰块](../game/nature/ice-rock) | 自然 | 卡通渲染 | 320 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/ice-spikes"><img src="../game/nature/ice-spikes/preview/thumbs/ice-spikes.jpg" width="120" alt="冰刺丛"></a> | [冰刺丛](../game/nature/ice-spikes) | 自然 | 卡通渲染 | 880 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/icicles"><img src="../game/nature/icicles/preview/thumbs/icicles.jpg" width="120" alt="冰锥"></a> | [冰锥](../game/nature/icicles) | 自然 | 卡通渲染 | 478 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/iron-ore"><img src="../game/nature/iron-ore/preview/thumbs/iron-ore.jpg" width="120" alt="铁矿石"></a> | [铁矿石](../game/nature/iron-ore) | 自然 | 卡通渲染 | 2,108 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/ivy-wall"><img src="../game/nature/ivy-wall/preview/thumbs/ivy-wall.jpg" width="120" alt="常春藤"></a> | [常春藤](../game/nature/ivy-wall) | 自然 | 卡通渲染 | 12,520 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/lava-pool"><img src="../game/nature/lava-pool/preview/thumbs/lava-pool.jpg" width="120" alt="岩浆池"></a> | [岩浆池](../game/nature/lava-pool) | 自然 | 卡通渲染 | 2,568 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/lava-rock"><img src="../game/nature/lava-rock/preview/thumbs/lava-rock.jpg" width="120" alt="熔岩石"></a> | [熔岩石](../game/nature/lava-rock) | 自然 | 卡通渲染 | 2,568 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/lavender"><img src="../game/nature/lavender/preview/thumbs/lavender.jpg" width="120" alt="薰衣草"></a> | [薰衣草](../game/nature/lavender) | 自然 | 卡通渲染 | 16,640 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/leaf-pile"><img src="../game/nature/leaf-pile/preview/thumbs/leaf-pile.jpg" width="120" alt="落叶堆"></a> | [落叶堆](../game/nature/leaf-pile) | 自然 | 卡通渲染 | 7,840 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/lily-pads"><img src="../game/nature/lily-pads/preview/thumbs/lily-pads.jpg" width="120" alt="睡莲叶"></a> | [睡莲叶](../game/nature/lily-pads) | 自然 | 卡通渲染 | 3,024 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/lotus"><img src="../game/nature/lotus/preview/thumbs/lotus.jpg" width="120" alt="荷花"></a> | [荷花](../game/nature/lotus) | 自然 | 卡通渲染 | 4,904 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/maple-red"><img src="../game/nature/maple-red/preview/thumbs/maple-red.jpg" width="120" alt="红枫树"></a> | [红枫树](../game/nature/maple-red) | 自然 | 卡通渲染 | 7,512 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/maple-tree"><img src="../game/nature/maple-tree/preview/thumbs/maple-tree.jpg" width="120" alt="枫树"></a> | [枫树](../game/nature/maple-tree) | 自然 | 卡通渲染 | 8,264 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/monstera-pot"><img src="../game/nature/monstera-pot/preview/thumbs/monstera-pot.jpg" width="120" alt="龟背竹盆栽"></a> | [龟背竹盆栽](../game/nature/monstera-pot) | 自然 | 卡通渲染 | 4,124 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/mushroom-cluster"><img src="../game/nature/mushroom-cluster/preview/thumbs/mushroom-cluster.jpg" width="120" alt="蘑菇簇"></a> | [蘑菇簇](../game/nature/mushroom-cluster) | 自然 | 卡通渲染 | 3,036 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/mushroom-glow"><img src="../game/nature/mushroom-glow/preview/thumbs/mushroom-glow.jpg" width="120" alt="发光蘑菇"></a> | [发光蘑菇](../game/nature/mushroom-glow) | 自然 | 卡通渲染 | 3,760 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/oak-tree"><img src="../game/nature/oak-tree/preview/thumbs/oak-tree.jpg" width="120" alt="橡树"></a> | [橡树](../game/nature/oak-tree) | 自然 | 卡通渲染 | 7,032 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/oasis-palm-pool"><img src="../game/nature/oasis-palm-pool/preview/thumbs/oasis-palm-pool.jpg" width="120" alt="绿洲"></a> | [绿洲](../game/nature/oasis-palm-pool) | 自然 | 卡通渲染 | 44,880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/palm-tree"><img src="../game/nature/palm-tree/preview/thumbs/palm-tree.jpg" width="120" alt="棕榈树"></a> | [棕榈树](../game/nature/palm-tree) | 自然 | 卡通渲染 | 20,448 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/pine-tree"><img src="../game/nature/pine-tree/preview/thumbs/pine-tree.jpg" width="120" alt="松树"></a> | [松树](../game/nature/pine-tree) | 自然 | 卡通渲染 | 2,176 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/planter-box"><img src="../game/nature/planter-box/preview/thumbs/planter-box.jpg" width="120" alt="木花箱"></a> | [木花箱](../game/nature/planter-box) | 自然 | 卡通渲染 | 14,488 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/potted-cactus"><img src="../game/nature/potted-cactus/preview/thumbs/potted-cactus.jpg" width="120" alt="仙人掌盆栽"></a> | [仙人掌盆栽](../game/nature/potted-cactus) | 自然 | 卡通渲染 | 4,440 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/pumpkin-pile"><img src="../game/nature/pumpkin-pile/preview/thumbs/pumpkin-pile.jpg" width="120" alt="南瓜堆"></a> | [南瓜堆](../game/nature/pumpkin-pile) | 自然 | 卡通渲染 | 6,240 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/reeds"><img src="../game/nature/reeds/preview/thumbs/reeds.jpg" width="120" alt="芦苇"></a> | [芦苇](../game/nature/reeds) | 自然 | 卡通渲染 | 4,288 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/rock-pile"><img src="../game/nature/rock-pile/preview/thumbs/rock-pile.jpg" width="120" alt="碎石堆"></a> | [碎石堆](../game/nature/rock-pile) | 自然 | 卡通渲染 | 644 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/rock-pillar"><img src="../game/nature/rock-pillar/preview/thumbs/rock-pillar.jpg" width="120" alt="岩柱"></a> | [岩柱](../game/nature/rock-pillar) | 自然 | 卡通渲染 | 976 | FBX / GLB | 可用，未在引擎实测 |
@@ -489,19 +528,33 @@
 | <a href="../game/nature/round-flower-bed"><img src="../game/nature/round-flower-bed/preview/thumbs/round-flower-bed.jpg" width="120" alt="圆形花坛"></a> | [圆形花坛](../game/nature/round-flower-bed) | 自然 | 卡通渲染 | 34,280 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/round-tree"><img src="../game/nature/round-tree/preview/thumbs/round-tree.jpg" width="120" alt="圆冠树"></a> | [圆冠树](../game/nature/round-tree) | 自然 | 卡通渲染 | 4,512 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/saguaro-cactus"><img src="../game/nature/saguaro-cactus/preview/thumbs/saguaro-cactus.jpg" width="120" alt="巨人柱仙人掌"></a> | [巨人柱仙人掌](../game/nature/saguaro-cactus) | 自然 | 卡通渲染 | 6,464 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/sand-dune"><img src="../game/nature/sand-dune/preview/thumbs/sand-dune.jpg" width="120" alt="沙丘"></a> | [沙丘](../game/nature/sand-dune) | 自然 | 卡通渲染 | 3,208 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/sapling"><img src="../game/nature/sapling/preview/thumbs/sapling.jpg" width="120" alt="树苗"></a> | [树苗](../game/nature/sapling) | 自然 | 卡通渲染 | 1,504 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/seashell"><img src="../game/nature/seashell/preview/thumbs/seashell.jpg" width="120" alt="贝壳和海星"></a> | [贝壳和海星](../game/nature/seashell) | 自然 | 卡通渲染 | 1,768 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/seaweed"><img src="../game/nature/seaweed/preview/thumbs/seaweed.jpg" width="120" alt="海草"></a> | [海草](../game/nature/seaweed) | 自然 | 卡通渲染 | 6,120 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/snow-bush"><img src="../game/nature/snow-bush/preview/thumbs/snow-bush.jpg" width="120" alt="积雪灌木"></a> | [积雪灌木](../game/nature/snow-bush) | 自然 | 卡通渲染 | 3,840 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/snow-drift"><img src="../game/nature/snow-drift/preview/thumbs/snow-drift.jpg" width="120" alt="雪堆"></a> | [雪堆](../game/nature/snow-drift) | 自然 | 卡通渲染 | 7,680 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/snow-fort"><img src="../game/nature/snow-fort/preview/thumbs/snow-fort.jpg" width="120" alt="雪堡"></a> | [雪堡](../game/nature/snow-fort) | 自然 | 卡通渲染 | 4,040 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/snow-rock"><img src="../game/nature/snow-rock/preview/thumbs/snow-rock.jpg" width="120" alt="积雪岩石"></a> | [积雪岩石](../game/nature/snow-rock) | 自然 | 卡通渲染 | 4,008 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/snowman"><img src="../game/nature/snowman/preview/thumbs/snowman.jpg" width="120" alt="雪人"></a> | [雪人](../game/nature/snowman) | 自然 | 卡通渲染 | 6,732 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/snowy-log"><img src="../game/nature/snowy-log/preview/thumbs/snowy-log.jpg" width="120" alt="雪地枯木"></a> | [雪地枯木](../game/nature/snowy-log) | 自然 | 卡通渲染 | 3,592 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/snowy-pine"><img src="../game/nature/snowy-pine/preview/thumbs/snowy-pine.jpg" width="120" alt="雪松"></a> | [雪松](../game/nature/snowy-pine) | 自然 | 卡通渲染 | 2,336 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/square-flower-bed"><img src="../game/nature/square-flower-bed/preview/thumbs/square-flower-bed.jpg" width="120" alt="方形花坛"></a> | [方形花坛](../game/nature/square-flower-bed) | 自然 | 卡通渲染 | 29,096 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/stalactites"><img src="../game/nature/stalactites/preview/thumbs/stalactites.jpg" width="120" alt="钟乳石"></a> | [钟乳石](../game/nature/stalactites) | 自然 | 卡通渲染 | 580 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/stalagmites"><img src="../game/nature/stalagmites/preview/thumbs/stalagmites.jpg" width="120" alt="石笋"></a> | [石笋](../game/nature/stalagmites) | 自然 | 卡通渲染 | 580 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/stepping-stones"><img src="../game/nature/stepping-stones/preview/thumbs/stepping-stones.jpg" width="120" alt="汀步石"></a> | [汀步石](../game/nature/stepping-stones) | 自然 | 卡通渲染 | 680 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/succulent-pot"><img src="../game/nature/succulent-pot/preview/thumbs/succulent-pot.jpg" width="120" alt="多肉盆栽"></a> | [多肉盆栽](../game/nature/succulent-pot) | 自然 | 卡通渲染 | 6,164 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/sunflower"><img src="../game/nature/sunflower/preview/thumbs/sunflower.jpg" width="120" alt="向日葵"></a> | [向日葵](../game/nature/sunflower) | 自然 | 卡通渲染 | 3,372 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/sunken-column"><img src="../game/nature/sunken-column/preview/thumbs/sunken-column.jpg" width="120" alt="海底石柱"></a> | [海底石柱](../game/nature/sunken-column) | 自然 | 卡通渲染 | 1,896 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/sunken-treasure"><img src="../game/nature/sunken-treasure/preview/thumbs/sunken-treasure.jpg" width="120" alt="沉船残骸"></a> | [沉船残骸](../game/nature/sunken-treasure) | 自然 | 卡通渲染 | 12,320 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/swamp-puddle"><img src="../game/nature/swamp-puddle/preview/thumbs/swamp-puddle.jpg" width="120" alt="沼泽水洼"></a> | [沼泽水洼](../game/nature/swamp-puddle) | 自然 | 卡通渲染 | 6,512 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/swamp-tree"><img src="../game/nature/swamp-tree/preview/thumbs/swamp-tree.jpg" width="120" alt="沼泽枯树"></a> | [沼泽枯树](../game/nature/swamp-tree) | 自然 | 卡通渲染 | 6,888 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/tall-grass"><img src="../game/nature/tall-grass/preview/thumbs/tall-grass.jpg" width="120" alt="高草丛"></a> | [高草丛](../game/nature/tall-grass) | 自然 | 卡通渲染 | 6,272 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/topiary"><img src="../game/nature/topiary/preview/thumbs/topiary.jpg" width="120" alt="球形修剪树"></a> | [球形修剪树](../game/nature/topiary) | 自然 | 卡通渲染 | 8,452 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/tree-stump"><img src="../game/nature/tree-stump/preview/thumbs/tree-stump.jpg" width="120" alt="树桩"></a> | [树桩](../game/nature/tree-stump) | 自然 | 卡通渲染 | 3,308 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/tulips"><img src="../game/nature/tulips/preview/thumbs/tulips.jpg" width="120" alt="郁金香"></a> | [郁金香](../game/nature/tulips) | 自然 | 卡通渲染 | 5,840 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/vegetable-patch"><img src="../game/nature/vegetable-patch/preview/thumbs/vegetable-patch.jpg" width="120" alt="菜地"></a> | [菜地](../game/nature/vegetable-patch) | 自然 | 卡通渲染 | 14,376 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/nature/volcano"><img src="../game/nature/volcano/preview/thumbs/volcano.jpg" width="120" alt="火山"></a> | [火山](../game/nature/volcano) | 自然 | 卡通渲染 | 3,996 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/willow-tree"><img src="../game/nature/willow-tree/preview/thumbs/willow-tree.jpg" width="120" alt="柳树"></a> | [柳树](../game/nature/willow-tree) | 自然 | 卡通渲染 | 11,520 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/nature/window-box"><img src="../game/nature/window-box/preview/thumbs/window-box.jpg" width="120" alt="窗台花箱"></a> | [窗台花箱](../game/nature/window-box) | 自然 | 卡通渲染 | 14,792 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/acorn"><img src="../game/props/acorn/preview/thumbs/acorn.jpg" width="120" alt="橡果"></a> | [橡果](../game/props/acorn) | 道具 | Q 版、卡通渲染 | 1,492 | BLEND / FBX / GLB | 可用，未在引擎实测 |
@@ -561,9 +614,11 @@
 | <a href="../game/props/cage-iron"><img src="../game/props/cage-iron/preview/thumbs/cage-iron.jpg" width="120" alt="铁笼"></a> | [铁笼](../game/props/cage-iron) | 道具 | 卡通渲染 | 9,464 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cake-slice"><img src="../game/props/cake-slice/preview/thumbs/cake-slice.jpg" width="120" alt="草莓蛋糕块"></a> | [草莓蛋糕块](../game/props/cake-slice) | 道具 | 卡通渲染 | 1,308 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/camera-film"><img src="../game/props/camera-film/preview/thumbs/camera-film.jpg" width="120" alt="胶片相机"></a> | [胶片相机](../game/props/camera-film) | 道具 | 卡通渲染 | 1,992 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/camp-stove-pot"><img src="../game/props/camp-stove-pot/preview/thumbs/camp-stove-pot.jpg" width="120" alt="野炊吊锅"></a> | [野炊吊锅](../game/props/camp-stove-pot) | 道具 | 卡通渲染 | 2,768 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/candy-cane"><img src="../game/props/candy-cane/preview/thumbs/candy-cane.jpg" width="120" alt="拐杖糖"></a> | [拐杖糖](../game/props/candy-cane) | 道具 | 卡通渲染 | 1,912 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/candy-wrapped"><img src="../game/props/candy-wrapped/preview/thumbs/candy-wrapped.jpg" width="120" alt="糖果"></a> | [糖果](../game/props/candy-wrapped) | 道具 | 卡通渲染 | 3,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/canned-food"><img src="../game/props/canned-food/preview/thumbs/canned-food.jpg" width="120" alt="罐头"></a> | [罐头](../game/props/canned-food) | 道具 | 卡通渲染 | 2,896 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/canoe-paddle"><img src="../game/props/canoe-paddle/preview/thumbs/canoe-paddle.jpg" width="120" alt="船桨"></a> | [船桨](../game/props/canoe-paddle) | 道具 | 卡通渲染 | 392 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cape-red"><img src="../game/props/cape-red/preview/thumbs/cape-red.jpg" width="120" alt="红披风"></a> | [红披风](../game/props/cape-red) | 道具 | 卡通渲染 | 4,640 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cash-register"><img src="../game/props/cash-register/preview/thumbs/cash-register.jpg" width="120" alt="收银机"></a> | [收银机](../game/props/cash-register) | 道具 | 卡通渲染 | 4,684 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cat-ears"><img src="../game/props/cat-ears/preview/thumbs/cat-ears.jpg" width="120" alt="猫耳发箍"></a> | [猫耳发箍](../game/props/cat-ears) | 道具 | 卡通渲染 | 1,176 | FBX / GLB | 可用，未在引擎实测 |
@@ -654,6 +709,7 @@
 | <a href="../game/props/fish-catch"><img src="../game/props/fish-catch/preview/thumbs/fish-catch.jpg" width="120" alt="渔获"></a> | [渔获](../game/props/fish-catch) | 道具 | 卡通渲染 | 2,544 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/fish-raw"><img src="../game/props/fish-raw/preview/thumbs/fish-raw.jpg" width="120" alt="鲜鱼"></a> | [鲜鱼](../game/props/fish-raw) | 道具 | 卡通渲染 | 2,480 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/fishing-rod"><img src="../game/props/fishing-rod/preview/thumbs/fishing-rod.jpg" width="120" alt="鱼竿"></a> | [鱼竿](../game/props/fishing-rod) | 道具 | 卡通渲染 | 3,452 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/flashlight"><img src="../game/props/flashlight/preview/thumbs/flashlight.jpg" width="120" alt="手电筒"></a> | [手电筒](../game/props/flashlight) | 道具 | 卡通渲染 | 1,792 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/flour-bag"><img src="../game/props/flour-bag/preview/thumbs/flour-bag.jpg" width="120" alt="面粉袋"></a> | [面粉袋](../game/props/flour-bag) | 道具 | 卡通渲染 | 1,304 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/folding-fan"><img src="../game/props/folding-fan/preview/thumbs/folding-fan.jpg" width="120" alt="折扇"></a> | [折扇](../game/props/folding-fan) | 道具 | 卡通渲染 | 1,840 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/fox-mask"><img src="../game/props/fox-mask/preview/thumbs/fox-mask.jpg" width="120" alt="狐狸面具"></a> | [狐狸面具](../game/props/fox-mask) | 道具 | 卡通渲染 | 2,116 | FBX / GLB | 可用，未在引擎实测 |
@@ -688,6 +744,7 @@
 | <a href="../game/props/gravel-minecart"><img src="../game/props/gravel-minecart/preview/thumbs/gravel-minecart.jpg" width="120" alt="矿车"></a> | [矿车](../game/props/gravel-minecart) | 道具 | 卡通渲染 | 4,972 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/grilled-fish"><img src="../game/props/grilled-fish/preview/thumbs/grilled-fish.jpg" width="120" alt="烤鱼"></a> | [烤鱼](../game/props/grilled-fish) | 道具 | 卡通渲染 | 1,384 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/grocery-bag"><img src="../game/props/grocery-bag/preview/thumbs/grocery-bag.jpg" width="120" alt="购物纸袋"></a> | [购物纸袋](../game/props/grocery-bag) | 道具 | 卡通渲染 | 3,120 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/gummy-bear"><img src="../game/props/gummy-bear/preview/thumbs/gummy-bear.jpg" width="120" alt="小熊软糖"></a> | [小熊软糖](../game/props/gummy-bear) | 道具 | 卡通渲染 | 1,642 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/halo"><img src="../game/props/halo/preview/thumbs/halo.jpg" width="120" alt="天使光环"></a> | [天使光环](../game/props/halo) | 道具 | 卡通渲染 | 1,296 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/hand-saw"><img src="../game/props/hand-saw/preview/thumbs/hand-saw.jpg" width="120" alt="手锯"></a> | [手锯](../game/props/hand-saw) | 道具 | 卡通渲染 | 1,008 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/hard-hat"><img src="../game/props/hard-hat/preview/thumbs/hard-hat.jpg" width="120" alt="安全帽"></a> | [安全帽](../game/props/hard-hat) | 道具 | 卡通渲染 | 3,512 | FBX / GLB | 可用，未在引擎实测 |
@@ -761,6 +818,7 @@
 | <a href="../game/props/mark-question"><img src="../game/props/mark-question/preview/thumbs/mark-question.jpg" width="120" alt="问号"></a> | [问号](../game/props/mark-question) | 道具 | 卡通渲染 | 1,880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/mark-skull"><img src="../game/props/mark-skull/preview/thumbs/mark-skull.jpg" width="120" alt="骷髅标记"></a> | [骷髅标记](../game/props/mark-skull) | 道具 | 卡通渲染 | 1,640 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/mark-target-ring"><img src="../game/props/mark-target-ring/preview/thumbs/mark-target-ring.jpg" width="120" alt="选中圈"></a> | [选中圈](../game/props/mark-target-ring) | 道具 | 卡通渲染 | 1,120 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/marshmallow-stick"><img src="../game/props/marshmallow-stick/preview/thumbs/marshmallow-stick.jpg" width="120" alt="烤棉花糖"></a> | [烤棉花糖](../game/props/marshmallow-stick) | 道具 | 卡通渲染 | 816 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/meat-on-bone"><img src="../game/props/meat-on-bone/preview/thumbs/meat-on-bone.jpg" width="120" alt="带骨大肉"></a> | [带骨大肉](../game/props/meat-on-bone) | 道具 | 卡通渲染 | 2,264 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/medal"><img src="../game/props/medal/preview/thumbs/medal.jpg" width="120" alt="奖牌"></a> | [奖牌](../game/props/medal) | 道具 | 卡通渲染 | 1,920 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/message-bottle"><img src="../game/props/message-bottle/preview/thumbs/message-bottle.jpg" width="120" alt="漂流瓶"></a> | [漂流瓶](../game/props/message-bottle) | 道具 | 卡通渲染 | 1,556 | FBX / GLB | 可用，未在引擎实测 |
@@ -871,6 +929,7 @@
 | <a href="../game/props/skateboard"><img src="../game/props/skateboard/preview/thumbs/skateboard.jpg" width="120" alt="滑板"></a> | [滑板](../game/props/skateboard) | 道具 | 卡通渲染 | 1,824 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/skis-poles"><img src="../game/props/skis-poles/preview/thumbs/skis-poles.jpg" width="120" alt="滑雪板"></a> | [滑雪板](../game/props/skis-poles) | 道具 | 卡通渲染 | 2,176 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/skull-pile"><img src="../game/props/skull-pile/preview/thumbs/skull-pile.jpg" width="120" alt="骷髅堆"></a> | [骷髅堆](../game/props/skull-pile) | 道具 | 卡通渲染 | 7,656 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/sleeping-bag"><img src="../game/props/sleeping-bag/preview/thumbs/sleeping-bag.jpg" width="120" alt="睡袋"></a> | [睡袋](../game/props/sleeping-bag) | 道具 | 卡通渲染 | 2,704 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/slime-gel"><img src="../game/props/slime-gel/preview/thumbs/slime-gel.jpg" width="120" alt="史莱姆凝胶"></a> | [史莱姆凝胶](../game/props/slime-gel) | 道具 | 卡通渲染 | 640 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/slime-jar"><img src="../game/props/slime-jar/preview/thumbs/slime-jar.jpg" width="120" alt="史莱姆罐"></a> | [史莱姆罐](../game/props/slime-jar) | 道具 | 卡通渲染 | 1,200 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/smartphone"><img src="../game/props/smartphone/preview/thumbs/smartphone.jpg" width="120" alt="智能手机"></a> | [智能手机](../game/props/smartphone) | 道具 | 卡通渲染 | 1,712 | FBX / GLB | 可用，未在引擎实测 |
@@ -918,6 +977,7 @@
 | <a href="../game/props/telescope"><img src="../game/props/telescope/preview/thumbs/telescope.jpg" width="120" alt="天文望远镜"></a> | [天文望远镜](../game/props/telescope) | 道具 | 卡通渲染 | 2,324 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/tennis-racket"><img src="../game/props/tennis-racket/preview/thumbs/tennis-racket.jpg" width="120" alt="网球拍和球"></a> | [网球拍和球](../game/props/tennis-racket) | 道具 | 卡通渲染 | 4,144 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/test-tubes"><img src="../game/props/test-tubes/preview/thumbs/test-tubes.jpg" width="120" alt="试管架"></a> | [试管架](../game/props/test-tubes) | 道具 | 卡通渲染 | 1,542 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/thermos"><img src="../game/props/thermos/preview/thumbs/thermos.jpg" width="120" alt="保温壶"></a> | [保温壶](../game/props/thermos) | 道具 | 卡通渲染 | 2,268 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/thread-spools"><img src="../game/props/thread-spools/preview/thumbs/thread-spools.jpg" width="120" alt="线轴"></a> | [线轴](../game/props/thread-spools) | 道具 | 卡通渲染 | 8,096 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/tire"><img src="../game/props/tire/preview/thumbs/tire.jpg" width="120" alt="轮胎"></a> | [轮胎](../game/props/tire) | 道具 | 卡通渲染 | 1,888 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/tire-stack"><img src="../game/props/tire-stack/preview/thumbs/tire-stack.jpg" width="120" alt="轮胎堆"></a> | [轮胎堆](../game/props/tire-stack) | 道具 | 卡通渲染 | 11,328 | FBX / GLB | 可用，未在引擎实测 |
@@ -1021,6 +1081,7 @@
 | <a href="../game/vehicles/bicycle"><img src="../game/vehicles/bicycle/preview/thumbs/bicycle.jpg" width="120" alt="自行车"></a> | [自行车](../game/vehicles/bicycle) | 载具 | 卡通渲染 | 9,368 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vehicles/biplane"><img src="../game/vehicles/biplane/preview/thumbs/biplane.jpg" width="120" alt="双翼飞机"></a> | [双翼飞机](../game/vehicles/biplane) | 载具 | 卡通渲染 | 7,192 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vehicles/bulldozer"><img src="../game/vehicles/bulldozer/preview/thumbs/bulldozer.jpg" width="120" alt="推土机"></a> | [推土机](../game/vehicles/bulldozer) | 载具 | 卡通渲染 | 6,968 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/bumper-car"><img src="../game/vehicles/bumper-car/preview/thumbs/bumper-car.jpg" width="120" alt="碰碰车"></a> | [碰碰车](../game/vehicles/bumper-car) | 载具 | 卡通渲染 | 5,048 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vehicles/bus-city"><img src="../game/vehicles/bus-city/preview/thumbs/bus-city.jpg" width="120" alt="公交车"></a> | [公交车](../game/vehicles/bus-city) | 载具 | 卡通渲染 | 7,384 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vehicles/canoe"><img src="../game/vehicles/canoe/preview/thumbs/canoe.jpg" width="120" alt="独木舟"></a> | [独木舟](../game/vehicles/canoe) | 载具 | 卡通渲染 | 2,848 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vehicles/car-mini"><img src="../game/vehicles/car-mini/preview/thumbs/car-mini.jpg" width="120" alt="小型两厢车"></a> | [小型两厢车](../game/vehicles/car-mini) | 载具 | 卡通渲染 | 8,520 | FBX / GLB | 可用，未在引擎实测 |

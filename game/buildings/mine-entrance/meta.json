@@ -1,0 +1,33 @@
+{
+  "name": "矿洞入口 Mine Entrance",
+  "summary": "木架支撑的矿洞口和铁轨",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "洞穴",
+    "建筑"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mine-entrance.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.49 × 高 3.16 × 深 5.27 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "mine-entrance",
+      "name": "矿洞入口",
+      "file": "model/MineEntrance.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
