@@ -1,0 +1,33 @@
+{
+  "name": "铸铁茶壶 Iron Teapot",
+  "summary": "日式铸铁壶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "饮料"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/teapot-iron.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 17.0 × 高 14.1 × 深 14.2 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "teapot-iron",
+      "name": "铸铁茶壶",
+      "file": "model/TeapotIron.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

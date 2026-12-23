@@ -1,0 +1,33 @@
+{
+  "name": "敞口米袋 Open Rice Sack",
+  "summary": "露出大米的米袋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "食材"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rice-sack-open.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 30.0 × 高 32.3 × 深 30.6 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "rice-sack-open",
+      "name": "敞口米袋",
+      "file": "model/RiceSackOpen.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

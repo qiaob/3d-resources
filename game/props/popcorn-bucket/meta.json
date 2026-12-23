@@ -1,0 +1,33 @@
+{
+  "name": "条纹爆米花桶 Striped Popcorn Bucket",
+  "summary": "装满的电影爆米花桶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "小吃"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/popcorn-bucket.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 16.1 × 高 19.9 × 深 16.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "popcorn-bucket",
+      "name": "条纹爆米花桶",
+      "file": "model/PopcornBucket.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

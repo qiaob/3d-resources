@@ -1,0 +1,33 @@
+{
+  "name": "牛油果吐司 Avocado Toast",
+  "summary": "牛油果煎蛋吐司",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "早餐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/avocado-toast.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 22.0 × 高 5.2 × 深 22.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "avocado-toast",
+      "name": "牛油果吐司",
+      "file": "model/AvocadoToast.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

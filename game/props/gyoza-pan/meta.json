@@ -1,0 +1,33 @@
+{
+  "name": "煎饺 Pan-fried Gyoza",
+  "summary": "一排煎饺",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "各地菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gyoza-pan.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 33.0 × 高 4.9 × 深 24.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "gyoza-pan",
+      "name": "煎饺",
+      "file": "model/GyozaPan.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

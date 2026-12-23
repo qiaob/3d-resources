@@ -1,0 +1,33 @@
+{
+  "name": "小猫蛋糕 Cat Cake",
+  "summary": "小猫脸造型蛋糕",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蛋糕甜点"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cake-cat-face.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 34.0 × 高 15.5 × 深 34.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "cake-cat-face",
+      "name": "小猫蛋糕",
+      "file": "model/CakeCatFace.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

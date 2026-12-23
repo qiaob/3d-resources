@@ -1,0 +1,33 @@
+{
+  "name": "彩虹蛋糕 Rainbow Cake",
+  "summary": "切开一角的彩虹蛋糕",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蛋糕甜点"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cake-rainbow.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 34.0 × 高 15.7 × 深 34.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "cake-rainbow",
+      "name": "彩虹蛋糕",
+      "file": "model/CakeRainbow.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
