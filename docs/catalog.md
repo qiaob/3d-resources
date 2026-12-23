@@ -1,6 +1,6 @@
 # 完整清单
 
-共 2742 个资源、2769 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 2780 个资源、2807 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -10,14 +10,14 @@
 |---|--:|---|
 | 角色 | 37 | [查看](catalog/characters.md) |
 | 生物 | 193 | [查看](catalog/creatures.md) |
-| 建筑 | 267 | [查看](catalog/buildings.md) |
+| 建筑 | 273 | [查看](catalog/buildings.md) |
 | 场景 | 53 | [查看](catalog/scenes.md) |
-| 道具 | 1061 | [第 1 页](catalog/props.md) · [第 2 页](catalog/props-2.md) · [第 3 页](catalog/props-3.md) |
+| 道具 | 1074 | [第 1 页](catalog/props.md) · [第 2 页](catalog/props-2.md) · [第 3 页](catalog/props-3.md) |
 | 武器 | 185 | [查看](catalog/weapons.md) |
-| 家具 | 227 | [查看](catalog/furniture.md) |
-| 设施 | 237 | [查看](catalog/facilities.md) |
-| 载具 | 128 | [查看](catalog/vehicles.md) |
-| 自然 | 278 | [查看](catalog/nature.md) |
+| 家具 | 233 | [查看](catalog/furniture.md) |
+| 设施 | 248 | [查看](catalog/facilities.md) |
+| 载具 | 129 | [查看](catalog/vehicles.md) |
+| 自然 | 279 | [查看](catalog/nature.md) |
 | 水果 | 50 | [查看](catalog/fruits.md) |
 | 蔬菜 | 50 | [查看](catalog/vegetables.md) |
 | 动作 | 2 | [查看](catalog/animations.md) |

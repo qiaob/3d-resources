@@ -1,0 +1,34 @@
+{
+  "name": "法老棺 Pharaoh Sarcophagus",
+  "summary": "彩绘法老石棺，盖可开",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "古埃及"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/egypt-sarcophagus.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 85.0 × 高 75.7 × 深 192.3 cm",
+    "碰撞体": "2 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "egypt-sarcophagus",
+      "name": "法老棺",
+      "file": "model/EgyptSarcophagus.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

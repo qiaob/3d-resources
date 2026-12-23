@@ -1,0 +1,33 @@
+{
+  "name": "海豚船首像 Ship Figurehead",
+  "summary": "海豚船首像",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "海盗"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ship-figurehead-dolphin.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 71.1 × 高 123.5 × 深 112.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "ship-figurehead-dolphin",
+      "name": "海豚船首像",
+      "file": "model/ShipFigureheadDolphin.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

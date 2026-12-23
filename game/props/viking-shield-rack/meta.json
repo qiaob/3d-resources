@@ -1,0 +1,33 @@
+{
+  "name": "盾墙 Viking Shield Wall",
+  "summary": "挂着三面圆盾的木架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "维京"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/viking-shield-rack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 210.0 × 高 130.0 × 深 22.5 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "viking-shield-rack",
+      "name": "盾墙",
+      "file": "model/VikingShieldRack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

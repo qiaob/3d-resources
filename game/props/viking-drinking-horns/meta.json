@@ -1,0 +1,33 @@
+{
+  "name": "牛角杯架 Drinking Horn Stand",
+  "summary": "架上的牛角杯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "维京"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/viking-drinking-horns.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 30.0 × 高 18.3 × 深 15.6 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "viking-drinking-horns",
+      "name": "牛角杯架",
+      "file": "model/VikingDrinkingHorns.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

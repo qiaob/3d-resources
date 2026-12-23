@@ -1,0 +1,33 @@
+{
+  "name": "方尖碑灯 Obelisk Lamp",
+  "summary": "发光刻纹方尖碑",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "古埃及"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/egypt-obelisk-small.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 62.0 × 高 250.0 × 深 62.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "egypt-obelisk-small",
+      "name": "方尖碑灯",
+      "file": "model/EgyptObeliskSmall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

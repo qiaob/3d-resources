@@ -1,0 +1,33 @@
+{
+  "name": "圆形小神庙 Round Temple",
+  "summary": "圆顶环柱小神庙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "古希腊"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/greek-pavilion-round.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.40 × 高 4.56 × 深 4.40 m",
+    "碰撞体": "13 个凸包"
+  },
+  "models": [
+    {
+      "id": "greek-pavilion-round",
+      "name": "圆形小神庙",
+      "file": "model/GreekPavilionRound.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

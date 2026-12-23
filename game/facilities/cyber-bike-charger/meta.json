@@ -1,0 +1,33 @@
+{
+  "name": "机车充电桩 Bike Charging Post",
+  "summary": "霓虹机车充电桩",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "赛博朋克"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cyber-bike-charger.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 76.3 × 高 153.0 × 深 51.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "cyber-bike-charger",
+      "name": "机车充电桩",
+      "file": "model/CyberBikeCharger.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

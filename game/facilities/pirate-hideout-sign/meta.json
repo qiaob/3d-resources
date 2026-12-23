@@ -1,0 +1,33 @@
+{
+  "name": "海盗路牌 Pirate Signpost",
+  "summary": "骷髅头指路牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "海盗"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pirate-hideout-sign.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 127.7 × 高 247.0 × 深 57.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "pirate-hideout-sign",
+      "name": "海盗路牌",
+      "file": "model/PirateHideoutSign.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

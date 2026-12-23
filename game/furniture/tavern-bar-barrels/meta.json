@@ -1,0 +1,33 @@
+{
+  "name": "酒桶墙 Barrel Wall",
+  "summary": "横放的酒桶架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "酒馆"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tavern-bar-barrels.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 202.0 × 高 119.9 × 深 76.5 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "tavern-bar-barrels",
+      "name": "酒桶墙",
+      "file": "model/TavernBarBarrels.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

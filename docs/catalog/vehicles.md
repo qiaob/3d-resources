@@ -1,6 +1,6 @@
 # 载具
 
-共 128 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 129 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -71,6 +71,7 @@
 | <a href="../../game/vehicles/mail-van"><img src="../../game/vehicles/mail-van/preview/thumbs/mail-van.jpg" width="120" alt="邮政车"></a> | [邮政车](../../game/vehicles/mail-van) | 卡通渲染 | 3,520 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/mars-rover-crewed"><img src="../../game/vehicles/mars-rover-crewed/preview/thumbs/mars-rover-crewed.jpg" width="120" alt="载人火星车"></a> | [载人火星车](../../game/vehicles/mars-rover-crewed) | 卡通渲染 | 9,992 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/mecha-walker"><img src="../../game/vehicles/mecha-walker/preview/thumbs/mecha-walker.jpg" width="120" alt="双足机甲"></a> | [双足机甲](../../game/vehicles/mecha-walker) | 卡通渲染 | 5,416 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/vehicles/mine-cart-coal"><img src="../../game/vehicles/mine-cart-coal/preview/thumbs/mine-cart-coal.jpg" width="120" alt="煤矿车"></a> | [煤矿车](../../game/vehicles/mine-cart-coal) | 卡通渲染 | 3,776 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/mobile-crane"><img src="../../game/vehicles/mobile-crane/preview/thumbs/mobile-crane.jpg" width="120" alt="汽车起重机"></a> | [汽车起重机](../../game/vehicles/mobile-crane) | 卡通渲染 | 6,880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/monorail-train"><img src="../../game/vehicles/monorail-train/preview/thumbs/monorail-train.jpg" width="120" alt="单轨列车"></a> | [单轨列车](../../game/vehicles/monorail-train) | 卡通渲染 | 1,280 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/monster-truck"><img src="../../game/vehicles/monster-truck/preview/thumbs/monster-truck.jpg" width="120" alt="大脚车"></a> | [大脚车](../../game/vehicles/monster-truck) | 卡通渲染 | 5,272 | FBX / GLB | 可用，未在引擎实测 |

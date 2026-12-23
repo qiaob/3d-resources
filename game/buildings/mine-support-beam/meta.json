@@ -1,0 +1,33 @@
+{
+  "name": "矿道支架 Mine Support",
+  "summary": "矿道木支架段",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "矿山"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mine-support-beam.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 230.0 × 高 242.0 × 深 24.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "mine-support-beam",
+      "name": "矿道支架",
+      "file": "model/MineSupportBeam.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
