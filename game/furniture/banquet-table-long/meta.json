@@ -1,0 +1,33 @@
+{
+  "name": "长宴会桌 Long Banquet Table",
+  "summary": "摆满菜肴的长桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "中世纪",
+    "城堡"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/banquet-table-long.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 284.0 × 高 110.5 × 深 95.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "banquet-table-long",
+      "name": "长宴会桌",
+      "file": "model/BanquetTableLong.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

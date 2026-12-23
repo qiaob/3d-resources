@@ -1,0 +1,33 @@
+{
+  "name": "王座台 Royal Dais Throne",
+  "summary": "三级台阶上的金红王座",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "中世纪",
+    "城堡"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/throne-royal-dais.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 240.0 × 高 239.0 × 深 200.0 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "throne-royal-dais",
+      "name": "王座台",
+      "file": "model/ThroneRoyalDais.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

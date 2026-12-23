@@ -1,0 +1,33 @@
+{
+  "name": "马铠展架 Horse Armor Stand",
+  "summary": "木架上的全套马铠",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "中世纪",
+    "军械"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/armor-horse-display.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 72.0 × 高 200.8 × 深 237.2 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "armor-horse-display",
+      "name": "马铠展架",
+      "file": "model/ArmorHorseDisplay.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # 道具（第 1 页，共 3 页）
 
-共 1172 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1177 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 2 页](props-2.md) · [第 3 页](props-3.md)
 
@@ -152,6 +152,7 @@
 | <a href="../../game/props/castanets"><img src="../../game/props/castanets/preview/thumbs/castanets.jpg" width="120" alt="响板"></a> | [响板](../../game/props/castanets) | 卡通渲染 | 2,112 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/cat-ears"><img src="../../game/props/cat-ears/preview/thumbs/cat-ears.jpg" width="120" alt="猫耳发箍"></a> | [猫耳发箍](../../game/props/cat-ears) | 卡通渲染 | 1,176 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/cat-food-can"><img src="../../game/props/cat-food-can/preview/thumbs/cat-food-can.jpg" width="120" alt="猫罐头"></a> | [猫罐头](../../game/props/cat-food-can) | 卡通渲染 | 1,856 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/catapult-ammo-pile"><img src="../../game/props/catapult-ammo-pile/preview/thumbs/catapult-ammo-pile.jpg" width="120" alt="投石弹堆"></a> | [投石弹堆](../../game/props/catapult-ammo-pile) | 卡通渲染 | 3,840 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/cauldron-ghost-stew"><img src="../../game/props/cauldron-ghost-stew/preview/thumbs/cauldron-ghost-stew.jpg" width="120" alt="鬼汤锅"></a> | [鬼汤锅](../../game/props/cauldron-ghost-stew) | 卡通渲染 | 2,628 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/celadon-jar"><img src="../../game/props/celadon-jar/preview/thumbs/celadon-jar.jpg" width="120" alt="青瓷罐"></a> | [青瓷罐](../../game/props/celadon-jar) | 卡通渲染 | 1,892 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/cello"><img src="../../game/props/cello/preview/thumbs/cello.jpg" width="120" alt="大提琴"></a> | [大提琴](../../game/props/cello) | 卡通渲染 | 1,792 | FBX / GLB | 可用，未在引擎实测 |
@@ -505,4 +506,3 @@
 | <a href="../../game/props/icon-cloudy"><img src="../../game/props/icon-cloudy/preview/thumbs/icon-cloudy.jpg" width="120" alt="多云"></a> | [多云](../../game/props/icon-cloudy) | 卡通渲染 | 6,072 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-coin-bag"><img src="../../game/props/icon-coin-bag/preview/thumbs/icon-coin-bag.jpg" width="120" alt="钱袋图标"></a> | [钱袋图标](../../game/props/icon-coin-bag) | 卡通渲染 | 1,500 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-crown"><img src="../../game/props/icon-crown/preview/thumbs/icon-crown.jpg" width="120" alt="皇冠图标"></a> | [皇冠图标](../../game/props/icon-crown) | 卡通渲染 | 1,392 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/icon-cursor-hand"><img src="../../game/props/icon-cursor-hand/preview/thumbs/icon-cursor-hand.jpg" width="120" alt="手指光标"></a> | [手指光标](../../game/props/icon-cursor-hand) | 卡通渲染 | 3,032 | FBX / GLB | 可用，未在引擎实测 |
