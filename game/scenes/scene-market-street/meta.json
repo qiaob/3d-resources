@@ -1,0 +1,33 @@
+{
+  "name": "热闹市集 Market Street",
+  "summary": "三家摊位的露天市集",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "市集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-market-street.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.00 × 高 3.69 × 深 4.18 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-market-street",
+      "name": "热闹市集",
+      "file": "model/SceneMarketStreet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

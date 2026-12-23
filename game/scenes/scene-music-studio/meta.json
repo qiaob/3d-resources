@@ -1,0 +1,33 @@
+{
+  "name": "音乐工作室 Music Studio",
+  "summary": "三角钢琴、架子鼓和吉他",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "室内",
+    "音乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-music-studio.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.22 × 高 2.88 × 深 4.22 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-music-studio",
+      "name": "音乐工作室",
+      "file": "model/SceneMusicStudio.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

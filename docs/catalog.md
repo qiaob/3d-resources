@@ -1,6 +1,6 @@
 # 完整清单
 
-共 1874 个资源、1901 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1890 个资源、1917 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -1617,22 +1617,38 @@
 | <a href="../game/scenes/moon-castle"><img src="../game/scenes/moon-castle/preview/thumbs/moon-castle.jpg" width="120" alt="月塔城堡 近景"></a> | [月塔城堡 近景](../game/scenes/moon-castle)<br>属于 月塔城堡 | 场景 | 手绘、低多边形 | 23,944 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/moon-castle"><img src="../game/scenes/moon-castle/preview/thumbs/moon-castle-lod1.jpg" width="120" alt="月塔城堡 远景"></a> | [月塔城堡 远景](../game/scenes/moon-castle)<br>属于 月塔城堡 | 场景 | 手绘、低多边形 | 10,046 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/moon-castle"><img src="../game/scenes/moon-castle/preview/thumbs/moon-castle-collision.jpg" width="120" alt="月塔城堡 碰撞体"></a> | [月塔城堡 碰撞体](../game/scenes/moon-castle)<br>属于 月塔城堡 | 场景 | 手绘、低多边形 | 1,042 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-arcade-room"><img src="../game/scenes/scene-arcade-room/preview/thumbs/scene-arcade-room.jpg" width="120" alt="电玩厅"></a> | [电玩厅](../game/scenes/scene-arcade-room) | 场景 | 卡通渲染 | 37,748 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-bathroom"><img src="../game/scenes/scene-bathroom/preview/thumbs/scene-bathroom.jpg" width="120" alt="浴室"></a> | [浴室](../game/scenes/scene-bathroom) | 场景 | 卡通渲染 | 46,056 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-beach"><img src="../game/scenes/scene-beach/preview/thumbs/scene-beach.jpg" width="120" alt="海滩假日"></a> | [海滩假日](../game/scenes/scene-beach) | 场景 | 卡通渲染 | 51,348 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-bedroom"><img src="../game/scenes/scene-bedroom/preview/thumbs/scene-bedroom.jpg" width="120" alt="温馨卧室"></a> | [温馨卧室](../game/scenes/scene-bedroom) | 场景 | 卡通渲染 | 49,616 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-cafe"><img src="../game/scenes/scene-cafe/preview/thumbs/scene-cafe.jpg" width="120" alt="街边咖啡馆"></a> | [街边咖啡馆](../game/scenes/scene-cafe) | 场景 | 卡通渲染 | 40,844 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-campsite"><img src="../game/scenes/scene-campsite/preview/thumbs/scene-campsite.jpg" width="120" alt="林间营地"></a> | [林间营地](../game/scenes/scene-campsite) | 场景 | 卡通渲染 | 42,520 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-christmas-room"><img src="../game/scenes/scene-christmas-room/preview/thumbs/scene-christmas-room.jpg" width="120" alt="圣诞客厅"></a> | [圣诞客厅](../game/scenes/scene-christmas-room) | 场景 | 卡通渲染 | 62,864 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-classroom"><img src="../game/scenes/scene-classroom/preview/thumbs/scene-classroom.jpg" width="120" alt="小学教室"></a> | [小学教室](../game/scenes/scene-classroom) | 场景 | 卡通渲染 | 33,392 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-dungeon-treasure"><img src="../game/scenes/scene-dungeon-treasure/preview/thumbs/scene-dungeon-treasure.jpg" width="120" alt="地牢宝库"></a> | [地牢宝库](../game/scenes/scene-dungeon-treasure) | 场景 | 卡通渲染 | 85,600 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-farm"><img src="../game/scenes/scene-farm/preview/thumbs/scene-farm.jpg" width="120" alt="农场一角"></a> | [农场一角](../game/scenes/scene-farm) | 场景 | 卡通渲染 | 49,064 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-forge"><img src="../game/scenes/scene-forge/preview/thumbs/scene-forge.jpg" width="120" alt="铁匠工坊"></a> | [铁匠工坊](../game/scenes/scene-forge) | 场景 | 卡通渲染 | 51,360 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-graveyard"><img src="../game/scenes/scene-graveyard/preview/thumbs/scene-graveyard.jpg" width="120" alt="万圣墓园"></a> | [万圣墓园](../game/scenes/scene-graveyard) | 场景 | 卡通渲染 | 48,920 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-gym"><img src="../game/scenes/scene-gym/preview/thumbs/scene-gym.jpg" width="120" alt="健身房"></a> | [健身房](../game/scenes/scene-gym) | 场景 | 卡通渲染 | 25,984 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-hospital"><img src="../game/scenes/scene-hospital/preview/thumbs/scene-hospital.jpg" width="120" alt="病房"></a> | [病房](../game/scenes/scene-hospital) | 场景 | 卡通渲染 | 40,080 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-kitchen"><img src="../game/scenes/scene-kitchen/preview/thumbs/scene-kitchen.jpg" width="120" alt="家庭厨房"></a> | [家庭厨房](../game/scenes/scene-kitchen) | 场景 | 卡通渲染 | 40,224 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-lab"><img src="../game/scenes/scene-lab/preview/thumbs/scene-lab.jpg" width="120" alt="化学实验室"></a> | [化学实验室](../game/scenes/scene-lab) | 场景 | 卡通渲染 | 51,260 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-living-room"><img src="../game/scenes/scene-living-room/preview/thumbs/scene-living-room.jpg" width="120" alt="现代客厅"></a> | [现代客厅](../game/scenes/scene-living-room) | 场景 | 卡通渲染 | 53,368 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-market-street"><img src="../game/scenes/scene-market-street/preview/thumbs/scene-market-street.jpg" width="120" alt="热闹市集"></a> | [热闹市集](../game/scenes/scene-market-street) | 场景 | 卡通渲染 | 61,916 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-moon-base"><img src="../game/scenes/scene-moon-base/preview/thumbs/scene-moon-base.jpg" width="120" alt="月球基地"></a> | [月球基地](../game/scenes/scene-moon-base) | 场景 | 卡通渲染 | 32,520 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-music-studio"><img src="../game/scenes/scene-music-studio/preview/thumbs/scene-music-studio.jpg" width="120" alt="音乐工作室"></a> | [音乐工作室](../game/scenes/scene-music-studio) | 场景 | 卡通渲染 | 60,524 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-office"><img src="../game/scenes/scene-office/preview/thumbs/scene-office.jpg" width="120" alt="办公室一角"></a> | [办公室一角](../game/scenes/scene-office) | 场景 | 卡通渲染 | 45,174 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-pirate-cove"><img src="../game/scenes/scene-pirate-cove/preview/thumbs/scene-pirate-cove.jpg" width="120" alt="海盗湾"></a> | [海盗湾](../game/scenes/scene-pirate-cove) | 场景 | 卡通渲染 | 76,440 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-playground"><img src="../game/scenes/scene-playground/preview/thumbs/scene-playground.jpg" width="120" alt="儿童乐园"></a> | [儿童乐园](../game/scenes/scene-playground) | 场景 | 卡通渲染 | 29,276 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-snow-village"><img src="../game/scenes/scene-snow-village/preview/thumbs/scene-snow-village.jpg" width="120" alt="雪夜小屋"></a> | [雪夜小屋](../game/scenes/scene-snow-village) | 场景 | 卡通渲染 | 45,684 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-spaceship-bridge"><img src="../game/scenes/scene-spaceship-bridge/preview/thumbs/scene-spaceship-bridge.jpg" width="120" alt="飞船舰桥"></a> | [飞船舰桥](../game/scenes/scene-spaceship-bridge) | 场景 | 卡通渲染 | 29,224 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-street-corner"><img src="../game/scenes/scene-street-corner/preview/thumbs/scene-street-corner.jpg" width="120" alt="街角咖啡座"></a> | [街角咖啡座](../game/scenes/scene-street-corner) | 场景 | 卡通渲染 | 22,312 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-study"><img src="../game/scenes/scene-study/preview/thumbs/scene-study.jpg" width="120" alt="图书馆角落"></a> | [图书馆角落](../game/scenes/scene-study) | 场景 | 卡通渲染 | 90,808 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-supermarket"><img src="../game/scenes/scene-supermarket/preview/thumbs/scene-supermarket.jpg" width="120" alt="小超市"></a> | [小超市](../game/scenes/scene-supermarket) | 场景 | 卡通渲染 | 56,768 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-tatami-room"><img src="../game/scenes/scene-tatami-room/preview/thumbs/scene-tatami-room.jpg" width="120" alt="和室"></a> | [和室](../game/scenes/scene-tatami-room) | 场景 | 卡通渲染 | 40,228 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-tavern"><img src="../game/scenes/scene-tavern/preview/thumbs/scene-tavern.jpg" width="120" alt="冒险者酒馆"></a> | [冒险者酒馆](../game/scenes/scene-tavern) | 场景 | 卡通渲染 | 58,572 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-train-platform"><img src="../game/scenes/scene-train-platform/preview/thumbs/scene-train-platform.jpg" width="120" alt="小镇站台"></a> | [小镇站台](../game/scenes/scene-train-platform) | 场景 | 卡通渲染 | 34,592 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/scenes/scene-underwater"><img src="../game/scenes/scene-underwater/preview/thumbs/scene-underwater.jpg" width="120" alt="海底世界"></a> | [海底世界](../game/scenes/scene-underwater) | 场景 | 卡通渲染 | 72,112 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-witch-room"><img src="../game/scenes/scene-witch-room/preview/thumbs/scene-witch-room.jpg" width="120" alt="女巫小屋内景"></a> | [女巫小屋内景](../game/scenes/scene-witch-room) | 场景 | 卡通渲染 | 77,952 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/scene-zen-garden"><img src="../game/scenes/scene-zen-garden/preview/thumbs/scene-zen-garden.jpg" width="120" alt="中式庭院"></a> | [中式庭院](../game/scenes/scene-zen-garden) | 场景 | 卡通渲染 | 95,612 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vegetables/artichoke"><img src="../game/vegetables/artichoke/preview/thumbs/artichoke.jpg" width="120" alt="洋蓟"></a> | [洋蓟](../game/vegetables/artichoke) | 蔬菜 | 卡通渲染 | 16,160 | FBX / GLB | 可用，未在引擎实测 |
