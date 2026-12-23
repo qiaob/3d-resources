@@ -1,0 +1,34 @@
+{
+  "name": "地牢陷坑 Dungeon Pit",
+  "summary": "2 m 深坑，坑底有尖刺",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地块",
+    "模块",
+    "地牢"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dungeon-pit.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 129.0 × 深 200.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "dungeon-pit",
+      "name": "地牢陷坑",
+      "file": "model/DungeonPit.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
