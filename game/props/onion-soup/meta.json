@@ -1,0 +1,33 @@
+{
+  "name": "洋葱汤 Onion Soup",
+  "summary": "芝士焗洋葱汤",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "西餐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/onion-soup.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 19.3 × 高 8.7 × 深 15.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "onion-soup",
+      "name": "洋葱汤",
+      "file": "model/OnionSoup.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

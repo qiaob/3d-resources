@@ -1,0 +1,33 @@
+{
+  "name": "芝士蛋糕 Cheesecake Slice",
+  "summary": "蓝莓芝士蛋糕",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "甜点"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cheesecake-slice.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 8.0 × 高 6.5 × 深 11.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "cheesecake-slice",
+      "name": "芝士蛋糕",
+      "file": "model/CheesecakeSlice.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

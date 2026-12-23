@@ -1,0 +1,33 @@
+{
+  "name": "草莓奶昔 Strawberry Milkshake",
+  "summary": "奶油草莓奶昔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "饮料"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/milkshake.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 9.3 × 高 22.6 × 深 8.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "milkshake",
+      "name": "草莓奶昔",
+      "file": "model/Milkshake.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

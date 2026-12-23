@@ -1,0 +1,33 @@
+{
+  "name": "鲜虾 Fresh Shrimp",
+  "summary": "三只鲜虾",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "海鲜生鲜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shrimp-raw.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 18.7 × 高 3.3 × 深 20.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "shrimp-raw",
+      "name": "鲜虾",
+      "file": "model/ShrimpRaw.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

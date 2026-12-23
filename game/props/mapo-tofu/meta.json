@@ -1,0 +1,33 @@
+{
+  "name": "麻婆豆腐 Mapo Tofu",
+  "summary": "红油麻婆豆腐",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "中餐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mapo-tofu.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.9 × 高 6.5 × 深 22.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mapo-tofu",
+      "name": "麻婆豆腐",
+      "file": "model/MapoTofu.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

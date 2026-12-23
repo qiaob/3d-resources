@@ -1,0 +1,33 @@
+{
+  "name": "烤红薯 Roasted Sweet Potato",
+  "summary": "掰开的烤红薯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "海鲜生鲜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/roasted-sweet-potato.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.7 × 高 11.0 × 深 6.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "roasted-sweet-potato",
+      "name": "烤红薯",
+      "file": "model/RoastedSweetPotato.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

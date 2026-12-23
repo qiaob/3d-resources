@@ -1,0 +1,33 @@
+{
+  "name": "提拉米苏 Tiramisu",
+  "summary": "撒可可粉的提拉米苏",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "甜点"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tiramisu.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 18.9 × 高 7.5 × 深 19.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tiramisu",
+      "name": "提拉米苏",
+      "file": "model/Tiramisu.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

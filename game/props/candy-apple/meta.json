@@ -1,0 +1,33 @@
+{
+  "name": "糖苹果 Candy Apple",
+  "summary": "裹糖衣的红苹果",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "甜点"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/candy-apple.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 8.0 × 高 21.4 × 深 8.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "candy-apple",
+      "name": "糖苹果",
+      "file": "model/CandyApple.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

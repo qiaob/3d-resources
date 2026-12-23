@@ -1,0 +1,33 @@
+{
+  "name": "牛排套餐 Steak Dinner",
+  "summary": "铁板牛排配蔬菜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "西餐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/steak-dinner.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 34.0 × 高 6.9 × 深 21.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "steak-dinner",
+      "name": "牛排套餐",
+      "file": "model/SteakDinner.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

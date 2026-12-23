@@ -1,6 +1,6 @@
 # 完整清单
 
-共 1440 个资源、1467 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1499 个资源、1526 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -743,6 +743,7 @@
 | <a href="../game/props/astronaut-helmet"><img src="../game/props/astronaut-helmet/preview/thumbs/astronaut-helmet.jpg" width="120" alt="宇航头盔"></a> | [宇航头盔](../game/props/astronaut-helmet) | 道具 | 卡通渲染 | 4,672 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/backpack"><img src="../game/props/backpack/preview/thumbs/backpack.jpg" width="120" alt="双肩包"></a> | [双肩包](../game/props/backpack) | 道具 | 卡通渲染 | 6,008 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/bacon-eggs"><img src="../game/props/bacon-eggs/preview/thumbs/bacon-eggs.jpg" width="120" alt="培根煎蛋"></a> | [培根煎蛋](../game/props/bacon-eggs) | 道具 | 卡通渲染 | 4,460 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/bacon-strips"><img src="../game/props/bacon-strips/preview/thumbs/bacon-strips.jpg" width="120" alt="培根片"></a> | [培根片](../game/props/bacon-strips) | 道具 | 卡通渲染 | 1,944 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/badminton-set"><img src="../game/props/badminton-set/preview/thumbs/badminton-set.jpg" width="120" alt="羽毛球"></a> | [羽毛球](../game/props/badminton-set) | 道具 | 卡通渲染 | 3,188 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/baguette"><img src="../game/props/baguette/preview/thumbs/baguette.jpg" width="120" alt="法棍"></a> | [法棍](../game/props/baguette) | 道具 | 卡通渲染 | 2,648 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/ball-and-chain"><img src="../game/props/ball-and-chain/preview/thumbs/ball-and-chain.jpg" width="120" alt="铁球镣铐"></a> | [铁球镣铐](../game/props/ball-and-chain) | 道具 | 卡通渲染 | 4,120 | FBX / GLB | 可用，未在引擎实测 |
@@ -759,11 +760,14 @@
 | <a href="../game/props/basketball"><img src="../game/props/basketball/preview/thumbs/basketball.jpg" width="120" alt="篮球"></a> | [篮球](../game/props/basketball) | 道具 | 卡通渲染 | 5,728 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/bathtub"><img src="../game/props/bathtub/preview/thumbs/bathtub.jpg" width="120" alt="浴缸"></a> | [浴缸](../game/props/bathtub) | 道具 | 卡通渲染 | 13,100 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/battery-cell"><img src="../game/props/battery-cell/preview/thumbs/battery-cell.jpg" width="120" alt="能量电池"></a> | [能量电池](../game/props/battery-cell) | 道具 | 卡通渲染 | 1,224 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/bbq-skewers"><img src="../game/props/bbq-skewers/preview/thumbs/bbq-skewers.jpg" width="120" alt="烤串"></a> | [烤串](../game/props/bbq-skewers) | 道具 | 卡通渲染 | 5,156 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/beach-ball"><img src="../game/props/beach-ball/preview/thumbs/beach-ball.jpg" width="120" alt="沙滩球"></a> | [沙滩球](../game/props/beach-ball) | 道具 | 卡通渲染 | 1,656 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/beanie"><img src="../game/props/beanie/preview/thumbs/beanie.jpg" width="120" alt="毛线帽"></a> | [毛线帽](../game/props/beanie) | 道具 | 卡通渲染 | 6,480 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/beer-bottle"><img src="../game/props/beer-bottle/preview/thumbs/beer-bottle.jpg" width="120" alt="啤酒瓶"></a> | [啤酒瓶](../game/props/beer-bottle) | 道具 | 卡通渲染 | 1,204 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/beer-mug"><img src="../game/props/beer-mug/preview/thumbs/beer-mug.jpg" width="120" alt="啤酒杯"></a> | [啤酒杯](../game/props/beer-mug) | 道具 | 卡通渲染 | 8,912 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/belt-buckle"><img src="../game/props/belt-buckle/preview/thumbs/belt-buckle.jpg" width="120" alt="皮带"></a> | [皮带](../game/props/belt-buckle) | 道具 | 卡通渲染 | 3,648 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/bento-box"><img src="../game/props/bento-box/preview/thumbs/bento-box.jpg" width="120" alt="便当"></a> | [便当](../game/props/bento-box) | 道具 | 卡通渲染 | 2,512 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/bibimbap"><img src="../game/props/bibimbap/preview/thumbs/bibimbap.jpg" width="120" alt="石锅拌饭"></a> | [石锅拌饭](../game/props/bibimbap) | 道具 | 卡通渲染 | 4,252 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/big-drum"><img src="../game/props/big-drum/preview/thumbs/big-drum.jpg" width="120" alt="中国大鼓"></a> | [中国大鼓](../game/props/big-drum) | 道具 | 卡通渲染 | 5,656 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/bike-helmet"><img src="../game/props/bike-helmet/preview/thumbs/bike-helmet.jpg" width="120" alt="自行车头盔"></a> | [自行车头盔](../game/props/bike-helmet) | 道具 | 卡通渲染 | 4,896 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/birthday-cake"><img src="../game/props/birthday-cake/preview/thumbs/birthday-cake.jpg" width="120" alt="生日蛋糕"></a> | [生日蛋糕](../game/props/birthday-cake) | 道具 | 卡通渲染 | 12,760 | FBX / GLB | 可用，未在引擎实测 |
@@ -776,6 +780,7 @@
 | <a href="../game/props/boots-leather"><img src="../game/props/boots-leather/preview/thumbs/boots-leather.jpg" width="120" alt="皮靴"></a> | [皮靴](../game/props/boots-leather) | 道具 | 卡通渲染 | 4,016 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/bowling-set"><img src="../game/props/bowling-set/preview/thumbs/bowling-set.jpg" width="120" alt="保龄球"></a> | [保龄球](../game/props/bowling-set) | 道具 | 卡通渲染 | 9,800 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/brazier"><img src="../game/props/brazier/preview/thumbs/brazier.jpg" width="120" alt="火盆"></a> | [火盆](../game/props/brazier) | 道具 | 卡通渲染 | 3,648 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/bread-basket"><img src="../game/props/bread-basket/preview/thumbs/bread-basket.jpg" width="120" alt="面包篮"></a> | [面包篮](../game/props/bread-basket) | 道具 | 卡通渲染 | 5,260 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/bread-loaf"><img src="../game/props/bread-loaf/preview/thumbs/bread-loaf.jpg" width="120" alt="吐司面包"></a> | [吐司面包](../game/props/bread-loaf) | 道具 | 卡通渲染 | 672 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/brick-block"><img src="../game/props/brick-block/preview/thumbs/brick-block.jpg" width="120" alt="砖块"></a> | [砖块](../game/props/brick-block) | 道具 | 卡通渲染 | 2,576 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/briefcase"><img src="../game/props/briefcase/preview/thumbs/briefcase.jpg" width="120" alt="公文包"></a> | [公文包](../game/props/briefcase) | 道具 | 卡通渲染 | 1,144 | FBX / GLB | 可用，未在引擎实测 |
@@ -789,6 +794,7 @@
 | <a href="../game/props/bunsen-burner"><img src="../game/props/bunsen-burner/preview/thumbs/bunsen-burner.jpg" width="120" alt="本生灯"></a> | [本生灯](../game/props/bunsen-burner) | 道具 | 卡通渲染 | 1,200 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/bunting-flags"><img src="../game/props/bunting-flags/preview/thumbs/bunting-flags.jpg" width="120" alt="彩旗串"></a> | [彩旗串](../game/props/bunting-flags) | 道具 | 卡通渲染 | 872 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/burger"><img src="../game/props/burger/preview/thumbs/burger.jpg" width="120" alt="汉堡"></a> | [汉堡](../game/props/burger) | 道具 | 卡通渲染 | 3,960 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/burrito"><img src="../game/props/burrito/preview/thumbs/burrito.jpg" width="120" alt="墨西哥卷饼"></a> | [墨西哥卷饼](../game/props/burrito) | 道具 | 卡通渲染 | 4,020 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/butter"><img src="../game/props/butter/preview/thumbs/butter.jpg" width="120" alt="黄油"></a> | [黄油](../game/props/butter) | 道具 | 卡通渲染 | 840 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/button-floor"><img src="../game/props/button-floor/preview/thumbs/button-floor.jpg" width="120" alt="大按钮"></a> | [大按钮](../game/props/button-floor) | 道具 | 卡通渲染 | 1,340 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cage-iron"><img src="../game/props/cage-iron/preview/thumbs/cage-iron.jpg" width="120" alt="铁笼"></a> | [铁笼](../game/props/cage-iron) | 道具 | 卡通渲染 | 9,464 | FBX / GLB | 可用，未在引擎实测 |
@@ -796,6 +802,7 @@
 | <a href="../game/props/calculator"><img src="../game/props/calculator/preview/thumbs/calculator.jpg" width="120" alt="计算器"></a> | [计算器](../game/props/calculator) | 道具 | 卡通渲染 | 1,936 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/camera-film"><img src="../game/props/camera-film/preview/thumbs/camera-film.jpg" width="120" alt="胶片相机"></a> | [胶片相机](../game/props/camera-film) | 道具 | 卡通渲染 | 1,992 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/camp-stove-pot"><img src="../game/props/camp-stove-pot/preview/thumbs/camp-stove-pot.jpg" width="120" alt="野炊吊锅"></a> | [野炊吊锅](../game/props/camp-stove-pot) | 道具 | 卡通渲染 | 2,768 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/candy-apple"><img src="../game/props/candy-apple/preview/thumbs/candy-apple.jpg" width="120" alt="糖苹果"></a> | [糖苹果](../game/props/candy-apple) | 道具 | 卡通渲染 | 1,588 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/candy-cane"><img src="../game/props/candy-cane/preview/thumbs/candy-cane.jpg" width="120" alt="拐杖糖"></a> | [拐杖糖](../game/props/candy-cane) | 道具 | 卡通渲染 | 1,912 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/candy-wrapped"><img src="../game/props/candy-wrapped/preview/thumbs/candy-wrapped.jpg" width="120" alt="糖果"></a> | [糖果](../game/props/candy-wrapped) | 道具 | 卡通渲染 | 3,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/canned-food"><img src="../game/props/canned-food/preview/thumbs/canned-food.jpg" width="120" alt="罐头"></a> | [罐头](../game/props/canned-food) | 道具 | 卡通渲染 | 2,896 | FBX / GLB | 可用，未在引擎实测 |
@@ -805,8 +812,10 @@
 | <a href="../game/props/cat-ears"><img src="../game/props/cat-ears/preview/thumbs/cat-ears.jpg" width="120" alt="猫耳发箍"></a> | [猫耳发箍](../game/props/cat-ears) | 道具 | 卡通渲染 | 1,176 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/celadon-jar"><img src="../game/props/celadon-jar/preview/thumbs/celadon-jar.jpg" width="120" alt="青瓷罐"></a> | [青瓷罐](../game/props/celadon-jar) | 道具 | 卡通渲染 | 1,892 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/centrifuge"><img src="../game/props/centrifuge/preview/thumbs/centrifuge.jpg" width="120" alt="离心机"></a> | [离心机](../game/props/centrifuge) | 道具 | 卡通渲染 | 1,820 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/champagne-bottle"><img src="../game/props/champagne-bottle/preview/thumbs/champagne-bottle.jpg" width="120" alt="香槟"></a> | [香槟](../game/props/champagne-bottle) | 道具 | 卡通渲染 | 1,484 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/checkpoint-flag"><img src="../game/props/checkpoint-flag/preview/thumbs/checkpoint-flag.jpg" width="120" alt="存档旗"></a> | [存档旗](../game/props/checkpoint-flag) | 道具 | 卡通渲染 | 608 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cheese-wheel"><img src="../game/props/cheese-wheel/preview/thumbs/cheese-wheel.jpg" width="120" alt="奶酪"></a> | [奶酪](../game/props/cheese-wheel) | 道具 | 卡通渲染 | 2,544 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/cheesecake-slice"><img src="../game/props/cheesecake-slice/preview/thumbs/cheesecake-slice.jpg" width="120" alt="芝士蛋糕"></a> | [芝士蛋糕](../game/props/cheesecake-slice) | 道具 | 卡通渲染 | 1,200 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/chef-hat"><img src="../game/props/chef-hat/preview/thumbs/chef-hat.jpg" width="120" alt="厨师帽"></a> | [厨师帽](../game/props/chef-hat) | 道具 | 卡通渲染 | 6,264 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/chess-bishop-black"><img src="../game/props/chess-bishop-black/preview/thumbs/chess-bishop-black.jpg" width="120" alt="国际象棋（黑象）"></a> | [国际象棋（黑象）](../game/props/chess-bishop-black) | 道具 | 卡通渲染 | 1,232 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/chess-bishop-white"><img src="../game/props/chess-bishop-white/preview/thumbs/chess-bishop-white.jpg" width="120" alt="国际象棋（白象）"></a> | [国际象棋（白象）](../game/props/chess-bishop-white) | 道具 | 卡通渲染 | 1,232 | FBX / GLB | 可用，未在引擎实测 |
@@ -827,6 +836,7 @@
 | <a href="../game/props/christmas-stocking"><img src="../game/props/christmas-stocking/preview/thumbs/christmas-stocking.jpg" width="120" alt="圣诞袜"></a> | [圣诞袜](../game/props/christmas-stocking) | 道具 | 卡通渲染 | 2,352 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/christmas-tree"><img src="../game/props/christmas-tree/preview/thumbs/christmas-tree.jpg" width="120" alt="圣诞树"></a> | [圣诞树](../game/props/christmas-tree) | 道具 | 卡通渲染 | 10,028 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/christmas-wreath"><img src="../game/props/christmas-wreath/preview/thumbs/christmas-wreath.jpg" width="120" alt="圣诞花环"></a> | [圣诞花环](../game/props/christmas-wreath) | 道具 | 卡通渲染 | 9,656 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/churros"><img src="../game/props/churros/preview/thumbs/churros.jpg" width="120" alt="吉事果"></a> | [吉事果](../game/props/churros) | 道具 | 卡通渲染 | 3,688 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/clapperboard"><img src="../game/props/clapperboard/preview/thumbs/clapperboard.jpg" width="120" alt="场记板"></a> | [场记板](../game/props/clapperboard) | 道具 | 卡通渲染 | 644 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/claw-hammer"><img src="../game/props/claw-hammer/preview/thumbs/claw-hammer.jpg" width="120" alt="羊角锤"></a> | [羊角锤](../game/props/claw-hammer) | 道具 | 卡通渲染 | 1,296 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/clay-bricks"><img src="../game/props/clay-bricks/preview/thumbs/clay-bricks.jpg" width="120" alt="红砖堆"></a> | [红砖堆](../game/props/clay-bricks) | 道具 | 卡通渲染 | 1,672 | FBX / GLB | 可用，未在引擎实测 |
@@ -838,6 +848,7 @@
 | <a href="../game/props/coal-pile"><img src="../game/props/coal-pile/preview/thumbs/coal-pile.jpg" width="120" alt="煤堆"></a> | [煤堆](../game/props/coal-pile) | 道具 | 卡通渲染 | 472 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cobweb"><img src="../game/props/cobweb/preview/thumbs/cobweb.jpg" width="120" alt="蜘蛛网"></a> | [蜘蛛网](../game/props/cobweb) | 道具 | 卡通渲染 | 2,800 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cocktail"><img src="../game/props/cocktail/preview/thumbs/cocktail.jpg" width="120" alt="鸡尾酒"></a> | [鸡尾酒](../game/props/cocktail) | 道具 | 卡通渲染 | 1,008 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/coconut-drink"><img src="../game/props/coconut-drink/preview/thumbs/coconut-drink.jpg" width="120" alt="椰子汁"></a> | [椰子汁](../game/props/coconut-drink) | 道具 | 卡通渲染 | 3,344 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/coffee-cup-paper"><img src="../game/props/coffee-cup-paper/preview/thumbs/coffee-cup-paper.jpg" width="120" alt="纸杯咖啡"></a> | [纸杯咖啡](../game/props/coffee-cup-paper) | 道具 | 卡通渲染 | 1,140 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/coffee-machine"><img src="../game/props/coffee-machine/preview/thumbs/coffee-machine.jpg" width="120" alt="咖啡机"></a> | [咖啡机](../game/props/coffee-machine) | 道具 | 卡通渲染 | 2,688 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/coffin"><img src="../game/props/coffin/preview/thumbs/coffin.jpg" width="120" alt="棺材"></a> | [棺材](../game/props/coffin) | 道具 | 卡通渲染 | 400 | FBX / GLB | 可用，未在引擎实测 |
@@ -845,7 +856,9 @@
 | <a href="../game/props/coin"><img src="../game/props/coin/preview/thumbs/coin.jpg" width="120" alt="金币"></a> | [金币](../game/props/coin) | 道具 | 卡通渲染 | 1,640 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/coin-pouch"><img src="../game/props/coin-pouch/preview/thumbs/coin-pouch.jpg" width="120" alt="钱袋"></a> | [钱袋](../game/props/coin-pouch) | 道具 | 卡通渲染 | 6,796 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/coin-stack"><img src="../game/props/coin-stack/preview/thumbs/coin-stack.jpg" width="120" alt="金币堆"></a> | [金币堆](../game/props/coin-stack) | 道具 | 卡通渲染 | 7,072 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/cola-glass"><img src="../game/props/cola-glass/preview/thumbs/cola-glass.jpg" width="120" alt="冰可乐"></a> | [冰可乐](../game/props/cola-glass) | 道具 | 卡通渲染 | 748 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/compass"><img src="../game/props/compass/preview/thumbs/compass.jpg" width="120" alt="指南针"></a> | [指南针](../game/props/compass) | 道具 | 卡通渲染 | 2,320 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/congee-bowl"><img src="../game/props/congee-bowl/preview/thumbs/congee-bowl.jpg" width="120" alt="皮蛋粥"></a> | [皮蛋粥](../game/props/congee-bowl) | 道具 | 卡通渲染 | 3,764 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cookie-jar"><img src="../game/props/cookie-jar/preview/thumbs/cookie-jar.jpg" width="120" alt="饼干罐"></a> | [饼干罐](../game/props/cookie-jar) | 道具 | 卡通渲染 | 3,124 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cookies"><img src="../game/props/cookies/preview/thumbs/cookies.jpg" width="120" alt="曲奇饼干"></a> | [曲奇饼干](../game/props/cookies) | 道具 | 卡通渲染 | 3,192 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cooking-pot"><img src="../game/props/cooking-pot/preview/thumbs/cooking-pot.jpg" width="120" alt="汤锅"></a> | [汤锅](../game/props/cooking-pot) | 道具 | 卡通渲染 | 2,232 | FBX / GLB | 可用，未在引擎实测 |
@@ -854,12 +867,14 @@
 | <a href="../game/props/cotton-candy"><img src="../game/props/cotton-candy/preview/thumbs/cotton-candy.jpg" width="120" alt="棉花糖"></a> | [棉花糖](../game/props/cotton-candy) | 道具 | 卡通渲染 | 10,360 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cowboy-hat"><img src="../game/props/cowboy-hat/preview/thumbs/cowboy-hat.jpg" width="120" alt="牛仔帽"></a> | [牛仔帽](../game/props/cowboy-hat) | 道具 | 卡通渲染 | 3,688 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/crate-stack"><img src="../game/props/crate-stack/preview/thumbs/crate-stack.jpg" width="120" alt="木箱堆"></a> | [木箱堆](../game/props/crate-stack) | 道具 | 卡通渲染 | 7,824 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/cream-puffs"><img src="../game/props/cream-puffs/preview/thumbs/cream-puffs.jpg" width="120" alt="奶油泡芙"></a> | [奶油泡芙](../game/props/cream-puffs) | 道具 | 卡通渲染 | 7,700 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/croissant"><img src="../game/props/croissant/preview/thumbs/croissant.jpg" width="120" alt="可颂"></a> | [可颂](../game/props/croissant) | 道具 | 卡通渲染 | 5,184 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/crown-flower"><img src="../game/props/crown-flower/preview/thumbs/crown-flower.jpg" width="120" alt="花环头饰"></a> | [花环头饰](../game/props/crown-flower) | 道具 | 卡通渲染 | 13,040 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/crown-gold"><img src="../game/props/crown-gold/preview/thumbs/crown-gold.jpg" width="120" alt="国王王冠"></a> | [国王王冠](../game/props/crown-gold) | 道具 | 卡通渲染 | 5,120 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cupcake"><img src="../game/props/cupcake/preview/thumbs/cupcake.jpg" width="120" alt="纸杯蛋糕"></a> | [纸杯蛋糕](../game/props/cupcake) | 道具 | 卡通渲染 | 3,924 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/curry-rice"><img src="../game/props/curry-rice/preview/thumbs/curry-rice.jpg" width="120" alt="咖喱饭"></a> | [咖喱饭](../game/props/curry-rice) | 道具 | 卡通渲染 | 6,116 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/cutting-board"><img src="../game/props/cutting-board/preview/thumbs/cutting-board.jpg" width="120" alt="砧板和菜刀"></a> | [砧板和菜刀](../game/props/cutting-board) | 道具 | 卡通渲染 | 1,544 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/dango-skewers"><img src="../game/props/dango-skewers/preview/thumbs/dango-skewers.jpg" width="120" alt="三色团子"></a> | [三色团子](../game/props/dango-skewers) | 道具 | 卡通渲染 | 5,252 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/data-chip"><img src="../game/props/data-chip/preview/thumbs/data-chip.jpg" width="120" alt="数据芯片"></a> | [数据芯片](../game/props/data-chip) | 道具 | 卡通渲染 | 944 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/demon-wings"><img src="../game/props/demon-wings/preview/thumbs/demon-wings.jpg" width="120" alt="恶魔翅膀"></a> | [恶魔翅膀](../game/props/demon-wings) | 道具 | 卡通渲染 | 968 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/desk-calendar"><img src="../game/props/desk-calendar/preview/thumbs/desk-calendar.jpg" width="120" alt="台历"></a> | [台历](../game/props/desk-calendar) | 道具 | 卡通渲染 | 3,040 | FBX / GLB | 可用，未在引擎实测 |
@@ -869,8 +884,10 @@
 | <a href="../game/props/distillation-set"><img src="../game/props/distillation-set/preview/thumbs/distillation-set.jpg" width="120" alt="蒸馏装置"></a> | [蒸馏装置](../game/props/distillation-set) | 道具 | 卡通渲染 | 2,520 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/dj-turntable"><img src="../game/props/dj-turntable/preview/thumbs/dj-turntable.jpg" width="120" alt="DJ 打碟机"></a> | [DJ 打碟机](../game/props/dj-turntable) | 道具 | 卡通渲染 | 7,696 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/domino-line"><img src="../game/props/domino-line/preview/thumbs/domino-line.jpg" width="120" alt="多米诺骨牌"></a> | [多米诺骨牌](../game/props/domino-line) | 道具 | 卡通渲染 | 3,920 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/doner-kebab"><img src="../game/props/doner-kebab/preview/thumbs/doner-kebab.jpg" width="120" alt="旋转烤肉"></a> | [旋转烤肉](../game/props/doner-kebab) | 道具 | 卡通渲染 | 1,416 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/donut"><img src="../game/props/donut/preview/thumbs/donut.jpg" width="120" alt="甜甜圈"></a> | [甜甜圈](../game/props/donut) | 道具 | 卡通渲染 | 4,048 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/door-key-lock"><img src="../game/props/door-key-lock/preview/thumbs/door-key-lock.jpg" width="120" alt="锁门"></a> | [锁门](../game/props/door-key-lock) | 道具 | 卡通渲染 | 1,688 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/dorayaki"><img src="../game/props/dorayaki/preview/thumbs/dorayaki.jpg" width="120" alt="铜锣烧"></a> | [铜锣烧](../game/props/dorayaki) | 道具 | 卡通渲染 | 3,020 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/dragon-egg"><img src="../game/props/dragon-egg/preview/thumbs/dragon-egg.jpg" width="120" alt="龙蛋"></a> | [龙蛋](../game/props/dragon-egg) | 道具 | 卡通渲染 | 12,880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/dragon-scale"><img src="../game/props/dragon-scale/preview/thumbs/dragon-scale.jpg" width="120" alt="龙鳞片"></a> | [龙鳞片](../game/props/dragon-scale) | 道具 | 卡通渲染 | 208 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/drone-quad"><img src="../game/props/drone-quad/preview/thumbs/drone-quad.jpg" width="120" alt="无人机"></a> | [无人机](../game/props/drone-quad) | 道具 | 卡通渲染 | 3,896 | FBX / GLB | 可用，未在引擎实测 |
@@ -915,6 +932,9 @@
 | <a href="../game/props/french-fries"><img src="../game/props/french-fries/preview/thumbs/french-fries.jpg" width="120" alt="薯条"></a> | [薯条](../game/props/french-fries) | 道具 | 卡通渲染 | 2,056 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/fried-chicken"><img src="../game/props/fried-chicken/preview/thumbs/fried-chicken.jpg" width="120" alt="炸鸡桶"></a> | [炸鸡桶](../game/props/fried-chicken) | 道具 | 卡通渲染 | 6,616 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/fried-egg"><img src="../game/props/fried-egg/preview/thumbs/fried-egg.jpg" width="120" alt="煎蛋"></a> | [煎蛋](../game/props/fried-egg) | 道具 | 卡通渲染 | 3,072 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/fried-rice"><img src="../game/props/fried-rice/preview/thumbs/fried-rice.jpg" width="120" alt="蛋炒饭"></a> | [蛋炒饭](../game/props/fried-rice) | 道具 | 卡通渲染 | 6,604 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/fruit-tart"><img src="../game/props/fruit-tart/preview/thumbs/fruit-tart.jpg" width="120" alt="水果塔"></a> | [水果塔](../game/props/fruit-tart) | 道具 | 卡通渲染 | 2,272 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/fruit-tea"><img src="../game/props/fruit-tea/preview/thumbs/fruit-tea.jpg" width="120" alt="水果茶"></a> | [水果茶](../game/props/fruit-tea) | 道具 | 卡通渲染 | 2,492 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/frying-pan"><img src="../game/props/frying-pan/preview/thumbs/frying-pan.jpg" width="120" alt="平底锅"></a> | [平底锅](../game/props/frying-pan) | 道具 | 卡通渲染 | 1,300 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/gaiwan"><img src="../game/props/gaiwan/preview/thumbs/gaiwan.jpg" width="120" alt="盖碗"></a> | [盖碗](../game/props/gaiwan) | 道具 | 卡通渲染 | 3,692 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/game-console-handheld"><img src="../game/props/game-console-handheld/preview/thumbs/game-console-handheld.jpg" width="120" alt="掌上游戏机"></a> | [掌上游戏机](../game/props/game-console-handheld) | 道具 | 卡通渲染 | 2,088 | FBX / GLB | 可用，未在引擎实测 |
@@ -948,6 +968,7 @@
 | <a href="../game/props/gummy-bear"><img src="../game/props/gummy-bear/preview/thumbs/gummy-bear.jpg" width="120" alt="小熊软糖"></a> | [小熊软糖](../game/props/gummy-bear) | 道具 | 卡通渲染 | 1,642 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/guqin"><img src="../game/props/guqin/preview/thumbs/guqin.jpg" width="120" alt="古琴"></a> | [古琴](../game/props/guqin) | 道具 | 卡通渲染 | 1,632 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/halo"><img src="../game/props/halo/preview/thumbs/halo.jpg" width="120" alt="天使光环"></a> | [天使光环](../game/props/halo) | 道具 | 卡通渲染 | 1,296 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/ham-leg"><img src="../game/props/ham-leg/preview/thumbs/ham-leg.jpg" width="120" alt="火腿"></a> | [火腿](../game/props/ham-leg) | 道具 | 卡通渲染 | 4,304 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/hand-saw"><img src="../game/props/hand-saw/preview/thumbs/hand-saw.jpg" width="120" alt="手锯"></a> | [手锯](../game/props/hand-saw) | 道具 | 卡通渲染 | 1,008 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/handcuffs"><img src="../game/props/handcuffs/preview/thumbs/handcuffs.jpg" width="120" alt="手铐"></a> | [手铐](../game/props/handcuffs) | 道具 | 卡通渲染 | 2,048 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/hard-hat"><img src="../game/props/hard-hat/preview/thumbs/hard-hat.jpg" width="120" alt="安全帽"></a> | [安全帽](../game/props/hard-hat) | 道具 | 卡通渲染 | 3,512 | FBX / GLB | 可用，未在引擎实测 |
@@ -956,12 +977,14 @@
 | <a href="../game/props/herb-bundle"><img src="../game/props/herb-bundle/preview/thumbs/herb-bundle.jpg" width="120" alt="草药束"></a> | [草药束](../game/props/herb-bundle) | 道具 | 卡通渲染 | 4,744 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/honey-jar"><img src="../game/props/honey-jar/preview/thumbs/honey-jar.jpg" width="120" alt="蜂蜜罐"></a> | [蜂蜜罐](../game/props/honey-jar) | 道具 | 卡通渲染 | 2,536 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/honeycomb"><img src="../game/props/honeycomb/preview/thumbs/honeycomb.jpg" width="120" alt="蜂巢"></a> | [蜂巢](../game/props/honeycomb) | 道具 | 卡通渲染 | 2,368 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/hot-chocolate"><img src="../game/props/hot-chocolate/preview/thumbs/hot-chocolate.jpg" width="120" alt="热巧克力"></a> | [热巧克力](../game/props/hot-chocolate) | 道具 | 卡通渲染 | 2,140 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/hot-dog"><img src="../game/props/hot-dog/preview/thumbs/hot-dog.jpg" width="120" alt="热狗"></a> | [热狗](../game/props/hot-dog) | 道具 | 卡通渲染 | 3,616 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/hotpot"><img src="../game/props/hotpot/preview/thumbs/hotpot.jpg" width="120" alt="火锅"></a> | [火锅](../game/props/hotpot) | 道具 | 卡通渲染 | 4,424 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/hourglass"><img src="../game/props/hourglass/preview/thumbs/hourglass.jpg" width="120" alt="沙漏"></a> | [沙漏](../game/props/hourglass) | 道具 | 卡通渲染 | 1,384 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/hula-hoop"><img src="../game/props/hula-hoop/preview/thumbs/hula-hoop.jpg" width="120" alt="呼啦圈"></a> | [呼啦圈](../game/props/hula-hoop) | 道具 | 卡通渲染 | 1,152 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/ice-block"><img src="../game/props/ice-block/preview/thumbs/ice-block.jpg" width="120" alt="冰块"></a> | [冰块](../game/props/ice-block) | 道具 | 卡通渲染 | 136 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/ice-cream-cone"><img src="../game/props/ice-cream-cone/preview/thumbs/ice-cream-cone.jpg" width="120" alt="冰淇淋甜筒"></a> | [冰淇淋甜筒](../game/props/ice-cream-cone) | 道具 | 卡通渲染 | 5,808 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/ice-cream-sundae"><img src="../game/props/ice-cream-sundae/preview/thumbs/ice-cream-sundae.jpg" width="120" alt="圣代"></a> | [圣代](../game/props/ice-cream-sundae) | 道具 | 卡通渲染 | 9,732 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/ice-skates"><img src="../game/props/ice-skates/preview/thumbs/ice-skates.jpg" width="120" alt="冰鞋"></a> | [冰鞋](../game/props/ice-skates) | 道具 | 卡通渲染 | 3,584 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/impact-star"><img src="../game/props/impact-star/preview/thumbs/impact-star.jpg" width="120" alt="打击特效"></a> | [打击特效](../game/props/impact-star) | 道具 | 卡通渲染 | 408 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/incense-burner"><img src="../game/props/incense-burner/preview/thumbs/incense-burner.jpg" width="120" alt="香炉"></a> | [香炉](../game/props/incense-burner) | 道具 | 卡通渲染 | 3,152 | FBX / GLB | 可用，未在引擎实测 |
@@ -981,7 +1004,9 @@
 | <a href="../game/props/jade-pendant"><img src="../game/props/jade-pendant/preview/thumbs/jade-pendant.jpg" width="120" alt="玉佩"></a> | [玉佩](../game/props/jade-pendant) | 道具 | 卡通渲染 | 2,004 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/jade-ruyi"><img src="../game/props/jade-ruyi/preview/thumbs/jade-ruyi.jpg" width="120" alt="玉如意"></a> | [玉如意](../game/props/jade-ruyi) | 道具 | 卡通渲染 | 1,572 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/jam-jar"><img src="../game/props/jam-jar/preview/thumbs/jam-jar.jpg" width="120" alt="果酱罐"></a> | [果酱罐](../game/props/jam-jar) | 道具 | 卡通渲染 | 1,076 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/jelly-dessert"><img src="../game/props/jelly-dessert/preview/thumbs/jelly-dessert.jpg" width="120" alt="果冻"></a> | [果冻](../game/props/jelly-dessert) | 道具 | 卡通渲染 | 2,274 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/jetpack"><img src="../game/props/jetpack/preview/thumbs/jetpack.jpg" width="120" alt="喷气背包"></a> | [喷气背包](../game/props/jetpack) | 道具 | 卡通渲染 | 2,840 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/jianbing"><img src="../game/props/jianbing/preview/thumbs/jianbing.jpg" width="120" alt="煎饼果子"></a> | [煎饼果子](../game/props/jianbing) | 道具 | 卡通渲染 | 1,608 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/jigsaw-puzzle"><img src="../game/props/jigsaw-puzzle/preview/thumbs/jigsaw-puzzle.jpg" width="120" alt="拼图"></a> | [拼图](../game/props/jigsaw-puzzle) | 道具 | 卡通渲染 | 5,500 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/juice-glass"><img src="../game/props/juice-glass/preview/thumbs/juice-glass.jpg" width="120" alt="橙汁"></a> | [橙汁](../game/props/juice-glass) | 道具 | 卡通渲染 | 1,334 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/jump-rope"><img src="../game/props/jump-rope/preview/thumbs/jump-rope.jpg" width="120" alt="跳绳"></a> | [跳绳](../game/props/jump-rope) | 道具 | 卡通渲染 | 2,528 | FBX / GLB | 可用，未在引擎实测 |
@@ -990,6 +1015,7 @@
 | <a href="../game/props/key-iron"><img src="../game/props/key-iron/preview/thumbs/key-iron.jpg" width="120" alt="铁钥匙"></a> | [铁钥匙](../game/props/key-iron) | 道具 | 卡通渲染 | 1,392 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/key-ring"><img src="../game/props/key-ring/preview/thumbs/key-ring.jpg" width="120" alt="钥匙串"></a> | [钥匙串](../game/props/key-ring) | 道具 | 卡通渲染 | 4,872 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/keycard"><img src="../game/props/keycard/preview/thumbs/keycard.jpg" width="120" alt="门禁卡"></a> | [门禁卡](../game/props/keycard) | 道具 | 卡通渲染 | 272 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/kimchi-jar"><img src="../game/props/kimchi-jar/preview/thumbs/kimchi-jar.jpg" width="120" alt="泡菜坛"></a> | [泡菜坛](../game/props/kimchi-jar) | 道具 | 卡通渲染 | 1,312 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/kitchen-scale"><img src="../game/props/kitchen-scale/preview/thumbs/kitchen-scale.jpg" width="120" alt="厨房秤"></a> | [厨房秤](../game/props/kitchen-scale) | 道具 | 卡通渲染 | 1,404 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/kite"><img src="../game/props/kite/preview/thumbs/kite.jpg" width="120" alt="风筝"></a> | [风筝](../game/props/kite) | 道具 | 卡通渲染 | 840 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/knife-block"><img src="../game/props/knife-block/preview/thumbs/knife-block.jpg" width="120" alt="刀架"></a> | [刀架](../game/props/knife-block) | 道具 | 卡通渲染 | 952 | FBX / GLB | 可用，未在引擎实测 |
@@ -997,20 +1023,24 @@
 | <a href="../game/props/ladder-step"><img src="../game/props/ladder-step/preview/thumbs/ladder-step.jpg" width="120" alt="人字梯"></a> | [人字梯](../game/props/ladder-step) | 道具 | 卡通渲染 | 680 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/lantern-hand"><img src="../game/props/lantern-hand/preview/thumbs/lantern-hand.jpg" width="120" alt="手提灯"></a> | [手提灯](../game/props/lantern-hand) | 道具 | 卡通渲染 | 2,268 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/laptop"><img src="../game/props/laptop/preview/thumbs/laptop.jpg" width="120" alt="笔记本电脑"></a> | [笔记本电脑](../game/props/laptop) | 道具 | 卡通渲染 | 6,040 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/lasagna"><img src="../game/props/lasagna/preview/thumbs/lasagna.jpg" width="120" alt="千层面"></a> | [千层面](../game/props/lasagna) | 道具 | 卡通渲染 | 3,948 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/laundry-basket"><img src="../game/props/laundry-basket/preview/thumbs/laundry-basket.jpg" width="120" alt="洗衣篮"></a> | [洗衣篮](../game/props/laundry-basket) | 道具 | 卡通渲染 | 9,672 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/lava-tile"><img src="../game/props/lava-tile/preview/thumbs/lava-tile.jpg" width="120" alt="岩浆地块"></a> | [岩浆地块](../game/props/lava-tile) | 道具 | 卡通渲染 | 2,352 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/leather-hide"><img src="../game/props/leather-hide/preview/thumbs/leather-hide.jpg" width="120" alt="皮革"></a> | [皮革](../game/props/leather-hide) | 道具 | 卡通渲染 | 464 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/leather-roll"><img src="../game/props/leather-roll/preview/thumbs/leather-roll.jpg" width="120" alt="皮卷"></a> | [皮卷](../game/props/leather-roll) | 道具 | 卡通渲染 | 3,672 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/lemonade-pitcher"><img src="../game/props/lemonade-pitcher/preview/thumbs/lemonade-pitcher.jpg" width="120" alt="柠檬水壶"></a> | [柠檬水壶](../game/props/lemonade-pitcher) | 道具 | 卡通渲染 | 2,184 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/letter-sealed"><img src="../game/props/letter-sealed/preview/thumbs/letter-sealed.jpg" width="120" alt="信封"></a> | [信封](../game/props/letter-sealed) | 道具 | 卡通渲染 | 880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/lever-switch"><img src="../game/props/lever-switch/preview/thumbs/lever-switch.jpg" width="120" alt="拉杆开关"></a> | [拉杆开关](../game/props/lever-switch) | 道具 | 卡通渲染 | 704 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/lightning-pickup"><img src="../game/props/lightning-pickup/preview/thumbs/lightning-pickup.jpg" width="120" alt="闪电"></a> | [闪电](../game/props/lightning-pickup) | 道具 | 卡通渲染 | 88 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/lion-dance-head"><img src="../game/props/lion-dance-head/preview/thumbs/lion-dance-head.jpg" width="120" alt="舞狮头"></a> | [舞狮头](../game/props/lion-dance-head) | 道具 | 卡通渲染 | 11,992 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/lobster"><img src="../game/props/lobster/preview/thumbs/lobster.jpg" width="120" alt="龙虾"></a> | [龙虾](../game/props/lobster) | 道具 | 卡通渲染 | 8,352 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/lobster-trap"><img src="../game/props/lobster-trap/preview/thumbs/lobster-trap.jpg" width="120" alt="龙虾笼"></a> | [龙虾笼](../game/props/lobster-trap) | 道具 | 卡通渲染 | 2,872 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/log-pile"><img src="../game/props/log-pile/preview/thumbs/log-pile.jpg" width="120" alt="原木堆"></a> | [原木堆](../game/props/log-pile) | 道具 | 卡通渲染 | 3,936 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/log-single"><img src="../game/props/log-single/preview/thumbs/log-single.jpg" width="120" alt="原木"></a> | [原木](../game/props/log-single) | 道具 | 卡通渲染 | 776 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/lollipop"><img src="../game/props/lollipop/preview/thumbs/lollipop.jpg" width="120" alt="棒棒糖"></a> | [棒棒糖](../game/props/lollipop) | 道具 | 卡通渲染 | 4,352 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/lotus-lamp"><img src="../game/props/lotus-lamp/preview/thumbs/lotus-lamp.jpg" width="120" alt="荷花灯"></a> | [荷花灯](../game/props/lotus-lamp) | 道具 | 卡通渲染 | 5,316 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/low-table"><img src="../game/props/low-table/preview/thumbs/low-table.jpg" width="120" alt="桌子"></a> | [桌子](../game/props/low-table) | 道具 | Q 版、卡通渲染 | 2,352 | BLEND / FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/macarons"><img src="../game/props/macarons/preview/thumbs/macarons.jpg" width="120" alt="马卡龙"></a> | [马卡龙](../game/props/macarons) | 道具 | 卡通渲染 | 3,760 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/magic-broom"><img src="../game/props/magic-broom/preview/thumbs/magic-broom.jpg" width="120" alt="魔法扫帚"></a> | [魔法扫帚](../game/props/magic-broom) | 道具 | 卡通渲染 | 7,032 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/magic-dust"><img src="../game/props/magic-dust/preview/thumbs/magic-dust.jpg" width="120" alt="魔法粉末"></a> | [魔法粉末](../game/props/magic-dust) | 道具 | 卡通渲染 | 1,148 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/magic-orb"><img src="../game/props/magic-orb/preview/thumbs/magic-orb.jpg" width="120" alt="水晶球"></a> | [水晶球](../game/props/magic-orb) | 道具 | 卡通渲染 | 2,560 | FBX / GLB | 可用，未在引擎实测 |
@@ -1019,6 +1049,7 @@
 | <a href="../game/props/mahjong-set"><img src="../game/props/mahjong-set/preview/thumbs/mahjong-set.jpg" width="120" alt="麻将"></a> | [麻将](../game/props/mahjong-set) | 道具 | 卡通渲染 | 9,348 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/mana-crystal"><img src="../game/props/mana-crystal/preview/thumbs/mana-crystal.jpg" width="120" alt="魔力水晶"></a> | [魔力水晶](../game/props/mana-crystal) | 道具 | 卡通渲染 | 300 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/mannequin"><img src="../game/props/mannequin/preview/thumbs/mannequin.jpg" width="120" alt="人台模特"></a> | [人台模特](../game/props/mannequin) | 道具 | 卡通渲染 | 3,380 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/mapo-tofu"><img src="../game/props/mapo-tofu/preview/thumbs/mapo-tofu.jpg" width="120" alt="麻婆豆腐"></a> | [麻婆豆腐](../game/props/mapo-tofu) | 道具 | 卡通渲染 | 5,140 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/mark-aoe-circle"><img src="../game/props/mark-aoe-circle/preview/thumbs/mark-aoe-circle.jpg" width="120" alt="范围圈"></a> | [范围圈](../game/props/mark-aoe-circle) | 道具 | 卡通渲染 | 1,420 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/mark-arrow-down"><img src="../game/props/mark-arrow-down/preview/thumbs/mark-arrow-down.jpg" width="120" alt="指示箭头"></a> | [指示箭头](../game/props/mark-arrow-down) | 道具 | 卡通渲染 | 104 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/mark-check"><img src="../game/props/mark-check/preview/thumbs/mark-check.jpg" width="120" alt="对勾"></a> | [对勾](../game/props/mark-check) | 道具 | 卡通渲染 | 88 | FBX / GLB | 可用，未在引擎实测 |
@@ -1030,7 +1061,10 @@
 | <a href="../game/props/mark-skull"><img src="../game/props/mark-skull/preview/thumbs/mark-skull.jpg" width="120" alt="骷髅标记"></a> | [骷髅标记](../game/props/mark-skull) | 道具 | 卡通渲染 | 1,640 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/mark-target-ring"><img src="../game/props/mark-target-ring/preview/thumbs/mark-target-ring.jpg" width="120" alt="选中圈"></a> | [选中圈](../game/props/mark-target-ring) | 道具 | 卡通渲染 | 1,120 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/marshmallow-stick"><img src="../game/props/marshmallow-stick/preview/thumbs/marshmallow-stick.jpg" width="120" alt="烤棉花糖"></a> | [烤棉花糖](../game/props/marshmallow-stick) | 道具 | 卡通渲染 | 816 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/mashed-potato"><img src="../game/props/mashed-potato/preview/thumbs/mashed-potato.jpg" width="120" alt="土豆泥"></a> | [土豆泥](../game/props/mashed-potato) | 道具 | 卡通渲染 | 4,684 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/matcha-latte"><img src="../game/props/matcha-latte/preview/thumbs/matcha-latte.jpg" width="120" alt="抹茶拿铁"></a> | [抹茶拿铁](../game/props/matcha-latte) | 道具 | 卡通渲染 | 1,656 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/meat-on-bone"><img src="../game/props/meat-on-bone/preview/thumbs/meat-on-bone.jpg" width="120" alt="带骨大肉"></a> | [带骨大肉](../game/props/meat-on-bone) | 道具 | 卡通渲染 | 2,264 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/meatballs-pasta"><img src="../game/props/meatballs-pasta/preview/thumbs/meatballs-pasta.jpg" width="120" alt="肉丸意面"></a> | [肉丸意面](../game/props/meatballs-pasta) | 道具 | 卡通渲染 | 15,444 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/medal"><img src="../game/props/medal/preview/thumbs/medal.jpg" width="120" alt="奖牌"></a> | [奖牌](../game/props/medal) | 道具 | 卡通渲染 | 1,920 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/message-bottle"><img src="../game/props/message-bottle/preview/thumbs/message-bottle.jpg" width="120" alt="漂流瓶"></a> | [漂流瓶](../game/props/message-bottle) | 道具 | 卡通渲染 | 1,556 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/microphone-stand"><img src="../game/props/microphone-stand/preview/thumbs/microphone-stand.jpg" width="120" alt="麦克风架"></a> | [麦克风架](../game/props/microphone-stand) | 道具 | 卡通渲染 | 1,552 | FBX / GLB | 可用，未在引擎实测 |
@@ -1039,6 +1073,7 @@
 | <a href="../game/props/milk-bottle"><img src="../game/props/milk-bottle/preview/thumbs/milk-bottle.jpg" width="120" alt="牛奶瓶"></a> | [牛奶瓶](../game/props/milk-bottle) | 道具 | 卡通渲染 | 856 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/milk-carton"><img src="../game/props/milk-carton/preview/thumbs/milk-carton.jpg" width="120" alt="牛奶盒"></a> | [牛奶盒](../game/props/milk-carton) | 道具 | 卡通渲染 | 1,112 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/milk-churns"><img src="../game/props/milk-churns/preview/thumbs/milk-churns.jpg" width="120" alt="牛奶桶"></a> | [牛奶桶](../game/props/milk-churns) | 道具 | 卡通渲染 | 5,892 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/milkshake"><img src="../game/props/milkshake/preview/thumbs/milkshake.jpg" width="120" alt="草莓奶昔"></a> | [草莓奶昔](../game/props/milkshake) | 道具 | 卡通渲染 | 4,076 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/mixing-bowl"><img src="../game/props/mixing-bowl/preview/thumbs/mixing-bowl.jpg" width="120" alt="打蛋碗"></a> | [打蛋碗](../game/props/mixing-bowl) | 道具 | 卡通渲染 | 2,152 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/molecule-model"><img src="../game/props/molecule-model/preview/thumbs/molecule-model.jpg" width="120" alt="分子模型"></a> | [分子模型](../game/props/molecule-model) | 道具 | 卡通渲染 | 4,832 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/monster-fang"><img src="../game/props/monster-fang/preview/thumbs/monster-fang.jpg" width="120" alt="怪物獠牙"></a> | [怪物獠牙](../game/props/monster-fang) | 道具 | 卡通渲染 | 1,432 | FBX / GLB | 可用，未在引擎实测 |
@@ -1048,9 +1083,11 @@
 | <a href="../game/props/mug"><img src="../game/props/mug/preview/thumbs/mug.jpg" width="120" alt="水杯"></a> | [水杯](../game/props/mug) | 道具 | Q 版、卡通渲染 | 1,440 | BLEND / FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/music-box"><img src="../game/props/music-box/preview/thumbs/music-box.jpg" width="120" alt="八音盒"></a> | [八音盒](../game/props/music-box) | 道具 | 卡通渲染 | 1,784 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/music-notes"><img src="../game/props/music-notes/preview/thumbs/music-notes.jpg" width="120" alt="音符"></a> | [音符](../game/props/music-notes) | 道具 | 卡通渲染 | 1,496 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/nachos"><img src="../game/props/nachos/preview/thumbs/nachos.jpg" width="120" alt="玉米片"></a> | [玉米片](../game/props/nachos) | 道具 | 卡通渲染 | 4,300 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/notebook-pen"><img src="../game/props/notebook-pen/preview/thumbs/notebook-pen.jpg" width="120" alt="笔记本和笔"></a> | [笔记本和笔](../game/props/notebook-pen) | 道具 | 卡通渲染 | 3,544 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/oil-drum"><img src="../game/props/oil-drum/preview/thumbs/oil-drum.jpg" width="120" alt="铁油桶"></a> | [铁油桶](../game/props/oil-drum) | 道具 | 卡通渲染 | 1,988 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/onigiri"><img src="../game/props/onigiri/preview/thumbs/onigiri.jpg" width="120" alt="饭团"></a> | [饭团](../game/props/onigiri) | 道具 | 卡通渲染 | 224 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/onion-soup"><img src="../game/props/onion-soup/preview/thumbs/onion-soup.jpg" width="120" alt="洋葱汤"></a> | [洋葱汤](../game/props/onion-soup) | 道具 | 卡通渲染 | 4,636 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/open-book"><img src="../game/props/open-book/preview/thumbs/open-book.jpg" width="120" alt="摊开的书"></a> | [摊开的书](../game/props/open-book) | 道具 | 卡通渲染 | 712 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/open-crate"><img src="../game/props/open-crate/preview/thumbs/open-crate.jpg" width="120" alt="敞口木箱"></a> | [敞口木箱](../game/props/open-crate) | 道具 | 卡通渲染 | 4,568 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/ore-copper"><img src="../game/props/ore-copper/preview/thumbs/ore-copper.jpg" width="120" alt="铜矿石"></a> | [铜矿石](../game/props/ore-copper) | 道具 | 卡通渲染 | 824 | FBX / GLB | 可用，未在引擎实测 |
@@ -1060,6 +1097,7 @@
 | <a href="../game/props/ore-obsidian"><img src="../game/props/ore-obsidian/preview/thumbs/ore-obsidian.jpg" width="120" alt="黑曜矿石"></a> | [黑曜矿石](../game/props/ore-obsidian) | 道具 | 卡通渲染 | 828 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/ore-silver"><img src="../game/props/ore-silver/preview/thumbs/ore-silver.jpg" width="120" alt="银矿石"></a> | [银矿石](../game/props/ore-silver) | 道具 | 卡通渲染 | 824 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/oxygen-tank"><img src="../game/props/oxygen-tank/preview/thumbs/oxygen-tank.jpg" width="120" alt="氧气瓶"></a> | [氧气瓶](../game/props/oxygen-tank) | 道具 | 卡通渲染 | 1,896 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/oysters-ice"><img src="../game/props/oysters-ice/preview/thumbs/oysters-ice.jpg" width="120" alt="生蚝"></a> | [生蚝](../game/props/oysters-ice) | 道具 | 卡通渲染 | 7,748 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/padlock"><img src="../game/props/padlock/preview/thumbs/padlock.jpg" width="120" alt="挂锁"></a> | [挂锁](../game/props/padlock) | 道具 | 卡通渲染 | 1,088 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/paint-can"><img src="../game/props/paint-can/preview/thumbs/paint-can.jpg" width="120" alt="油漆桶"></a> | [油漆桶](../game/props/paint-can) | 道具 | 卡通渲染 | 2,508 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/paint-palette"><img src="../game/props/paint-palette/preview/thumbs/paint-palette.jpg" width="120" alt="调色盘"></a> | [调色盘](../game/props/paint-palette) | 道具 | 卡通渲染 | 2,260 | FBX / GLB | 可用，未在引擎实测 |
@@ -1098,6 +1136,7 @@
 | <a href="../game/props/pressure-plate"><img src="../game/props/pressure-plate/preview/thumbs/pressure-plate.jpg" width="120" alt="压力板"></a> | [压力板](../game/props/pressure-plate) | 道具 | 卡通渲染 | 760 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/pretzel"><img src="../game/props/pretzel/preview/thumbs/pretzel.jpg" width="120" alt="椒盐卷饼"></a> | [椒盐卷饼](../game/props/pretzel) | 道具 | 卡通渲染 | 4,240 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/printer"><img src="../game/props/printer/preview/thumbs/printer.jpg" width="120" alt="打印机"></a> | [打印机](../game/props/printer) | 道具 | 卡通渲染 | 808 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/pudding-caramel"><img src="../game/props/pudding-caramel/preview/thumbs/pudding-caramel.jpg" width="120" alt="焦糖布丁"></a> | [焦糖布丁](../game/props/pudding-caramel) | 道具 | 卡通渲染 | 2,376 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/quenching-barrel"><img src="../game/props/quenching-barrel/preview/thumbs/quenching-barrel.jpg" width="120" alt="淬火桶"></a> | [淬火桶](../game/props/quenching-barrel) | 道具 | 卡通渲染 | 5,868 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/question-crate"><img src="../game/props/question-crate/preview/thumbs/question-crate.jpg" width="120" alt="惊喜箱"></a> | [惊喜箱](../game/props/question-crate) | 道具 | 卡通渲染 | 1,136 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/radio-retro"><img src="../game/props/radio-retro/preview/thumbs/radio-retro.jpg" width="120" alt="复古收音机"></a> | [复古收音机](../game/props/radio-retro) | 道具 | 卡通渲染 | 3,296 | FBX / GLB | 可用，未在引擎实测 |
@@ -1105,13 +1144,17 @@
 | <a href="../game/props/ramen"><img src="../game/props/ramen/preview/thumbs/ramen.jpg" width="120" alt="拉面"></a> | [拉面](../game/props/ramen) | 道具 | 卡通渲染 | 6,540 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/rank-star-3"><img src="../game/props/rank-star-3/preview/thumbs/rank-star-3.jpg" width="120" alt="三星评价"></a> | [三星评价](../game/props/rank-star-3) | 道具 | 卡通渲染 | 600 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/ration-pack"><img src="../game/props/ration-pack/preview/thumbs/ration-pack.jpg" width="120" alt="军用口粮"></a> | [军用口粮](../game/props/ration-pack) | 道具 | 卡通渲染 | 2,696 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/raw-steak"><img src="../game/props/raw-steak/preview/thumbs/raw-steak.jpg" width="120" alt="生牛排"></a> | [生牛排](../game/props/raw-steak) | 道具 | 卡通渲染 | 960 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/red-envelope"><img src="../game/props/red-envelope/preview/thumbs/red-envelope.jpg" width="120" alt="红包"></a> | [红包](../game/props/red-envelope) | 道具 | 卡通渲染 | 664 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/red-lantern"><img src="../game/props/red-lantern/preview/thumbs/red-lantern.jpg" width="120" alt="红灯笼"></a> | [红灯笼](../game/props/red-lantern) | 道具 | 卡通渲染 | 3,992 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/red-tassel-spear"><img src="../game/props/red-tassel-spear/preview/thumbs/red-tassel-spear.jpg" width="120" alt="红缨枪"></a> | [红缨枪](../game/props/red-tassel-spear) | 道具 | Q 版、卡通渲染 | 5,944 | BLEND / FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/rice-bowl"><img src="../game/props/rice-bowl/preview/thumbs/rice-bowl.jpg" width="120" alt="米饭"></a> | [米饭](../game/props/rice-bowl) | 道具 | 卡通渲染 | 4,688 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/rice-cooker"><img src="../game/props/rice-cooker/preview/thumbs/rice-cooker.jpg" width="120" alt="电饭煲"></a> | [电饭煲](../game/props/rice-cooker) | 道具 | 卡通渲染 | 1,040 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/ring-ruby"><img src="../game/props/ring-ruby/preview/thumbs/ring-ruby.jpg" width="120" alt="宝石戒指"></a> | [宝石戒指](../game/props/ring-ruby) | 道具 | 卡通渲染 | 1,048 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/roast-duck"><img src="../game/props/roast-duck/preview/thumbs/roast-duck.jpg" width="120" alt="烤鸭"></a> | [烤鸭](../game/props/roast-duck) | 道具 | 卡通渲染 | 5,916 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/roast-turkey"><img src="../game/props/roast-turkey/preview/thumbs/roast-turkey.jpg" width="120" alt="烤火鸡"></a> | [烤火鸡](../game/props/roast-turkey) | 道具 | 卡通渲染 | 6,616 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/roasted-corn"><img src="../game/props/roasted-corn/preview/thumbs/roasted-corn.jpg" width="120" alt="烤玉米"></a> | [烤玉米](../game/props/roasted-corn) | 道具 | 卡通渲染 | 11,556 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/roasted-sweet-potato"><img src="../game/props/roasted-sweet-potato/preview/thumbs/roasted-sweet-potato.jpg" width="120" alt="烤红薯"></a> | [烤红薯](../game/props/roasted-sweet-potato) | 道具 | 卡通渲染 | 2,096 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/robot-arm"><img src="../game/props/robot-arm/preview/thumbs/robot-arm.jpg" width="120" alt="机械臂"></a> | [机械臂](../game/props/robot-arm) | 道具 | 卡通渲染 | 2,624 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/robot-helper"><img src="../game/props/robot-helper/preview/thumbs/robot-helper.jpg" width="120" alt="小机器人"></a> | [小机器人](../game/props/robot-helper) | 道具 | 卡通渲染 | 6,436 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/roller-skates"><img src="../game/props/roller-skates/preview/thumbs/roller-skates.jpg" width="120" alt="轮滑鞋"></a> | [轮滑鞋](../game/props/roller-skates) | 道具 | 卡通渲染 | 5,400 | FBX / GLB | 可用，未在引擎实测 |
@@ -1128,6 +1171,7 @@
 | <a href="../game/props/safe"><img src="../game/props/safe/preview/thumbs/safe.jpg" width="120" alt="保险箱"></a> | [保险箱](../game/props/safe) | 道具 | 卡通渲染 | 2,656 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/salad-bowl"><img src="../game/props/salad-bowl/preview/thumbs/salad-bowl.jpg" width="120" alt="沙拉"></a> | [沙拉](../game/props/salad-bowl) | 道具 | 卡通渲染 | 5,476 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/sale-sign"><img src="../game/props/sale-sign/preview/thumbs/sale-sign.jpg" width="120" alt="立牌"></a> | [立牌](../game/props/sale-sign) | 道具 | 卡通渲染 | 2,128 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/salmon-sashimi"><img src="../game/props/salmon-sashimi/preview/thumbs/salmon-sashimi.jpg" width="120" alt="三文鱼刺身"></a> | [三文鱼刺身](../game/props/salmon-sashimi) | 道具 | 卡通渲染 | 2,344 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/salt-pepper"><img src="../game/props/salt-pepper/preview/thumbs/salt-pepper.jpg" width="120" alt="盐和胡椒"></a> | [盐和胡椒](../game/props/salt-pepper) | 道具 | 卡通渲染 | 1,240 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/samurai-helmet"><img src="../game/props/samurai-helmet/preview/thumbs/samurai-helmet.jpg" width="120" alt="武士头盔"></a> | [武士头盔](../game/props/samurai-helmet) | 道具 | 卡通渲染 | 5,820 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/sand-castle"><img src="../game/props/sand-castle/preview/thumbs/sand-castle.jpg" width="120" alt="沙堡"></a> | [沙堡](../game/props/sand-castle) | 道具 | 卡通渲染 | 5,540 | FBX / GLB | 可用，未在引擎实测 |
@@ -1156,6 +1200,7 @@
 | <a href="../game/props/shopping-bags"><img src="../game/props/shopping-bags/preview/thumbs/shopping-bags.jpg" width="120" alt="购物袋"></a> | [购物袋](../game/props/shopping-bags) | 道具 | 卡通渲染 | 2,488 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/shovel"><img src="../game/props/shovel/preview/thumbs/shovel.jpg" width="120" alt="铁锹"></a> | [铁锹](../game/props/shovel) | 道具 | 卡通渲染 | 1,280 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/shower-head"><img src="../game/props/shower-head/preview/thumbs/shower-head.jpg" width="120" alt="淋浴花洒"></a> | [淋浴花洒](../game/props/shower-head) | 道具 | 卡通渲染 | 3,428 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/shrimp-raw"><img src="../game/props/shrimp-raw/preview/thumbs/shrimp-raw.jpg" width="120" alt="鲜虾"></a> | [鲜虾](../game/props/shrimp-raw) | 道具 | 卡通渲染 | 6,924 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/shrimp-tempura"><img src="../game/props/shrimp-tempura/preview/thumbs/shrimp-tempura.jpg" width="120" alt="炸虾天妇罗"></a> | [炸虾天妇罗](../game/props/shrimp-tempura) | 道具 | 卡通渲染 | 7,920 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/skateboard"><img src="../game/props/skateboard/preview/thumbs/skateboard.jpg" width="120" alt="滑板"></a> | [滑板](../game/props/skateboard) | 道具 | 卡通渲染 | 1,824 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/skis-poles"><img src="../game/props/skis-poles/preview/thumbs/skis-poles.jpg" width="120" alt="滑雪板"></a> | [滑雪板](../game/props/skis-poles) | 道具 | 卡通渲染 | 2,176 | FBX / GLB | 可用，未在引擎实测 |
@@ -1184,6 +1229,7 @@
 | <a href="../game/props/spotlight-stage"><img src="../game/props/spotlight-stage/preview/thumbs/spotlight-stage.jpg" width="120" alt="舞台射灯"></a> | [舞台射灯](../game/props/spotlight-stage) | 道具 | 卡通渲染 | 1,328 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/spring-couplets"><img src="../game/props/spring-couplets/preview/thumbs/spring-couplets.jpg" width="120" alt="春联"></a> | [春联](../game/props/spring-couplets) | 道具 | 卡通渲染 | 728 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/spring-pad"><img src="../game/props/spring-pad/preview/thumbs/spring-pad.jpg" width="120" alt="弹簧垫"></a> | [弹簧垫](../game/props/spring-pad) | 道具 | 卡通渲染 | 4,400 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/spring-rolls"><img src="../game/props/spring-rolls/preview/thumbs/spring-rolls.jpg" width="120" alt="春卷"></a> | [春卷](../game/props/spring-rolls) | 道具 | 卡通渲染 | 3,904 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/sprinkler"><img src="../game/props/sprinkler/preview/thumbs/sprinkler.jpg" width="120" alt="洒水器"></a> | [洒水器](../game/props/sprinkler) | 道具 | 卡通渲染 | 2,192 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/spyglass"><img src="../game/props/spyglass/preview/thumbs/spyglass.jpg" width="120" alt="单筒望远镜"></a> | [单筒望远镜](../game/props/spyglass) | 道具 | 卡通渲染 | 3,124 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/stand-mixer"><img src="../game/props/stand-mixer/preview/thumbs/stand-mixer.jpg" width="120" alt="厨师机"></a> | [厨师机](../game/props/stand-mixer) | 道具 | 卡通渲染 | 1,940 | FBX / GLB | 可用，未在引擎实测 |
@@ -1191,10 +1237,13 @@
 | <a href="../game/props/star-pickup"><img src="../game/props/star-pickup/preview/thumbs/star-pickup.jpg" width="120" alt="星星"></a> | [星星](../game/props/star-pickup) | 道具 | 卡通渲染 | 352 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/statue-knight"><img src="../game/props/statue-knight/preview/thumbs/statue-knight.jpg" width="120" alt="骑士石像"></a> | [骑士石像](../game/props/statue-knight) | 道具 | 卡通渲染 | 4,116 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/steak"><img src="../game/props/steak/preview/thumbs/steak.jpg" width="120" alt="牛排"></a> | [牛排](../game/props/steak) | 道具 | 卡通渲染 | 1,796 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/steak-dinner"><img src="../game/props/steak-dinner/preview/thumbs/steak-dinner.jpg" width="120" alt="牛排套餐"></a> | [牛排套餐](../game/props/steak-dinner) | 道具 | 卡通渲染 | 5,208 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/steamed-buns"><img src="../game/props/steamed-buns/preview/thumbs/steamed-buns.jpg" width="120" alt="包子"></a> | [包子](../game/props/steamed-buns) | 道具 | 卡通渲染 | 9,300 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/steamed-crab"><img src="../game/props/steamed-crab/preview/thumbs/steamed-crab.jpg" width="120" alt="大闸蟹"></a> | [大闸蟹](../game/props/steamed-crab) | 道具 | 卡通渲染 | 6,540 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/stethoscope"><img src="../game/props/stethoscope/preview/thumbs/stethoscope.jpg" width="120" alt="听诊器"></a> | [听诊器](../game/props/stethoscope) | 道具 | 卡通渲染 | 3,520 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/stew-cauldron"><img src="../game/props/stew-cauldron/preview/thumbs/stew-cauldron.jpg" width="120" alt="大铁锅"></a> | [大铁锅](../game/props/stew-cauldron) | 道具 | 卡通渲染 | 3,136 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/sticky-notes"><img src="../game/props/sticky-notes/preview/thumbs/sticky-notes.jpg" width="120" alt="便利贴"></a> | [便利贴](../game/props/sticky-notes) | 道具 | 卡通渲染 | 288 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/stir-fry-wok"><img src="../game/props/stir-fry-wok/preview/thumbs/stir-fry-wok.jpg" width="120" alt="铁锅炒菜"></a> | [铁锅炒菜](../game/props/stir-fry-wok) | 道具 | 卡通渲染 | 2,980 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/stone-blocks"><img src="../game/props/stone-blocks/preview/thumbs/stone-blocks.jpg" width="120" alt="石砖堆"></a> | [石砖堆](../game/props/stone-blocks) | 道具 | 卡通渲染 | 616 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/stone-lion"><img src="../game/props/stone-lion/preview/thumbs/stone-lion.jpg" width="120" alt="石狮子"></a> | [石狮子](../game/props/stone-lion) | 道具 | 卡通渲染 | 9,240 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/straw-hat"><img src="../game/props/straw-hat/preview/thumbs/straw-hat.jpg" width="120" alt="草帽"></a> | [草帽](../game/props/straw-hat) | 道具 | 卡通渲染 | 4,716 | FBX / GLB | 可用，未在引擎实测 |
@@ -1203,11 +1252,14 @@
 | <a href="../game/props/supply-crate-military"><img src="../game/props/supply-crate-military/preview/thumbs/supply-crate-military.jpg" width="120" alt="补给箱"></a> | [补给箱](../game/props/supply-crate-military) | 道具 | 卡通渲染 | 1,064 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/surfboard"><img src="../game/props/surfboard/preview/thumbs/surfboard.jpg" width="120" alt="冲浪板"></a> | [冲浪板](../game/props/surfboard) | 道具 | 卡通渲染 | 2,512 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/sushi-set"><img src="../game/props/sushi-set/preview/thumbs/sushi-set.jpg" width="120" alt="寿司拼盘"></a> | [寿司拼盘](../game/props/sushi-set) | 道具 | 卡通渲染 | 4,544 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/sweet-sour-fish"><img src="../game/props/sweet-sour-fish/preview/thumbs/sweet-sour-fish.jpg" width="120" alt="糖醋鱼"></a> | [糖醋鱼](../game/props/sweet-sour-fish) | 道具 | 卡通渲染 | 5,272 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/swim-ring"><img src="../game/props/swim-ring/preview/thumbs/swim-ring.jpg" width="120" alt="游泳圈"></a> | [游泳圈](../game/props/swim-ring) | 道具 | 卡通渲染 | 5,744 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/swinging-axe"><img src="../game/props/swinging-axe/preview/thumbs/swinging-axe.jpg" width="120" alt="摆斧陷阱"></a> | [摆斧陷阱](../game/props/swinging-axe) | 道具 | 卡通渲染 | 424 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/swiss-roll"><img src="../game/props/swiss-roll/preview/thumbs/swiss-roll.jpg" width="120" alt="瑞士卷"></a> | [瑞士卷](../game/props/swiss-roll) | 道具 | 卡通渲染 | 6,476 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/sycee-gold"><img src="../game/props/sycee-gold/preview/thumbs/sycee-gold.jpg" width="120" alt="金元宝"></a> | [金元宝](../game/props/sycee-gold) | 道具 | 卡通渲染 | 2,104 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/syringe"><img src="../game/props/syringe/preview/thumbs/syringe.jpg" width="120" alt="注射器"></a> | [注射器](../game/props/syringe) | 道具 | 卡通渲染 | 1,316 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/taco"><img src="../game/props/taco/preview/thumbs/taco.jpg" width="120" alt="塔可"></a> | [塔可](../game/props/taco) | 道具 | 卡通渲染 | 3,408 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/takoyaki"><img src="../game/props/takoyaki/preview/thumbs/takoyaki.jpg" width="120" alt="章鱼烧"></a> | [章鱼烧](../game/props/takoyaki) | 道具 | 卡通渲染 | 7,096 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/tanghulu"><img src="../game/props/tanghulu/preview/thumbs/tanghulu.jpg" width="120" alt="冰糖葫芦"></a> | [冰糖葫芦](../game/props/tanghulu) | 道具 | 卡通渲染 | 3,534 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/tea-kettle"><img src="../game/props/tea-kettle/preview/thumbs/tea-kettle.jpg" width="120" alt="烧水壶"></a> | [烧水壶](../game/props/tea-kettle) | 道具 | 卡通渲染 | 1,932 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/tea-tray"><img src="../game/props/tea-tray/preview/thumbs/tea-tray.jpg" width="120" alt="功夫茶具"></a> | [功夫茶具](../game/props/tea-tray) | 道具 | 卡通渲染 | 4,696 | FBX / GLB | 可用，未在引擎实测 |
@@ -1216,10 +1268,12 @@
 | <a href="../game/props/teddy-bear"><img src="../game/props/teddy-bear/preview/thumbs/teddy-bear.jpg" width="120" alt="泰迪熊"></a> | [泰迪熊](../game/props/teddy-bear) | 道具 | 卡通渲染 | 5,680 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/teleport-pad"><img src="../game/props/teleport-pad/preview/thumbs/teleport-pad.jpg" width="120" alt="传送台"></a> | [传送台](../game/props/teleport-pad) | 道具 | 卡通渲染 | 2,496 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/telescope"><img src="../game/props/telescope/preview/thumbs/telescope.jpg" width="120" alt="天文望远镜"></a> | [天文望远镜](../game/props/telescope) | 道具 | 卡通渲染 | 2,324 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/tempura-udon"><img src="../game/props/tempura-udon/preview/thumbs/tempura-udon.jpg" width="120" alt="天妇罗乌冬面"></a> | [天妇罗乌冬面](../game/props/tempura-udon) | 道具 | 卡通渲染 | 5,268 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/tennis-racket"><img src="../game/props/tennis-racket/preview/thumbs/tennis-racket.jpg" width="120" alt="网球拍和球"></a> | [网球拍和球](../game/props/tennis-racket) | 道具 | 卡通渲染 | 4,144 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/test-tubes"><img src="../game/props/test-tubes/preview/thumbs/test-tubes.jpg" width="120" alt="试管架"></a> | [试管架](../game/props/test-tubes) | 道具 | 卡通渲染 | 1,542 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/thermos"><img src="../game/props/thermos/preview/thumbs/thermos.jpg" width="120" alt="保温壶"></a> | [保温壶](../game/props/thermos) | 道具 | 卡通渲染 | 2,268 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/thread-spools"><img src="../game/props/thread-spools/preview/thumbs/thread-spools.jpg" width="120" alt="线轴"></a> | [线轴](../game/props/thread-spools) | 道具 | 卡通渲染 | 8,096 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/tiramisu"><img src="../game/props/tiramisu/preview/thumbs/tiramisu.jpg" width="120" alt="提拉米苏"></a> | [提拉米苏](../game/props/tiramisu) | 道具 | 卡通渲染 | 1,304 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/tire"><img src="../game/props/tire/preview/thumbs/tire.jpg" width="120" alt="轮胎"></a> | [轮胎](../game/props/tire) | 道具 | 卡通渲染 | 1,888 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/tire-stack"><img src="../game/props/tire-stack/preview/thumbs/tire-stack.jpg" width="120" alt="轮胎堆"></a> | [轮胎堆](../game/props/tire-stack) | 道具 | 卡通渲染 | 11,328 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/toaster"><img src="../game/props/toaster/preview/thumbs/toaster.jpg" width="120" alt="烤面包机"></a> | [烤面包机](../game/props/toaster) | 道具 | 卡通渲染 | 1,136 | FBX / GLB | 可用，未在引擎实测 |
@@ -1245,6 +1299,7 @@
 | <a href="../game/props/treasure-pedestal"><img src="../game/props/treasure-pedestal/preview/thumbs/treasure-pedestal.jpg" width="120" alt="宝物台"></a> | [宝物台](../game/props/treasure-pedestal) | 道具 | 卡通渲染 | 1,776 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/trophy-cup"><img src="../game/props/trophy-cup/preview/thumbs/trophy-cup.jpg" width="120" alt="冠军奖杯"></a> | [冠军奖杯](../game/props/trophy-cup) | 道具 | 卡通渲染 | 2,476 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/trumpet"><img src="../game/props/trumpet/preview/thumbs/trumpet.jpg" width="120" alt="小号"></a> | [小号](../game/props/trumpet) | 道具 | 卡通渲染 | 6,064 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/tteokbokki"><img src="../game/props/tteokbokki/preview/thumbs/tteokbokki.jpg" width="120" alt="炒年糕"></a> | [炒年糕](../game/props/tteokbokki) | 道具 | 卡通渲染 | 4,372 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/utensil-jar"><img src="../game/props/utensil-jar/preview/thumbs/utensil-jar.jpg" width="120" alt="厨具筒"></a> | [厨具筒](../game/props/utensil-jar) | 道具 | 卡通渲染 | 2,828 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/vacuum-cleaner"><img src="../game/props/vacuum-cleaner/preview/thumbs/vacuum-cleaner.jpg" width="120" alt="吸尘器"></a> | [吸尘器](../game/props/vacuum-cleaner) | 道具 | 卡通渲染 | 1,492 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/viking-helmet"><img src="../game/props/viking-helmet/preview/thumbs/viking-helmet.jpg" width="120" alt="维京头盔"></a> | [维京头盔](../game/props/viking-helmet) | 道具 | 卡通渲染 | 6,552 | FBX / GLB | 可用，未在引擎实测 |
@@ -1261,13 +1316,17 @@
 | <a href="../game/props/wine-bottle"><img src="../game/props/wine-bottle/preview/thumbs/wine-bottle.jpg" width="120" alt="红酒瓶"></a> | [红酒瓶](../game/props/wine-bottle) | 道具 | 卡通渲染 | 984 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/wine-glass"><img src="../game/props/wine-glass/preview/thumbs/wine-glass.jpg" width="120" alt="高脚杯"></a> | [高脚杯](../game/props/wine-glass) | 道具 | 卡通渲染 | 632 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/witch-hat"><img src="../game/props/witch-hat/preview/thumbs/witch-hat.jpg" width="120" alt="巫师帽"></a> | [巫师帽](../game/props/witch-hat) | 道具 | 卡通渲染 | 1,316 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/wonton-soup"><img src="../game/props/wonton-soup/preview/thumbs/wonton-soup.jpg" width="120" alt="馄饨"></a> | [馄饨](../game/props/wonton-soup) | 道具 | 卡通渲染 | 5,996 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/wooden-crate"><img src="../game/props/wooden-crate/preview/thumbs/wooden-crate.jpg" width="120" alt="木箱"></a> | [木箱](../game/props/wooden-crate) | 道具 | 卡通渲染 | 2,584 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/wooden-tankard"><img src="../game/props/wooden-tankard/preview/thumbs/wooden-tankard.jpg" width="120" alt="木酒杯"></a> | [木酒杯](../game/props/wooden-tankard) | 道具 | 卡通渲染 | 6,188 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/wrench"><img src="../game/props/wrench/preview/thumbs/wrench.jpg" width="120" alt="扳手"></a> | [扳手](../game/props/wrench) | 道具 | 卡通渲染 | 760 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/wrist-watch"><img src="../game/props/wrist-watch/preview/thumbs/wrist-watch.jpg" width="120" alt="手表"></a> | [手表](../game/props/wrist-watch) | 道具 | 卡通渲染 | 1,512 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/xiangqi-board"><img src="../game/props/xiangqi-board/preview/thumbs/xiangqi-board.jpg" width="120" alt="中国象棋"></a> | [中国象棋](../game/props/xiangqi-board) | 道具 | 卡通渲染 | 10,988 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/xiaolongbao-steamer"><img src="../game/props/xiaolongbao-steamer/preview/thumbs/xiaolongbao-steamer.jpg" width="120" alt="小笼包"></a> | [小笼包](../game/props/xiaolongbao-steamer) | 道具 | 卡通渲染 | 5,480 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/xylophone"><img src="../game/props/xylophone/preview/thumbs/xylophone.jpg" width="120" alt="木琴"></a> | [木琴](../game/props/xylophone) | 道具 | 卡通渲染 | 2,504 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/yoga-mat"><img src="../game/props/yoga-mat/preview/thumbs/yoga-mat.jpg" width="120" alt="瑜伽垫"></a> | [瑜伽垫](../game/props/yoga-mat) | 道具 | 卡通渲染 | 2,704 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/yogurt-parfait"><img src="../game/props/yogurt-parfait/preview/thumbs/yogurt-parfait.jpg" width="120" alt="酸奶杯"></a> | [酸奶杯](../game/props/yogurt-parfait) | 道具 | 卡通渲染 | 2,756 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/props/youtiao-soymilk"><img src="../game/props/youtiao-soymilk/preview/thumbs/youtiao-soymilk.jpg" width="120" alt="豆浆油条"></a> | [豆浆油条](../game/props/youtiao-soymilk) | 道具 | 卡通渲染 | 5,920 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/props/zongzi"><img src="../game/props/zongzi/preview/thumbs/zongzi.jpg" width="120" alt="粽子"></a> | [粽子](../game/props/zongzi) | 道具 | 卡通渲染 | 488 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/moon-castle"><img src="../game/scenes/moon-castle/preview/thumbs/moon-castle.jpg" width="120" alt="月塔城堡 近景"></a> | [月塔城堡 近景](../game/scenes/moon-castle)<br>属于 月塔城堡 | 场景 | 手绘、低多边形 | 23,944 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/scenes/moon-castle"><img src="../game/scenes/moon-castle/preview/thumbs/moon-castle-lod1.jpg" width="120" alt="月塔城堡 远景"></a> | [月塔城堡 远景](../game/scenes/moon-castle)<br>属于 月塔城堡 | 场景 | 手绘、低多边形 | 10,046 | FBX / GLB | 可用，未在引擎实测 |
