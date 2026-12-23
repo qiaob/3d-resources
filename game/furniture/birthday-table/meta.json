@@ -1,0 +1,33 @@
+{
+  "name": "生日派对桌 Birthday Party Table",
+  "summary": "蛋糕礼物汽水的派对桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "派对"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/birthday-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 142.0 × 高 91.2 × 深 72.1 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "birthday-table",
+      "name": "生日派对桌",
+      "file": "model/BirthdayTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "年货果盘 New Year Candy Tray",
+  "summary": "八格糖果果盘",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "春节"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/candy-tray-new-year.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 35.4 × 高 8.8 × 深 35.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "candy-tray-new-year",
+      "name": "年货果盘",
+      "file": "model/CandyTrayNewYear.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "玫瑰花束 Rose Bouquet",
+  "summary": "包好的玫瑰花束",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "婚礼"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bouquet-roses.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 26.0 × 高 37.3 × 深 22.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "bouquet-roses",
+      "name": "玫瑰花束",
+      "file": "model/BouquetRoses.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

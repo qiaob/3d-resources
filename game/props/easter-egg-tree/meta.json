@@ -1,0 +1,33 @@
+{
+  "name": "彩蛋树 Easter Egg Tree",
+  "summary": "挂彩蛋的枝条花瓶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "复活节"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/easter-egg-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 61.9 × 高 74.1 × 深 57.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "easter-egg-tree",
+      "name": "彩蛋树",
+      "file": "model/EasterEggTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
