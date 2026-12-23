@@ -1,0 +1,33 @@
+{
+  "name": "城堡大门 Castle Gate",
+  "summary": "双开木大门，铁条加固",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/castle-gate.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.82 × 高 3.00 × 深 0.34 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "castle-gate",
+      "name": "城堡大门",
+      "file": "model/CastleGate.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "压力板 Pressure Plate",
+  "summary": "踩下触发的石头压力板",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "机关",
+    "地牢"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pressure-plate.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.0 × 高 11.2 × 深 100.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "pressure-plate",
+      "name": "压力板",
+      "file": "model/PressurePlate.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "骷髅堆 Skull Pile",
+  "summary": "几颗卡通骷髅头和骨头",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地牢",
+    "恐怖"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/skull-pile.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 55.2 × 高 41.8 × 深 56.1 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "skull-pile",
+      "name": "骷髅堆",
+      "file": "model/SkullPile.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "山墙 Roof Gable",
+  "summary": "三角山墙板，配 2 m 进深屋顶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "模块"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/roof-gable.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 203.9 × 高 109.9 × 深 26.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "roof-gable",
+      "name": "山墙",
+      "file": "model/RoofGable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

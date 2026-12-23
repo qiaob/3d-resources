@@ -1,0 +1,33 @@
+{
+  "name": "残破石柱 Broken Column",
+  "summary": "断裂的古典石柱和碎块",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "废墟"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/column-broken.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 177.2 × 高 139.1 × 深 117.6 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "column-broken",
+      "name": "残破石柱",
+      "file": "model/ColumnBroken.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

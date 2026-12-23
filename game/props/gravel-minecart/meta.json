@@ -1,0 +1,33 @@
+{
+  "name": "矿车 Minecart",
+  "summary": "装满矿石的矿车和一段轨道",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地牢",
+    "工业"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gravel-minecart.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 95.0 × 高 110.2 × 深 160.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "gravel-minecart",
+      "name": "矿车",
+      "file": "model/GravelMinecart.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

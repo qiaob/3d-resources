@@ -1,0 +1,33 @@
+{
+  "name": "蘑菇屋 Mushroom House",
+  "summary": "童话蘑菇小屋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "童话"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mushroom-house.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.88 × 高 4.02 × 深 4.12 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "mushroom-house",
+      "name": "蘑菇屋",
+      "file": "model/MushroomHouse.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

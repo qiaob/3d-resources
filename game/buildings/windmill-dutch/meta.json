@@ -1,0 +1,33 @@
+{
+  "name": "风车磨坊 Windmill Mill",
+  "summary": "田园风车磨坊",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "农场"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/windmill-dutch.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.07 × 高 7.99 × 深 4.25 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "windmill-dutch",
+      "name": "风车磨坊",
+      "file": "model/WindmillDutch.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
