@@ -1,0 +1,33 @@
+{
+  "name": "跑酷单杠 Parkour Swing Bar",
+  "summary": "可抓握摆荡的横杠",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "跑酷",
+    "平台"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/parkour-pole-swing.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 230.0 × 高 250.0 × 深 50.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "parkour-pole-swing",
+      "name": "跑酷单杠",
+      "file": "model/ParkourPoleSwing.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

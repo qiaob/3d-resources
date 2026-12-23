@@ -1,6 +1,6 @@
 # 设施
 
-共 286 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 288 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -40,6 +40,7 @@
 | <a href="../../game/facilities/bus-shelter"><img src="../../game/facilities/bus-shelter/preview/thumbs/bus-shelter.jpg" width="120" alt="候车亭"></a> | [候车亭](../../game/facilities/bus-shelter) | 卡通渲染 | 1,604 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/bus-stop-sign"><img src="../../game/facilities/bus-stop-sign/preview/thumbs/bus-stop-sign.jpg" width="120" alt="公交站牌"></a> | [公交站牌](../../game/facilities/bus-stop-sign) | 卡通渲染 | 2,384 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/cable-drum"><img src="../../game/facilities/cable-drum/preview/thumbs/cable-drum.jpg" width="120" alt="电缆盘"></a> | [电缆盘](../../game/facilities/cable-drum) | 卡通渲染 | 12,576 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/camp-canopy-tarp"><img src="../../game/facilities/camp-canopy-tarp/preview/thumbs/camp-canopy-tarp.jpg" width="120" alt="天幕"></a> | [天幕](../../game/facilities/camp-canopy-tarp) | 卡通渲染 | 784 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/campfire"><img src="../../game/facilities/campfire/preview/thumbs/campfire.jpg" width="120" alt="篝火"></a> | [篝火](../../game/facilities/campfire) | 卡通渲染 | 2,800 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/camping-tent"><img src="../../game/facilities/camping-tent/preview/thumbs/camping-tent.jpg" width="120" alt="帐篷"></a> | [帐篷](../../game/facilities/camping-tent) | 卡通渲染 | 3,080 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/candy-house-lamp"><img src="../../game/facilities/candy-house-lamp/preview/thumbs/candy-house-lamp.jpg" width="120" alt="糖果路灯"></a> | [糖果路灯](../../game/facilities/candy-house-lamp) | 卡通渲染 | 4,572 | FBX / GLB | 可用，未在引擎实测 |
@@ -176,6 +177,7 @@
 | <a href="../../game/facilities/park-bench"><img src="../../game/facilities/park-bench/preview/thumbs/park-bench.jpg" width="120" alt="公园长椅"></a> | [公园长椅](../../game/facilities/park-bench) | 卡通渲染 | 2,744 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/parking-meter"><img src="../../game/facilities/parking-meter/preview/thumbs/parking-meter.jpg" width="120" alt="停车计费器"></a> | [停车计费器](../../game/facilities/parking-meter) | 卡通渲染 | 1,496 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/parking-ticket-gate"><img src="../../game/facilities/parking-ticket-gate/preview/thumbs/parking-ticket-gate.jpg" width="120" alt="停车场道闸"></a> | [停车场道闸](../../game/facilities/parking-ticket-gate) | 卡通渲染 | 1,552 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/party-balloon-arch"><img src="../../game/facilities/party-balloon-arch/preview/thumbs/party-balloon-arch.jpg" width="120" alt="气球拱门"></a> | [气球拱门](../../game/facilities/party-balloon-arch) | 卡通渲染 | 20,328 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/pendulum-ship"><img src="../../game/facilities/pendulum-ship/preview/thumbs/pendulum-ship.jpg" width="120" alt="海盗船"></a> | [海盗船](../../game/facilities/pendulum-ship) | 卡通渲染 | 1,696 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/pergola"><img src="../../game/facilities/pergola/preview/thumbs/pergola.jpg" width="120" alt="花架廊"></a> | [花架廊](../../game/facilities/pergola) | 卡通渲染 | 5,248 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/phone-booth"><img src="../../game/facilities/phone-booth/preview/thumbs/phone-booth.jpg" width="120" alt="电话亭"></a> | [电话亭](../../game/facilities/phone-booth) | 卡通渲染 | 4,756 | FBX / GLB | 可用，未在引擎实测 |

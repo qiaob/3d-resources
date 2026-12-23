@@ -1,6 +1,6 @@
 # 建筑
 
-共 332 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 334 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -191,6 +191,8 @@
 | <a href="../../game/buildings/post-office"><img src="../../game/buildings/post-office/preview/thumbs/post-office.jpg" width="120" alt="邮局"></a> | [邮局](../../game/buildings/post-office) | 卡通渲染 | 1,688 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/power-plant-cooling"><img src="../../game/buildings/power-plant-cooling/preview/thumbs/power-plant-cooling.jpg" width="120" alt="发电厂"></a> | [发电厂](../../game/buildings/power-plant-cooling) | 卡通渲染 | 2,936 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/pumpkin-house"><img src="../../game/buildings/pumpkin-house/preview/thumbs/pumpkin-house.jpg" width="120" alt="南瓜屋"></a> | [南瓜屋](../../game/buildings/pumpkin-house) | 卡通渲染 | 6,896 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/puzzle-door-four-keys"><img src="../../game/buildings/puzzle-door-four-keys/preview/thumbs/puzzle-door-four-keys.jpg" width="120" alt="四钥匙门"></a> | [四钥匙门](../../game/buildings/puzzle-door-four-keys) | 卡通渲染 | 3,640 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/puzzle-rune-dial-door"><img src="../../game/buildings/puzzle-rune-dial-door/preview/thumbs/puzzle-rune-dial-door.jpg" width="120" alt="符文转盘门"></a> | [符文转盘门](../../game/buildings/puzzle-rune-dial-door) | 卡通渲染 | 2,816 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/pyramid"><img src="../../game/buildings/pyramid/preview/thumbs/pyramid.jpg" width="120" alt="金字塔"></a> | [金字塔](../../game/buildings/pyramid) | 卡通渲染 | 1,052 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/radio-tower"><img src="../../game/buildings/radio-tower/preview/thumbs/radio-tower.jpg" width="120" alt="广播塔"></a> | [广播塔](../../game/buildings/radio-tower) | 卡通渲染 | 2,740 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/rail-bumper"><img src="../../game/buildings/rail-bumper/preview/thumbs/rail-bumper.jpg" width="120" alt="铁轨车挡"></a> | [铁轨车挡](../../game/buildings/rail-bumper) | 卡通渲染 | 2,192 | FBX / GLB | 可用，未在引擎实测 |

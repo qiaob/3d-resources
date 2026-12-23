@@ -1,0 +1,32 @@
+{
+  "name": "自动喂食器 Automatic Feeder",
+  "summary": "带粮仓的自动喂食器",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "宠物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pet-feeder-automatic.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 24.0 × 高 37.0 × 深 44.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "pet-feeder-automatic",
+      "name": "自动喂食器",
+      "file": "model/PetFeederAutomatic.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "宠物隧道 Agility Tunnel",
+  "summary": "彩色布隧道",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "宠物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pet-agility-tunnel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 180.0 × 高 65.0 × 深 64.0 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "pet-agility-tunnel",
+      "name": "宠物隧道",
+      "file": "model/PetAgilityTunnel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
