@@ -1,0 +1,35 @@
+{
+  "name": "太阳挂钟 Sunburst Clock",
+  "summary": "放射状金色挂钟，指针可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "装饰",
+    "钟表"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/clock-sunburst.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 73.7 × 高 73.7 × 深 4.7 cm",
+    "碰撞体": "1 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "clock-sunburst",
+      "name": "太阳挂钟",
+      "file": "model/ClockSunburst.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

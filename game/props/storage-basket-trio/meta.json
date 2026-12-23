@@ -1,0 +1,34 @@
+{
+  "name": "编织收纳篮 Storage Baskets",
+  "summary": "三只大小不一的收纳篮",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "装饰",
+    "收纳"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/storage-basket-trio.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 68.0 × 高 30.3 × 深 54.2 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "storage-basket-trio",
+      "name": "编织收纳篮",
+      "file": "model/StorageBasketTrio.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
