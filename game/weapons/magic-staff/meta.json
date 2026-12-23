@@ -1,0 +1,33 @@
+{
+  "name": "法杖 Magic Staff",
+  "summary": "木杖托着发光水晶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/magic-staff.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 17.1 × 高 164.7 × 深 17.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "magic-staff",
+      "name": "法杖",
+      "file": "model/MagicStaff.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

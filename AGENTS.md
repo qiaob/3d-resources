@@ -18,7 +18,7 @@
 
 | 用途 | 类型 |
 |---|---|
-| `game/` 游戏、应用 | `characters` `creatures` `buildings` `scenes` `props` `vehicles` `nature` `fruits` `vegetables` `vfx` `animations` `textures` |
+| `game/` 游戏、应用 | `characters` `creatures` `buildings` `scenes` `props` `weapons` `furniture` `facilities` `vehicles` `nature` `fruits` `vegetables` `vfx` `animations` `textures` |
 | `print/` 3D 打印 | `figures` `articulated` `functional` `parts` |
 
 - 能单独使用的东西各自建文件夹，不要塞进别的资源里。
@@ -39,7 +39,7 @@
 | | 游戏模型 | 3D 打印件 |
 |---|---|---|
 | 必须有 | GLB，贴图内嵌 | 3MF 或 STL；另放一个预览用的 GLB 到 `preview/` |
-| 碰撞体 | 道具、水果、蔬菜必须有 `<名称>_Collision.glb`，用低面数凸包，可用 `tools/produce/collision.py` 生成；其他类型按需要 | 不需要 |
+| 碰撞体 | 道具、武器、家具、设施、水果、蔬菜必须有 `<名称>_Collision.glb`，用低面数凸包，可用 `tools/produce/collision.py` 生成；其他类型按需要 | 不需要 |
 | 建议有 | FBX | STEP |
 | 单位 | 米，Y 轴朝上，正面朝 +Z | 毫米 |
 | 原点 | 底面中心，放上地面就能用 | 不要求 |
@@ -107,5 +107,7 @@ node tools/validate_glb.cjs         # 用 Khronos 校验器检查 GLB
 | `tools/check.py` | 提交前检查 |
 | `tools/build_catalog.py`、`tools/thumbs.py` | 生成清单、缩略图 |
 | `tools/banner.py` | 渲染首页主视觉图 |
+| `tools/items/` | 物品（武器、家具、树木、设施等）的生成脚本，加新物品照着写一个函数即可 |
+| `tools/human/` | 人体白模、角色和动作的生成脚本 |
 | `tools/produce/` | 蔬果模型的生成脚本，加新品种可以接着用 |
 | `index.html` | 素材库网页 |

@@ -1,0 +1,33 @@
+{
+  "name": "三叉戟 Trident",
+  "summary": "海神风格的三叉戟",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/trident.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 24.3 × 高 195.0 × 深 6.0 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "trident",
+      "name": "三叉戟",
+      "file": "model/Trident.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

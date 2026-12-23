@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 USES = {'game': '游戏', 'print': '3D 打印'}
-CATS = {'characters': '角色', 'creatures': '生物', 'buildings': '建筑', 'scenes': '场景', 'props': '道具', 'vehicles': '载具',
+CATS = {'characters': '角色', 'creatures': '生物', 'buildings': '建筑', 'scenes': '场景', 'props': '道具', 'weapons': '武器', 'furniture': '家具', 'facilities': '设施', 'vehicles': '载具',
         'nature': '自然', 'fruits': '水果', 'vegetables': '蔬菜', 'vfx': '特效', 'animations': '动作', 'textures': '贴图', 'figures': '摆件', 'articulated': '可动模型',
         'functional': '实用件', 'parts': '通用件'}
 NEED = ('name', 'summary', 'platforms', 'styles', 'themes', 'status', 'license', 'cover', 'models')

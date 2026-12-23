@@ -1,0 +1,33 @@
+{
+  "name": "飞刀 Throwing Knife",
+  "summary": "一体成型的飞刀，尾环系红布",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/throwing-knife.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.7 × 高 28.9 × 深 1.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "throwing-knife",
+      "name": "飞刀",
+      "file": "model/ThrowingKnife.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

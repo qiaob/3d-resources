@@ -67,7 +67,7 @@ for use in ('game', 'print'):
                 if s.startswith('# 名称 English Name') or '写明作者和原始链接' in s: err(rel(readme), '还是模板里的占位文字')
             ext = {Path(f).suffix.lower() for f in files if f.startswith(here + '/model/')}
             if use == 'game' and '.glb' not in ext: err(here, 'model/ 里至少要有一个 GLB')
-            if use == 'game' and cat.name in ('props', 'fruits', 'vegetables') and not any(f.endswith('_Collision.glb') for f in files): err(here, '缺少碰撞体 model/<名称>_Collision.glb，运行 tools/produce/collision.py 或自行制作')
+            if use == 'game' and cat.name in ('props', 'weapons', 'furniture', 'facilities', 'fruits', 'vegetables') and not any(f.endswith('_Collision.glb') for f in files): err(here, '缺少碰撞体 model/<名称>_Collision.glb，可用 tools/items/ 或 tools/produce/collision.py 生成')
             if use == 'print' and not ext & {'.3mf', '.stl'}: err(here, 'model/ 里至少要有 3MF 或 STL')
             for x in m['models']:
                 if not isinstance(x, dict) or not all(x.get(k) for k in ('id', 'name', 'file')): err(rel(meta), 'models 每项都要有 id、name、file'); continue

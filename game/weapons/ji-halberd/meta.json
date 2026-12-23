@@ -1,0 +1,33 @@
+{
+  "name": "方天画戟 Ji Halberd",
+  "summary": "枪头配两侧月牙刃，带红缨",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ji-halberd.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 26.0 × 高 215.0 × 深 11.3 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "ji-halberd",
+      "name": "方天画戟",
+      "file": "model/JiHalberd.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

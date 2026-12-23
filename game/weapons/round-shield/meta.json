@@ -1,0 +1,33 @@
+{
+  "name": "圆盾 Round Shield",
+  "summary": "木板圆盾，铁边铁芯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/round-shield.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 82.6 × 高 82.6 × 深 13.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "round-shield",
+      "name": "圆盾",
+      "file": "model/RoundShield.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
