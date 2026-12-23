@@ -1,0 +1,33 @@
+{
+  "name": "活板门 Trapdoor",
+  "summary": "地板上的活板门，带铁环",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "机关"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/trapdoor.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 117.0 × 高 9.0 × 深 117.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "trapdoor",
+      "name": "活板门",
+      "file": "model/Trapdoor.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "铁笼 Iron Cage",
+  "summary": "吊挂的圆形铁笼",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "机关",
+    "地牢"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cage-iron.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 97.7 × 高 216.5 × 深 95.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "cage-iron",
+      "name": "铁笼",
+      "file": "model/CageIron.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

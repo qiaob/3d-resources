@@ -1,0 +1,33 @@
+{
+  "name": "地刺陷阱 Spike Trap",
+  "summary": "从石板里弹出的地刺",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "机关",
+    "地牢"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/spike-trap.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.0 × 高 46.0 × 深 100.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "spike-trap",
+      "name": "地刺陷阱",
+      "file": "model/SpikeTrap.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

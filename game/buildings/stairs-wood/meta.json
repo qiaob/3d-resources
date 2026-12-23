@@ -1,0 +1,33 @@
+{
+  "name": "木楼梯 Wood Stairs",
+  "summary": "升高 2.8 m 的木楼梯，配层高",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "模块"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stairs-wood.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.06 × 高 3.60 × 深 3.64 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "stairs-wood",
+      "name": "木楼梯",
+      "file": "model/StairsWood.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

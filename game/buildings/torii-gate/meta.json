@@ -1,0 +1,33 @@
+{
+  "name": "鸟居 Torii Gate",
+  "summary": "红色鸟居",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/torii-gate.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.34 × 高 3.78 × 深 0.40 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "torii-gate",
+      "name": "鸟居",
+      "file": "model/ToriiGate.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

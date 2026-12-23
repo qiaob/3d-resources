@@ -1,0 +1,33 @@
+{
+  "name": "红色入户门 Front Door",
+  "summary": "红色入户门带门框、信箱口和小窗",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "模块"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/door-red.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 111.0 × 高 216.0 × 深 30.3 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "door-red",
+      "name": "红色入户门",
+      "file": "model/DoorRed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

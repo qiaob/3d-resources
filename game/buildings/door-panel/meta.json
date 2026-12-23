@@ -1,0 +1,33 @@
+{
+  "name": "室内门 Panel Door",
+  "summary": "白色格板室内门，原点在合页侧底部",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "模块"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/door-panel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 88.0 × 高 205.0 × 深 20.1 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "door-panel",
+      "name": "室内门",
+      "file": "model/DoorPanel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

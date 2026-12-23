@@ -1,0 +1,33 @@
+{
+  "name": "石祭坛 Stone Altar",
+  "summary": "刻着发光符文的石祭坛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "地牢"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/altar-stone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 170.0 × 高 113.5 × 深 100.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "altar-stone",
+      "name": "石祭坛",
+      "file": "model/AltarStone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -8,7 +8,7 @@
 |---|---|---|---|
 | `characters` | 角色、宠物 | `figures` | 摆件、手办 |
 | `creatures` | 怪物、动物 | `articulated` | 可动模型 |
-| `buildings` | 单体建筑 | `functional` | 支架、收纳等实用件 |
+| `buildings` | 单体建筑、可拼接的建筑模块 | `functional` | 支架、收纳等实用件 |
 | `scenes` | 成套场景 | `parts` | 螺丝、关节等通用件 |
 | `props` | 道具、容器、拾取物、工具、日用品 | | |
 | `weapons` | 武器、盾牌 | | |

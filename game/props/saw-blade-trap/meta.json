@@ -1,0 +1,33 @@
+{
+  "name": "锯片陷阱 Saw Blade Trap",
+  "summary": "地槽里的圆锯片",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "机关",
+    "地牢"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/saw-blade-trap.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 150.0 × 高 72.0 × 深 46.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "saw-blade-trap",
+      "name": "锯片陷阱",
+      "file": "model/SawBladeTrap.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

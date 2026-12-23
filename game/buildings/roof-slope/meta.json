@@ -1,0 +1,33 @@
+{
+  "name": "坡屋顶 Roof Slope",
+  "summary": "45° 瓦片坡屋顶，2 m 模块，两片背对背即成屋脊",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "模块"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/roof-slope.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 123.4 × 深 121.6 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "roof-slope",
+      "name": "坡屋顶",
+      "file": "model/RoofSlope.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

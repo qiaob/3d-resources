@@ -1,0 +1,33 @@
+{
+  "name": "冰屋 Igloo",
+  "summary": "雪砖砌的冰屋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "雪地"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/igloo.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.30 × 高 1.65 × 深 3.84 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "igloo",
+      "name": "冰屋",
+      "file": "model/Igloo.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

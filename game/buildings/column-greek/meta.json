@@ -1,0 +1,33 @@
+{
+  "name": "罗马柱 Classical Column",
+  "summary": "带凹槽的古典石柱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "古典"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/column-greek.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 74.0 × 高 276.0 × 深 74.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "column-greek",
+      "name": "罗马柱",
+      "file": "model/ColumnGreek.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

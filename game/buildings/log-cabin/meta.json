@@ -1,0 +1,33 @@
+{
+  "name": "原木小屋 Log Cabin",
+  "summary": "原木搭的林间小屋，雪顶可选色",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/log-cabin.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.92 × 高 4.09 × 深 4.72 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "log-cabin",
+      "name": "原木小屋",
+      "file": "model/LogCabin.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
