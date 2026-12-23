@@ -1,0 +1,33 @@
+{
+  "name": "马林巴 Marimba",
+  "summary": "带共鸣管的木琴",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器",
+    "打击乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/marimba.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 160.0 × 高 92.5 × 深 52.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "marimba",
+      "name": "马林巴",
+      "file": "model/Marimba.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "康加鼓 Conga Drums",
+  "summary": "一高一低两只康加鼓",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器",
+    "打击乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bongo-conga-pair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 75.6 × 高 78.5 × 深 35.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "bongo-conga-pair",
+      "name": "康加鼓",
+      "file": "model/BongoCongaPair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

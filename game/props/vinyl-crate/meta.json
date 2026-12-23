@@ -1,0 +1,33 @@
+{
+  "name": "黑胶唱片箱 Vinyl Crate",
+  "summary": "木箱里的黑胶唱片",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器",
+    "音响"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/vinyl-crate.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 38.4 × 高 38.4 × 深 35.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "vinyl-crate",
+      "name": "黑胶唱片箱",
+      "file": "model/VinylCrate.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
