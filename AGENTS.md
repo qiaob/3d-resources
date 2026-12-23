@@ -72,7 +72,7 @@ node tools/validate_glb.cjs         # 用 Khronos 校验器检查 GLB
 
 - 一次提交只做一件事，说明写清收录了什么。
 - 推送分支并提交 Pull Request，CI 通过后再合并到 `main`。用户要求直接上传时，也要先在本地跑完第 5 步。
-- 合并前再拉一次 `main`。`catalog.json`、`docs/catalog.md` 或首页有冲突时，不要手工合并，取任意一边后重新运行 `build_catalog.py`。
+- 合并前再拉一次 `main`。`catalog.json`、`docs/catalog.md`、`docs/catalog/` 或首页有冲突时，不要手工合并，取任意一边后重新运行 `build_catalog.py`。
 
 ## CI 检查什么
 
@@ -93,7 +93,7 @@ node tools/validate_glb.cjs         # 用 Khronos 校验器检查 GLB
 
 ## 不要做
 
-- 不要手改 `catalog.json`、`docs/catalog.md`，以及首页 `<!-- badges -->`、`<!-- catalog -->` 标记之间的内容。
+- 不要手改 `catalog.json`、`docs/catalog.md`、`docs/catalog/`，以及首页 `<!-- badges -->`、`<!-- catalog -->` 标记之间的内容。
 - 不要随意移动或改名已收录的文件，外部可能在引用。必须改时，在提交说明里列出新旧路径。
 - 不要提交密钥、个人信息和临时文件。
 - 不要改动与当前任务无关的资源。

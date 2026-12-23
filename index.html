@@ -41,16 +41,17 @@ dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 18px;mar
 #files{list-style:none;font-size:15px}#files li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line)}#files a{color:inherit;padding:10px 0;overflow-wrap:anywhere}#files span{padding:10px 0;color:var(--dim);white-space:nowrap}
 @media(max-width:1250px){.wide{display:none}}
 @media(max-width:899px){#lib{padding:14px 16px 60px}.row{flex-wrap:nowrap;overflow-x:auto;margin-right:-16px;padding-right:16px}.row button{flex:none}td img{width:88px;height:66px}}
+#end{display:block;width:100%;margin-top:14px;padding:12px;border:1px solid var(--line);background:none;color:inherit;font:inherit;cursor:pointer}#end[hidden]{display:none}
 </style>
 <section id="lib"><div id="bar"><input id="q" type="search" placeholder="搜索名称、风格、题材" aria-label="搜索"><div class="row" id="cat" aria-label="分类"></div><div class="row" id="use" aria-label="用途"></div><div class="row" id="style" aria-label="风格"></div><p id="n" role="status"></p></div>
-<table><thead><tr><th>预览</th><th>模型</th><th>用途</th><th class="wide">风格</th><th class="wide">三角面</th></tr></thead><tbody id="rows"></tbody></table>
+<table><thead><tr><th>预览</th><th>模型</th><th>用途</th><th class="wide">风格</th><th class="wide">三角面</th></tr></thead><tbody id="rows"></tbody></table><button type="button" id="end" hidden>显示更多</button>
 <section id="info" hidden></section></section></main>
 <script>/* 贴图改用 <img> 解码，避免受限环境拦截 blob 请求 */self.createImageBitmap=undefined</script>
 <script type="module" src="gallery/model-viewer.min.js"></script>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),mb=b=>b>1e6?(b/1e6).toFixed(1)+' MB':Math.ceil(b/1e3)+' KB';
 const REPO='https://github.com/qiaob/3d-resources/blob/main/';
-let all=[],cur=null,mv=null,use='全部',sty='全部',cat='全部';
+let hits=[],shown=0,all=[],cur=null,mv=null,use='全部',sty='全部',cat='全部';
 const spinOK=!matchMedia('(prefers-reduced-motion:reduce)').matches;let spin=spinOK;
 const has3D=(()=>{try{return !!document.createElement('canvas').getContext('webgl2')}catch{return false}})();
 /* 预览区偏窄时拉远镜头，避免宽模型两侧被裁 */
@@ -60,7 +61,9 @@ const chips=(id,list,get,set)=>{$(id).innerHTML=['全部',...list].map(x=>`<butt
 const list_=()=>{const q=$('q').value.trim().toLowerCase();
  const r=all.filter(m=>(cat==='全部'||m.category===cat)&&(use==='全部'||m.use===use)&&(sty==='全部'||m.styles.includes(sty))&&(!q||[m.name,m.asset,m.note,m.category,m.summary,...m.styles,...m.themes,...m.platforms,...m.formats].join(' ').toLowerCase().includes(q)));
  $('n').textContent=r.length?`${r.length} 个模型`:'没有符合条件的模型，换个词或清除筛选试试';
- $('rows').innerHTML=r.map(m=>`<tr data-id="${esc(m.id)}" aria-selected="${m===cur}"><td><img src="${esc(m.thumb)}" alt="" loading="lazy" width="104" height="78"></td><td><button type="button" class="open">${esc(m.name)}</button><small>${esc(m.note||m.summary)}</small></td><td class="use">${esc(m.use)}<small>${esc(m.category)}</small></td><td class="wide">${m.styles.map(esc).join('、')}</td><td class="wide num">${m.triangles.toLocaleString()}</td></tr>`).join('')};
+ $('rows').innerHTML='';hits=r;shown=0;more_()};
+/* 模型有几千个，列表分批画，滚到底再接着画 */
+const more_=()=>{const r=hits.slice(shown,shown+100);shown+=r.length;$('rows').insertAdjacentHTML('beforeend',r.map(m=>`<tr data-id="${esc(m.id)}" aria-selected="${m===cur}"><td><img src="${esc(m.thumb)}" alt="" loading="lazy" width="104" height="78"></td><td><button type="button" class="open">${esc(m.name)}</button><small>${esc(m.note||m.summary)}</small></td><td class="use">${esc(m.use)}<small>${esc(m.category)}</small></td><td class="wide">${m.styles.map(esc).join('、')}</td><td class="wide num">${m.triangles.toLocaleString()}</td></tr>`).join(''));$('end').hidden=shown>=hits.length};
 const show=(m,push)=>{cur=m;document.querySelectorAll('#rows tr').forEach(t=>t.setAttribute('aria-selected',t.dataset.id===m.id));
  $('stage').style.setProperty('--stage',m.backdrop);$('title').textContent=m.name;$('sub').textContent=m.summary;$('ctl').innerHTML='';$('msg').textContent='正在载入模型，'+mb(m.size);
  mv?.remove();mv=null;$('still')?.remove();
@@ -77,7 +80,7 @@ const ctl=(m,v)=>{const c=$('ctl');c.innerHTML=(m.animations.length?`<select id=
  $('reset').onclick=()=>{v.resetTurntableRotation(0);v.cameraOrbit='auto auto auto';v.cameraTarget='auto auto auto';v.fieldOfView='auto';requestAnimationFrame(()=>{v.cameraOrbit=orbit(m)})}};
 const info=m=>{const S={风格:m.styles.join('、'),题材:m.themes.join('、'),平台:m.platforms.join('、'),状态:m.status,许可:m.license,三角面:m.triangles.toLocaleString(),...m.specs};
  $('info').hidden=false;$('info').innerHTML=`<h2>${esc(m.asset)}</h2><p>${esc(m.summary)}</p><dl>${Object.entries(S).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><ul id="files">${m.files.map(f=>`<li><a href="${REPO+f.path.split('/').map(encodeURIComponent).join('/')}" target="_blank" rel="noopener">${esc(f.path.slice(m.dir.length+1))}</a><span>${mb(f.size)}</span></li>`).join('')}</ul>`};
-$('rows').onclick=e=>{const t=e.target.closest('tr');if(t)show(all.find(m=>m.id===t.dataset.id),true)};$('q').oninput=list_;
+$('end').onclick=()=>more_();new IntersectionObserver(e=>{if(e[0].isIntersecting&&shown<hits.length)more_()},{rootMargin:'600px'}).observe($('end'));$('rows').onclick=e=>{const t=e.target.closest('tr');if(t)show(all.find(m=>m.id===t.dataset.id),true)};$('q').oninput=list_;
 const hash=()=>all.find(m=>m.id===location.hash.slice(1));addEventListener('hashchange',()=>{const m=hash();if(m&&m!==cur)show(m)});
 /* no-cache：每次都向服务器确认清单有没有更新，避免一直显示旧清单 */
 fetch('catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{all=d;const u=k=>[...new Set(d.flatMap(m=>m[k]))];const cs=[...new Set(d.map(m=>m.category))];chips('cat',cs,()=>cat,x=>cat=x);chips('use',u('use'),()=>use,x=>use=x);chips('style',u('styles'),()=>sty,x=>sty=x);cur=hash()||all[0];list_();show(cur)}).catch(()=>{$('msg').textContent='清单没有载入。本地查看请先在仓库目录运行 python3 -m http.server，再打开 http://localhost:8000'});

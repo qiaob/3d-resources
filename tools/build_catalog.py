@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""读取各资源的 meta.json，生成 catalog.json、docs/catalog.md 和 README 里的徽章与预览，并检查缺漏。只用标准库。"""
+"""读取各资源的 meta.json，生成 catalog.json、docs/catalog.md、docs/catalog/ 和 README 里的徽章与预览，并检查缺漏。只用标准库。"""
 import json, struct, sys
 from pathlib import Path
 from urllib.parse import quote
@@ -55,22 +55,38 @@ ids = [r['id'] for r in rows]
 problems += [f'模型 id 重复：{i}' for i in sorted({i for i in ids if ids.count(i) > 1})]
 (ROOT / 'catalog.json').write_text('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False) for r in rows) + '\n]\n', 'utf8')
 
-# 完整清单 docs/catalog.md
+# 完整清单：docs/catalog.md 是目录，docs/catalog/<类型>.md 是各类明细。GitHub 只显示 README 和 Markdown 的前 500 KB，所以要分页
 n_assets = len({r['dir'] for r in rows})
-out = ['# 完整清单', '', f'共 {n_assets} 个资源、{len(rows)} 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。', '', '[返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)', '']
-for use in USES.values():
-    R = [r for r in rows if r['use'] == use]
-    if not R: continue
-    out += [f'## {use}', '', '| 预览 | 模型 | 分类 | 风格 | 三角面 | 格式 | 状态 |', '|---|---|---|---|--:|---|---|']
-    for r in R:
-        sub = '' if r['name'] in r['asset'] else f'<br>属于 {r["asset"].split()[0]}'
-        out.append(f'| <a href="../{r["dir"]}"><img src="../{r["thumb"]}" width="120" alt="{r["name"]}"></a> | [{r["name"]}](../{r["dir"]}){sub} | {r["category"]} | {"、".join(r["styles"])} | {r["triangles"]:,} | {" / ".join(r["formats"])} | {r["status"]} |')
-    out.append('')
-(ROOT / 'docs' / 'catalog.md').write_text('\n'.join(out).rstrip() + '\n', 'utf8')
+PAGE = 500  # 每页最多这么多个模型
+OUT = ROOT / 'docs' / 'catalog'; OUT.mkdir(exist_ok=True)
+AUTO = '本页由 `tools/build_catalog.py` 自动生成，请不要手改。'
+kinds = {}
+for r in rows: kinds.setdefault(tuple(r['dir'].split('/')[:2]), []).append(r)
+index = ['# 完整清单', '', f'共 {n_assets} 个资源、{len(rows)} 个模型。{AUTO}', '', '[返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)', '']
+pages = {}
+for use in USES:
+    K = {c: kinds[use, c] for c in CATS if (use, c) in kinds}
+    if not K: continue
+    index += [f'## {USES[use]}', '', '| 类型 | 模型数 | 清单 |', '|---|--:|---|']
+    for c, R in K.items():
+        n = -(-len(R) // PAGE); names = [f'{c}.md' if i == 0 else f'{c}-{i + 1}.md' for i in range(n)]
+        index.append(f'| {CATS[c]} | {len(R)} | ' + ' · '.join(f'[{"查看" if n == 1 else f"第 {i + 1} 页"}](catalog/{f})' for i, f in enumerate(names)) + ' |')
+        for i, f in enumerate(names):
+            nav = '[全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)' + ''.join(f' · [第 {q + 1} 页]({g})' for q, g in enumerate(names) if q != i)
+            out = [f'# {CATS[c]}' + (f'（第 {i + 1} 页，共 {n} 页）' if n > 1 else ''), '', f'共 {len(R)} 个模型。{AUTO}', '', nav, '', '| 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |', '|---|---|---|--:|---|---|']
+            for r in R[i * PAGE:(i + 1) * PAGE]:
+                sub = '' if r['name'] in r['asset'] else f'<br>属于 {r["asset"].split()[0]}'
+                out.append(f'| <a href="../../{r["dir"]}"><img src="../../{r["thumb"]}" width="120" alt="{r["name"]}"></a> | [{r["name"]}](../../{r["dir"]}){sub} | {"、".join(r["styles"])} | {r["triangles"]:,} | {" / ".join(r["formats"])} | {r["status"]} |')
+            pages[f] = '\n'.join(out) + '\n'
+    index.append('')
+(ROOT / 'docs' / 'catalog.md').write_text('\n'.join(index).rstrip() + '\n', 'utf8')
+for f in OUT.glob('*.md'):
+    if f.name not in pages: f.unlink()
+for f, text in pages.items(): (OUT / f).write_text(text, 'utf8')
 
 # 首页：徽章和缩略图。每个资源一格，资源很少的分类合并成一组
 COLS = 5
-SHOW = 10  # 每类先显示这么多，其余折叠
+SHOW = 10  # 每类只显示这么多，其余放在完整清单里
 firsts = {}
 for r in rows: firsts.setdefault(r['dir'], r)
 groups = {}
@@ -85,14 +101,10 @@ def cell(r):
     return f'<td align="center" width="{100 // COLS}%"><a href="{r["dir"]}"><img src="{r["thumb"]}" width="100%" alt="{name}"><br>{name}</a></td>'
 grid = []
 for k, v in groups.items():
-    grid += [f'### {k}（{len(v)}）' if len(v) > SHOW else f'### {k}', '']
-    for part in (v[:SHOW], v[SHOW:]):
-        if not part: continue
-        if len(v) > SHOW and part[0] is v[SHOW]: grid += ['<details>', f'<summary>展开其余 {len(part)} 个</summary>', '']
-        grid.append('<table>')
-        for i in range(0, len(part), COLS): grid.append('<tr>' + ''.join(map(cell, part[i:i + COLS])) + '</tr>')
-        grid += ['</table>', '']
-        if len(v) > SHOW and part[0] is v[SHOW]: grid += ['</details>', '']
+    grid += [f'### {k}（{len(v)}）' if len(v) > SHOW else f'### {k}', '', '<table>']
+    for i in range(0, len(v[:SHOW]), COLS): grid.append('<tr>' + ''.join(map(cell, v[:SHOW][i:i + COLS])) + '</tr>')
+    grid += ['</table>', '']
+    if len(v) > SHOW: grid += [f'[查看全部 {len(v)} 个](docs/catalog/{v[0]["dir"].split("/")[1]}.md)', '']
 badge = lambda label, value, color: f'<img src="https://img.shields.io/badge/{quote(label)}-{quote(value)}-{color}" alt="{label} {value}">'
 CHECK = 'https://github.com/qiaob/3d-resources/actions/workflows/check.yml'
 badges = [f'<a href="{CHECK}"><img src="{CHECK}/badge.svg?branch=main" alt="检查"></a>', f'<a href="docs/catalog.md">{badge("资源", str(n_assets), "d9822b")}</a>', f'<a href="docs/catalog.md">{badge("模型", str(len(rows)), "d9822b")}</a>', badge('格式', 'GLB | FBX | STL | 3MF', '4a7c59'), f'<a href="LICENSE">{badge("协议", "MIT", "3b6ea5")}</a>']
