@@ -1,0 +1,33 @@
+{
+  "name": "简易工作台 Crude Workbench",
+  "summary": "石头和木桩拼的工作台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "生存",
+    "制作"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/craft-bench-crude.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 130.0 × 高 93.0 × 深 70.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "craft-bench-crude",
+      "name": "简易工作台",
+      "file": "model/CraftBenchCrude.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

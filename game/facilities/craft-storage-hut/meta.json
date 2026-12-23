@@ -1,0 +1,33 @@
+{
+  "name": "储物棚 Storage Lean-to",
+  "summary": "草顶储物棚",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "生存",
+    "制作"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/craft-storage-hut.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 210.0 × 高 192.4 × 深 139.8 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "craft-storage-hut",
+      "name": "储物棚",
+      "file": "model/CraftStorageHut.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

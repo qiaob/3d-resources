@@ -1,0 +1,33 @@
+{
+  "name": "兵营·一级 Barracks Lv1",
+  "summary": "出兵用的营房",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "塔防",
+    "防御塔"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tower-barracks-1.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 208.5 × 高 175.0 × 深 160.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tower-barracks-1",
+      "name": "兵营·一级",
+      "file": "model/TowerBarracks1.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

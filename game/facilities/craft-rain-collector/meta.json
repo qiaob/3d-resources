@@ -1,0 +1,33 @@
+{
+  "name": "集雨器 Rain Collector",
+  "summary": "防水布集雨桶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "生存",
+    "制作"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/craft-rain-collector.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 125.2 × 高 150.0 × 深 126.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "craft-rain-collector",
+      "name": "集雨器",
+      "file": "model/CraftRainCollector.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

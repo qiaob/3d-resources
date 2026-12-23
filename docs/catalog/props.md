@@ -1,6 +1,6 @@
 # 道具（第 1 页，共 3 页）
 
-共 1078 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1079 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 2 页](props-2.md) · [第 3 页](props-3.md)
 
@@ -224,6 +224,7 @@
 | <a href="../../game/props/corn-dog"><img src="../../game/props/corn-dog/preview/thumbs/corn-dog.jpg" width="120" alt="热狗棒"></a> | [热狗棒](../../game/props/corn-dog) | 卡通渲染 | 1,648 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/cotton-candy"><img src="../../game/props/cotton-candy/preview/thumbs/cotton-candy.jpg" width="120" alt="棉花糖"></a> | [棉花糖](../../game/props/cotton-candy) | 卡通渲染 | 10,360 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/cowboy-hat"><img src="../../game/props/cowboy-hat/preview/thumbs/cowboy-hat.jpg" width="120" alt="牛仔帽"></a> | [牛仔帽](../../game/props/cowboy-hat) | 卡通渲染 | 3,688 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/craft-stone-tools"><img src="../../game/props/craft-stone-tools/preview/thumbs/craft-stone-tools.jpg" width="120" alt="石器工具"></a> | [石器工具](../../game/props/craft-stone-tools) | 卡通渲染 | 2,360 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/crate-stack"><img src="../../game/props/crate-stack/preview/thumbs/crate-stack.jpg" width="120" alt="木箱堆"></a> | [木箱堆](../../game/props/crate-stack) | 卡通渲染 | 7,824 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/cream-puffs"><img src="../../game/props/cream-puffs/preview/thumbs/cream-puffs.jpg" width="120" alt="奶油泡芙"></a> | [奶油泡芙](../../game/props/cream-puffs) | 卡通渲染 | 7,700 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/croissant"><img src="../../game/props/croissant/preview/thumbs/croissant.jpg" width="120" alt="可颂"></a> | [可颂](../../game/props/croissant) | 卡通渲染 | 5,184 | FBX / GLB | 可用，未在引擎实测 |
@@ -505,4 +506,3 @@
 | <a href="../../game/props/icon-volume"><img src="../../game/props/icon-volume/preview/thumbs/icon-volume.jpg" width="120" alt="音量"></a> | [音量](../../game/props/icon-volume) | 卡通渲染 | 1,600 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-wind"><img src="../../game/props/icon-wind/preview/thumbs/icon-wind.jpg" width="120" alt="刮风"></a> | [刮风](../../game/props/icon-wind) | 卡通渲染 | 4,728 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/idol-golden"><img src="../../game/props/idol-golden/preview/thumbs/idol-golden.jpg" width="120" alt="黄金神像"></a> | [黄金神像](../../game/props/idol-golden) | 卡通渲染 | 1,592 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/impact-star"><img src="../../game/props/impact-star/preview/thumbs/impact-star.jpg" width="120" alt="打击特效"></a> | [打击特效](../../game/props/impact-star) | 卡通渲染 | 408 | FBX / GLB | 可用，未在引擎实测 |
