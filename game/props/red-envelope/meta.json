@@ -1,0 +1,33 @@
+{
+  "name": "红包 Red Envelope",
+  "summary": "烫金红包",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/red-envelope.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 9.0 × 高 16.7 × 深 4.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "red-envelope",
+      "name": "红包",
+      "file": "model/RedEnvelope.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

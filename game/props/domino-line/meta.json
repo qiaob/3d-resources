@@ -1,0 +1,33 @@
+{
+  "name": "多米诺骨牌 Dominoes",
+  "summary": "排成一列、正要倒下的骨牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "桌游",
+    "玩具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/domino-line.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 40.6 × 高 5.7 × 深 12.0 cm",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "domino-line",
+      "name": "多米诺骨牌",
+      "file": "model/DominoLine.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "飞行棋 Aeroplane Chess",
+  "summary": "四色飞行棋盘",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "桌游",
+    "玩具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flying-chess-board.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 41.0 × 高 2.8 × 深 41.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "flying-chess-board",
+      "name": "飞行棋",
+      "file": "model/FlyingChessBoard.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

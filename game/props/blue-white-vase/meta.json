@@ -1,0 +1,33 @@
+{
+  "name": "青花瓷瓶 Blue and White Vase",
+  "summary": "缠枝纹青花瓶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/blue-white-vase.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 27.9 × 高 46.0 × 深 27.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "blue-white-vase",
+      "name": "青花瓷瓶",
+      "file": "model/BlueWhiteVase.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

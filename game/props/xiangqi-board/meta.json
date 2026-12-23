@@ -1,0 +1,33 @@
+{
+  "name": "中国象棋 Chinese Chess",
+  "summary": "棋盘和摆好的 32 枚棋子",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "桌游",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/xiangqi-board.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 41.4 × 高 3.2 × 深 45.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "xiangqi-board",
+      "name": "中国象棋",
+      "file": "model/XiangqiBoard.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

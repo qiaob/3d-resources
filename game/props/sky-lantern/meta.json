@@ -1,0 +1,33 @@
+{
+  "name": "孔明灯 Sky Lantern",
+  "summary": "发光的孔明灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sky-lantern.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 53.3 × 高 56.0 × 深 57.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "sky-lantern",
+      "name": "孔明灯",
+      "file": "model/SkyLantern.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

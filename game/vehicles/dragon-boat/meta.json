@@ -1,0 +1,33 @@
+{
+  "name": "龙舟 Dragon Boat",
+  "summary": "端午龙舟",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dragon-boat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.35 × 高 1.60 × 深 1.92 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "dragon-boat",
+      "name": "龙舟",
+      "file": "model/DragonBoat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

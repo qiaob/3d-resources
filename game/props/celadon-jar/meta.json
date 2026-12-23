@@ -1,0 +1,33 @@
+{
+  "name": "青瓷罐 Celadon Jar",
+  "summary": "带盖青瓷罐",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/celadon-jar.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 23.3 × 高 25.6 × 深 23.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "celadon-jar",
+      "name": "青瓷罐",
+      "file": "model/CeladonJar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

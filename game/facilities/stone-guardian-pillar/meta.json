@@ -1,0 +1,33 @@
+{
+  "name": "拴马桩 Hitching Post",
+  "summary": "带石狮头的拴马石柱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stone-guardian-pillar.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 42.0 × 高 146.5 × 深 42.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "stone-guardian-pillar",
+      "name": "拴马桩",
+      "file": "model/StoneGuardianPillar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "牌坊 Paifang Gate",
+  "summary": "三间彩绘牌坊",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "建筑"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/paifang-gate.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.80 × 高 4.91 × 深 1.24 m",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "paifang-gate",
+      "name": "牌坊",
+      "file": "model/PaifangGate.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
