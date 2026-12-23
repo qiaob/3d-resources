@@ -1,0 +1,33 @@
+{
+  "name": "长柄镰刀 Scythe",
+  "summary": "弯月形长刃，收割或死神造型",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scythe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 68.4 × 高 163.3 × 深 12.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "scythe",
+      "name": "长柄镰刀",
+      "file": "model/Scythe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

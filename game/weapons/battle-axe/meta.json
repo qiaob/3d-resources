@@ -1,0 +1,33 @@
+{
+  "name": "双刃战斧 Battle Axe",
+  "summary": "两面开刃的重斧",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/battle-axe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 36.8 × 高 103.8 × 深 5.2 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "battle-axe",
+      "name": "双刃战斧",
+      "file": "model/BattleAxe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

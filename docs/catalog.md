@@ -1,6 +1,6 @@
 # 完整清单
 
-共 121 个资源、148 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 166 个资源、193 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -155,6 +155,51 @@
 | <a href="../game/vegetables/winter-melon"><img src="../game/vegetables/winter-melon/preview/thumbs/winter-melon.jpg" width="120" alt="冬瓜"></a> | [冬瓜](../game/vegetables/winter-melon) | 蔬菜 | 卡通渲染 | 4,732 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vegetables/yam"><img src="../game/vegetables/yam/preview/thumbs/yam.jpg" width="120" alt="山药"></a> | [山药](../game/vegetables/yam) | 蔬菜 | 卡通渲染 | 9,792 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vegetables/zucchini"><img src="../game/vegetables/zucchini/preview/thumbs/zucchini.jpg" width="120" alt="西葫芦"></a> | [西葫芦](../game/vegetables/zucchini) | 蔬菜 | 卡通渲染 | 4,120 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/arrow"><img src="../game/weapons/arrow/preview/thumbs/arrow.jpg" width="120" alt="箭"></a> | [箭](../game/weapons/arrow) | 武器 | 卡通渲染 | 352 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/baseball-bat"><img src="../game/weapons/baseball-bat/preview/thumbs/baseball-bat.jpg" width="120" alt="棒球棍"></a> | [棒球棍](../game/weapons/baseball-bat) | 武器 | 卡通渲染 | 1,148 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/battle-axe"><img src="../game/weapons/battle-axe/preview/thumbs/battle-axe.jpg" width="120" alt="双刃战斧"></a> | [双刃战斧](../game/weapons/battle-axe) | 武器 | 卡通渲染 | 3,740 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/boomerang"><img src="../game/weapons/boomerang/preview/thumbs/boomerang.jpg" width="120" alt="回旋镖"></a> | [回旋镖](../game/weapons/boomerang) | 武器 | 卡通渲染 | 336 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/bow"><img src="../game/weapons/bow/preview/thumbs/bow.jpg" width="120" alt="长弓"></a> | [长弓](../game/weapons/bow) | 武器 | 卡通渲染 | 3,784 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/buckler"><img src="../game/weapons/buckler/preview/thumbs/buckler.jpg" width="120" alt="小圆盾"></a> | [小圆盾](../game/weapons/buckler) | 武器 | 卡通渲染 | 2,116 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/crossbow"><img src="../game/weapons/crossbow/preview/thumbs/crossbow.jpg" width="120" alt="弩"></a> | [弩](../game/weapons/crossbow) | 武器 | 卡通渲染 | 2,336 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/dadao"><img src="../game/weapons/dadao/preview/thumbs/dadao.jpg" width="120" alt="大刀"></a> | [大刀](../game/weapons/dadao) | 武器 | 卡通渲染 | 1,872 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/dagger"><img src="../game/weapons/dagger/preview/thumbs/dagger.jpg" width="120" alt="匕首"></a> | [匕首](../game/weapons/dagger) | 武器 | 卡通渲染 | 2,360 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/flail"><img src="../game/weapons/flail/preview/thumbs/flail.jpg" width="120" alt="链锤"></a> | [链锤](../game/weapons/flail) | 武器 | 卡通渲染 | 3,960 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/greatsword"><img src="../game/weapons/greatsword/preview/thumbs/greatsword.jpg" width="120" alt="巨剑"></a> | [巨剑](../game/weapons/greatsword) | 武器 | 卡通渲染 | 4,192 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/guandao"><img src="../game/weapons/guandao/preview/thumbs/guandao.jpg" width="120" alt="关刀"></a> | [关刀](../game/weapons/guandao) | 武器 | 卡通渲染 | 2,432 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/halberd"><img src="../game/weapons/halberd/preview/thumbs/halberd.jpg" width="120" alt="长戟"></a> | [长戟](../game/weapons/halberd) | 武器 | 卡通渲染 | 600 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/hatchet"><img src="../game/weapons/hatchet/preview/thumbs/hatchet.jpg" width="120" alt="手斧"></a> | [手斧](../game/weapons/hatchet) | 武器 | 卡通渲染 | 1,140 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/iron-staff"><img src="../game/weapons/iron-staff/preview/thumbs/iron-staff.jpg" width="120" alt="镶金铁棍"></a> | [镶金铁棍](../game/weapons/iron-staff) | 武器 | 卡通渲染 | 3,592 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/ji-halberd"><img src="../game/weapons/ji-halberd/preview/thumbs/ji-halberd.jpg" width="120" alt="方天画戟"></a> | [方天画戟](../game/weapons/ji-halberd) | 武器 | 卡通渲染 | 2,792 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/jian"><img src="../game/weapons/jian/preview/thumbs/jian.jpg" width="120" alt="汉剑"></a> | [汉剑](../game/weapons/jian) | 武器 | 卡通渲染 | 4,104 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/katana"><img src="../game/weapons/katana/preview/thumbs/katana.jpg" width="120" alt="武士刀"></a> | [武士刀](../game/weapons/katana) | 武器 | 卡通渲染 | 2,432 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/kite-shield"><img src="../game/weapons/kite-shield/preview/thumbs/kite-shield.jpg" width="120" alt="鸢形盾"></a> | [鸢形盾](../game/weapons/kite-shield) | 武器 | 卡通渲染 | 1,216 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/kunai"><img src="../game/weapons/kunai/preview/thumbs/kunai.jpg" width="120" alt="苦无"></a> | [苦无](../game/weapons/kunai) | 武器 | 卡通渲染 | 3,464 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/longsword"><img src="../game/weapons/longsword/preview/thumbs/longsword.jpg" width="120" alt="长剑"></a> | [长剑](../game/weapons/longsword) | 武器 | 卡通渲染 | 2,896 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/mace"><img src="../game/weapons/mace/preview/thumbs/mace.jpg" width="120" alt="钉头锤"></a> | [钉头锤](../game/weapons/mace) | 武器 | 卡通渲染 | 3,420 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/magic-staff"><img src="../game/weapons/magic-staff/preview/thumbs/magic-staff.jpg" width="120" alt="法杖"></a> | [法杖](../game/weapons/magic-staff) | 武器 | 卡通渲染 | 4,008 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/magic-wand"><img src="../game/weapons/magic-wand/preview/thumbs/magic-wand.jpg" width="120" alt="魔法棒"></a> | [魔法棒](../game/weapons/magic-wand) | 武器 | 卡通渲染 | 1,256 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/nunchaku"><img src="../game/weapons/nunchaku/preview/thumbs/nunchaku.jpg" width="120" alt="双节棍"></a> | [双节棍](../game/weapons/nunchaku) | 武器 | 卡通渲染 | 3,936 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/quiver"><img src="../game/weapons/quiver/preview/thumbs/quiver.jpg" width="120" alt="箭袋"></a> | [箭袋](../game/weapons/quiver) | 武器 | 卡通渲染 | 3,760 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/rapier"><img src="../game/weapons/rapier/preview/thumbs/rapier.jpg" width="120" alt="刺剑"></a> | [刺剑](../game/weapons/rapier) | 武器 | 卡通渲染 | 4,264 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/round-bomb"><img src="../game/weapons/round-bomb/preview/thumbs/round-bomb.jpg" width="120" alt="圆炸弹"></a> | [圆炸弹](../game/weapons/round-bomb) | 武器 | 卡通渲染 | 2,320 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/round-shield"><img src="../game/weapons/round-shield/preview/thumbs/round-shield.jpg" width="120" alt="圆盾"></a> | [圆盾](../game/weapons/round-shield) | 武器 | 卡通渲染 | 4,548 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/scimitar"><img src="../game/weapons/scimitar/preview/thumbs/scimitar.jpg" width="120" alt="弯刀"></a> | [弯刀](../game/weapons/scimitar) | 武器 | 卡通渲染 | 2,904 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/scythe"><img src="../game/weapons/scythe/preview/thumbs/scythe.jpg" width="120" alt="长柄镰刀"></a> | [长柄镰刀](../game/weapons/scythe) | 武器 | 卡通渲染 | 2,308 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/short-sword"><img src="../game/weapons/short-sword/preview/thumbs/short-sword.jpg" width="120" alt="短剑"></a> | [短剑](../game/weapons/short-sword) | 武器 | 卡通渲染 | 2,720 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/shuriken"><img src="../game/weapons/shuriken/preview/thumbs/shuriken.jpg" width="120" alt="手里剑"></a> | [手里剑](../game/weapons/shuriken) | 武器 | 卡通渲染 | 568 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/slingshot"><img src="../game/weapons/slingshot/preview/thumbs/slingshot.jpg" width="120" alt="弹弓"></a> | [弹弓](../game/weapons/slingshot) | 武器 | 卡通渲染 | 2,008 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/spear"><img src="../game/weapons/spear/preview/thumbs/spear.jpg" width="120" alt="长枪"></a> | [长枪](../game/weapons/spear) | 武器 | 卡通渲染 | 520 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/spiked-club"><img src="../game/weapons/spiked-club/preview/thumbs/spiked-club.jpg" width="120" alt="狼牙棒"></a> | [狼牙棒](../game/weapons/spiked-club) | 武器 | 卡通渲染 | 1,812 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/three-section-staff"><img src="../game/weapons/three-section-staff/preview/thumbs/three-section-staff.jpg" width="120" alt="三节棍"></a> | [三节棍](../game/weapons/three-section-staff) | 武器 | 卡通渲染 | 3,384 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/throwing-knife"><img src="../game/weapons/throwing-knife/preview/thumbs/throwing-knife.jpg" width="120" alt="飞刀"></a> | [飞刀](../game/weapons/throwing-knife) | 武器 | 卡通渲染 | 896 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/tower-shield"><img src="../game/weapons/tower-shield/preview/thumbs/tower-shield.jpg" width="120" alt="塔盾"></a> | [塔盾](../game/weapons/tower-shield) | 武器 | 卡通渲染 | 3,732 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/trident"><img src="../game/weapons/trident/preview/thumbs/trident.jpg" width="120" alt="三叉戟"></a> | [三叉戟](../game/weapons/trident) | 武器 | 卡通渲染 | 2,944 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/warhammer"><img src="../game/weapons/warhammer/preview/thumbs/warhammer.jpg" width="120" alt="战锤"></a> | [战锤](../game/weapons/warhammer) | 武器 | 卡通渲染 | 4,012 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/weapon-rack"><img src="../game/weapons/weapon-rack/preview/thumbs/weapon-rack.jpg" width="120" alt="兵器架"></a> | [兵器架](../game/weapons/weapon-rack) | 武器 | 卡通渲染 | 4,016 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/whip"><img src="../game/weapons/whip/preview/thumbs/whip.jpg" width="120" alt="长鞭"></a> | [长鞭](../game/weapons/whip) | 武器 | 卡通渲染 | 4,368 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/wooden-club"><img src="../game/weapons/wooden-club/preview/thumbs/wooden-club.jpg" width="120" alt="木棒"></a> | [木棒](../game/weapons/wooden-club) | 武器 | 卡通渲染 | 1,988 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/weapons/wooden-staff"><img src="../game/weapons/wooden-staff/preview/thumbs/wooden-staff.jpg" width="120" alt="木棍"></a> | [木棍](../game/weapons/wooden-staff) | 武器 | 卡通渲染 | 1,576 | FBX / GLB | 可用，未在引擎实测 |
 
 ## 3D 打印
 

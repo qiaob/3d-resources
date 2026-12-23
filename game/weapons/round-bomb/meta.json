@@ -1,0 +1,33 @@
+{
+  "name": "圆炸弹 Round Bomb",
+  "summary": "卡通黑炸弹，引线冒火花",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "童话",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/round-bomb.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.8 × 高 29.1 × 深 22.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "round-bomb",
+      "name": "圆炸弹",
+      "file": "model/RoundBomb.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

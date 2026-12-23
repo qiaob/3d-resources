@@ -1,0 +1,33 @@
+{
+  "name": "长剑 Longsword",
+  "summary": "双手可握的直剑，十字护手",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/longsword.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.0 × 高 111.0 × 深 4.8 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "longsword",
+      "name": "长剑",
+      "file": "model/Longsword.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
