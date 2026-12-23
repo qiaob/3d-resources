@@ -1,0 +1,33 @@
+{
+  "name": "儿童玩具厨房 Toy Kitchen",
+  "summary": "过家家小厨房",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "儿童"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/toy-kitchen.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 84.0 × 高 92.0 × 深 35.4 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "toy-kitchen",
+      "name": "儿童玩具厨房",
+      "file": "model/ToyKitchen.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

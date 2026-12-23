@@ -1,0 +1,33 @@
+{
+  "name": "四柱床 Four-poster Bed",
+  "summary": "带纱帐的四柱大床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "卧室"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/four-poster-bed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 194.6 × 高 220.5 × 深 232.0 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "four-poster-bed",
+      "name": "四柱床",
+      "file": "model/FourPosterBed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

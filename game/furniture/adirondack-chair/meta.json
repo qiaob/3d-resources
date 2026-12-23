@@ -1,0 +1,33 @@
+{
+  "name": "阿迪朗达克椅 Adirondack Chair",
+  "summary": "宽扶手户外木躺椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/adirondack-chair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 78.0 × 高 111.0 × 深 102.5 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "adirondack-chair",
+      "name": "阿迪朗达克椅",
+      "file": "model/AdirondackChair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

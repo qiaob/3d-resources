@@ -1,0 +1,33 @@
+{
+  "name": "农家长桌 Farmhouse Table",
+  "summary": "X 腿长木桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "乡村"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/table-farmhouse.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 94.3 × 深 86.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "table-farmhouse",
+      "name": "农家长桌",
+      "file": "model/TableFarmhouse.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

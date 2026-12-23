@@ -1,0 +1,33 @@
+{
+  "name": "首饰柜 Jewelry Armoire",
+  "summary": "穿衣镜首饰柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "卧室"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/jewelry-armoire.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 41.6 × 高 161.9 × 深 43.3 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "jewelry-armoire",
+      "name": "首饰柜",
+      "file": "model/JewelryArmoire.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "温莎椅 Windsor Chair",
+  "summary": "细棍靠背木椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "餐厅"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chair-windsor.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 49.0 × 高 105.6 × 深 50.4 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "chair-windsor",
+      "name": "温莎椅",
+      "file": "model/ChairWindsor.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

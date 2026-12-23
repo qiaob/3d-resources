@@ -1,0 +1,33 @@
+{
+  "name": "儿童帐篷 Kids Teepee",
+  "summary": "星星灯印第安小帐篷",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "儿童"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kids-tent-teepee.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 110.0 × 高 173.5 × 深 110.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "kids-tent-teepee",
+      "name": "儿童帐篷",
+      "file": "model/KidsTentTeepee.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

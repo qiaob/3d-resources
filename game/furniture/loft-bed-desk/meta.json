@@ -1,0 +1,33 @@
+{
+  "name": "高架床书桌 Loft Bed with Desk",
+  "summary": "下铺书桌的高架床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "卧室"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/loft-bed-desk.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 204.0 × 高 175.0 × 深 102.0 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "loft-bed-desk",
+      "name": "高架床书桌",
+      "file": "model/LoftBedDesk.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

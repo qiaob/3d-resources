@@ -1,0 +1,33 @@
+{
+  "name": "L 形布艺沙发 Sectional Sofa",
+  "summary": "带贵妃位的 L 形沙发",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "客厅"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sofa-modern-l.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 241.0 × 高 80.0 × 深 158.5 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "sofa-modern-l",
+      "name": "L 形布艺沙发",
+      "file": "model/SofaModernL.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

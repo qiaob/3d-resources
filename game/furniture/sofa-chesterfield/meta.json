@@ -1,0 +1,33 @@
+{
+  "name": "拉扣皮沙发 Chesterfield Sofa",
+  "summary": "拉扣真皮沙发",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "客厅"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sofa-chesterfield.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.5 × 高 82.0 × 深 82.2 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "sofa-chesterfield",
+      "name": "拉扣皮沙发",
+      "file": "model/SofaChesterfield.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

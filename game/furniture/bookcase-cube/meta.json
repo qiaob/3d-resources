@@ -1,0 +1,33 @@
+{
+  "name": "格子柜 Cube Bookcase",
+  "summary": "九宫格展示柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "客厅"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bookcase-cube.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 120.0 × 高 121.0 × 深 34.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "bookcase-cube",
+      "name": "格子柜",
+      "file": "model/BookcaseCube.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

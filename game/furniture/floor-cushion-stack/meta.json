@@ -1,0 +1,33 @@
+{
+  "name": "坐垫堆 Floor Cushions",
+  "summary": "几何纹地垫",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "客厅"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/floor-cushion-stack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 63.1 × 高 38.8 × 深 63.1 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "floor-cushion-stack",
+      "name": "坐垫堆",
+      "file": "model/FloorCushionStack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
