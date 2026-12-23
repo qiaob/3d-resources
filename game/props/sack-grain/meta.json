@@ -1,0 +1,33 @@
+{
+  "name": "粮食袋 Grain Sack",
+  "summary": "敞口布袋，装满麦粒",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "容器",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sack-grain.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 53.0 × 高 49.3 × 深 53.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "sack-grain",
+      "name": "粮食袋",
+      "file": "model/SackGrain.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

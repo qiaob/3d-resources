@@ -1,0 +1,33 @@
+{
+  "name": "魔力水晶 Mana Crystal",
+  "summary": "发光的蓝色水晶簇",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "拾取物",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mana-crystal.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.6 × 高 29.3 × 深 22.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mana-crystal",
+      "name": "魔力水晶",
+      "file": "model/ManaCrystal.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

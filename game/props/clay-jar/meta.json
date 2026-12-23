@@ -1,0 +1,33 @@
+{
+  "name": "封口坛子 Sealed Jar",
+  "summary": "红布封口的酒坛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "容器",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/clay-jar.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 46.0 × 高 47.5 × 深 46.7 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "clay-jar",
+      "name": "封口坛子",
+      "file": "model/ClayJar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

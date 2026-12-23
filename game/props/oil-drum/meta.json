@@ -1,0 +1,33 @@
+{
+  "name": "铁油桶 Oil Drum",
+  "summary": "蓝色工业铁桶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "容器",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/oil-drum.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 59.0 × 高 88.0 × 深 59.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "oil-drum",
+      "name": "铁油桶",
+      "file": "model/OilDrum.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
