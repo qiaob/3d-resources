@@ -1,0 +1,33 @@
+{
+  "name": "复合弓 Compound Bow",
+  "summary": "带滑轮的现代复合弓",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "现代"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bow-compound.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.0 × 高 108.0 × 深 3.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "bow-compound",
+      "name": "复合弓",
+      "file": "model/BowCompound.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

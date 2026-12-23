@@ -1,0 +1,33 @@
+{
+  "name": "冰冻枪 Freeze Ray",
+  "summary": "喷冰的蓝色光线枪",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "科幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/freeze-ray.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 13.8 × 高 30.8 × 深 54.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "freeze-ray",
+      "name": "冰冻枪",
+      "file": "model/FreezeRay.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

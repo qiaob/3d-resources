@@ -1,0 +1,33 @@
+{
+  "name": "连弩 Repeating Crossbow",
+  "summary": "带弹匣的连发弩",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crossbow-repeating.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 65.4 × 高 35.3 × 深 62.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "crossbow-repeating",
+      "name": "连弩",
+      "file": "model/CrossbowRepeating.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

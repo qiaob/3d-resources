@@ -1,0 +1,33 @@
+{
+  "name": "燃烧瓶 Fire Bottle",
+  "summary": "插着火布条的瓶子",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "投掷"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/molotov-toon.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.4 × 高 28.0 × 深 6.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "molotov-toon",
+      "name": "燃烧瓶",
+      "file": "model/MolotovToon.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
