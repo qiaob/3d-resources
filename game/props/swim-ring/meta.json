@@ -1,0 +1,33 @@
+{
+  "name": "游泳圈 Swim Ring",
+  "summary": "甜甜圈花纹游泳圈",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海滩",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/swim-ring.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 86.3 × 高 23.3 × 深 86.3 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "swim-ring",
+      "name": "游泳圈",
+      "file": "model/SwimRing.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

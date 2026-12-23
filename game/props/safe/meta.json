@@ -1,0 +1,33 @@
+{
+  "name": "保险箱 Safe",
+  "summary": "带密码盘的保险箱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "办公",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/safe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 55.0 × 高 63.0 × 深 56.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "safe",
+      "name": "保险箱",
+      "file": "model/Safe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

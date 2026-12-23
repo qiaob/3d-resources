@@ -1,0 +1,33 @@
+{
+  "name": "圣诞树 Christmas Tree",
+  "summary": "挂满彩球和星星的圣诞树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/christmas-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 148.9 × 高 224.0 × 深 148.7 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "christmas-tree",
+      "name": "圣诞树",
+      "file": "model/ChristmasTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

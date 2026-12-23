@@ -1,0 +1,33 @@
+{
+  "name": "保冷箱 Cooler Box",
+  "summary": "装着冰块和饮料的保冷箱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海滩",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cooler-box.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 61.2 × 高 65.0 × 深 43.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "cooler-box",
+      "name": "保冷箱",
+      "file": "model/CoolerBox.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "围棋 Go Board",
+  "summary": "19 路围棋盘和棋罐",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/go-board.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 63.4 × 高 16.0 × 深 46.0 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "go-board",
+      "name": "围棋",
+      "file": "model/GoBoard.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
