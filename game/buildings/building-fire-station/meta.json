@@ -1,0 +1,33 @@
+{
+  "name": "消防站 Fire Station",
+  "summary": "双车库红砖消防站",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/building-fire-station.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 11.30 × 高 11.20 × 深 8.74 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "building-fire-station",
+      "name": "消防站",
+      "file": "model/BuildingFireStation.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

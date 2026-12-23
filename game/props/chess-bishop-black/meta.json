@@ -1,0 +1,33 @@
+{
+  "name": "国际象棋（黑象） Chess Bishop (Black)",
+  "summary": "国际象棋黑方的象，按标准棋子比例",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "玩具",
+    "棋类"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chess-bishop-black.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.0 × 高 7.5 × 深 4.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "chess-bishop-black",
+      "name": "国际象棋（黑象）",
+      "file": "model/ChessBishopBlack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

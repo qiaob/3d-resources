@@ -1,0 +1,33 @@
+{
+  "name": "花店 Flower Shop",
+  "summary": "门口摆满鲜花的花店",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/building-flower-shop.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.50 × 高 6.35 × 深 5.80 m",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "building-flower-shop",
+      "name": "花店",
+      "file": "model/BuildingFlowerShop.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

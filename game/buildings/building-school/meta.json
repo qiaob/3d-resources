@@ -1,0 +1,33 @@
+{
+  "name": "学校 School",
+  "summary": "带钟楼和旗杆的学校",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "学校"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/building-school.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 16.24 × 高 10.62 × 深 10.82 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "building-school",
+      "name": "学校",
+      "file": "model/BuildingSchool.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

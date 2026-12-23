@@ -1,0 +1,33 @@
+{
+  "name": "摩天大楼 Skyscraper",
+  "summary": "收分尖顶的摩天大楼",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/building-skyscraper.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 13.40 × 高 69.00 × 深 14.70 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "building-skyscraper",
+      "name": "摩天大楼",
+      "file": "model/BuildingSkyscraper.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "锁门 Locked Gate",
+  "summary": "需要钥匙的石拱锁门，两扇门可开",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "机关"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/door-key-lock.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 270.0 × 高 295.0 × 深 56.0 cm",
+    "碰撞体": "5 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "door-key-lock",
+      "name": "锁门",
+      "file": "model/DoorKeyLock.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
