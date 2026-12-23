@@ -1,0 +1,33 @@
+{
+  "name": "轮胎 Tire",
+  "summary": "平放的旧轮胎",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "道具",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tire.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 69.4 × 高 20.0 × 深 69.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tire",
+      "name": "轮胎",
+      "file": "model/Tire.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

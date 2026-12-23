@@ -1,0 +1,33 @@
+{
+  "name": "煤气罐 Gas Cylinder",
+  "summary": "蓝色煤气罐",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "道具",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gas-cylinder.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 33.2 × 高 58.0 × 深 33.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "gas-cylinder",
+      "name": "煤气罐",
+      "file": "model/GasCylinder.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

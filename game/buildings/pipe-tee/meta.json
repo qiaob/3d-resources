@@ -1,0 +1,33 @@
+{
+  "name": "管道（三通） Pipe Tee",
+  "summary": "三通管",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工业",
+    "模块"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pipe-tee.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 102.0 × 高 67.8 × 深 34.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "pipe-tee",
+      "name": "管道（三通）",
+      "file": "model/PipeTee.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "无人机 Quadcopter Drone",
+  "summary": "四旋翼无人机，桨叶可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科幻",
+    "数码"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/drone-quad.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 58.3 × 高 15.5 × 深 64.0 cm",
+    "碰撞体": "6 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "drone-quad",
+      "name": "无人机",
+      "file": "model/DroneQuad.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

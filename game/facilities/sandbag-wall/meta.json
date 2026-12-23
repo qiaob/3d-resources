@@ -1,0 +1,33 @@
+{
+  "name": "沙袋掩体 Sandbag Wall",
+  "summary": "弧形沙袋掩体",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "军事",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sandbag-wall.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 239.1 × 高 58.5 × 深 72.9 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "sandbag-wall",
+      "name": "沙袋掩体",
+      "file": "model/SandbagWall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

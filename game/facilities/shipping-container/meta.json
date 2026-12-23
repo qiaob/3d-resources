@@ -1,0 +1,33 @@
+{
+  "name": "集装箱 Shipping Container",
+  "summary": "6 m 集装箱，门在前面",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工业",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shipping-container.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.44 × 高 2.59 × 深 6.05 m",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "shipping-container",
+      "name": "集装箱",
+      "file": "model/ShippingContainer.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

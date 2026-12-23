@@ -1,0 +1,33 @@
+{
+  "name": "脚手架 Scaffolding",
+  "summary": "单层脚手架，可叠放",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工业",
+    "建筑"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scaffolding.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 202.0 × 高 200.0 × 深 102.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "scaffolding",
+      "name": "脚手架",
+      "file": "model/Scaffolding.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

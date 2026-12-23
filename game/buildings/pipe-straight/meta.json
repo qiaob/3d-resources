@@ -1,0 +1,33 @@
+{
+  "name": "管道（直） Pipe Straight",
+  "summary": "1 m 直管，两端法兰",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工业",
+    "模块"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pipe-straight.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 102.0 × 高 33.7 × 深 34.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "pipe-straight",
+      "name": "管道（直）",
+      "file": "model/PipeStraight.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
