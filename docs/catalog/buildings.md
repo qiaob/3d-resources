@@ -1,6 +1,6 @@
 # 建筑
 
-共 349 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 350 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -168,6 +168,7 @@
 | <a href="../../game/buildings/hex-volcano"><img src="../../game/buildings/hex-volcano/preview/thumbs/hex-volcano.jpg" width="120" alt="六角火山"></a> | [六角火山](../../game/buildings/hex-volcano) | 卡通渲染 | 1,636 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/hex-water"><img src="../../game/buildings/hex-water/preview/thumbs/hex-water.jpg" width="120" alt="六角水面"></a> | [六角水面](../../game/buildings/hex-water) | 卡通渲染 | 840 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/hex-woods"><img src="../../game/buildings/hex-woods/preview/thumbs/hex-woods.jpg" width="120" alt="六角阔叶林"></a> | [六角阔叶林](../../game/buildings/hex-woods) | 卡通渲染 | 4,208 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/horse-stall-gate"><img src="../../game/buildings/horse-stall-gate/preview/thumbs/horse-stall-gate.jpg" width="120" alt="马厩栅门"></a> | [马厩栅门](../../game/buildings/horse-stall-gate) | 卡通渲染 | 1,308 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/hotel-grand"><img src="../../game/buildings/hotel-grand/preview/thumbs/hotel-grand.jpg" width="120" alt="大酒店"></a> | [大酒店](../../game/buildings/hotel-grand) | 卡通渲染 | 3,436 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/house-ruined"><img src="../../game/buildings/house-ruined/preview/thumbs/house-ruined.jpg" width="120" alt="废弃小屋"></a> | [废弃小屋](../../game/buildings/house-ruined) | 卡通渲染 | 5,780 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/house-suburban"><img src="../../game/buildings/house-suburban/preview/thumbs/house-suburban.jpg" width="120" alt="郊区住宅"></a> | [郊区住宅](../../game/buildings/house-suburban) | 卡通渲染 | 30,896 | FBX / GLB | 可用，未在引擎实测 |

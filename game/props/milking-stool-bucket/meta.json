@@ -1,0 +1,33 @@
+{
+  "name": "挤奶凳和奶桶 Milking Stool and Pail",
+  "summary": "三脚凳和一桶牛奶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "养殖"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/milking-stool-bucket.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 71.6 × 高 41.9 × 深 36.7 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "milking-stool-bucket",
+      "name": "挤奶凳和奶桶",
+      "file": "model/MilkingStoolBucket.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "剪羊毛套装 Sheep Shearing Set",
+  "summary": "羊毛堆、篮子和羊毛剪",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "养殖"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sheep-shearing-set.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 95.4 × 高 43.2 × 深 69.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "sheep-shearing-set",
+      "name": "剪羊毛套装",
+      "file": "model/SheepShearingSet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
