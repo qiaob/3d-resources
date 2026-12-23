@@ -1,0 +1,33 @@
+{
+  "name": "潮汐水洼 Tide Pool",
+  "summary": "有海星和海葵的潮池",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "海滩"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beach-tide-pool.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 175.0 × 高 35.3 × 深 167.3 cm",
+    "碰撞体": "11 个凸包"
+  },
+  "models": [
+    {
+      "id": "beach-tide-pool",
+      "name": "潮汐水洼",
+      "file": "model/BeachTidePool.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

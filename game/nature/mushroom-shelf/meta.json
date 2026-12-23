@@ -1,0 +1,33 @@
+{
+  "name": "层孔菌 Shelf Fungus",
+  "summary": "长在树桩上的层孔菌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "蘑菇"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mushroom-shelf.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 60.6 × 高 59.5 × 深 57.1 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mushroom-shelf",
+      "name": "层孔菌",
+      "file": "model/MushroomShelf.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "绣球花丛 Hydrangea Bush",
+  "summary": "蓝紫大绣球花丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "灌木"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bush-hydrangea-big.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 145.7 × 高 90.4 × 深 98.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "bush-hydrangea-big",
+      "name": "绣球花丛",
+      "file": "model/BushHydrangeaBig.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

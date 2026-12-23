@@ -1,0 +1,33 @@
+{
+  "name": "山崖石阶 Cliff Stairs",
+  "summary": "通往崖顶的石阶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "悬崖"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cliff-stairs.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 213.2 × 高 214.0 × 深 211.0 cm",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "cliff-stairs",
+      "name": "山崖石阶",
+      "file": "model/CliffStairs.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

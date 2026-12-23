@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-2686-d9822b" alt="资源 2686"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-2713-d9822b" alt="模型 2713"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-2742-d9822b" alt="资源 2742"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-2769-d9822b" alt="模型 2769"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -124,14 +124,14 @@
 
 [查看全部 128 个](docs/catalog/vehicles.md)
 
-### 自然（222）
+### 自然（278）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/nature/acacia-tree"><img src="game/nature/acacia-tree/preview/thumbs/acacia-tree.jpg" width="100%" alt="金合欢树"><br>金合欢树</a></td><td align="center" width="20%"><a href="game/nature/alien-egg-cluster"><img src="game/nature/alien-egg-cluster/preview/thumbs/alien-egg-cluster.jpg" width="100%" alt="外星卵"><br>外星卵</a></td><td align="center" width="20%"><a href="game/nature/alien-plant"><img src="game/nature/alien-plant/preview/thumbs/alien-plant.jpg" width="100%" alt="外星植物"><br>外星植物</a></td><td align="center" width="20%"><a href="game/nature/aloe-vera"><img src="game/nature/aloe-vera/preview/thumbs/aloe-vera.jpg" width="100%" alt="芦荟"><br>芦荟</a></td><td align="center" width="20%"><a href="game/nature/anemone"><img src="game/nature/anemone/preview/thumbs/anemone.jpg" width="100%" alt="海葵"><br>海葵</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/nature/animal-skull"><img src="game/nature/animal-skull/preview/thumbs/animal-skull.jpg" width="100%" alt="兽骨头颅"><br>兽骨头颅</a></td><td align="center" width="20%"><a href="game/nature/apple-tree"><img src="game/nature/apple-tree/preview/thumbs/apple-tree.jpg" width="100%" alt="苹果树"><br>苹果树</a></td><td align="center" width="20%"><a href="game/nature/ash-tree"><img src="game/nature/ash-tree/preview/thumbs/ash-tree.jpg" width="100%" alt="焦枯树"><br>焦枯树</a></td><td align="center" width="20%"><a href="game/nature/bamboo-clump"><img src="game/nature/bamboo-clump/preview/thumbs/bamboo-clump.jpg" width="100%" alt="竹丛"><br>竹丛</a></td><td align="center" width="20%"><a href="game/nature/banana-tree"><img src="game/nature/banana-tree/preview/thumbs/banana-tree.jpg" width="100%" alt="香蕉树"><br>香蕉树</a></td></tr>
 </table>
 
-[查看全部 222 个](docs/catalog/nature.md)
+[查看全部 278 个](docs/catalog/nature.md)
 
 ### 水果（50）
 

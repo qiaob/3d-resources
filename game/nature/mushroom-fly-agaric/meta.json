@@ -1,0 +1,33 @@
+{
+  "name": "毒蝇伞 Fly Agaric",
+  "summary": "三朵红白蘑菇",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "蘑菇"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mushroom-fly-agaric.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 51.8 × 高 33.6 × 深 47.4 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "mushroom-fly-agaric",
+      "name": "毒蝇伞",
+      "file": "model/MushroomFlyAgaric.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
