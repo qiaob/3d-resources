@@ -60,7 +60,7 @@ BODY={'toddler':(.95,.5,True,.98,1.06,.392,.24,.85,(.80,.0085),1.05,.95,.036),'c
  'elder-male':(1.69,.10,False,.72,.94,.420,.80,.70,(1.15,.0175),1.0,1.03,.050),'elder-female':(1.55,.92,True,.70,.94,.418,.55,.80,(1.02,.0105),1.03,.98,.043)}
 NAMES={'toddler':'幼儿','child':'儿童','teen-male':'少年男','teen-female':'少年女','adult-male':'成年男','adult-female':'成年女','elder-male':'老年男','elder-female':'老年女'}
 PRESETS=list(BODY); STYLE_NAMES={'anime':'动漫','chibi':'Q 版'}
-HAIR={'toddler':('tuft','#6b4a38'),'child':('bob','#3f3431'),'teen-male':('short','#6a5140'),'teen-female':('long','#4a3a4c'),'adult-male':('short','#54443c'),'adult-female':('bob','#9a6242'),'elder-male':('receding','#c9c5c0'),'elder-female':('bun','#bdb8b6')}
+HAIR={'toddler':('tuft0','#6b4a38'),'child':('bob','#3f3431'),'teen-male':('short0','#6a5140'),'teen-female':('long','#4a3a4c'),'adult-male':('short0','#54443c'),'adult-female':('bob','#9a6242'),'elder-male':('receding0','#c9c5c0'),'elder-female':('bun','#bdb8b6')}
 def toon(name,style):
     """写实比例表 → 卡通比例。先在表格的身高下改比例，最后由 sc 整体缩放到目标身高"""
     H1,fm,fem,eh,ew,ey,nz,la,br,ck,jw,mo=BODY[name]; c=STYLES[style][name]; B=mix(male(),female(),fm); B['shorts']=3; B['sleeve']=0; J=B['J']; H=J['chin']+B['hh']; hh=H/c['heads']; young=c['st']>0; big=style=='chibi'
@@ -77,7 +77,12 @@ def toon(name,style):
     old=name[:5]=='elder'; eyew=(.232 if fem else .222)*ew; eyeh=((.215 if fem else .178)+(.012 if big else 0))*eh
     B['head']=dict(toon=1.,jaw=jw,cheek=ck*(1.02 if big else 1),nose=nz,brow=0 if fem else .006,ear=.92*(1.12 if old else 1),eye=(.168,ey,eyew,eyeh),tilt=-.02 if old else (.05 if fem else .03),mouth=(.138,mo))
     B['iris']=((.078 if fem else .072)*ew,(.112 if fem else .094)*(eh if not old else .82)); B['lash']=la; B['brow']=(br[0],.600 if fem else .572,br[1]); B['sc']=H1/H; B['name']=name; B['style']=style
-    B['blush']=dict(toddler=.55,child=.45).get(name,.28 if fem else .12); B['old']=old; return B
+    B['blush']=dict(toddler=.55,child=.45).get(name,dict(toddler=.50,child=.40).get(name.split('-')[0],.28 if fem else .12)); B['old']=old; return B
+BODY.update({'toddler-boy':(.96,.35,False,1.12,1.04,.392,.26,.70,(.78,.0105),1.05,.97,.036),'toddler-girl':(.94,.65,True,1.0,1.08,.392,.22,1.05,(.80,.0075),1.05,.93,.035),
+ 'child-boy':(1.23,.35,False,1.14,1.02,.402,.32,.80,(.92,.0115),1.03,.95,.040),'child-girl':(1.21,.65,True,1.02,1.05,.402,.28,1.15,(.90,.0080),1.03,.91,.038)})
+for _s in STYLES.values():
+    for _a in('toddler','child'):
+        for _g in('boy','girl'): _s[f'{_a}-{_g}']=_s[_a]
 def get(i,height=None,w=0,style=None):
     if not style: B=dict(zip(('adult-male','adult-female'),(male,female)))[i](); sc=1.
     else: B=toon(i,style); sc=B['sc']

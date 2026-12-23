@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-111-d9822b" alt="资源 111"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-128-d9822b" alt="模型 128"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-121-d9822b" alt="资源 121"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-148-d9822b" alt="模型 148"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -18,6 +18,7 @@
 
 <p align="center">
   <a href="https://qiaob.github.io/3d-resources/"><b>在线预览</b></a> ·
+  <a href="https://qiaob.github.io/3d-resources/characters.html">角色预览</a> ·
   <a href="docs/catalog.md">完整清单</a> ·
   <a href="#快速开始">快速开始</a> ·
   <a href="#参与贡献">参与贡献</a>
@@ -42,11 +43,21 @@
 <tr><td align="center" width="20%"><a href="game/scenes/moon-castle"><img src="game/scenes/moon-castle/preview/thumbs/moon-castle.jpg" width="100%" alt="月塔城堡"><br>月塔城堡</a></td><td align="center" width="20%"><a href="game/animations/human-motion"><img src="game/animations/human-motion/preview/thumbs/human-motion.jpg" width="100%" alt="人体动作库"><br>人体动作库</a></td><td align="center" width="20%"><a href="print/articulated/mech-cat"><img src="print/articulated/mech-cat/preview/thumbs/mech-cat.jpg" width="100%" alt="机械猫"><br>机械猫</a></td></tr>
 </table>
 
-### 角色
+### 角色（13）
 
 <table>
-<tr><td align="center" width="20%"><a href="game/characters/human-base-anime"><img src="game/characters/human-base-anime/preview/thumbs/human-anime-toddler.jpg" width="100%" alt="动漫人体白模"><br>动漫人体白模</a></td><td align="center" width="20%"><a href="game/characters/human-base-chibi"><img src="game/characters/human-base-chibi/preview/thumbs/human-chibi-toddler.jpg" width="100%" alt="Q版人体白模"><br>Q版人体白模</a></td><td align="center" width="20%"><a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili.jpg" width="100%" alt="栗栗"><br>栗栗</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/characters/ache"><img src="game/characters/ache/preview/thumbs/ache-anime.jpg" width="100%" alt="阿澈"><br>阿澈</a></td><td align="center" width="20%"><a href="game/characters/chenyu"><img src="game/characters/chenyu/preview/thumbs/chenyu-anime.jpg" width="100%" alt="陈屿"><br>陈屿</a></td><td align="center" width="20%"><a href="game/characters/doudou"><img src="game/characters/doudou/preview/thumbs/doudou-anime.jpg" width="100%" alt="豆豆"><br>豆豆</a></td><td align="center" width="20%"><a href="game/characters/duoduo"><img src="game/characters/duoduo/preview/thumbs/duoduo-anime.jpg" width="100%" alt="朵朵"><br>朵朵</a></td><td align="center" width="20%"><a href="game/characters/human-base-anime"><img src="game/characters/human-base-anime/preview/thumbs/human-anime-toddler.jpg" width="100%" alt="动漫人体白模"><br>动漫人体白模</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/characters/human-base-chibi"><img src="game/characters/human-base-chibi/preview/thumbs/human-chibi-toddler.jpg" width="100%" alt="Q版人体白模"><br>Q版人体白模</a></td><td align="center" width="20%"><a href="game/characters/laozhou"><img src="game/characters/laozhou/preview/thumbs/laozhou-anime.jpg" width="100%" alt="老周"><br>老周</a></td><td align="center" width="20%"><a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili.jpg" width="100%" alt="栗栗"><br>栗栗</a></td><td align="center" width="20%"><a href="game/characters/linwan"><img src="game/characters/linwan/preview/thumbs/linwan-anime.jpg" width="100%" alt="林晚"><br>林晚</a></td><td align="center" width="20%"><a href="game/characters/nuonuo"><img src="game/characters/nuonuo/preview/thumbs/nuonuo-anime.jpg" width="100%" alt="糯糯"><br>糯糯</a></td></tr>
 </table>
+
+<details>
+<summary>展开其余 3 个</summary>
+
+<table>
+<tr><td align="center" width="20%"><a href="game/characters/qiupopo"><img src="game/characters/qiupopo/preview/thumbs/qiupopo-anime.jpg" width="100%" alt="秋婆婆"><br>秋婆婆</a></td><td align="center" width="20%"><a href="game/characters/xiaoman"><img src="game/characters/xiaoman/preview/thumbs/xiaoman-anime.jpg" width="100%" alt="小满"><br>小满</a></td><td align="center" width="20%"><a href="game/characters/xiaoyu"><img src="game/characters/xiaoyu/preview/thumbs/xiaoyu-anime.jpg" width="100%" alt="小雨"><br>小雨</a></td></tr>
+</table>
+
+</details>
 
 ### 道具
 

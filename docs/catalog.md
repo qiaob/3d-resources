@@ -1,6 +1,6 @@
 # 完整清单
 
-共 111 个资源、128 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 121 个资源、148 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -10,6 +10,14 @@
 |---|---|---|---|--:|---|---|
 | <a href="../game/animations/human-motion"><img src="../game/animations/human-motion/preview/thumbs/human-motion.jpg" width="120" alt="人体动作库"></a> | [人体动作库](../game/animations/human-motion) | 动作 | 卡通渲染 | 26,716 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/animations/human-motion"><img src="../game/animations/human-motion/preview/thumbs/human-motion-chibi.jpg" width="120" alt="人体动作库 Q版"></a> | [人体动作库 Q版](../game/animations/human-motion)<br>属于 人体动作库 | 动作 | 卡通渲染 | 26,720 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/characters/ache"><img src="../game/characters/ache/preview/thumbs/ache-anime.jpg" width="120" alt="阿澈 动漫"></a> | [阿澈 动漫](../game/characters/ache)<br>属于 阿澈 | 角色 | 卡通渲染、Q 版 | 54,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/ache"><img src="../game/characters/ache/preview/thumbs/ache-chibi.jpg" width="120" alt="阿澈 Q版"></a> | [阿澈 Q版](../game/characters/ache)<br>属于 阿澈 | 角色 | 卡通渲染、Q 版 | 54,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/chenyu"><img src="../game/characters/chenyu/preview/thumbs/chenyu-anime.jpg" width="120" alt="陈屿 动漫"></a> | [陈屿 动漫](../game/characters/chenyu)<br>属于 陈屿 | 角色 | 卡通渲染、Q 版 | 49,008 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/chenyu"><img src="../game/characters/chenyu/preview/thumbs/chenyu-chibi.jpg" width="120" alt="陈屿 Q版"></a> | [陈屿 Q版](../game/characters/chenyu)<br>属于 陈屿 | 角色 | 卡通渲染、Q 版 | 49,012 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/doudou"><img src="../game/characters/doudou/preview/thumbs/doudou-anime.jpg" width="120" alt="豆豆 动漫"></a> | [豆豆 动漫](../game/characters/doudou)<br>属于 豆豆 | 角色 | 卡通渲染、Q 版 | 48,384 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/doudou"><img src="../game/characters/doudou/preview/thumbs/doudou-chibi.jpg" width="120" alt="豆豆 Q版"></a> | [豆豆 Q版](../game/characters/doudou)<br>属于 豆豆 | 角色 | 卡通渲染、Q 版 | 48,388 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/duoduo"><img src="../game/characters/duoduo/preview/thumbs/duoduo-anime.jpg" width="120" alt="朵朵 动漫"></a> | [朵朵 动漫](../game/characters/duoduo)<br>属于 朵朵 | 角色 | 卡通渲染、Q 版 | 53,660 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/duoduo"><img src="../game/characters/duoduo/preview/thumbs/duoduo-chibi.jpg" width="120" alt="朵朵 Q版"></a> | [朵朵 Q版](../game/characters/duoduo)<br>属于 朵朵 | 角色 | 卡通渲染、Q 版 | 53,672 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-toddler.jpg" width="120" alt="动漫幼儿"></a> | [动漫幼儿](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 40,712 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-child.jpg" width="120" alt="动漫儿童"></a> | [动漫儿童](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 41,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-teen-male.jpg" width="120" alt="动漫少年男"></a> | [动漫少年男](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 42,020 | FBX / GLB / VRM | 可用，未在引擎实测 |
@@ -26,7 +34,19 @@
 | <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-adult-female.jpg" width="120" alt="Q版成年女"></a> | [Q版成年女](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 41,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-elder-male.jpg" width="120" alt="Q版老年男"></a> | [Q版老年男](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 37,616 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-elder-female.jpg" width="120" alt="Q版老年女"></a> | [Q版老年女](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 39,832 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/laozhou"><img src="../game/characters/laozhou/preview/thumbs/laozhou-anime.jpg" width="120" alt="老周 动漫"></a> | [老周 动漫](../game/characters/laozhou)<br>属于 老周 | 角色 | 卡通渲染、Q 版 | 52,628 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/laozhou"><img src="../game/characters/laozhou/preview/thumbs/laozhou-chibi.jpg" width="120" alt="老周 Q版"></a> | [老周 Q版](../game/characters/laozhou)<br>属于 老周 | 角色 | 卡通渲染、Q 版 | 52,632 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/characters/lili"><img src="../game/characters/lili/preview/thumbs/lili.jpg" width="120" alt="栗栗"></a> | [栗栗](../game/characters/lili) | 角色 | Q 版、卡通渲染 | 63,380 | BLEND / FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/characters/linwan"><img src="../game/characters/linwan/preview/thumbs/linwan-anime.jpg" width="120" alt="林晚 动漫"></a> | [林晚 动漫](../game/characters/linwan)<br>属于 林晚 | 角色 | 卡通渲染、Q 版 | 50,032 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/linwan"><img src="../game/characters/linwan/preview/thumbs/linwan-chibi.jpg" width="120" alt="林晚 Q版"></a> | [林晚 Q版](../game/characters/linwan)<br>属于 林晚 | 角色 | 卡通渲染、Q 版 | 50,036 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/nuonuo"><img src="../game/characters/nuonuo/preview/thumbs/nuonuo-anime.jpg" width="120" alt="糯糯 动漫"></a> | [糯糯 动漫](../game/characters/nuonuo)<br>属于 糯糯 | 角色 | 卡通渲染、Q 版 | 51,184 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/nuonuo"><img src="../game/characters/nuonuo/preview/thumbs/nuonuo-chibi.jpg" width="120" alt="糯糯 Q版"></a> | [糯糯 Q版](../game/characters/nuonuo)<br>属于 糯糯 | 角色 | 卡通渲染、Q 版 | 51,188 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/qiupopo"><img src="../game/characters/qiupopo/preview/thumbs/qiupopo-anime.jpg" width="120" alt="秋婆婆 动漫"></a> | [秋婆婆 动漫](../game/characters/qiupopo)<br>属于 秋婆婆 | 角色 | 卡通渲染、Q 版 | 53,964 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/qiupopo"><img src="../game/characters/qiupopo/preview/thumbs/qiupopo-chibi.jpg" width="120" alt="秋婆婆 Q版"></a> | [秋婆婆 Q版](../game/characters/qiupopo)<br>属于 秋婆婆 | 角色 | 卡通渲染、Q 版 | 53,976 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/xiaoman"><img src="../game/characters/xiaoman/preview/thumbs/xiaoman-anime.jpg" width="120" alt="小满 动漫"></a> | [小满 动漫](../game/characters/xiaoman)<br>属于 小满 | 角色 | 卡通渲染、Q 版 | 48,048 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/xiaoman"><img src="../game/characters/xiaoman/preview/thumbs/xiaoman-chibi.jpg" width="120" alt="小满 Q版"></a> | [小满 Q版](../game/characters/xiaoman)<br>属于 小满 | 角色 | 卡通渲染、Q 版 | 48,056 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/xiaoyu"><img src="../game/characters/xiaoyu/preview/thumbs/xiaoyu-anime.jpg" width="120" alt="小雨 动漫"></a> | [小雨 动漫](../game/characters/xiaoyu)<br>属于 小雨 | 角色 | 卡通渲染、Q 版 | 53,880 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/xiaoyu"><img src="../game/characters/xiaoyu/preview/thumbs/xiaoyu-chibi.jpg" width="120" alt="小雨 Q版"></a> | [小雨 Q版](../game/characters/xiaoyu)<br>属于 小雨 | 角色 | 卡通渲染、Q 版 | 54,108 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/fruits/apple"><img src="../game/fruits/apple/preview/thumbs/apple.jpg" width="120" alt="苹果"></a> | [苹果](../game/fruits/apple) | 水果 | 卡通渲染 | 4,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/fruits/apricot"><img src="../game/fruits/apricot/preview/thumbs/apricot.jpg" width="120" alt="杏"></a> | [杏](../game/fruits/apricot) | 水果 | 卡通渲染 | 3,872 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/fruits/avocado"><img src="../game/fruits/avocado/preview/thumbs/avocado.jpg" width="120" alt="牛油果"></a> | [牛油果](../game/fruits/avocado) | 水果 | 卡通渲染 | 3,456 | FBX / GLB | 可用，未在引擎实测 |

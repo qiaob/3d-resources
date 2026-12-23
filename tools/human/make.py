@@ -131,7 +131,7 @@ def assemble(B,morphs=True):
         D['Fat']=full(bodies.weight(B,1),None)-P0; D['Thin']=full(bodies.weight(B,-1),None)-P0
     Fa=list(F)+[tuple(n+i for i in f) for f in XF]; fu=[list(map(tuple,u)) for u in UV]+[[XU[i] for i in f] for f in XF]
     sc=B.get('sc',1.)
-    return dict(P=P0*sc,F=Fa,UV=fu,W=W,J={k:(p,x*sc) for k,(p,x) in J.items()},names=names,D={k:d*sc for k,d in D.items()},M=M,F0=F,UV0=UV,nb=n,O=C.O*sc,hh=C.hh*sc,C=C,sc=sc,B=B,Pn=P)
+    return dict(P=P0*sc,F=Fa,UV=fu,W=W,J={k:(p,x*sc) for k,(p,x) in J.items()},names=names,D={k:d*sc for k,d in D.items()},M=M,F0=F,UV0=UV,nb=n,O=C.O*sc,hh=C.hh*sc,C=C,sc=sc,B=B,Pn=P,Dn=D,Jn=J)
 def normals(P,T,n):
     x=P[T]; g=np.cross(x[:,1]-x[:,0],x[:,2]-x[:,0]); N_=np.zeros((n,3))
     for i in range(3): np.add.at(N_,T[:,i],g)
@@ -140,14 +140,15 @@ VRM_EXPR=('happy','angry','sad','relaxed','surprised','aa','ih','ou','ee','oh','
 def add_vrm(G,m,name,mn,names):
     """VRM 1.0：人形骨骼、表情、视线、MToon 卡通着色"""
     lin=lambda h:[round((int(h[i:i+2],16)/255)**2.2,4) for i in(1,3,5)]; ms=[i for i,n in enumerate(G['nodes']) if 'mesh' in n and G['meshes'][n['mesh']]['primitives'][0].get('targets')]
-    bind=lambda k:[dict(node=i,index=mn.index(k),weight=1.) for i in ms]; ov=dict(blink=dict(happy='block',relaxed='block')); ex={k:dict(morphTargetBinds=bind(k),isBinary=False,overrideBlink='block' if k in('happy','relaxed') else 'none',overrideLookAt='none',overrideMouth='block' if k in('happy','surprised') else 'none') for k in VRM_EXPR}
+    tn=lambda i:G['meshes'][G['nodes'][i]['mesh']]['extras']['targetNames']; bind=lambda k:[dict(node=i,index=tn(i).index(k),weight=1.) for i in ms if k in tn(i)]; ov=dict(blink=dict(happy='block',relaxed='block')); ex={k:dict(morphTargetBinds=bind(k),isBinary=False,overrideBlink='block' if k in('happy','relaxed') else 'none',overrideLookAt='none',overrideMouth='block' if k in('happy','surprised') else 'none') for k in VRM_EXPR}
     head=np.array(m['J']['head'][1]); eye=(m['J']['leftEye'][1]+m['J']['rightEye'][1])/2; rng=lambda o:dict(inputMaxValue=90.,outputScale=o)
     G['extensionsUsed']+=['VRMC_vrm','VRMC_materials_mtoon']; G.setdefault('extensions',{})['VRMC_vrm']=dict(specVersion='1.0',meta=dict(name=name,version='1.0',authors=['3d-resources'],copyrightInformation='MIT License',licenseUrl='https://vrm.dev/licenses/1.0/',avatarPermission='everyone',commercialUsage='corporation',creditNotation='required',allowRedistribution=True,modification='allowModificationRedistribution',otherLicenseUrl='https://github.com/qiaob/3d-resources/blob/main/LICENSE'),
         humanoid=dict(humanBones={n:dict(node=i) for i,n in enumerate(names)}),expressions=dict(preset=ex,custom={k:dict(morphTargetBinds=bind(k),isBinary=False,overrideBlink='none',overrideLookAt='none',overrideMouth='none') for k in('Fat','Thin')}),
         lookAt=dict(offsetFromHeadBone=[float(x) for x in eye-head],type='bone',rangeMapHorizontalInner=rng(8.),rangeMapHorizontalOuter=rng(8.),rangeMapVerticalDown=rng(7.),rangeMapVerticalUp=rng(7.)),firstPerson=dict(meshAnnotations=[]))
     for i,t in enumerate(G['materials']):
         if i==1: continue
-        c=t['pbrMetallicRoughness'].get('baseColorFactor'); e=dict(specVersion='1.0',shadingShiftFactor=-.05,shadingToonyFactor=.95,giEqualizationFactor=.9,shadeColorFactor=[.76,.60,.56] if i==0 else [x*.68 for x in c[:3]])
+        c=t['pbrMetallicRoughness'].get('baseColorFactor'); e=dict(specVersion='1.0',shadingShiftFactor=-.05,shadingToonyFactor=.95,giEqualizationFactor=.9,shadeColorFactor=[.76,.60,.56] if i==0 else [x*.68 for x in (c or [1,1,1])[:3]])
+        if c is None and i: e.update(shadeColorFactor=[.60,.55,.62],shadeMultiplyTexture=dict(index=1))
         if i==0: e['shadeMultiplyTexture']=dict(index=0)
         t['extensions']=dict(VRMC_materials_mtoon=e)
 def write(m,name,anims,outline=.0011,vrm=False):
@@ -156,7 +157,9 @@ def write(m,name,anims,outline=.0011,vrm=False):
     tri=[];tuv=[]
     for f,u in zip(m['F'],m['UV']):
         for a,b,c in([(0,1,2)] if len(f)==3 else [(0,1,2),(0,2,3)]): tri.append((f[a],f[b],f[c])); tuv+=[u[a],u[b],u[c]]
-    T=np.array(tri); used=np.zeros(len(m['P']),bool); used[T]=True; key=np.c_[T.reshape(-1),np.round(np.array(tuv)*4096).astype(int)]; uq,inv=np.unique(key,axis=0,return_inverse=True); inv=inv.ravel(); vi=uq[:,0]; uv=uq[:,1:]/4096; I=inv.reshape(-1,3)
+    T=np.array(tri); fit=m.get('fit'); hid=np.zeros(len(m['F']),bool)
+    if fit: hid[:len(fit['hide'])]=fit['hide']
+    hid=np.repeat(hid,[1 if len(f)==3 else 2 for f in m['F']]); kp=np.repeat(~hid,3); key=np.c_[T.reshape(-1),np.round(np.array(tuv)*4096).astype(int)]; uq,inv=np.unique(key[kp],axis=0,return_inverse=True); vi=uq[:,0]; uv=uq[:,1:]/4096; I=np.zeros(len(T)*3,int); I[kp]=inv.ravel(); I=I.reshape(-1,3)
     P=m['P']; Nn=normals(P,T,len(P)); W=m['W'][vi]; top=np.argsort(-W,1)[:,:4]; w=np.take_along_axis(W,top,1); w[w<.004]=0; w/=w.sum(1,keepdims=True); top[w==0]=0
     B=bytearray(); names=m['names']; nj=len(names); G=dict(asset=dict(version='2.0',generator='3d-resources human'),extensionsUsed=['KHR_materials_unlit'],scene=0,accessors=[],bufferViews=[],meshes=[],nodes=[],animations=[])
     def raw(b,**k):
@@ -191,7 +194,7 @@ def write(m,name,anims,outline=.0011,vrm=False):
         G['meshes'].append(dict(name=nm,primitives=[pr],**e)); G['nodes'].append(dict(name=nm,mesh=len(G['meshes'])-1,skin=0))
     # 描边不包眼睛和嘴内部
     im=texture(m['F0'],m['M'],m['UV0'],m); b=io.BytesIO(); im.save(b,'PNG'); cen=np.array([P[list(f)].mean(0) for f in m['F0']]); hc=(cen-m['O'])/m['hh']; mf=np.array([x in('white','mouth','lip') for x in m['M']])|((abs(hc[:,0])<.31)&(hc[:,1]>.07)&(hc[:,1]<.60)&(hc[:,2]>.18)); fi=np.repeat(np.r_[mf,np.zeros(len(m['F'])-len(mf),bool)],[1 if len(f)==3 else 2 for f in m['F']]) 
-    mesh(name,P,I,0,tg); mesh(name+'_Outline',O,I[body&~fi][:,::-1],1,to,False)
+    mesh(name,P,I[~hid],0,tg); mesh(name+'_Outline',O,I[body&~fi&~hid][:,::-1],1,to,False)
     G['images']=[dict(bufferView=raw(b.getvalue()),mimeType='image/png',name=name)]; G['samplers']=[dict(magFilter=9729,minFilter=9987)]; G['textures']=[dict(source=0,sampler=0)]
     G['materials']=[dict(name=name,pbrMetallicRoughness=dict(baseColorTexture=dict(index=0),metallicFactor=0,roughnessFactor=.8)),dict(name=name+'_Outline',pbrMetallicRoughness=dict(baseColorFactor=[.10,.045,.035,1],metallicFactor=0,roughnessFactor=1),extensions=dict(KHR_materials_unlit={}))]
     if m.get('hair'):
@@ -201,6 +204,17 @@ def write(m,name,anims,outline=.0011,vrm=False):
         G['materials'].append(dict(name=name+'_Hair',pbrMetallicRoughness=dict(baseColorFactor=[*lin,1],metallicFactor=0,roughnessFactor=.8)))
         for nm,p,ii,mt in((name+'_Hair',HP,q,2),(name+'_Hair_Outline',HP+hn*outline,q[:,::-1],1)):
             at=dict(POSITION=acc(f4(p),'VEC3',True,**VB),JOINTS_0=J0,WEIGHTS_0=W0)|(dict(NORMAL=N0) if mt==2 else {}); G['meshes'].append(dict(name=nm,primitives=[dict(attributes=at,indices=acc(ii.reshape(-1).astype('<u2'),'SCALAR',target=34963),material=mt)])); G['nodes'].append(dict(name=nm,mesh=len(G['meshes'])-1,skin=0))
+    if fit:
+        FP,sc=fit['V']*m['sc'],m['sc']; q=np.array([t for f in fit['F'] for t in[(f[0],f[i],f[i+1]) for i in range(1,len(f)-1)]]); qc=np.array([c for f,c in zip(fit['F'],fit['c']) for _ in range(len(f)-2)]); key=np.c_[q.reshape(-1),np.repeat(qc,3)]; uq,inv=np.unique(key,axis=0,return_inverse=True); qi=inv.reshape(-1,3); fv=uq[:,0]; npal=len(fit['pal'])
+        fn=normals(FP,q,len(FP)); cx=(uq[:,1]%8+.5)/8; cy=(uq[:,1]//8+.5)/8; W2=fit['W'][fv]; tp=np.argsort(-W2,1)[:,:4]; w2=np.take_along_axis(W2,tp,1); w2/=w2.sum(1,keepdims=True); tp[w2==0]=0
+        pi=Image.new('RGB',(128,128),'#ffffff'); pd=ImageDraw.Draw(pi)
+        for i,h in enumerate(fit['pal']): pd.rectangle([i%8*16,i//8*16,i%8*16+15,i//8*16+15],fill=h)
+        pb=io.BytesIO(); pi.save(pb,'PNG'); G['images'].append(dict(bufferView=raw(pb.getvalue()),mimeType='image/png',name=name+'_Outfit')); G['samplers'].append(dict(magFilter=9728,minFilter=9728)); G['textures'].append(dict(source=1,sampler=1)); G['materials'].append(dict(name=name+'_Outfit',pbrMetallicRoughness=dict(baseColorTexture=dict(index=1),metallicFactor=0,roughnessFactor=.85))); mi=len(G['materials'])-1
+        J1=acc(tp.astype('<u2'),'VEC4',**VB); W1=acc(f4(w2),'VEC4',**VB); N1=acc(f4(fn[fv]),'VEC3',**VB); U1=acc(f4(np.c_[cx,cy]),'VEC2',**VB); big='<u2' if len(fv)<65535 else '<u4'
+        for nm,off,ii,mt in((name+'_Outfit',0,qi,mi),(name+'_Outfit_Outline',outline,qi[~np.isin(qc,list(fit['noline']))][:,::-1],1)):
+            ta=[]
+            for k in('Fat','Thin'): d=fit['D'][k]*sc; n2=normals(FP+d,q,len(FP)); ta.append(dict(POSITION=acc(f4((d+(n2-fn)*off)[fv]),'VEC3',True,**VB))|(dict(NORMAL=acc(f4((n2-fn)[fv]),'VEC3',**VB)) if not off else {}))
+            at=dict(POSITION=acc(f4((FP+fn*off)[fv]),'VEC3',True,**VB),JOINTS_0=J1,WEIGHTS_0=W1)|(dict(NORMAL=N1,TEXCOORD_0=U1) if not off else {}); G['meshes'].append(dict(name=nm,primitives=[dict(attributes=at,indices=acc(ii.reshape(-1).astype(big),'SCALAR',target=34963),material=mt,targets=ta)],weights=[0,0],extras=dict(targetNames=['Fat','Thin']))); G['nodes'].append(dict(name=nm,mesh=len(G['meshes'])-1,skin=0))
     G['nodes'].append(dict(name='Armature',children=[0]+list(range(nj,len(G['nodes']))))); G['scenes']=[dict(nodes=[len(G['nodes'])-1])]
     for an,(t,rot,hy) in (anims or {}).items():
         s=[];c=[]; ti=acc(f4(t),'SCALAR',True)
