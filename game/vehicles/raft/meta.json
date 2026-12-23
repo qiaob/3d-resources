@@ -1,0 +1,33 @@
+{
+  "name": "木筏 Raft",
+  "summary": "原木捆成的木筏，带小帆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "水边"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/raft.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 210.5 × 高 254.1 × 深 260.5 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "raft",
+      "name": "木筏",
+      "file": "model/Raft.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

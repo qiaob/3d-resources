@@ -1,0 +1,34 @@
+{
+  "name": "轿车 Sedan",
+  "summary": "四门小轿车，车轮可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/car-sedan.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.92 × 高 1.43 × 深 4.35 m",
+    "碰撞体": "6 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "car-sedan",
+      "name": "轿车",
+      "file": "model/CarSedan.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "热气球 Hot Air Balloon",
+  "summary": "彩色条纹热气球和藤篮",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "天空"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hot-air-balloon.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.50 × 高 9.85 × 深 5.50 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "hot-air-balloon",
+      "name": "热气球",
+      "file": "model/HotAirBalloon.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "厢式货车 Box Truck",
+  "summary": "白色货箱的货车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/truck-box.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.34 × 高 2.84 × 深 5.60 m",
+    "碰撞体": "7 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "truck-box",
+      "name": "厢式货车",
+      "file": "model/TruckBox.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "挖掘机 Excavator",
+  "summary": "黄色履带挖掘机，上车、动臂、铲斗可分别转动",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "工地"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/excavator.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.68 × 高 3.44 × 深 5.55 m",
+    "碰撞体": "7 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "excavator",
+      "name": "挖掘机",
+      "file": "model/Excavator.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

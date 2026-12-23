@@ -1,0 +1,34 @@
+{
+  "name": "小木船 Rowboat",
+  "summary": "木划艇，带两支桨",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "水边"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rowboat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.87 × 高 1.07 × 深 3.00 m",
+    "碰撞体": "3 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "rowboat",
+      "name": "小木船",
+      "file": "model/Rowboat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

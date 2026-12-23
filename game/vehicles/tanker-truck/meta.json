@@ -1,0 +1,34 @@
+{
+  "name": "油罐车 Tanker Truck",
+  "summary": "银色油罐车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "工业"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tanker-truck.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.34 × 高 2.77 × 深 6.04 m",
+    "碰撞体": "9 个凸包",
+    "可动部件": "6 个"
+  },
+  "models": [
+    {
+      "id": "tanker-truck",
+      "name": "油罐车",
+      "file": "model/TankerTruck.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

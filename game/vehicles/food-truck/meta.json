@@ -1,0 +1,35 @@
+{
+  "name": "餐车 Food Truck",
+  "summary": "带遮阳棚和菜单板的餐车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "城市",
+    "食物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/food-truck.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.75 × 高 2.71 × 深 5.02 m",
+    "碰撞体": "6 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "food-truck",
+      "name": "餐车",
+      "file": "model/FoodTruck.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

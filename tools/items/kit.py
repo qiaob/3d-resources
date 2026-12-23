@@ -169,21 +169,24 @@ def leaf(L,w,c,bend=.3,fold=.15,n=6,base=.0):
     e=[(i*3,(i+1)*3) for i in range(n)]+[((i+1)*3+2,i*3+2) for i in range(n)]+[(n*3,n*3+1),(n*3+1,n*3+2),(1,0),(2,1)]
     f+=[(b,a,a+k,b+k) for a,b in e];cc+=[lo]*len(e); return M(v,f,cc)
 class Item:
-    def __init__(s): s.p=[];s.h={}
+    def __init__(s): s.p=[];s.h={};s.parts={};s.of={}
     def add(s,m,hull=None):
         """hull: 碰撞分组名；None 自成一组；False 不参与碰撞"""
         s.p.append(m)
         if hull is not False: s.h.setdefault(hull if hull is not None else f'_{len(s.p)}',[]).append(m.v)
         return m
+    def part(s,name,pivot,m,hull=False):
+        """可动部件：导出成单独的节点，原点在 pivot。m 仍按整体坐标摆放"""
+        s.parts[name]=V(*pivot); s.of[len(s.p)]=name; return s.add(m,hull)
     def build(s,name,origin='base',maxh=10,q=.0022):
         A=join(s.p); lo,hi=A.v.min(0),A.v.max(0); off=V(-(lo[0]+hi[0])/2,-lo[1],-(lo[2]+hi[2])/2) if origin=='base' else V(0,0,0); s.dims=hi-lo; o=float(np.clip(np.linalg.norm(s.dims)*q,.0007,.014))
         pal=[];cid={}
         def ci(c):
             if c not in cid: cid[c]=len(pal);pal.append(c)
             return cid[c]
-        P=[];Nn=[];ON=[];UV=[];T={'o':[],'e':[],'g':[]};OT=[];n0=0; ys,yr=lo[1],max(hi[1]-lo[1],1e-6)
-        for m in s.p:
-            v=m.v; _,w=np.unique(np.round(v,6),axis=0,return_inverse=True); w=w.ravel(); tri=[];fi=[]
+        P=[];Nn=[];ON=[];UV=[];new=lambda:dict(o=[],e=[],g=[],out=[],vs=[]);G={'':new(),**{q:new() for q in s.parts}};n0=0; ys,yr=lo[1],max(hi[1]-lo[1],1e-6)
+        for mi,m in enumerate(s.p):
+            T=G[s.of.get(mi,'')]; v=m.v; _,w=np.unique(np.round(v,6),axis=0,return_inverse=True); w=w.ravel(); tri=[];fi=[]
             for i,f in enumerate(m.f):
                 for k in range(1,len(f)-1): tri.append((f[0],f[k],f[k+1]));fi.append(i)
             tri=np.array(tri);fi=np.array(fi); a,b,c=(v[tri[:,i]] for i in range(3)); fn=np.cross(b-a,c-a); ok=np.linalg.norm(fn,axis=1)>1e-13; tri,fi,fn=tri[ok],fi[ok],fn[ok]; un=fn/np.linalg.norm(fn,axis=1,keepdims=True)
@@ -201,21 +204,21 @@ class Item:
                     if key not in K: K[key]=n0+len(K); P.append(v[x]);Nn.append(nn);ON.append(on[w[x]]);UV.append((cc,1-(v[x][1]-ys)/yr))
                     r.append(K[key])
                 kind=m.c[fx][0] if m.c[fx][0] in'eg' else 'o'; T[kind].append(r)
-                if kind!='g': OT.append(r[::-1])
-            n0+=len(K)
+                if kind!='g': T['out'].append(r[::-1])
+            T['vs']+=range(n0,n0+len(K)); n0+=len(K)
         P=np.array(P)+off;Nn=np.array(Nn);ON=np.array(ON); Gd=8 if len(pal)<=64 else 16; Cs=256//Gd; assert len(pal)<=Gd*Gd,len(pal)
         im=Image.new('RGB',(256,256)); 
         for i,c in enumerate(pal):
             h=c[-7:]; top,bot=tone(h,.10),tone(h,-.12); a=np.array([[int(x[j:j+2],16) for j in(1,3,5)] for x in(top,bot)],float); t=np.clip((np.arange(Cs)-3)/(Cs-7),0,1)[:,None]; cell=np.repeat((a[0]*(1-t)+a[1]*t)[:,None],Cs,1).round().astype(np.uint8); im.paste(Image.fromarray(cell),(i%Gd*Cs,i//Gd*Cs))
-        uv=np.array([((c%Gd*Cs+Cs/2)/256,(c//Gd*Cs+3+(Cs-7)*min(max(t,0),1)+.5)/256) for c,t in UV]); s.tris=sum(map(len,T.values())); s.outl=len(OT); s.off=off; s.pal=pal
+        uv=np.array([((c%Gd*Cs+Cs/2)/256,(c//Gd*Cs+3+(Cs-7)*min(max(t,0),1)+.5)/256) for c,t in UV]); s.tris=sum(len(T[q]) for T in G.values() for q in'oeg'); s.outl=sum(len(T['out']) for T in G.values()); s.off=off; s.pal=pal
         H=[np.concatenate(x)+off for x in s.h.values()]; vol=lambda p:_vol(p)
         if len(H)>maxh: # 合并体积最小的
             H=sorted(H,key=lambda p:-vol(p)); H=H[:maxh-1]+[np.concatenate(H[maxh-1:])]
-        s.hulls=H; return write(name,P,Nn,uv,T,P+ON*o,OT,im)
+        s.hulls=H; return write(name,P,Nn,uv,G,P+ON*o,{q:v+off for q,v in s.parts.items()},im)
 def _vol(p):
     try: return ConvexHull(p).volume
     except Exception: return 0.
-def write(name,P,N,uv,T,PO,OT,im):
+def write(name,P,N,uv,G,PO,piv,im):
     B=bytearray(); J=dict(asset=dict(version='2.0',generator='3d-resources items'),extensionsUsed=['KHR_materials_unlit'],scene=0,scenes=[dict(nodes=[0,1])],nodes=[dict(name=name,mesh=0),dict(name=name+'_Outline',mesh=1)],accessors=[],bufferViews=[],samplers=[dict(magFilter=9729,minFilter=9729,wrapS=33071,wrapT=33071)],textures=[dict(source=0,sampler=0)],materials=[],meshes=[])
     def raw(b,**k):
         while len(B)%4:B.append(0)
@@ -224,15 +227,25 @@ def write(name,P,N,uv,T,PO,OT,im):
         ct=5126 if a.dtype=='<f4' else 5123 if a.dtype=='<u2' else 5125; d=dict(bufferView=raw(a.tobytes(),target=t),componentType=ct,count=len(a),type=ty)
         if mm:d.update(min=a.min(0).tolist(),max=a.max(0).tolist())
         J['accessors'].append(d);return len(J['accessors'])-1
-    f4=lambda a:np.ascontiguousarray(a,'<f4'); it='<u2' if len(P)<65535 else '<u4'; at=dict(POSITION=acc(f4(P),'VEC3',1),NORMAL=acc(f4(N),'VEC3'),TEXCOORD_0=acc(f4(uv),'VEC2')); pr=[]
-    for k,nm in(('o',''),('e','_Glow'),('g','_Glass')):
-        if not T[k]: continue
-        m=dict(name=name+nm,pbrMetallicRoughness=dict(baseColorTexture=dict(index=0),metallicFactor=0,roughnessFactor=.75 if k!='g' else .2))
-        if k=='e': m.update(emissiveTexture=dict(index=0),emissiveFactor=[.9,.9,.9])
-        if k=='g': m['pbrMetallicRoughness']['baseColorFactor']=[1,1,1,.42]; m.update(alphaMode='BLEND')
-        J['materials'].append(m); pr.append(dict(attributes=at,indices=acc(np.array(T[k],it).reshape(-1),'SCALAR',t=34963),material=len(J['materials'])-1))
-    J['materials'].append(dict(name=name+'_Outline',pbrMetallicRoughness=dict(baseColorFactor=[.045,.014,.010,1],metallicFactor=0,roughnessFactor=1),extensions=dict(KHR_materials_unlit={})))
-    J['meshes']=[dict(name=name,primitives=pr),dict(name=name+'_Outline',primitives=[dict(attributes=dict(POSITION=acc(f4(PO),'VEC3',1)),indices=acc(np.array(OT,it).reshape(-1),'SCALAR',t=34963),material=len(J['materials'])-1)])]
+    f4=lambda a:np.ascontiguousarray(a,'<f4'); mats={}
+    def mat(k):
+        if k in mats: return mats[k]
+        if k=='out': m=dict(name=name+'_Outline',pbrMetallicRoughness=dict(baseColorFactor=[.045,.014,.010,1],metallicFactor=0,roughnessFactor=1),extensions=dict(KHR_materials_unlit={}))
+        else:
+            m=dict(name=name+dict(o='',e='_Glow',g='_Glass')[k],pbrMetallicRoughness=dict(baseColorTexture=dict(index=0),metallicFactor=0,roughnessFactor=.75 if k!='g' else .2))
+            if k=='e': m.update(emissiveTexture=dict(index=0),emissiveFactor=[.9,.9,.9])
+            if k=='g': m['pbrMetallicRoughness']['baseColorFactor']=[1,1,1,.42]; m.update(alphaMode='BLEND')
+        J['materials'].append(m); mats[k]=len(J['materials'])-1; return mats[k]
+    J['nodes']=[];J['scenes'][0]['nodes']=[]
+    for q,T in G.items():
+        vs=np.array(T['vs']); mp=np.zeros(len(P),int); mp[vs]=np.arange(len(vs)); o=piv.get(q,np.zeros(3)); it='<u2' if len(vs)<65535 else '<u4'; ix=lambda t:acc(mp[np.array(t)].astype(it).reshape(-1),'SCALAR',t=34963); nm=name+(f'_{q}' if q else '')
+        at=dict(POSITION=acc(f4(P[vs]-o),'VEC3',1),NORMAL=acc(f4(N[vs]),'VEC3'),TEXCOORD_0=acc(f4(uv[vs]),'VEC2')); pr=[dict(attributes=at,indices=ix(T[k]),material=mat(k)) for k in'oeg' if T[k]]
+        J['meshes'].append(dict(name=nm,primitives=pr)); a=len(J['nodes']); J['nodes'].append(dict(name=nm,mesh=len(J['meshes'])-1)); J['scenes'][0]['nodes'].append(a)
+        if q: J['nodes'][a]['translation']=[float(x) for x in o]
+        if T['out']:
+            J['meshes'].append(dict(name=nm+'_Outline',primitives=[dict(attributes=dict(POSITION=acc(f4(PO[vs]-o),'VEC3',1)),indices=ix(T['out']),material=mat('out'))])); J['nodes'].append(dict(name=nm+'_Outline',mesh=len(J['meshes'])-1))
+            if q: J['nodes'][a]['children']=[a+1]
+            else: J['scenes'][0]['nodes'].append(a+1)
     b=io.BytesIO();im.save(b,'PNG');J['images']=[dict(bufferView=raw(b.getvalue()),mimeType='image/png',name=name)]
     while len(B)%4:B.append(0)
     J['buffers']=[dict(byteLength=len(B))];j=json.dumps(J,separators=(',',':')).encode();j+=b' '*(-len(j)%4); return struct.pack('<III',0x46546C67,2,28+len(j)+len(B))+struct.pack('<II',len(j),0x4E4F534A)+j+struct.pack('<II',len(B),0x4E4942)+bytes(B)
