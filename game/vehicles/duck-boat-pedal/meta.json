@@ -1,0 +1,33 @@
+{
+  "name": "大黄鸭船 Rubber Duck Boat",
+  "summary": "双人脚踏大黄鸭船",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "水上"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/duck-boat-pedal.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 169.1 × 高 210.0 × 深 287.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "duck-boat-pedal",
+      "name": "大黄鸭船",
+      "file": "model/DuckBoatPedal.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

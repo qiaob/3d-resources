@@ -1,0 +1,33 @@
+{
+  "name": "悬浮货车 Hover Cargo Truck",
+  "summary": "反重力货运车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "科幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hover-truck-cargo.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.62 × 高 1.33 × 深 3.85 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "hover-truck-cargo",
+      "name": "悬浮货车",
+      "file": "model/HoverTruckCargo.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

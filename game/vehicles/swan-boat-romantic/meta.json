@@ -1,0 +1,33 @@
+{
+  "name": "天鹅船 Swan Boat",
+  "summary": "白天鹅浪漫小船",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "水上"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/swan-boat-romantic.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.42 × 高 1.68 × 深 3.05 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "swan-boat-romantic",
+      "name": "天鹅船",
+      "file": "model/SwanBoatRomantic.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
