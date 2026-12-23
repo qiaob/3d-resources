@@ -5,7 +5,7 @@
   "styles": ["手绘"],
   "themes": ["童话"],
   "status": "草稿",
-  "license": "原创",
+  "license": "MIT",
   "cover": "preview/preview.jpg",
   "backdrop": "#d9dbde",
   "specs": { "尺寸": "" },

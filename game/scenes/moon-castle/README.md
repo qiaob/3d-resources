@@ -46,3 +46,7 @@ python export_fbx.py   # GLB -> FBX
 ## 来源
 
 原创，由脚本生成，未使用外部素材。
+
+## 许可
+
+[MIT](../../../LICENSE)。

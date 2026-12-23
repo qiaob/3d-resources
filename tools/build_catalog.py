@@ -33,6 +33,7 @@ for meta in sorted(ROOT.glob('*/*/*/meta.json')):
     if cat not in CATS: problems.append(f'{rel}: 未知分类 {cat}')
     if miss: problems.append(f'{rel}: meta.json 缺少 {", ".join(miss)}'); continue
     if not (d / 'README.md').exists(): problems.append(f'{rel}: 缺少 README.md')
+    if m['license'] != 'MIT' and not (d / 'LICENSE').exists(): problems.append(f'{rel}: 协议不是 MIT，需要附上 LICENSE 文件')
     if not (d / m['cover']).exists(): problems.append(f'{rel}: 找不到封面 {m["cover"]}')
     files = [dict(path=f.relative_to(ROOT).as_posix(), size=f.stat().st_size) for s in ('model', 'apps')
              for f in sorted((d / s).rglob('*')) if f.is_file() and f.suffix.lower() in MAIN]

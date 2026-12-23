@@ -37,3 +37,7 @@ python export.py           # 通用版 -> out/
 python export.py baobox    # Baobox 版 -> baobox/lili/model.glb
 python conv.py             # out/Lili.glb -> FBX / Blend
 ```
+
+## 许可
+
+[MIT](../../../LICENSE)。

@@ -43,3 +43,9 @@
 | `index.html`、`catalog.json`、`gallery/` | 素材库网页，`catalog.json` 自动生成 |
 
 新增资源的步骤见[收录规范](docs/conventions.md#新增资源)。
+
+## 开源协议
+
+仓库里的模型、贴图、脚本和文档采用 [MIT 协议](LICENSE)：可以免费使用、修改和商用，分发时请保留版权和许可声明。
+
+例外：`gallery/model-viewer.min.js` 是 Google 的 [model-viewer](https://github.com/google/model-viewer)，采用 [Apache 2.0 协议](gallery/model-viewer.LICENSE)。以后收录的第三方资源如用其他协议，以资源文件夹内的 `LICENSE` 为准。
