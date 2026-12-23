@@ -1,0 +1,33 @@
+{
+  "name": "连衣裙 Red Dress",
+  "summary": "红色波点连衣裙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "服饰",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dress-red.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 59.6 × 高 82.6 × 深 36.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "dress-red",
+      "name": "连衣裙",
+      "file": "model/DressRed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

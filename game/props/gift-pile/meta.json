@@ -1,0 +1,33 @@
+{
+  "name": "礼物堆 Gift Pile",
+  "summary": "堆起来的礼物盒",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "派对",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gift-pile.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 74.2 × 高 44.8 × 深 31.4 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "gift-pile",
+      "name": "礼物堆",
+      "file": "model/GiftPile.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "水枪背包 Water Blaster Pack",
+  "summary": "带水箱的玩具水枪背包",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "玩具",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/water-blaster-pack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 67.7 × 高 35.0 × 深 39.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "water-blaster-pack",
+      "name": "水枪背包",
+      "file": "model/WaterBlasterPack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "鸟笼 Bird Cage",
+  "summary": "立式鸟笼和小黄鸟",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "宠物",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bird-cage.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 39.7 × 高 137.1 × 深 40.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "bird-cage",
+      "name": "鸟笼",
+      "file": "model/BirdCage.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

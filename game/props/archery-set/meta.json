@@ -1,0 +1,33 @@
+{
+  "name": "箭囊套装 Archery Set",
+  "summary": "反曲弓和箭袋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/archery-set.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 65.9 × 高 139.5 × 深 17.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "archery-set",
+      "name": "箭囊套装",
+      "file": "model/ArcherySet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "电锯 Chainsaw",
+  "summary": "橙色伐木电锯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工具",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chainsaw.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 85.9 × 高 30.1 × 深 28.3 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "chainsaw",
+      "name": "电锯",
+      "file": "model/Chainsaw.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

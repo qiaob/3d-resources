@@ -1,0 +1,34 @@
+{
+  "name": "招财猫 Lucky Cat",
+  "summary": "摇手的招财猫，手臂可摆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fortune-cat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 18.4 × 高 28.7 × 深 15.1 cm",
+    "碰撞体": "2 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "fortune-cat",
+      "name": "招财猫",
+      "file": "model/FortuneCat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

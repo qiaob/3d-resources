@@ -1,0 +1,33 @@
+{
+  "name": "叠叠乐圆环 Stacking Rings",
+  "summary": "彩虹套圈",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "玩具",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stacking-rings.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 13.5 × 高 20.3 × 深 13.6 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "stacking-rings",
+      "name": "叠叠乐圆环",
+      "file": "model/StackingRings.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

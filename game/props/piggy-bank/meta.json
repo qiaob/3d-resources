@@ -1,0 +1,33 @@
+{
+  "name": "存钱罐 Piggy Bank",
+  "summary": "粉色小猪存钱罐",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/piggy-bank.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 14.9 × 高 17.6 × 深 22.2 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "piggy-bank",
+      "name": "存钱罐",
+      "file": "model/PiggyBank.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
