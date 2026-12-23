@@ -1,0 +1,33 @@
+{
+  "name": "生存营地 Survival Camp",
+  "summary": "工作台、熔炉、集雨器和草棚",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "生存"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-survival-camp.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.00 × 高 2.24 × 深 5.19 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-survival-camp",
+      "name": "生存营地",
+      "file": "model/SceneSurvivalCamp.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

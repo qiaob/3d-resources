@@ -1,0 +1,33 @@
+{
+  "name": "塔防地图 Tower Defense Map",
+  "summary": "路径、六座防御塔和守护水晶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "塔防"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-tower-defense.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 8.39 × 高 2.93 × 深 4.00 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-tower-defense",
+      "name": "塔防地图",
+      "file": "model/SceneTowerDefense.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "理发店 Barber Shop",
+  "summary": "理发椅、镜台和洗头床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "室内",
+    "店铺"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-barber-shop.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.22 × 高 2.87 × 深 4.24 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-barber-shop",
+      "name": "理发店",
+      "file": "model/SceneBarberShop.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
