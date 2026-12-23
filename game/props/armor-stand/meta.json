@@ -1,0 +1,33 @@
+{
+  "name": "盔甲架 Armor Stand",
+  "summary": "立在木架上的整套盔甲",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城堡",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/armor-stand.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 80.0 × 高 199.3 × 深 47.9 cm",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "armor-stand",
+      "name": "盔甲架",
+      "file": "model/ArmorStand.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

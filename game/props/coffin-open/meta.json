@@ -1,0 +1,34 @@
+{
+  "name": "打开的棺材 Open Coffin",
+  "summary": "木棺，棺盖可开合",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "墓园",
+    "万圣节"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/coffin-open.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 103.7 × 高 61.4 × 深 190.0 cm",
+    "碰撞体": "1 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "coffin-open",
+      "name": "打开的棺材",
+      "file": "model/CoffinOpen.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

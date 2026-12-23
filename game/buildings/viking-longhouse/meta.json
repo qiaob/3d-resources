@@ -1,0 +1,33 @@
+{
+  "name": "维京长屋 Viking Longhouse",
+  "summary": "龙头屋脊长屋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/viking-longhouse.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.77 × 高 4.21 × 深 8.11 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "viking-longhouse",
+      "name": "维京长屋",
+      "file": "model/VikingLonghouse.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "浑天仪 Armillary Sphere",
+  "summary": "铜环相套的浑天仪，内外环可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "魔法",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/armillary-sphere.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 92.0 × 高 121.6 × 深 92.0 cm",
+    "碰撞体": "7 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "armillary-sphere",
+      "name": "浑天仪",
+      "file": "model/ArmillarySphere.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

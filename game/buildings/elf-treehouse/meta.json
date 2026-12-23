@@ -1,0 +1,33 @@
+{
+  "name": "精灵树屋 Elf Treehouse",
+  "summary": "大树上的圆形树屋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/elf-treehouse.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.67 × 高 6.63 × 深 4.52 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "elf-treehouse",
+      "name": "精灵树屋",
+      "file": "model/ElfTreehouse.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

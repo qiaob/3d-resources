@@ -1,0 +1,33 @@
+{
+  "name": "巨石阵 Stone Circle",
+  "summary": "石柱和横梁围成的巨石阵",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "遗迹",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stone-circle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.84 × 高 2.36 × 深 4.77 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "stone-circle",
+      "name": "巨石阵",
+      "file": "model/StoneCircle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

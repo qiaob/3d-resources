@@ -1,0 +1,33 @@
+{
+  "name": "骸骨王座 Bone Throne",
+  "summary": "兽骨搭成的王座",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城堡",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bone-throne.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 130.1 × 高 184.1 × 深 116.3 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "bone-throne",
+      "name": "骸骨王座",
+      "file": "model/BoneThrone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
