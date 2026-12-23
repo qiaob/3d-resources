@@ -1,0 +1,33 @@
+{
+  "name": "书包 School Bag",
+  "summary": "双肩小学生书包",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "学校",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/school-bag.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 30.5 × 高 42.6 × 深 29.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "school-bag",
+      "name": "书包",
+      "file": "model/SchoolBag.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

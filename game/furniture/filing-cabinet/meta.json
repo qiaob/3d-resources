@@ -1,0 +1,33 @@
+{
+  "name": "文件柜 Filing Cabinet",
+  "summary": "四抽铁皮文件柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "办公",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/filing-cabinet.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 46.0 × 高 135.0 × 深 63.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "filing-cabinet",
+      "name": "文件柜",
+      "file": "model/FilingCabinet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

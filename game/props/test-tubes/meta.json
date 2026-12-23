@@ -1,0 +1,33 @@
+{
+  "name": "试管架 Test Tube Rack",
+  "summary": "木架彩色试管",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "学校",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/test-tubes.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 24.0 × 高 14.2 × 深 7.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "test-tubes",
+      "name": "试管架",
+      "file": "model/TestTubes.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

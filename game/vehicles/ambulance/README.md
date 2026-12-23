@@ -1,6 +1,6 @@
 # 救护车 Ambulance
 
-白色救护车，红蓝警灯。
+白色救护车，蓝色十字标记，红蓝警灯。
 
 ![预览](preview/thumbs/ambulance.jpg)
 

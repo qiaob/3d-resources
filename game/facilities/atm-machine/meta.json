@@ -1,0 +1,33 @@
+{
+  "name": "自动取款机 ATM",
+  "summary": "银行自动取款机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城市",
+    "商店"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/atm-machine.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 75.0 × 高 190.0 × 深 73.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "atm-machine",
+      "name": "自动取款机",
+      "file": "model/AtmMachine.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

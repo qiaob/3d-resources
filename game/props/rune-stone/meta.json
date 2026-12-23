@@ -1,0 +1,33 @@
+{
+  "name": "符文石 Rune Stone",
+  "summary": "刻着发光符文的立石",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rune-stone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 85.5 × 高 100.8 × 深 35.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "rune-stone",
+      "name": "符文石",
+      "file": "model/RuneStone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

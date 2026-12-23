@@ -1,0 +1,33 @@
+{
+  "name": "鹦鹉和栖架 Parrot Perch",
+  "summary": "站在木架上的红鹦鹉（静态）",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海盗",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/parrot-perch.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 36.0 × 高 128.3 × 深 32.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "parrot-perch",
+      "name": "鹦鹉和栖架",
+      "file": "model/ParrotPerch.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

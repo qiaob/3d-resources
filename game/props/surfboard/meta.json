@@ -1,0 +1,33 @@
+{
+  "name": "冲浪板 Surfboard",
+  "summary": "立着的冲浪板",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海滩",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/surfboard.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 53.5 × 高 200.0 × 深 20.3 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "surfboard",
+      "name": "冲浪板",
+      "file": "model/Surfboard.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

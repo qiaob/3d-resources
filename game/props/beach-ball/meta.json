@@ -1,0 +1,33 @@
+{
+  "name": "沙滩球 Beach Ball",
+  "summary": "六色沙滩球",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海滩",
+    "运动"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beach-ball.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 35.9 × 高 36.0 × 深 35.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "beach-ball",
+      "name": "沙滩球",
+      "file": "model/BeachBall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

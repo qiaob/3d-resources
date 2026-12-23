@@ -1,0 +1,33 @@
+{
+  "name": "饮水机 Water Cooler",
+  "summary": "桶装水饮水机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "办公",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/water-cooler.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 32.0 × 高 141.0 × 深 40.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "water-cooler",
+      "name": "饮水机",
+      "file": "model/WaterCooler.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "商品货架 Store Shelf",
+  "summary": "摆满商品的超市货架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "商店",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/display-shelf.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 144.0 × 高 170.0 × 深 48.4 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "display-shelf",
+      "name": "商品货架",
+      "file": "model/DisplayShelf.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

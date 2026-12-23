@@ -1,0 +1,33 @@
+{
+  "name": "迎客松盆景 Pine Bonsai",
+  "summary": "青瓷盆松树盆景",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bonsai-pine.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 59.1 × 高 49.8 × 深 22.4 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "bonsai-pine",
+      "name": "迎客松盆景",
+      "file": "model/BonsaiPine.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "油纸伞 Paper Umbrella",
+  "summary": "撑开的红色油纸伞",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/paper-umbrella.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 104.0 × 高 78.0 × 深 104.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "paper-umbrella",
+      "name": "油纸伞",
+      "file": "model/PaperUmbrella.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

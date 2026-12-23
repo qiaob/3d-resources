@@ -1,0 +1,33 @@
+{
+  "name": "浮空岛 Floating Island",
+  "summary": "迷你浮空小岛，有树和小瀑布",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/floating-island.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.58 × 高 3.28 × 深 2.83 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "floating-island",
+      "name": "浮空岛",
+      "file": "model/FloatingIsland.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
