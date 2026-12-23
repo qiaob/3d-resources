@@ -1,0 +1,33 @@
+{
+  "name": "跑酷跳箱 Vault Box",
+  "summary": "四层木跳箱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "跑酷",
+    "平台"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/parkour-vault-box.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 124.0 × 高 104.0 × 深 62.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "parkour-vault-box",
+      "name": "跑酷跳箱",
+      "file": "model/ParkourVaultBox.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

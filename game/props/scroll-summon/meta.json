@@ -1,0 +1,32 @@
+{
+  "name": "召唤卷轴 Summoning Scroll",
+  "summary": "展开的召唤魔法卷轴",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "魔法"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scroll-summon.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 36.0 × 高 4.0 × 深 27.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "scroll-summon",
+      "name": "召唤卷轴",
+      "file": "model/ScrollSummon.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

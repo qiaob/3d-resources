@@ -1,6 +1,6 @@
 # 道具（第 1 页，共 3 页）
 
-共 1079 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1112 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 2 页](props-2.md) · [第 3 页](props-3.md)
 
@@ -333,6 +333,7 @@
 | <a href="../../game/props/fish-catch"><img src="../../game/props/fish-catch/preview/thumbs/fish-catch.jpg" width="120" alt="渔获"></a> | [渔获](../../game/props/fish-catch) | 卡通渲染 | 2,544 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/fish-food-shaker"><img src="../../game/props/fish-food-shaker/preview/thumbs/fish-food-shaker.jpg" width="120" alt="鱼食罐"></a> | [鱼食罐](../../game/props/fish-food-shaker) | 卡通渲染 | 1,496 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/fish-raw"><img src="../../game/props/fish-raw/preview/thumbs/fish-raw.jpg" width="120" alt="鲜鱼"></a> | [鲜鱼](../../game/props/fish-raw) | 卡通渲染 | 2,480 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/fishing-boat-seat-gear"><img src="../../game/props/fishing-boat-seat-gear/preview/thumbs/fishing-boat-seat-gear.jpg" width="120" alt="钓鱼箱套装"></a> | [钓鱼箱套装](../../game/props/fishing-boat-seat-gear) | 卡通渲染 | 1,818 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/fishing-rod"><img src="../../game/props/fishing-rod/preview/thumbs/fishing-rod.jpg" width="120" alt="鱼竿"></a> | [鱼竿](../../game/props/fishing-rod) | 卡通渲染 | 3,452 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/fishing-tackle-box"><img src="../../game/props/fishing-tackle-box/preview/thumbs/fishing-tackle-box.jpg" width="120" alt="钓鱼箱"></a> | [钓鱼箱](../../game/props/fishing-tackle-box) | 卡通渲染 | 2,252 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/flag-explorer"><img src="../../game/props/flag-explorer/preview/thumbs/flag-explorer.jpg" width="120" alt="探险旗"></a> | [探险旗](../../game/props/flag-explorer) | 卡通渲染 | 552 | FBX / GLB | 可用，未在引擎实测 |
@@ -505,4 +506,3 @@
 | <a href="../../game/props/icon-umbrella"><img src="../../game/props/icon-umbrella/preview/thumbs/icon-umbrella.jpg" width="120" alt="雨伞图标"></a> | [雨伞图标](../../game/props/icon-umbrella) | 卡通渲染 | 804 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-volume"><img src="../../game/props/icon-volume/preview/thumbs/icon-volume.jpg" width="120" alt="音量"></a> | [音量](../../game/props/icon-volume) | 卡通渲染 | 1,600 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-wind"><img src="../../game/props/icon-wind/preview/thumbs/icon-wind.jpg" width="120" alt="刮风"></a> | [刮风](../../game/props/icon-wind) | 卡通渲染 | 4,728 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/idol-golden"><img src="../../game/props/idol-golden/preview/thumbs/idol-golden.jpg" width="120" alt="黄金神像"></a> | [黄金神像](../../game/props/idol-golden) | 卡通渲染 | 1,592 | FBX / GLB | 可用，未在引擎实测 |

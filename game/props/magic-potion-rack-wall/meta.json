@@ -1,0 +1,32 @@
+{
+  "name": "药水壁架 Wall Potion Rack",
+  "summary": "挂墙的三层药水架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "魔法"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/magic-potion-rack-wall.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 94.0 × 高 88.0 × 深 17.1 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "magic-potion-rack-wall",
+      "name": "药水壁架",
+      "file": "model/MagicPotionRackWall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

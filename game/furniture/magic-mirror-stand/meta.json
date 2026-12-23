@@ -1,0 +1,32 @@
+{
+  "name": "魔镜 Magic Mirror",
+  "summary": "金框紫光魔镜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "魔法"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/magic-mirror-stand.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 92.0 × 高 182.0 × 深 40.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "magic-mirror-stand",
+      "name": "魔镜",
+      "file": "model/MagicMirrorStand.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
