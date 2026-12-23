@@ -1,0 +1,33 @@
+{
+  "name": "四向路标 Four-way Signpost",
+  "summary": "指向森林海港城堡矿山的木路标",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "路标"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/signpost-fantasy-four.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 150.9 × 高 272.3 × 深 149.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "signpost-fantasy-four",
+      "name": "四向路标",
+      "file": "model/SignpostFantasyFour.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

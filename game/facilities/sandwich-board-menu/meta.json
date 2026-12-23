@@ -1,0 +1,33 @@
+{
+  "name": "人字菜单板 Sandwich Board",
+  "summary": "店门口人字黑板",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "招牌"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sandwich-board-menu.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 56.0 × 高 90.0 × 深 44.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "sandwich-board-menu",
+      "name": "人字菜单板",
+      "file": "model/SandwichBoardMenu.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

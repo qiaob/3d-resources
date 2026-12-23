@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3352-d9822b" alt="资源 3352"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3379-d9822b" alt="模型 3379"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3388-d9822b" alt="资源 3388"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3415-d9822b" alt="模型 3415"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -79,14 +79,14 @@
 
 [查看全部 82 个](docs/catalog/scenes.md)
 
-### 道具（1169）
+### 道具（1172）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/props/abacus"><img src="game/props/abacus/preview/thumbs/abacus.jpg" width="100%" alt="算盘"><br>算盘</a></td><td align="center" width="20%"><a href="game/props/accordion"><img src="game/props/accordion/preview/thumbs/accordion.jpg" width="100%" alt="手风琴"><br>手风琴</a></td><td align="center" width="20%"><a href="game/props/acorn"><img src="game/props/acorn/preview/thumbs/acorn.jpg" width="100%" alt="橡果"><br>橡果</a></td><td align="center" width="20%"><a href="game/props/acoustic-guitar"><img src="game/props/acoustic-guitar/preview/thumbs/acoustic-guitar.jpg" width="100%" alt="木吉他"><br>木吉他</a></td><td align="center" width="20%"><a href="game/props/air-fryer"><img src="game/props/air-fryer/preview/thumbs/air-fryer.jpg" width="100%" alt="空气炸锅"><br>空气炸锅</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/props/alarm-clock"><img src="game/props/alarm-clock/preview/thumbs/alarm-clock.jpg" width="100%" alt="闹钟"><br>闹钟</a></td><td align="center" width="20%"><a href="game/props/altar-stone"><img src="game/props/altar-stone/preview/thumbs/altar-stone.jpg" width="100%" alt="石祭坛"><br>石祭坛</a></td><td align="center" width="20%"><a href="game/props/american-football"><img src="game/props/american-football/preview/thumbs/american-football.jpg" width="100%" alt="橄榄球"><br>橄榄球</a></td><td align="center" width="20%"><a href="game/props/ammo-box"><img src="game/props/ammo-box/preview/thumbs/ammo-box.jpg" width="100%" alt="弹药箱"><br>弹药箱</a></td><td align="center" width="20%"><a href="game/props/amulet"><img src="game/props/amulet/preview/thumbs/amulet.jpg" width="100%" alt="护身符"><br>护身符</a></td></tr>
 </table>
 
-[查看全部 1169 个](docs/catalog/props.md)
+[查看全部 1172 个](docs/catalog/props.md)
 
 ### 武器（249）
 
@@ -106,14 +106,14 @@
 
 [查看全部 333 个](docs/catalog/furniture.md)
 
-### 设施（314）
+### 设施（347）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/facilities/airport-check-in"><img src="game/facilities/airport-check-in/preview/thumbs/airport-check-in.jpg" width="100%" alt="值机柜台"><br>值机柜台</a></td><td align="center" width="20%"><a href="game/facilities/airport-stairs"><img src="game/facilities/airport-stairs/preview/thumbs/airport-stairs.jpg" width="100%" alt="登机梯"><br>登机梯</a></td><td align="center" width="20%"><a href="game/facilities/ammo-shelf"><img src="game/facilities/ammo-shelf/preview/thumbs/ammo-shelf.jpg" width="100%" alt="弹药架"><br>弹药架</a></td><td align="center" width="20%"><a href="game/facilities/anchor-monument"><img src="game/facilities/anchor-monument/preview/thumbs/anchor-monument.jpg" width="100%" alt="船锚装饰柱"><br>船锚装饰柱</a></td><td align="center" width="20%"><a href="game/facilities/ancient-statue-head"><img src="game/facilities/ancient-statue-head/preview/thumbs/ancient-statue-head.jpg" width="100%" alt="巨型石像头"><br>巨型石像头</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/facilities/antenna-tower"><img src="game/facilities/antenna-tower/preview/thumbs/antenna-tower.jpg" width="100%" alt="通信塔"><br>通信塔</a></td><td align="center" width="20%"><a href="game/facilities/anti-tank-hedgehog"><img src="game/facilities/anti-tank-hedgehog/preview/thumbs/anti-tank-hedgehog.jpg" width="100%" alt="拒马"><br>拒马</a></td><td align="center" width="20%"><a href="game/facilities/archery-target"><img src="game/facilities/archery-target/preview/thumbs/archery-target.jpg" width="100%" alt="箭靶"><br>箭靶</a></td><td align="center" width="20%"><a href="game/facilities/armillary-sphere"><img src="game/facilities/armillary-sphere/preview/thumbs/armillary-sphere.jpg" width="100%" alt="浑天仪"><br>浑天仪</a></td><td align="center" width="20%"><a href="game/facilities/assembly-line-station"><img src="game/facilities/assembly-line-station/preview/thumbs/assembly-line-station.jpg" width="100%" alt="流水线工位"><br>流水线工位</a></td></tr>
 </table>
 
-[查看全部 314 个](docs/catalog/facilities.md)
+[查看全部 347 个](docs/catalog/facilities.md)
 
 ### 载具（159）
 

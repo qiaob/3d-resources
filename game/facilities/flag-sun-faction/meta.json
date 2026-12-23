@@ -1,0 +1,33 @@
+{
+  "name": "烈阳阵营旗 Sun Faction Flag",
+  "summary": "虚构的烈阳阵营旗帜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "旗帜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flag-sun-faction.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 145.5 × 高 278.7 × 深 36.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "flag-sun-faction",
+      "name": "烈阳阵营旗",
+      "file": "model/FlagSunFaction.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

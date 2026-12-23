@@ -1,0 +1,33 @@
+{
+  "name": "猫咪慢行牌 Cat Crossing Sign",
+  "summary": "请慢行的圆形猫咪牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "路标"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/road-sign-cat-crossing.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 60.1 × 高 215.2 × 深 10.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "road-sign-cat-crossing",
+      "name": "猫咪慢行牌",
+      "file": "model/RoadSignCatCrossing.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

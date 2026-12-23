@@ -1,0 +1,33 @@
+{
+  "name": "爱心霓虹灯牌 Heart Neon Sign",
+  "summary": "爱心图案的霓虹灯牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "霓虹"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/neon-sign-heart.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 72.0 × 高 80.0 × 深 6.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "neon-sign-heart",
+      "name": "爱心霓虹灯牌",
+      "file": "model/NeonSignHeart.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

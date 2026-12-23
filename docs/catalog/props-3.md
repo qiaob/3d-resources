@@ -1,11 +1,14 @@
 # 道具（第 3 页，共 3 页）
 
-共 1169 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1172 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 1 页](props.md) · [第 2 页](props-2.md)
 
 | 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|--:|---|---|
+| <a href="../../game/props/stamp-pad"><img src="../../game/props/stamp-pad/preview/thumbs/stamp-pad.jpg" width="120" alt="印章印泥"></a> | [印章印泥](../../game/props/stamp-pad) | 卡通渲染 | 764 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/stand-mixer"><img src="../../game/props/stand-mixer/preview/thumbs/stand-mixer.jpg" width="120" alt="厨师机"></a> | [厨师机](../../game/props/stand-mixer) | 卡通渲染 | 1,940 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/stapler"><img src="../../game/props/stapler/preview/thumbs/stapler.jpg" width="120" alt="订书机"></a> | [订书机](../../game/props/stapler) | 卡通渲染 | 448 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/star-pickup"><img src="../../game/props/star-pickup/preview/thumbs/star-pickup.jpg" width="120" alt="星星"></a> | [星星](../../game/props/star-pickup) | 卡通渲染 | 352 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/stationery-set"><img src="../../game/props/stationery-set/preview/thumbs/stationery-set.jpg" width="120" alt="文具套装"></a> | [文具套装](../../game/props/stationery-set) | 卡通渲染 | 1,160 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/statue-knight"><img src="../../game/props/statue-knight/preview/thumbs/statue-knight.jpg" width="120" alt="骑士石像"></a> | [骑士石像](../../game/props/statue-knight) | 卡通渲染 | 4,116 | FBX / GLB | 可用，未在引擎实测 |
