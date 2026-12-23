@@ -1,0 +1,32 @@
+{
+  "name": "乐谱架 Music Stand",
+  "summary": "放着乐谱的谱架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/music-stand.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 50.0 × 高 134.6 × 深 40.7 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "music-stand",
+      "name": "乐谱架",
+      "file": "model/MusicStand.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

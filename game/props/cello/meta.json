@@ -1,0 +1,32 @@
+{
+  "name": "大提琴 Cello",
+  "summary": "大提琴和琴弓",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cello.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 59.1 × 高 138.1 × 深 13.4 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "cello",
+      "name": "大提琴",
+      "file": "model/Cello.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

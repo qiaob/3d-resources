@@ -1,0 +1,32 @@
+{
+  "name": "DNA 模型 DNA Model",
+  "summary": "双螺旋模型",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科学"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dna-model.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 15.0 × 高 38.2 × 深 15.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "dna-model",
+      "name": "DNA 模型",
+      "file": "model/DnaModel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
