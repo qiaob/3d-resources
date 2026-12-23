@@ -1,0 +1,33 @@
+{
+  "name": "武器店 Weapon Shop",
+  "summary": "双剑招牌的冒险者武器店",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shop-weapons.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.30 × 高 5.10 × 深 5.58 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "shop-weapons",
+      "name": "武器店",
+      "file": "model/ShopWeapons.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

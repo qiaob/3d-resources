@@ -1,0 +1,33 @@
+{
+  "name": "浮空岛城堡 Sky Island Castle",
+  "summary": "悬在空中的小城堡",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sky-island-castle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.23 × 高 10.54 × 深 6.70 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "sky-island-castle",
+      "name": "浮空岛城堡",
+      "file": "model/SkyIslandCastle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "邮局 Post Office",
+  "summary": "绿色信封招牌的邮局",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "公共"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/post-office.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.65 × 高 5.42 × 深 5.19 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "post-office",
+      "name": "邮局",
+      "file": "model/PostOffice.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

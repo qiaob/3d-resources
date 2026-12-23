@@ -1,0 +1,33 @@
+{
+  "name": "四合院门楼 Courtyard Gatehouse",
+  "summary": "灰砖红门的四合院门楼",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/siheyuan-gatehouse.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.66 × 高 4.50 × 深 3.30 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "siheyuan-gatehouse",
+      "name": "四合院门楼",
+      "file": "model/SiheyuanGatehouse.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "博物馆 Museum",
+  "summary": "列柱大台阶博物馆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "公共"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/museum.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 10.50 × 高 7.40 × 深 7.20 m",
+    "碰撞体": "14 个凸包"
+  },
+  "models": [
+    {
+      "id": "museum",
+      "name": "博物馆",
+      "file": "model/Museum.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

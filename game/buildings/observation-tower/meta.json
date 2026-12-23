@@ -1,0 +1,33 @@
+{
+  "name": "观景塔 Observation Tower",
+  "summary": "旋转楼梯观景塔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "公共"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/observation-tower.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.00 × 高 11.80 × 深 4.00 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "observation-tower",
+      "name": "观景塔",
+      "file": "model/ObservationTower.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

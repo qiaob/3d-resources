@@ -1,0 +1,33 @@
+{
+  "name": "电玩城 Game Arcade",
+  "summary": "霓虹灯电玩城",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "商店"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/arcade-center.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.30 × 高 5.79 × 深 5.51 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "arcade-center",
+      "name": "电玩城",
+      "file": "model/ArcadeCenter.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "宠物店 Pet Shop",
+  "summary": "门头有爪印的宠物店",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "商店"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shop-pet.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.85 × 高 5.37 × 深 4.95 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "shop-pet",
+      "name": "宠物店",
+      "file": "model/ShopPet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
