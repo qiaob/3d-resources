@@ -1,0 +1,33 @@
+{
+  "name": "法老墓室 Pharaoh Tomb",
+  "summary": "石棺、莲花柱和卡诺皮克罐",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "室内",
+    "古埃及"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-egypt-tomb.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.80 × 高 3.12 × 深 4.90 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-egypt-tomb",
+      "name": "法老墓室",
+      "file": "model/SceneEgyptTomb.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

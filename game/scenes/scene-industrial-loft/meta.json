@@ -1,0 +1,33 @@
+{
+  "name": "工业风工作室 Industrial Loft",
+  "summary": "砖墙、水管架和长木桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "室内",
+    "工业风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-industrial-loft.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.22 × 高 2.85 × 深 4.24 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-industrial-loft",
+      "name": "工业风工作室",
+      "file": "model/SceneIndustrialLoft.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

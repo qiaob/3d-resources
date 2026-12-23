@@ -1,0 +1,33 @@
+{
+  "name": "赛博后巷 Cyberpunk Alley",
+  "summary": "面条机、全息广告和霓虹机车桩",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "赛博朋克"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-cyber-alley.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.80 × 高 5.35 × 深 5.18 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-cyber-alley",
+      "name": "赛博后巷",
+      "file": "model/SceneCyberAlley.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

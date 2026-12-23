@@ -1,0 +1,33 @@
+{
+  "name": "海盗藏宝湾 Pirate Treasure Bay",
+  "summary": "金币山、路牌和朗姆酒箱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "海盗"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-pirate-treasure.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.76 × 高 3.10 × 深 5.01 m",
+    "碰撞体": "15 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-pirate-treasure",
+      "name": "海盗藏宝湾",
+      "file": "model/ScenePirateTreasure.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

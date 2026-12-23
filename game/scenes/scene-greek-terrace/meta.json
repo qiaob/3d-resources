@@ -1,0 +1,33 @@
+{
+  "name": "希腊露台 Greek Terrace",
+  "summary": "圆神庙、石柱和橄榄树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "古希腊"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-greek-terrace.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.91 × 高 3.15 × 深 4.96 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-greek-terrace",
+      "name": "希腊露台",
+      "file": "model/SceneGreekTerrace.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
