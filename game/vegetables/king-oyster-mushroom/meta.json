@@ -1,0 +1,35 @@
+{
+  "name": "杏鲍菇 King Oyster Mushroom",
+  "summary": "单根杏鲍菇，横放，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/king-oyster-mushroom.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "长 15.3 cm，菌柄直径 4.1 cm",
+    "整体尺寸": "宽 15.3 × 高 5.5 × 深 5.5 cm",
+    "参考范围": "菌柄最长 20 cm、直径 5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "king-oyster-mushroom",
+      "name": "杏鲍菇",
+      "file": "model/KingOysterMushroom.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

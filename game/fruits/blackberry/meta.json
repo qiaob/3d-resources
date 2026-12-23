@@ -1,0 +1,35 @@
+{
+  "name": "黑莓 Blackberry",
+  "summary": "单颗黑莓，带萼片，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/blackberry.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "直径 2.3 cm，高 2.5 cm",
+    "整体尺寸": "宽 2.3 × 高 3.5 × 深 2.3 cm",
+    "参考范围": "没有找到权威来源，按常见大小制作",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "blackberry",
+      "name": "黑莓",
+      "file": "model/Blackberry.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

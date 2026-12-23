@@ -1,0 +1,35 @@
+{
+  "name": "番石榴 Guava",
+  "summary": "浅绿番石榴，带一片叶子，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/guava.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "直径 6.8 cm，高 7.9 cm",
+    "整体尺寸": "宽 7.4 × 高 9.2 × 深 6.7 cm",
+    "参考范围": "长 5–10 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "guava",
+      "name": "番石榴",
+      "file": "model/Guava.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

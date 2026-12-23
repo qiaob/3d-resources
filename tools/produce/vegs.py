@@ -1,13 +1,14 @@
 from kit import *
 from fruits import UP,BR,GS,LF
 def fronds(a,y0,n,L,reg=2,seed=1,spread=.35,wd=.5):
-    r=np.random.default_rng(seed)
+    i0=len(a.v); r=np.random.default_rng(seed)
     for i in range(n):
         t=i*TAU/n+r.uniform(-.3,.3); e=spread*(.4+r.uniform(0,.9)); d=V(math.sin(t),0,math.cos(t)); l=L*r.uniform(.8,1.1); b=V(0,y0,0)+d*.25; ax=V(0,math.cos(e),0)+d*math.sin(e); tip=b+ax*l+d*l*.12
         a.tube([b,b+ax*l*.5,tip],[.17,.12,.05],reg=1,seg=6,n=6)
         for k in np.linspace(.4,1,6):
             for q in(-1,1):
                 p=b+ax*l*k*.97+d*l*.12*k*k; sd=np.cross(ax,d)*q; w=wd*(1.5-abs(k-.65)*1.3); a.tube([p,p+(sd*.8+ax*.7)*w,p+(sd*1.2+ax*1.5)*w],[.05,.32*wd,.03],[.04,.05,.02],reg=reg,N=d,seg=5,n=5)
+    a.soft.update(range(i0,len(a.v)))
 def carrot():
     a=Asset(); L=17.8; R=Rev([(0,0),(.12,.15),(.32,1.6),(.75,5),(1.2,9.5),(1.5,13.8),(1.6,16.3),(1.35,17.4),(.7,17.8),(0,17.55)],lambda T,S:.02*np.sin(S*70+3*np.sin(T*2))*st(.05,.2,S)*(1-st(.9,.97,S)))
     def p(P,T,S):

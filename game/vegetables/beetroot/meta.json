@@ -1,0 +1,35 @@
+{
+  "name": "甜菜根 Beetroot",
+  "summary": "带叶带根须的甜菜根，竖放，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beetroot.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "块根直径 7.0 cm，连叶高 27.6 cm",
+    "整体尺寸": "宽 15.5 × 高 27.6 × 深 14.6 cm",
+    "参考范围": "没有找到权威来源，按常见大小制作",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "beetroot",
+      "name": "甜菜根",
+      "file": "model/Beetroot.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

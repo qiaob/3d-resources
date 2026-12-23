@@ -34,7 +34,7 @@ def bend(L,ang,ax=0):
 W,H=1024,1024; BH=640; PAD=5
 REG={'body':(0,0,W,BH)}; REG.update({i:(i*256,BH,256,H-BH) for i in range(4)})
 class Asset:
-    def __init__(s): s.tex=np.ones((H,W,3)); s.v=[];s.n=[];s.uv=[];s.f=[];s.c=0;s.info={}
+    def __init__(s): s.tex=np.ones((H,W,3)); s.v=[];s.n=[];s.uv=[];s.f=[];s.c=0;s.info={};s.soft=set()
     def fill(s,reg,fn):
         x,y,w,h=REG[reg]; U,Vv=np.meshgrid((np.arange(w)+.5-PAD)/(w-2*PAD),(np.arange(h)+.5-PAD)/(h-2*PAD)); s.tex[y:y+h,x:x+w]=np.clip(fn(np.clip(U,0,1),np.clip(Vv,0,1)),0,1)
     def swatch(s,i,stops,fn=None): s.fill(i,lambda U,Vv:(lambda c:fn(c,U,Vv) if fn else c)(grad(Vv,stops)))
@@ -86,7 +86,7 @@ class Asset:
         def rot(M): return v@M.T,n@M.T
         if lay: v,n=rot(np.array([[0,1,0],[-1,0,0],[0,0,1.]]))
         if tilt: a=math.radians(tilt); v,n=rot(np.array([[math.cos(a),-math.sin(a),0],[math.sin(a),math.cos(a),0],[0,0,1]]))
-        lo,hi=v.min(0),v.max(0); v=v-V((lo[0]+hi[0])/2,lo[1],(lo[2]+hi[2])/2); d=hi-lo; o=(np.prod(d)**(1/3)*.0085) if out is None else out; s.dims=d; s.tris=len(f)
+        lo,hi=v.min(0),v.max(0); v=v-V((lo[0]+hi[0])/2,lo[1],(lo[2]+hi[2])/2); d=hi-lo; s.parts=np.split(v*.01,np.cumsum([len(x) for x in s.v])[:-1]); s.part_f=[f-c for f,c in zip(s.f,np.r_[0,np.cumsum([len(x) for x in s.v])[:-1]])]; o=(np.prod(d)**(1/3)*.0085) if out is None else out; s.dims=d; s.tris=len(f)
         im=Image.fromarray((s.tex*255+.5).astype(np.uint8)); b=io.BytesIO(); im.save(b,'JPEG',quality=q,subsampling=0); s.jpg=b.getvalue()
         return glb(name,v*.01,n,uv,f,(v+n*o)*.01,s.jpg)
 def glb(name,v,n,uv,f,vo,jpg):
@@ -119,4 +119,4 @@ def leafpaint(dark,mid,light,veins=6):
 def stem(a,h0,h,r,reg=1,lean=.3,flare=1.5,seg=8,n=8,z=0): return a.tube([(0,h0,z),(lean*.3,h0+h*.5,z),(lean,h0+h,z)],[r*flare,r,r*.9,r*1.15],reg=reg,seg=seg,n=n)
 def leaf(a,base,dr,L,wd,reg=2,up=.4,droop=.5,th=.06,n=9,seg=8,N=None,wp=(.12,.75,1,.72,.06)):
     d=np.array(dr,float);d/=np.linalg.norm(d); b=np.array(base,float); u=V(0,1,0); P=[b,b+d*L*.35+u*up*L*.35,b+d*L*.7+u*(up*.55)*L*.6,b+d*L+u*(up-droop)*L*.6]; N=np.cross(np.cross(d,u),d) if N is None else N
-    return a.tube(P,[wd*x for x in wp],[th*x for x in(1,1,1,.8,.3)],reg=reg,N=N,seg=seg,n=n)
+    a.soft.add(len(a.v)); return a.tube(P,[wd*x for x in wp],[th*x for x in(1,1,1,.8,.3)],reg=reg,N=N,seg=seg,n=n)

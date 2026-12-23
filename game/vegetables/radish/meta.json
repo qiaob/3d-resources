@@ -1,0 +1,35 @@
+{
+  "name": "樱桃萝卜 Radish",
+  "summary": "带叶的小红萝卜，竖放，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/radish.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "块根直径 2.2 cm，连叶高 12.2 cm",
+    "整体尺寸": "宽 6.5 × 高 12.2 × 深 7.0 cm",
+    "参考范围": "直径 1.9–2.5 cm（¾–1 英寸）",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "radish",
+      "name": "樱桃萝卜",
+      "file": "model/Radish.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

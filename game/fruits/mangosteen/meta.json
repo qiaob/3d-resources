@@ -1,0 +1,35 @@
+{
+  "name": "山竹 Mangosteen",
+  "summary": "带果蒂的山竹，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mangosteen.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "直径 6.2 cm，不含果蒂高 5.4 cm",
+    "整体尺寸": "宽 6.2 × 高 7.0 × 深 6.2 cm",
+    "参考范围": "直径 5–7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mangosteen",
+      "name": "山竹",
+      "file": "model/Mangosteen.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "无花果 Fig",
+  "summary": "紫皮无花果，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fig.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "直径 5.6 cm，不含果柄高 6.7 cm",
+    "整体尺寸": "宽 5.6 × 高 7.7 × 深 5.8 cm",
+    "参考范围": "中等大小直径 5.7 cm（2¼ 英寸）",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "fig",
+      "name": "无花果",
+      "file": "model/Fig.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

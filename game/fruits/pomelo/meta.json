@@ -1,0 +1,35 @@
+{
+  "name": "柚子 Pomelo",
+  "summary": "梨形柚子，带两片叶子，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pomelo.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "直径 16.2 cm，高 16.5 cm",
+    "整体尺寸": "宽 16.2 × 高 18.5 × 深 16.2 cm",
+    "参考范围": "直径 12.7–25.4 cm（5–10 英寸）",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "pomelo",
+      "name": "柚子",
+      "file": "model/Pomelo.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}
