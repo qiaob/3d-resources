@@ -1,0 +1,33 @@
+{
+  "name": "大象造型树 Elephant Topiary",
+  "summary": "修剪成大象的灌木",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "庭院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/topiary-elephant.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 163.2 × 高 190.1 × 深 250.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "topiary-elephant",
+      "name": "大象造型树",
+      "file": "model/TopiaryElephant.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "垂枝樱 Weeping Cherry",
+  "summary": "枝条垂地的樱花",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "春季"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/weeping-cherry.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 299.2 × 高 297.4 × 深 291.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "weeping-cherry",
+      "name": "垂枝樱",
+      "file": "model/WeepingCherry.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "迷宫树篱端头 Maze Hedge End",
+  "summary": "带球形收尾的树篱端头",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "庭院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hedge-maze-end.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 137.4 × 高 249.2 × 深 70.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "hedge-maze-end",
+      "name": "迷宫树篱端头",
+      "file": "model/HedgeMazeEnd.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

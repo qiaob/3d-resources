@@ -1,0 +1,33 @@
+{
+  "name": "花坛坐凳 Planter Bench",
+  "summary": "两头花坛中间木凳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花坛"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flower-bed-bench.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 245.0 × 高 84.5 × 深 55.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "flower-bed-bench",
+      "name": "花坛坐凳",
+      "file": "model/FlowerBedBench.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

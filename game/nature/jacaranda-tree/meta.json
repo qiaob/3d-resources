@@ -1,0 +1,33 @@
+{
+  "name": "蓝花楹 Jacaranda",
+  "summary": "满树蓝紫花的蓝花楹",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "树木"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/jacaranda-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.32 × 高 3.59 × 深 3.17 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "jacaranda-tree",
+      "name": "蓝花楹",
+      "file": "model/JacarandaTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

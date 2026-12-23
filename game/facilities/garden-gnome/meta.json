@@ -1,0 +1,33 @@
+{
+  "name": "花园小矮人 Garden Gnome",
+  "summary": "红尖帽小矮人摆件",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "庭院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/garden-gnome.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 29.1 × 高 57.2 × 深 26.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "garden-gnome",
+      "name": "花园小矮人",
+      "file": "model/GardenGnome.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

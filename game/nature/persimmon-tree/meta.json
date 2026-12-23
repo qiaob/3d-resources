@@ -1,0 +1,33 @@
+{
+  "name": "柿子树 Persimmon Tree",
+  "summary": "秋天挂满柿子的树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "果树"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/persimmon-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.52 × 高 3.07 × 深 2.45 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "persimmon-tree",
+      "name": "柿子树",
+      "file": "model/PersimmonTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

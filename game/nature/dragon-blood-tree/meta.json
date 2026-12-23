@@ -1,0 +1,33 @@
+{
+  "name": "龙血树 Dragon Blood Tree",
+  "summary": "伞形树冠的龙血树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "沙漠"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dragon-blood-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.86 × 高 2.94 × 深 3.16 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "dragon-blood-tree",
+      "name": "龙血树",
+      "file": "model/DragonBloodTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

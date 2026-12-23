@@ -1,0 +1,33 @@
+{
+  "name": "云朵树 Cloud Tree",
+  "summary": "粉色云朵一样的树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "童话"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-cloud.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 159.3 × 高 238.6 × 深 121.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-cloud",
+      "name": "云朵树",
+      "file": "model/TreeCloud.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
