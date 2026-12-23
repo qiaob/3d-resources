@@ -1,0 +1,33 @@
+{
+  "name": "圣骑士金甲 Paladin Armor",
+  "summary": "白金圣光胸甲",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "冒险",
+    "护甲"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/armor-gold-paladin.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 64.0 × 高 71.0 × 深 31.2 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "armor-gold-paladin",
+      "name": "圣骑士金甲",
+      "file": "model/ArmorGoldPaladin.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

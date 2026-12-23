@@ -1,0 +1,33 @@
+{
+  "name": "公主头冠 Princess Tiara",
+  "summary": "粉宝石头冠",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "冒险",
+    "首饰"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tiara-princess.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 17.1 × 高 5.8 × 深 6.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tiara-princess",
+      "name": "公主头冠",
+      "file": "model/TiaraPrincess.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

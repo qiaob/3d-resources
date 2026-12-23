@@ -1,0 +1,33 @@
+{
+  "name": "冒险背包 Adventurer Backpack",
+  "summary": "挂满装备的大背包",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "冒险",
+    "探险"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/backpack-adventurer.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 46.7 × 高 52.3 × 深 30.5 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "backpack-adventurer",
+      "name": "冒险背包",
+      "file": "model/BackpackAdventurer.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
