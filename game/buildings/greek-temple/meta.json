@@ -1,0 +1,33 @@
+{
+  "name": "希腊神庙 Greek Temple",
+  "summary": "六柱小神庙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "遗迹",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/greek-temple.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.40 × 高 4.78 × 深 4.00 m",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "greek-temple",
+      "name": "希腊神庙",
+      "file": "model/GreekTemple.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

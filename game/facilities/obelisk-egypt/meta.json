@@ -1,0 +1,33 @@
+{
+  "name": "方尖碑 Obelisk",
+  "summary": "刻着符号的方尖碑",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "遗迹",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/obelisk-egypt.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.00 × 高 3.75 × 深 1.00 m",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "obelisk-egypt",
+      "name": "方尖碑",
+      "file": "model/ObeliskEgypt.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

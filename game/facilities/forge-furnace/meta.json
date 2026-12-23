@@ -1,0 +1,33 @@
+{
+  "name": "锻造炉 Forge",
+  "summary": "砖砌锻造炉和风箱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "铁匠铺",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/forge-furnace.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 211.0 × 高 295.0 × 深 124.5 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "forge-furnace",
+      "name": "锻造炉",
+      "file": "model/ForgeFurnace.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

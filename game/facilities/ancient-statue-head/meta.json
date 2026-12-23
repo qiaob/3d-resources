@@ -1,0 +1,33 @@
+{
+  "name": "巨型石像头 Giant Stone Head",
+  "summary": "半埋的巨型石像头，长满青苔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "遗迹",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ancient-statue-head.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 222.4 × 高 245.3 × 深 169.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "ancient-statue-head",
+      "name": "巨型石像头",
+      "file": "model/AncientStatueHead.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
