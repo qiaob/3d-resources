@@ -1,0 +1,38 @@
+{
+  "name": "小蝙蝠怪 Batling",
+  "summary": "圆滚滚的大眼蝙蝠，5 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "怪物",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 80.0 × 高 32.5 × 长 26.6 cm",
+    "骨骼": "8 根",
+    "动作": "飞、向前飞、攻击、受击、倒地",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "bat-imp",
+      "name": "小蝙蝠怪",
+      "file": "model/BatImp.glb",
+      "note": "",
+      "animation": "fly",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}
