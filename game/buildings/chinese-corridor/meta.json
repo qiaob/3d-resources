@@ -1,0 +1,33 @@
+{
+  "name": "朱柱长廊 Covered Corridor",
+  "summary": "红柱绿瓦长廊段",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "东方"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chinese-corridor.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.10 × 高 3.30 × 深 2.41 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "chinese-corridor",
+      "name": "朱柱长廊",
+      "file": "model/ChineseCorridor.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

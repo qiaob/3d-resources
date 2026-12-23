@@ -1,0 +1,33 @@
+{
+  "name": "糖果平台 Candy Platform",
+  "summary": "巧克力奶油平台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "平台跳跃"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/platform-candy.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 168.0 × 高 65.0 × 深 109.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "platform-candy",
+      "name": "糖果平台",
+      "file": "model/PlatformCandy.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

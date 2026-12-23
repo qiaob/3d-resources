@@ -1,0 +1,33 @@
+{
+  "name": "洞穴平台 Cave Ledge",
+  "summary": "可站立的岩石平台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "洞穴"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cave-ledge.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 209.3 × 高 128.2 × 深 162.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "cave-ledge",
+      "name": "洞穴平台",
+      "file": "model/CaveLedge.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "宽草地平台 Wide Grass Platform",
+  "summary": "三格宽草地平台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "平台跳跃"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/platform-grass-wide.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.08 × 高 0.62 × 深 1.09 m",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "platform-grass-wide",
+      "name": "宽草地平台",
+      "file": "model/PlatformGrassWide.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

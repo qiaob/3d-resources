@@ -1,0 +1,33 @@
+{
+  "name": "糖果围栏 Candy Fence",
+  "summary": "棒棒糖围栏",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "围栏"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fence-candy.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 99.0 × 深 6.7 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "fence-candy",
+      "name": "糖果围栏",
+      "file": "model/FenceCandy.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
