@@ -1,0 +1,33 @@
+{
+  "name": "牢房床铺 Prison Bunk",
+  "summary": "挂墙的铁床和薄被",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "监狱",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/prison-bunk.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 79.0 × 高 122.0 × 深 190.0 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "prison-bunk",
+      "name": "牢房床铺",
+      "file": "model/PrisonBunk.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

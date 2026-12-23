@@ -1,0 +1,33 @@
+{
+  "name": "吧台 Bar Counter",
+  "summary": "木吧台、酒瓶和高脚凳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "酒馆",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bar-counter.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 230.0 × 高 149.0 × 深 118.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "bar-counter",
+      "name": "吧台",
+      "file": "model/BarCounter.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "会议桌 Meeting Table",
+  "summary": "六人会议桌椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "办公",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/meeting-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 250.0 × 高 97.6 × 深 249.8 cm",
+    "碰撞体": "9 个凸包"
+  },
+  "models": [
+    {
+      "id": "meeting-table",
+      "name": "会议桌",
+      "file": "model/MeetingTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

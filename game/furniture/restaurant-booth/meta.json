@@ -1,0 +1,33 @@
+{
+  "name": "卡座 Diner Booth",
+  "summary": "红色餐厅卡座",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "商店",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/restaurant-booth.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 201.9 × 高 108.0 × 深 112.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "restaurant-booth",
+      "name": "卡座",
+      "file": "model/RestaurantBooth.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
