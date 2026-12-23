@@ -1,0 +1,33 @@
+{
+  "name": "藤编吊灯 Rattan Pendant",
+  "summary": "编织灯罩吊灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "成套家具",
+    "藤编"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rattan-pendant-lamp.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 56.1 × 高 82.8 × 深 56.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "rattan-pendant-lamp",
+      "name": "藤编吊灯",
+      "file": "model/RattanPendantLamp.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

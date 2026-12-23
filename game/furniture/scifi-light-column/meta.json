@@ -1,0 +1,33 @@
+{
+  "name": "光柱灯 Light Column",
+  "summary": "悬浮环光柱灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "成套家具",
+    "科幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scifi-light-column.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 36.5 × 高 156.0 × 深 36.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "scifi-light-column",
+      "name": "光柱灯",
+      "file": "model/ScifiLightColumn.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

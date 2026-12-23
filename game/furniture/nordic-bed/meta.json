@@ -1,0 +1,33 @@
+{
+  "name": "北欧床 Nordic Bed",
+  "summary": "布艺床头矮床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "成套家具",
+    "北欧"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/nordic-bed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 161.0 × 高 102.5 × 深 210.5 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "nordic-bed",
+      "name": "北欧床",
+      "file": "model/NordicBed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

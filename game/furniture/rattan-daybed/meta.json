@@ -1,0 +1,33 @@
+{
+  "name": "藤编躺床 Rattan Daybed",
+  "summary": "带圆顶篷的户外藤床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "成套家具",
+    "藤编"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rattan-daybed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 194.2 × 高 129.0 × 深 193.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "rattan-daybed",
+      "name": "藤编躺床",
+      "file": "model/RattanDaybed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

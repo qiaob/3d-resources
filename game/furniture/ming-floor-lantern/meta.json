@@ -1,0 +1,33 @@
+{
+  "name": "中式落地宫灯 Palace Floor Lantern",
+  "summary": "立杆挂宫灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "成套家具",
+    "新中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ming-floor-lantern.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 42.4 × 高 174.7 × 深 34.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "ming-floor-lantern",
+      "name": "中式落地宫灯",
+      "file": "model/MingFloorLantern.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "工业吧凳 Industrial Stool",
+  "summary": "金属腿木面高凳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "成套家具",
+    "工业风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/industrial-stool.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 44.6 × 高 75.2 × 深 44.6 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "industrial-stool",
+      "name": "工业吧凳",
+      "file": "model/IndustrialStool.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
