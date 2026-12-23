@@ -8,6 +8,7 @@
 |---|---|---|---|---|
 | <img src="characters/lili/preview/preview.jpg" width="160"> | 栗栗 Lili | [characters/lili](characters/lili) | GLB / FBX / Blend | 松鼠少女桌面宠物，57 根骨骼，17 段动作，含 Baobox 适配版 |
 | <img src="characters/mech-cat/preview/preview.png" width="160"> | 机械猫 Mech Cat | [characters/mech-cat](characters/mech-cat) | 3MF / STEP / STL | 可 3D 打印的机械猫摆件，约 16 厘米长，关节可摆姿势，带机械翅膀 |
+| <img src="scenes/moon-castle/preview/preview.jpg" width="160"> | 月塔城堡 Moon Castle | [scenes/moon-castle](scenes/moon-castle) | GLB / FBX | 手绘风童话城堡，手机游戏用，含两级 LOD 和碰撞体 |
 
 ## 目录
 
