@@ -1,0 +1,33 @@
+{
+  "name": "礼物盒 Gift Box",
+  "summary": "系着丝带的礼物盒",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "道具",
+    "节日"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gift-box.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 26.4 × 高 30.0 × 深 26.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "gift-box",
+      "name": "礼物盒",
+      "file": "model/GiftBox.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "冠军奖杯 Champion Trophy",
+  "summary": "金色双耳冠军奖杯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "道具",
+    "运动"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/trophy-cup.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 25.1 × 高 26.0 × 深 16.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "trophy-cup",
+      "name": "冠军奖杯",
+      "file": "model/TrophyCup.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

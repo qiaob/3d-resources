@@ -1,0 +1,33 @@
+{
+  "name": "钱袋 Coin Pouch",
+  "summary": "装满金币的皮钱袋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "拾取物",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/coin-pouch.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 30.6 × 高 18.5 × 深 22.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "coin-pouch",
+      "name": "钱袋",
+      "file": "model/CoinPouch.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

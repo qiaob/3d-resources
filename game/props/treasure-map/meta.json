@@ -1,0 +1,33 @@
+{
+  "name": "藏宝图 Treasure Map",
+  "summary": "画着路线和红叉的藏宝图",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "拾取物",
+    "海盗"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/treasure-map.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 36.7 × 高 3.0 × 深 26.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "treasure-map",
+      "name": "藏宝图",
+      "file": "model/TreasureMap.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

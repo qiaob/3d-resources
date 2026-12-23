@@ -1,0 +1,33 @@
+{
+  "name": "宝石堆 Gem Pile",
+  "summary": "几颗彩色宝石",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "拾取物",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gem-pile.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 26.4 × 高 12.7 × 深 27.1 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "gem-pile",
+      "name": "宝石堆",
+      "file": "model/GemPile.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

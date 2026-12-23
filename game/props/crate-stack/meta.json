@@ -1,0 +1,33 @@
+{
+  "name": "木箱堆 Crate Stack",
+  "summary": "三个大小不一的木箱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "容器",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crate-stack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 133.1 × 高 108.8 × 深 68.1 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "crate-stack",
+      "name": "木箱堆",
+      "file": "model/CrateStack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
