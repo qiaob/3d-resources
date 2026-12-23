@@ -167,21 +167,41 @@ def biped(c,H=1.0,hip=.42,sh=.72,hx=.09,sx=.17,arm=(.17,.17),neck=.80,D_=None,fo
     for s,t in((1,'L'),(-1,'R')):
         an=.055*H; B('Upper_'+t,'Hips',s*hx,hip-.01,0);B('Lower_'+t,'Upper_'+t,s*hx*1.03,(hip+an)/2,.014*H);B('Foot_'+t,'Lower_'+t,s*hx,an,0); c.legs[t]=dict(u='Upper_'+t,l='Lower_'+t,f='Foot_'+t,x=s*hx,z=0,an=an,pole=(s*.12,0,1),D=hip-an); a=V(s*sx,sh,0); e=a+V(s*.22,-.975,0)*arm[0]; h=e+V(s*.10,-.98,.16)*arm[1]; B('Arm_'+t,'Chest',*a);B('Fore_'+t,'Arm_'+t,*e);B('Hand_'+t,'Fore_'+t,*h)
     c.info.update(scale=['Eye_L','Eye_R'],move=['Root','Hips'],D=hip-.055*H,H=H); c.P0=lambda b:c.bones[b][1]
+def mix(A,B,t):
+    """两个旋转矩阵之间按角度插值"""
+    Q=A.T@B; w=math.acos(np.clip((np.trace(Q)-1)/2,-1,1))
+    if w<1e-6: return B
+    k=V(Q[2,1]-Q[1,2],Q[0,2]-Q[2,0],Q[1,0]-Q[0,1]); k=k/max(1e-9,np.linalg.norm(k)); K=np.array([[0,-k[2],k[1]],[k[2],0,-k[0]],[-k[1],k[0],0]]); return A@(np.eye(3)+math.sin(w*t)*K+(1-math.cos(w*t))*K@K)
 def biped_clips(c,walk_T=1.0,stoop=0,swing=1.,heavy=0,arms=None,atk='swing',fall='back'):
-    D,H=c.info['D'],c.info['H']; arms=arms or (lambda p,k:None)
+    atk=c.info.get('atk',atk); gs=c.info.get('step',1); D,H=c.info['D']*gs,c.info['H']; arms=arms or (lambda p,k:None)
     def ft(p,off=None):
         for n,L in c.legs.items(): o=(off or {}).get(n,(0,0,0)); p.ik(L['u'],L['l'],L['f'],(L['x']+o[0],L['an']+o[1],L['z']+o[2]),L['pole'],R('x',o[3]) if len(o)>3 else None)
         return p
     def idle(t): p=Pose(c); b=wv(t*2); p.mov('Hips',y=-.04*D+.012*D*b,x=.02*D*wv(t)).rot('Hips',x=stoop*.4).rot('Chest',x=stoop*.6-1.2*b).rot('Head',x=-stoop*.8,y=keys(t,[(0,0),(.2,0),(.3,16),(.48,16),(.6,-14),(.8,-14),(.92,0),(1,0)])); [(p.rot('Arm_'+q,z=s*(4+2*b),x=-6),p.rot('Fore_'+q,x=-14-2*b)) for s,q in((1,'L'),(-1,'R'))]; arms(p,b); blink(p,t,(.15,.55,.85)); return ft(p)
     c.clip('idle',3.6,idle); S,du=.95*D,.60
-    def walk(t,S=S,du=du,r=0): p=Pose(c); p.mov('Hips',x=.05*D*wv(t,.05)*(1+heavy),y=-.075*D-.03*D*r+.035*D*math.cos(TAU*(2*t-.05))*(1+heavy*.5)).rot('Hips',x=stoop*.4+3+9*r,y=7*wv(t,.25),z=2.5*wv(t)*(1+heavy)).rot('Chest',x=stoop*.6+2+3*r,y=-13*wv(t,.25),z=-3*wv(t)*(1+heavy)).rot('Head',x=-stoop*.8-3-8*r,y=5*wv(t,.25)); a=wv(t,.25)*swing; [(p.rot('Arm_'+q,x=s*(30+16*r)*a-4,z=s*5),p.rot('Fore_'+q,x=-18-58*r-12*s*a)) for s,q in((1,'L'),(-1,'R'))]; arms(p,0); blink(p,t,(.5,)); return ft(p,{'L':gait(t,S,du,.20*D*(1+r*.6)),'R':gait(t+.5,S,du,.20*D*(1+r*.6))})
+    def walk(t,S=S,du=du,r=0): p=Pose(c); p.mov('Hips',x=.05*D*wv(t,.05)*(1+heavy),y=-.075*D-.03*D*r+.035*D*math.cos(TAU*(2*t-.05))*(1+heavy*.5)).rot('Hips',x=(stoop*.4+3+9*r)*min(1,gs*1.2),y=7*wv(t,.25),z=2.5*wv(t)*(1+heavy)).rot('Chest',x=stoop*.6+2+3*r,y=-13*wv(t,.25),z=-3*wv(t)*(1+heavy)).rot('Head',x=-stoop*.8-3-8*r,y=5*wv(t,.25)); a=wv(t,.25)*swing; [(p.rot('Arm_'+q,x=s*(30+16*r)*a-4,z=s*5),p.rot('Fore_'+q,x=-18-58*r-12*s*a)) for s,q in((1,'L'),(-1,'R'))]; arms(p,0); blink(p,t,(.5,)); return ft(p,{'L':gait(t,S,du,.20*D*(1+r*.6)),'R':gait(t+.5,S,du,.20*D*(1+r*.6))})
     c.clip('walk',walk_T,walk,note=f'步速约 {S/du/walk_T:.2f} m/s'); T2=walk_T*.60; S2=1.35*D; c.clip('run',T2,lambda t:walk(t,S2,.40,1),note=f'速度约 {S2/.40/T2:.2f} m/s')
     def attack(t):
         b=keys(t,[(0,0),(.36,1),(.50,-1),(.66,-.75),(1,0)]); u,d=max(0,b),max(0,-b); p=Pose(c); p.mov('Hips',y=-.07*D-.10*D*d,z=-.08*D*u+.16*D*d).rot('Hips',y=-10*u+12*d,x=stoop*.4+6*d).rot('Chest',y=-26*u+26*d,x=stoop*.6-10*u+20*d).rot('Head',x=-stoop*.8-12*d,y=26*u-26*d)
         if atk=='slam': [(p.rot('Arm_'+q,x=-165*u-62*d,z=s*8*u),p.rot('Fore_'+q,x=-30*u-10*d)) for s,q in((1,'L'),(-1,'R'))]
         else: p.rot('Arm_R',x=-150*u-58*d,z=-14*u+6*d).rot('Fore_R',x=-70*u-12*d); p.rot('Arm_L',x=24*u-20*d,z=14).rot('Fore_L',x=-40)
         blink(p,t,(9,)); return ft(p,{'L':(0,.10*D*math.sin(PI*np.clip((t-.32)/.18,0,1)),.22*D*keys(t,[(0,0),(.32,0),(.5,1),(.75,1),(1,0)]))})
-    c.clip('attack',1.0 if not heavy else 1.4,attack,False)
+    def shoot(t):   # 侧身举弓、拉弦到下巴、放箭：左手直推，右手沿弓弦往回拉
+        a=keys(t,[(0,0),(.24,1),(.80,1),(1,0)]); d=keys(t,[(0,0),(.26,0),(.48,1),(.60,1),(.635,0),(1,0)]); f=keys(t,[(0,0),(.60,0),(.65,1),(.80,.6),(1,0)])
+        e=keys(t,[(0,0),(.26,0),(.48,1),(.80,1),(1,0)]); p=Pose(c); p.mov('Hips',y=-.06*D*a-.04*D).rot('Hips',y=-10*a-24*e,x=stoop*.4).rot('Chest',y=8*a-42*e,x=stoop*.6*(1-a)).rot('Head',y=2*a+64*e,x=-stoop*.8*(1-a),z=-5*d); [(p.rot('Arm_'+q,z=s*4,x=-6),p.rot('Fore_'+q,x=-14)) for s,q in((1,'L'),(-1,'R'))]; r0={b:p.r[b] for b in('Arm_L','Fore_L','Arm_R','Fore_R')}; r0.update(Hand_L=np.eye(3),Hand_R=np.eye(3))
+        B=c.bones; al=np.linalg.norm(B['Fore_L'][1]-B['Arm_L'][1])+np.linalg.norm(B['Hand_L'][1]-B['Fore_L'][1]); sh=p.world('Arm_L')[1]; h=V(-.30*al,sh[1]+.02*al,sh[2]+.93*al); p.ik('Arm_L','Fore_L','Hand_L',h,(.5,-1,0)); g=h+V(0,0,-.16*al-.80*al*d); g=g+V(-.16*al,.02*al,-1.05*al)*f; p.ik('Arm_R','Fore_R','Hand_R',g,(-.6,.25,-1))
+        for b,m in r0.items(): p.r[b]=mix(m,p.r[b],a)
+        p._w=None; blink(p,t,(.9,)); return ft(p,{'L':(0,.05*D*math.sin(PI*np.clip(t/.22,0,1)),.26*D*a),'R':(0,0,-.10*D*a)})
+    def cast(t):   # 举杖蓄力，再向前一指
+        u=keys(t,[(0,0),(.28,1),(.50,1),(.60,0),(1,0)]); d=keys(t,[(0,0),(.50,0),(.60,1),(.78,1),(1,0)]); a=keys(t,[(0,0),(.24,1),(.80,1),(1,0)]); q=.5*math.sin(TAU*t*9)*u*keys(t,[(0,0),(.28,0),(.34,1),(.48,1),(.52,0),(1,0)])
+        p=Pose(c); p.mov('Hips',y=-.04*D+.03*D*u-.07*D*d,z=-.06*D*u+.12*D*d).rot('Hips',y=-8*u+10*d,x=stoop*.4).rot('Chest',y=-14*u+16*d,x=stoop*.6-9*u+12*d).rot('Head',y=18*u-20*d,x=-stoop*.8-6*u-6*d); [(p.rot('Arm_'+n,z=s*4,x=-6),p.rot('Fore_'+n,x=-14)) for s,n in((1,'L'),(-1,'R'))]; r0={b:p.r[b] for b in('Arm_L','Fore_L','Arm_R','Fore_R')}; r0.update(Hand_L=np.eye(3),Hand_R=np.eye(3))
+        B=c.bones; al=np.linalg.norm(B['Fore_L'][1]-B['Arm_L'][1])+np.linalg.norm(B['Hand_L'][1]-B['Fore_L'][1]); w=max(.001,u+d); pt=lambda b,U,W:p.world(b)[1]+(V(*U)*u+V(*W)*d)/w*al if u+d>1e-6 else p.world(b)[1]+V(*W)*al
+        p.ik('Arm_R','Fore_R','Hand_R',pt('Arm_R',(-.22+.02*q,.42,.62),(.02,-.10,.90)),(-.8,-1,-.2),R('x',(-6*u+30*d)/w)); p.ik('Arm_L','Fore_L','Hand_L',pt('Arm_L',(.45,-.05,.62),(.40,.05,.80)),(.8,-1,-.2))
+        for b,m in r0.items(): p.r[b]=mix(m,p.r[b],a)
+        p._w=None; blink(p,t,(.95,)); return ft(p,{'L':(0,.05*D*math.sin(PI*np.clip((t-.45)/.15,0,1)),.18*D*d)})
+    if atk=='cast': c.clip('attack',1.5,cast,False,note='举杖蓄力后前指，0.9 秒出手，特效由引擎在这一刻生成')
+    elif atk=='shoot': c.clip('attack',1.5,shoot,False,note='拉弓放箭，0.92 秒松弦，箭由引擎在这一刻生成')
+    else: c.clip('attack',1.0 if not heavy else 1.4,attack,False)
     def hit(t): b=keys(t,[(0,0),(.22,1),(.55,.25),(1,0)]); p=Pose(c); p.mov('Hips',y=-.05*D-.05*D*b,z=-.12*D*b).rot('Hips',x=stoop*.4-8*b).rot('Chest',x=stoop*.6-18*b,y=14*b).rot('Head',x=-stoop*.8-14*b); [(p.rot('Arm_'+q,x=-26*b,z=s*(4+26*b)),p.rot('Fore_'+q,x=-14-30*b)) for s,q in((1,'L'),(-1,'R'))]; [p.scl(e,1,max(.1,1-1.3*b),1) for e in('Eye_L','Eye_R')]; return ft(p)
     c.clip('hit',.5,hit,False)
     def death(t):
