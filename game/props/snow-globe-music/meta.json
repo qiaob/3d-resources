@@ -1,0 +1,35 @@
+{
+  "name": "音乐盒雪景球 Musical Snow Globe",
+  "summary": "带发条的旋转木马雪景球，木马可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "装饰",
+    "收纳"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/snow-globe-music.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 22.1 × 高 23.0 × 深 19.0 cm",
+    "碰撞体": "2 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "snow-globe-music",
+      "name": "音乐盒雪景球",
+      "file": "model/SnowGlobeMusic.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

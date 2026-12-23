@@ -1,0 +1,34 @@
+{
+  "name": "干花瓶 Dried Flower Vase",
+  "summary": "插着蒲苇的花瓶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "装饰",
+    "花瓶"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/vase-dried-flowers.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 51.6 × 高 100.7 × 深 50.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "vase-dried-flowers",
+      "name": "干花瓶",
+      "file": "model/VaseDriedFlowers.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
