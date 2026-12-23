@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3210-d9822b" alt="资源 3210"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3237-d9822b" alt="模型 3237"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3235-d9822b" alt="资源 3235"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3262-d9822b" alt="模型 3262"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -115,14 +115,14 @@
 
 [查看全部 288 个](docs/catalog/facilities.md)
 
-### 载具（133）
+### 载具（158）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/vehicles/airplane-passenger"><img src="game/vehicles/airplane-passenger/preview/thumbs/airplane-passenger.jpg" width="100%" alt="客机"><br>客机</a></td><td align="center" width="20%"><a href="game/vehicles/airship"><img src="game/vehicles/airship/preview/thumbs/airship.jpg" width="100%" alt="飞艇"><br>飞艇</a></td><td align="center" width="20%"><a href="game/vehicles/airship-steampunk"><img src="game/vehicles/airship-steampunk/preview/thumbs/airship-steampunk.jpg" width="100%" alt="蒸汽飞艇"><br>蒸汽飞艇</a></td><td align="center" width="20%"><a href="game/vehicles/ambulance"><img src="game/vehicles/ambulance/preview/thumbs/ambulance.jpg" width="100%" alt="救护车"><br>救护车</a></td><td align="center" width="20%"><a href="game/vehicles/apc-wheeled"><img src="game/vehicles/apc-wheeled/preview/thumbs/apc-wheeled.jpg" width="100%" alt="轮式装甲车"><br>轮式装甲车</a></td></tr>
-<tr><td align="center" width="20%"><a href="game/vehicles/atv-quad"><img src="game/vehicles/atv-quad/preview/thumbs/atv-quad.jpg" width="100%" alt="四轮摩托"><br>四轮摩托</a></td><td align="center" width="20%"><a href="game/vehicles/baby-stroller"><img src="game/vehicles/baby-stroller/preview/thumbs/baby-stroller.jpg" width="100%" alt="婴儿车"><br>婴儿车</a></td><td align="center" width="20%"><a href="game/vehicles/ballista"><img src="game/vehicles/ballista/preview/thumbs/ballista.jpg" width="100%" alt="攻城弩"><br>攻城弩</a></td><td align="center" width="20%"><a href="game/vehicles/battering-ram"><img src="game/vehicles/battering-ram/preview/thumbs/battering-ram.jpg" width="100%" alt="攻城锤"><br>攻城锤</a></td><td align="center" width="20%"><a href="game/vehicles/bicycle"><img src="game/vehicles/bicycle/preview/thumbs/bicycle.jpg" width="100%" alt="自行车"><br>自行车</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/vehicles/atv-quad"><img src="game/vehicles/atv-quad/preview/thumbs/atv-quad.jpg" width="100%" alt="四轮摩托"><br>四轮摩托</a></td><td align="center" width="20%"><a href="game/vehicles/baby-stroller"><img src="game/vehicles/baby-stroller/preview/thumbs/baby-stroller.jpg" width="100%" alt="婴儿车"><br>婴儿车</a></td><td align="center" width="20%"><a href="game/vehicles/ballista"><img src="game/vehicles/ballista/preview/thumbs/ballista.jpg" width="100%" alt="攻城弩"><br>攻城弩</a></td><td align="center" width="20%"><a href="game/vehicles/banana-boat"><img src="game/vehicles/banana-boat/preview/thumbs/banana-boat.jpg" width="100%" alt="香蕉船"><br>香蕉船</a></td><td align="center" width="20%"><a href="game/vehicles/battering-ram"><img src="game/vehicles/battering-ram/preview/thumbs/battering-ram.jpg" width="100%" alt="攻城锤"><br>攻城锤</a></td></tr>
 </table>
 
-[查看全部 133 个](docs/catalog/vehicles.md)
+[查看全部 158 个](docs/catalog/vehicles.md)
 
 ### 自然（327）
 

@@ -1,0 +1,33 @@
+{
+  "name": "迷你航天飞机 Mini Space Shuttle",
+  "summary": "圆润的小航天飞机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "科幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/space-shuttle-mini.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.07 × 高 1.80 × 深 3.16 m",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "space-shuttle-mini",
+      "name": "迷你航天飞机",
+      "file": "model/SpaceShuttleMini.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

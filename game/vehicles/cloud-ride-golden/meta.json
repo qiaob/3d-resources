@@ -1,0 +1,33 @@
+{
+  "name": "筋斗云坐骑 Cloud Mount",
+  "summary": "可乘坐的金边祥云",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cloud-ride-golden.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 234.2 × 高 67.9 × 深 146.7 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "cloud-ride-golden",
+      "name": "筋斗云坐骑",
+      "file": "model/CloudRideGolden.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

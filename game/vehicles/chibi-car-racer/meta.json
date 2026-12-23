@@ -1,0 +1,34 @@
+{
+  "name": "Q版赛车 Chibi Racer",
+  "summary": "敞篷小赛车，带大尾翼",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "Q版"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chibi-car-racer.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 153.6 × 高 103.8 × 深 243.0 cm",
+    "碰撞体": "7 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "chibi-car-racer",
+      "name": "Q版赛车",
+      "file": "model/ChibiCarRacer.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
