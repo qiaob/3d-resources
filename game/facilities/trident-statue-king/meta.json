@@ -1,0 +1,33 @@
+{
+  "name": "海王雕像 Sea King Statue",
+  "summary": "持三叉戟的海王石像",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "海底遗迹"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/trident-statue-king.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 131.8 × 高 268.1 × 深 100.0 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "trident-statue-king",
+      "name": "海王雕像",
+      "file": "model/TridentStatueKing.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

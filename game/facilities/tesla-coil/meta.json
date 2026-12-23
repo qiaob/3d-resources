@@ -1,0 +1,33 @@
+{
+  "name": "特斯拉线圈 Tesla Coil",
+  "summary": "放电的特斯拉线圈",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "蒸汽朋克"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tesla-coil.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 131.4 × 高 169.0 × 深 75.5 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "tesla-coil",
+      "name": "特斯拉线圈",
+      "file": "model/TeslaCoil.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "太阳石盘 Sun Stone",
+  "summary": "刻纹太阳石盘",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "丛林神庙"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stone-calendar-wheel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 190.0 × 高 192.0 × 深 40.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "stone-calendar-wheel",
+      "name": "太阳石盘",
+      "file": "model/StoneCalendarWheel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

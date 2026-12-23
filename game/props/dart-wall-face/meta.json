@@ -1,0 +1,33 @@
+{
+  "name": "毒箭石脸 Dart Trap Face",
+  "summary": "会吐箭的石脸墙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "丛林神庙"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dart-wall-face.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.0 × 高 104.6 × 深 48.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "dart-wall-face",
+      "name": "毒箭石脸",
+      "file": "model/DartWallFace.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

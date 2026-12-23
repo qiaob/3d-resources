@@ -1,0 +1,34 @@
+{
+  "name": "飞书 Winged Book",
+  "summary": "扇翅膀的魔法书，翅膀可动",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "魔法学院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flying-book-winged.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 93.8 × 高 11.3 × 深 36.2 cm",
+    "碰撞体": "4 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "flying-book-winged",
+      "name": "飞书",
+      "file": "model/FlyingBookWinged.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
