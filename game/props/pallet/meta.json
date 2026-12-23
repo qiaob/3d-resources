@@ -1,0 +1,33 @@
+{
+  "name": "木托盘 Wooden Pallet",
+  "summary": "标准木托盘",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "道具",
+    "工业"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pallet.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 120.0 × 高 14.4 × 深 100.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "pallet",
+      "name": "木托盘",
+      "file": "model/Pallet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

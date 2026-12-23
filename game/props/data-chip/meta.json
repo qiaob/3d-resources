@@ -1,0 +1,33 @@
+{
+  "name": "数据芯片 Data Chip",
+  "summary": "发光数据芯片",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科幻",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/data-chip.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 10.2 × 高 1.7 × 深 10.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "data-chip",
+      "name": "数据芯片",
+      "file": "model/DataChip.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

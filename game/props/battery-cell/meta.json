@@ -1,0 +1,33 @@
+{
+  "name": "能量电池 Energy Cell",
+  "summary": "发光能量电池",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科幻",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/battery-cell.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 11.6 × 高 23.8 × 深 11.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "battery-cell",
+      "name": "能量电池",
+      "file": "model/BatteryCell.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

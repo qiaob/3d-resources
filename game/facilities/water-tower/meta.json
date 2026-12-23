@@ -1,0 +1,33 @@
+{
+  "name": "水塔 Water Tower",
+  "summary": "木质屋顶水塔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工业",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/water-tower.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.67 × 高 5.81 × 深 2.70 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "water-tower",
+      "name": "水塔",
+      "file": "model/WaterTower.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

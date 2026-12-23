@@ -1,0 +1,33 @@
+{
+  "name": "灯塔 Lighthouse",
+  "summary": "红白条纹灯塔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "水边"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lighthouse.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.17 × 高 9.42 × 深 4.31 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "lighthouse",
+      "name": "灯塔",
+      "file": "model/Lighthouse.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

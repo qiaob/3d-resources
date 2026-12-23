@@ -1,0 +1,33 @@
+{
+  "name": "传送带 Conveyor Belt",
+  "summary": "2 m 传送带，运着箱子",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工业",
+    "机关"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/conveyor-belt.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 77.0 × 高 87.1 × 深 200.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "conveyor-belt",
+      "name": "传送带",
+      "file": "model/ConveyorBelt.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

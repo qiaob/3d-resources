@@ -1,0 +1,33 @@
+{
+  "name": "宇航头盔 Astronaut Helmet",
+  "summary": "金色面罩宇航头盔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科幻",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/astronaut-helmet.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 39.4 × 高 36.3 × 深 36.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "astronaut-helmet",
+      "name": "宇航头盔",
+      "file": "model/AstronautHelmet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

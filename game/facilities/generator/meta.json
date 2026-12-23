@@ -1,0 +1,33 @@
+{
+  "name": "发电机 Generator",
+  "summary": "便携柴油发电机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工业",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/generator.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 94.1 × 高 85.7 × 深 85.4 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "generator",
+      "name": "发电机",
+      "file": "model/Generator.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
