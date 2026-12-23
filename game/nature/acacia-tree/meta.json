@@ -1,0 +1,33 @@
+{
+  "name": "金合欢树 Acacia Tree",
+  "summary": "平顶的草原金合欢",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "树木"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/acacia-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.47 × 高 2.99 × 深 2.86 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "acacia-tree",
+      "name": "金合欢树",
+      "file": "model/AcaciaTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

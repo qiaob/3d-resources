@@ -1,0 +1,33 @@
+{
+  "name": "玉兰树 Magnolia Tree",
+  "summary": "满枝白玉兰",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "树木"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/magnolia-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 157.8 × 高 245.5 × 深 150.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "magnolia-tree",
+      "name": "玉兰树",
+      "file": "model/MagnoliaTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "樱桃萝卜 Radishes",
+  "summary": "一垄红萝卜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "植物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crop-radish.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 104.0 × 高 22.2 × 深 30.0 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "crop-radish",
+      "name": "樱桃萝卜",
+      "file": "model/CropRadish.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

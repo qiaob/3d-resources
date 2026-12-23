@@ -1,0 +1,33 @@
+{
+  "name": "西瓜藤 Watermelon Vine",
+  "summary": "结着西瓜的瓜藤",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "植物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crop-watermelon.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 94.4 × 高 41.7 × 深 89.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "crop-watermelon",
+      "name": "西瓜藤",
+      "file": "model/CropWatermelon.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

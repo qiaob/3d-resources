@@ -1,0 +1,33 @@
+{
+  "name": "百合 White Lily",
+  "summary": "白色百合花丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花卉"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lily-flower.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 51.4 × 高 70.1 × 深 55.5 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "lily-flower",
+      "name": "百合",
+      "file": "model/LilyFlower.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

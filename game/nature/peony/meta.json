@@ -1,0 +1,33 @@
+{
+  "name": "牡丹 Peony",
+  "summary": "盛开的牡丹",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/peony.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 48.5 × 高 40.9 × 深 31.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "peony",
+      "name": "牡丹",
+      "file": "model/Peony.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

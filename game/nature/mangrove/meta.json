@@ -1,0 +1,33 @@
+{
+  "name": "红树林 Mangrove",
+  "summary": "水边支柱根红树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "沼泽"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mangrove.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 183.9 × 高 262.1 × 深 146.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "mangrove",
+      "name": "红树林",
+      "file": "model/Mangrove.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

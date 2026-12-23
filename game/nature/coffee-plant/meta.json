@@ -1,0 +1,33 @@
+{
+  "name": "咖啡树 Coffee Plant",
+  "summary": "结红果的咖啡树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "植物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/coffee-plant.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 93.9 × 高 110.2 × 深 95.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "coffee-plant",
+      "name": "咖啡树",
+      "file": "model/CoffeePlant.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

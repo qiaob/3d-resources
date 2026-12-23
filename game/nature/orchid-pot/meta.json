@@ -1,0 +1,33 @@
+{
+  "name": "蝴蝶兰 Moth Orchid",
+  "summary": "盆栽蝴蝶兰",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "盆栽"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/orchid-pot.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 49.5 × 高 55.6 × 深 38.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "orchid-pot",
+      "name": "蝴蝶兰",
+      "file": "model/OrchidPot.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

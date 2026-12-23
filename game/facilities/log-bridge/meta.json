@@ -1,0 +1,33 @@
+{
+  "name": "独木桥 Log Bridge",
+  "summary": "带绳栏的独木桥",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/log-bridge.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.21 × 高 1.10 × 深 0.52 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "log-bridge",
+      "name": "独木桥",
+      "file": "model/LogBridge.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
