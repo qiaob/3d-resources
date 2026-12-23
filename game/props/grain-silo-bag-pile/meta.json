@@ -1,0 +1,33 @@
+{
+  "name": "粮袋堆 Grain Sack Pile",
+  "summary": "码放整齐的粮袋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "田园"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grain-silo-bag-pile.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 144.0 × 高 62.0 × 深 85.5 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "grain-silo-bag-pile",
+      "name": "粮袋堆",
+      "file": "model/GrainSiloBagPile.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

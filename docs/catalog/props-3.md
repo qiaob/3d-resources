@@ -1,11 +1,18 @@
 # 道具（第 3 页，共 3 页）
 
-共 1162 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1169 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 1 页](props.md) · [第 2 页](props-2.md)
 
 | 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|--:|---|---|
+| <a href="../../game/props/star-pickup"><img src="../../game/props/star-pickup/preview/thumbs/star-pickup.jpg" width="120" alt="星星"></a> | [星星](../../game/props/star-pickup) | 卡通渲染 | 352 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/stationery-set"><img src="../../game/props/stationery-set/preview/thumbs/stationery-set.jpg" width="120" alt="文具套装"></a> | [文具套装](../../game/props/stationery-set) | 卡通渲染 | 1,160 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/statue-knight"><img src="../../game/props/statue-knight/preview/thumbs/statue-knight.jpg" width="120" alt="骑士石像"></a> | [骑士石像](../../game/props/statue-knight) | 卡通渲染 | 4,116 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/status-attack-up"><img src="../../game/props/status-attack-up/preview/thumbs/status-attack-up.jpg" width="120" alt="攻击提升"></a> | [攻击提升](../../game/props/status-attack-up) | 卡通渲染 | 580 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/status-burn"><img src="../../game/props/status-burn/preview/thumbs/status-burn.jpg" width="120" alt="灼烧状态"></a> | [灼烧状态](../../game/props/status-burn) | 卡通渲染 | 424 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/status-freeze"><img src="../../game/props/status-freeze/preview/thumbs/status-freeze.jpg" width="120" alt="冰冻状态"></a> | [冰冻状态](../../game/props/status-freeze) | 卡通渲染 | 356 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/status-heal"><img src="../../game/props/status-heal/preview/thumbs/status-heal.jpg" width="120" alt="治疗状态"></a> | [治疗状态](../../game/props/status-heal) | 卡通渲染 | 704 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/status-poison"><img src="../../game/props/status-poison/preview/thumbs/status-poison.jpg" width="120" alt="中毒状态"></a> | [中毒状态](../../game/props/status-poison) | 卡通渲染 | 1,080 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/status-shield"><img src="../../game/props/status-shield/preview/thumbs/status-shield.jpg" width="120" alt="护盾状态"></a> | [护盾状态](../../game/props/status-shield) | 卡通渲染 | 416 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/status-speed-up"><img src="../../game/props/status-speed-up/preview/thumbs/status-speed-up.jpg" width="120" alt="速度提升"></a> | [速度提升](../../game/props/status-speed-up) | 卡通渲染 | 1,792 | FBX / GLB | 可用，未在引擎实测 |

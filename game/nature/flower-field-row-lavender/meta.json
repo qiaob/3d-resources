@@ -1,0 +1,33 @@
+{
+  "name": "薰衣草田垄 Lavender Row",
+  "summary": "可重复拼接的薰衣草垄",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "田园"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flower-field-row-lavender.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 39.5 × 深 60.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "flower-field-row-lavender",
+      "name": "薰衣草田垄",
+      "file": "model/FlowerFieldRowLavender.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

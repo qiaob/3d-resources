@@ -1,6 +1,6 @@
 # 自然
 
-共 332 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 333 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -126,6 +126,7 @@
 | <a href="../../game/nature/flower-bed-tiered"><img src="../../game/nature/flower-bed-tiered/preview/thumbs/flower-bed-tiered.jpg" width="120" alt="三层花坛"></a> | [三层花坛](../../game/nature/flower-bed-tiered) | 卡通渲染 | 30,304 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/flower-bed-tree-pit"><img src="../../game/nature/flower-bed-tree-pit/preview/thumbs/flower-bed-tree-pit.jpg" width="120" alt="树池座椅"></a> | [树池座椅](../../game/nature/flower-bed-tree-pit) | 卡通渲染 | 10,836 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/flower-bed-wave"><img src="../../game/nature/flower-bed-wave/preview/thumbs/flower-bed-wave.jpg" width="120" alt="波浪花坛"></a> | [波浪花坛](../../game/nature/flower-bed-wave) | 卡通渲染 | 24,944 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/flower-field-row-lavender"><img src="../../game/nature/flower-field-row-lavender/preview/thumbs/flower-field-row-lavender.jpg" width="120" alt="薰衣草田垄"></a> | [薰衣草田垄](../../game/nature/flower-field-row-lavender) | 卡通渲染 | 10,072 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/flower-pot"><img src="../../game/nature/flower-pot/preview/thumbs/flower-pot.jpg" width="120" alt="陶花盆"></a> | [陶花盆](../../game/nature/flower-pot) | 卡通渲染 | 1,108 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/flowering-bush"><img src="../../game/nature/flowering-bush/preview/thumbs/flowering-bush.jpg" width="120" alt="开花灌木"></a> | [开花灌木](../../game/nature/flowering-bush) | 卡通渲染 | 21,872 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/flowers-bluebell"><img src="../../game/nature/flowers-bluebell/preview/thumbs/flowers-bluebell.jpg" width="120" alt="风铃草"></a> | [风铃草](../../game/nature/flowers-bluebell) | 卡通渲染 | 8,804 | FBX / GLB | 可用，未在引擎实测 |

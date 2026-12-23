@@ -1,0 +1,33 @@
+{
+  "name": "叠箱蜂箱 Langstroth Beehive",
+  "summary": "叠层蜂箱，蜜蜂环绕",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "田园"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beehive-stack-modern.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 66.2 × 高 116.5 × 深 83.3 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "beehive-stack-modern",
+      "name": "叠箱蜂箱",
+      "file": "model/BeehiveStackModern.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
