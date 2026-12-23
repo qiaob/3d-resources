@@ -1,0 +1,33 @@
+{
+  "name": "鞋子展台 Shoe Display",
+  "summary": "三层鞋子展台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "服装"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shoe-display-steps.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 140.0 × 高 96.5 × 深 96.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "shoe-display-steps",
+      "name": "鞋子展台",
+      "file": "model/ShoeDisplaySteps.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

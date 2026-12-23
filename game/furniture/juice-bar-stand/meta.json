@@ -1,0 +1,33 @@
+{
+  "name": "鲜榨果汁吧 Juice Bar",
+  "summary": "橙子遮阳伞果汁吧",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "餐饮"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/juice-bar-stand.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 153.5 × 高 230.3 × 深 93.4 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "juice-bar-stand",
+      "name": "鲜榨果汁吧",
+      "file": "model/JuiceBarStand.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

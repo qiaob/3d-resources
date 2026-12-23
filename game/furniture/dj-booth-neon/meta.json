@@ -1,0 +1,33 @@
+{
+  "name": "DJ 台 DJ Booth",
+  "summary": "霓虹 DJ 台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dj-booth-neon.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 204.0 × 高 114.0 × 深 68.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "dj-booth-neon",
+      "name": "DJ 台",
+      "file": "model/DjBoothNeon.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

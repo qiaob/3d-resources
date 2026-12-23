@@ -1,0 +1,33 @@
+{
+  "name": "自助收银机 Self Checkout",
+  "summary": "触屏自助收银机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "超市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/self-checkout-kiosk.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 62.0 × 高 185.0 × 深 50.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "self-checkout-kiosk",
+      "name": "自助收银机",
+      "file": "model/SelfCheckoutKiosk.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

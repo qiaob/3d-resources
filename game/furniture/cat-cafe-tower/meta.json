@@ -1,0 +1,33 @@
+{
+  "name": "猫咖爬架 Cat Cafe Tower",
+  "summary": "多层猫爬架和吊床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "生活"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cat-cafe-tower.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 103.0 × 高 174.0 × 深 65.0 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "cat-cafe-tower",
+      "name": "猫咖爬架",
+      "file": "model/CatCafeTower.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "面包展示柜 Bakery Display Case",
+  "summary": "木框玻璃面包柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "餐饮"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bakery-display-case.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 152.0 × 高 130.0 × 深 62.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "bakery-display-case",
+      "name": "面包展示柜",
+      "file": "model/BakeryDisplayCase.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

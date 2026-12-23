@@ -1,0 +1,33 @@
+{
+  "name": "熟食柜台 Deli Counter",
+  "summary": "弧面玻璃熟食冷柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "店铺",
+    "超市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/deli-counter-glass.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 182.0 × 高 120.0 × 深 77.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "deli-counter-glass",
+      "name": "熟食柜台",
+      "file": "model/DeliCounterGlass.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
