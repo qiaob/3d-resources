@@ -1,0 +1,33 @@
+{
+  "name": "药水店招牌 Potions Signboard",
+  "summary": "带射灯的药水店长招牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "招牌"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/signboard-potion.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 211.0 × 高 53.5 × 深 19.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "signboard-potion",
+      "name": "药水店招牌",
+      "file": "model/SignboardPotion.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

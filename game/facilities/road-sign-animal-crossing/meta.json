@@ -1,0 +1,33 @@
+{
+  "name": "动物出没牌 Animal Crossing Sign",
+  "summary": "黄菱形小鹿警示牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "路标"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/road-sign-animal-crossing.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 72.0 × 高 231.0 × 深 9.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "road-sign-animal-crossing",
+      "name": "动物出没牌",
+      "file": "model/RoadSignAnimalCrossing.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

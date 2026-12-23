@@ -1,0 +1,33 @@
+{
+  "name": "生日横幅 Birthday Banner",
+  "summary": "彩纸片生日横幅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "横幅"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/banner-happy-birthday.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 290.3 × 高 52.2 × 深 1.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "banner-happy-birthday",
+      "name": "生日横幅",
+      "file": "model/BannerHappyBirthday.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

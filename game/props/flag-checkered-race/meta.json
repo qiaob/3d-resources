@@ -1,0 +1,33 @@
+{
+  "name": "赛车格子旗 Checkered Flag",
+  "summary": "黑白格终点旗",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "旗帜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flag-checkered-race.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 57.2 × 高 95.0 × 深 8.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "flag-checkered-race",
+      "name": "赛车格子旗",
+      "file": "model/FlagCheckeredRace.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

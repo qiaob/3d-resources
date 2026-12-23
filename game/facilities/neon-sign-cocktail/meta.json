@@ -1,0 +1,33 @@
+{
+  "name": "鸡尾酒霓虹灯牌 Cocktail Neon Sign",
+  "summary": "鸡尾酒图案的霓虹灯牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "霓虹"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/neon-sign-cocktail.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 72.0 × 高 80.0 × 深 7.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "neon-sign-cocktail",
+      "name": "鸡尾酒霓虹灯牌",
+      "file": "model/NeonSignCocktail.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "暗翼挂旗 Wing Wall Banner",
+  "summary": "虚构的暗翼阵营挂旗",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标识",
+    "旗帜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/banner-wing-wall.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 80.0 × 高 133.0 × 深 6.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "banner-wing-wall",
+      "name": "暗翼挂旗",
+      "file": "model/BannerWingWall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
