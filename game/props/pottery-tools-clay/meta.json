@@ -1,0 +1,32 @@
+{
+  "name": "陶艺泥坯 Clay and Tools",
+  "summary": "陶泥和刮刀",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "手作"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pottery-tools-clay.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 42.3 × 高 14.5 × 深 26.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "pottery-tools-clay",
+      "name": "陶艺泥坯",
+      "file": "model/PotteryToolsClay.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

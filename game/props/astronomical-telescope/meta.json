@@ -1,0 +1,33 @@
+{
+  "name": "天文望远镜 Astronomical Telescope",
+  "summary": "三脚架天文望远镜，镜筒可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科学"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/astronomical-telescope.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 68.5 × 高 139.5 × 深 71.6 cm",
+    "碰撞体": "5 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "astronomical-telescope",
+      "name": "天文望远镜",
+      "file": "model/AstronomicalTelescope.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

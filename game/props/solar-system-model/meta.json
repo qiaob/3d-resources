@@ -1,0 +1,33 @@
+{
+  "name": "太阳系模型 Solar System Model",
+  "summary": "八大行星轨道模型，轨道可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科学"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/solar-system-model.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 63.3 × 高 22.5 × 深 64.4 cm",
+    "碰撞体": "3 个凸包",
+    "可动部件": "8 个"
+  },
+  "models": [
+    {
+      "id": "solar-system-model",
+      "name": "太阳系模型",
+      "file": "model/SolarSystemModel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

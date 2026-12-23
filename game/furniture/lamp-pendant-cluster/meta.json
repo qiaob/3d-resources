@@ -1,0 +1,33 @@
+{
+  "name": "吊灯组 Pendant Cluster",
+  "summary": "三只玻璃吊灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "灯具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lamp-pendant-cluster.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 32.8 × 高 98.0 × 深 27.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "lamp-pendant-cluster",
+      "name": "吊灯组",
+      "file": "model/LampPendantCluster.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

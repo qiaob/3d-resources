@@ -1,0 +1,32 @@
+{
+  "name": "化学实验盒 Chemistry Kit",
+  "summary": "儿童化学实验盒",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科学"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chemistry-kit-box.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 32.0 × 高 11.7 × 深 22.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "chemistry-kit-box",
+      "name": "化学实验盒",
+      "file": "model/ChemistryKitBox.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

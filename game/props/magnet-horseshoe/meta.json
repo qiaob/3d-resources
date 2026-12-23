@@ -1,0 +1,32 @@
+{
+  "name": "马蹄磁铁 Horseshoe Magnet",
+  "summary": "吸着铁钉的磁铁",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科学"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/magnet-horseshoe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 12.5 × 高 12.2 × 深 7.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "magnet-horseshoe",
+      "name": "马蹄磁铁",
+      "file": "model/MagnetHorseshoe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
