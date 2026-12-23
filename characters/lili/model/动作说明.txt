@@ -1,0 +1,23 @@
+栗栗 Lili · 使用说明
+模型约 1.1 米高, 原点在脚底中心, 面朝 +Z (glTF), 57 根骨骼, 30 帧/秒, 走跑为原地动作。
+
+循环播放
+  Idle 待机 4s | LookAround 张望 4s | Walk 走 0.8s | Run 跑 0.53s | Dance 跳舞 2s
+  Sit 坐 4s | Sleep 趴睡 4s | EatAcorn 吃橡果 2s | Dragged 被拎起 1.6s
+  Table_Drink 桌边喝水 5s | Table_Nap 趴桌午睡 4s | Spear_Idle 持枪站立 3s
+播放一次
+  Jump 跳 1.2s | Wave 挥手 2s | Poked 被戳 1.2s | Spear_Thrust 刺枪 1.6s | Spear_Spin 舞枪 2.3s
+  (两个枪术动作从 Spear_Idle 的姿势开始, 也回到该姿势, 可直接衔接)
+
+道具
+  道具已在主模型里, 播放对应动作会自动出现, 其他动作自动隐藏。
+  骨骼: Prop_Table 桌子 / Prop_Cushion 坐垫 / Prop_Cup 水杯 / Prop_Spear 红缨枪 / Prop_Acorn 橡果
+  props 文件夹是单独的静态道具, 另作摆放时使用。
+
+表情
+  用骨骼缩放切换 (1=显示, 0.001=隐藏):
+  眼睛 Eye_Open / Eye_Closed / Eye_Happy (各分 _L _R), 嘴 Mouth_Smile / Mouth_Open / Mouth_O
+  没播放任何动作时, FBX 可能会把全部表情叠在一起, 播放任一动作即正常。
+
+网格
+  Body 角色, Face 表情贴片(半透明), Props 道具, *_Outline 描边(反向外壳, 需保持背面剔除, 不想要描边可直接隐藏)

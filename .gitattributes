@@ -1,0 +1,13 @@
+*.glb binary
+*.vrm binary
+*.fbx binary
+*.blend binary
+*.usdz binary
+*.stl binary
+*.hdr binary
+*.exr binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+# 按字节校验的素材包，不改换行
+**/apps/** -text

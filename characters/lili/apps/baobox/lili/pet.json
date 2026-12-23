@@ -1,0 +1,25 @@
+{
+  "name": "栗栗",
+  "model": "model.glb",
+  "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "happy": "Wave",
+    "sleep": { "clip": "Sleep", "hold": true },
+    "drag": "Dragged",
+    "jump": "Jump",
+    "fall": "Dragged",
+    "rest": { "clip": "Sit", "loop": true, "hold": false }
+  },
+  "fidgets": ["LookAround", "EatAcorn", "Table_Drink", "Dance", "Spear_Thrust", "Spear_Spin"],
+  "interactions": {
+    "poke": [["Poked"], ["Jump"], ["Spear_Spin"]],
+    "highFive": [["Wave"], ["Dance"]],
+    "pet": [["Dance"], ["LookAround"]],
+    "feed": [["EatAcorn"], ["Table_Drink"]],
+    "play": [["Spear_Thrust"], ["Spear_Spin"], ["Dance"]],
+    "wake": [["LookAround"]]
+  },
+  "yaw": 0,
+  "scale": 1
+}
