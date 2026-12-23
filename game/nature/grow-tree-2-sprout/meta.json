@@ -1,0 +1,33 @@
+{
+  "name": "树苗·发芽 Tree Stage 2 Sprout",
+  "summary": "两片新叶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "成长阶段"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-tree-2-sprout.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 45.2 × 高 29.0 × 深 41.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-tree-2-sprout",
+      "name": "树苗·发芽",
+      "file": "model/GrowTree2Sprout.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

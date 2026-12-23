@@ -1,0 +1,34 @@
+{
+  "name": "橡树·秋 Oak in Autumn",
+  "summary": "橡树的秋季外观，同一树形",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "四季",
+    "秋季"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-oak-autumn.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.72 × 高 4.41 × 深 3.61 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-oak-autumn",
+      "name": "橡树·秋",
+      "file": "model/TreeOakAutumn.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

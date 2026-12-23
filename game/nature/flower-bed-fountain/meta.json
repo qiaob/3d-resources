@@ -1,0 +1,33 @@
+{
+  "name": "喷泉花坛 Fountain Flower Bed",
+  "summary": "中间带小喷泉的圆花坛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花坛"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flower-bed-fountain.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 284.0 × 高 124.0 × 深 284.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "flower-bed-fountain",
+      "name": "喷泉花坛",
+      "file": "model/FlowerBedFountain.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

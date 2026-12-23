@@ -1,0 +1,33 @@
+{
+  "name": "阶梯花架 Stair Flower Stand",
+  "summary": "三层木阶梯摆满盆花",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花坛"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flower-bed-stairs.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 140.0 × 高 105.4 × 深 84.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "flower-bed-stairs",
+      "name": "阶梯花架",
+      "file": "model/FlowerBedStairs.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

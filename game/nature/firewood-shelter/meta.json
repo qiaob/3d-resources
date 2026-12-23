@@ -1,0 +1,33 @@
+{
+  "name": "柴火棚 Firewood Shelter",
+  "summary": "堆满木柴的小棚",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "木材"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/firewood-shelter.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 220.0 × 高 162.4 × 深 91.4 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "firewood-shelter",
+      "name": "柴火棚",
+      "file": "model/FirewoodShelter.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

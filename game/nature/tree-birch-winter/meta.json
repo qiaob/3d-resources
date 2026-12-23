@@ -1,0 +1,34 @@
+{
+  "name": "白桦·冬 Birch in Winter",
+  "summary": "白桦的冬季外观，同一树形",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "四季",
+    "冬季"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-birch-winter.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.81 × 高 4.62 × 深 1.78 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-birch-winter",
+      "name": "白桦·冬",
+      "file": "model/TreeBirchWinter.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

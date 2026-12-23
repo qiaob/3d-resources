@@ -1,0 +1,33 @@
+{
+  "name": "树苗·种子 Tree Stage 1 Seed",
+  "summary": "土堆上刚冒头的种子",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "成长阶段"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-tree-1-seed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 40.2 × 高 20.0 × 深 37.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-tree-1-seed",
+      "name": "树苗·种子",
+      "file": "model/GrowTree1Seed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

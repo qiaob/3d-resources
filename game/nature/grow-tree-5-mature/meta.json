@@ -1,0 +1,33 @@
+{
+  "name": "树苗·大树 Tree Stage 5 Mature Tree",
+  "summary": "成熟的大树，结满果实",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "成长阶段"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-tree-5-mature.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.35 × 高 4.02 × 深 3.13 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-tree-5-mature",
+      "name": "树苗·大树",
+      "file": "model/GrowTree5Mature.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
