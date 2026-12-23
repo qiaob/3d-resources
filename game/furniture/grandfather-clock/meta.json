@@ -1,0 +1,33 @@
+{
+  "name": "落地摆钟 Grandfather Clock",
+  "summary": "老式落地钟，带钟摆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古典",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grandfather-clock.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 54.0 × 高 203.0 × 深 34.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "grandfather-clock",
+      "name": "落地摆钟",
+      "file": "model/GrandfatherClock.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

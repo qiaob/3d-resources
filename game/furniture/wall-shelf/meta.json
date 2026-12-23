@@ -1,0 +1,33 @@
+{
+  "name": "墙上搁板 Wall Shelf",
+  "summary": "墙面隔板，放着书和小盆栽",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wall-shelf.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 70.0 × 高 37.7 × 深 26.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "wall-shelf",
+      "name": "墙上搁板",
+      "file": "model/WallShelf.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

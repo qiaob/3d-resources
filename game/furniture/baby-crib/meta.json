@@ -1,0 +1,33 @@
+{
+  "name": "婴儿床 Baby Crib",
+  "summary": "四面护栏婴儿床，带小音乐铃",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/baby-crib.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 67.0 × 高 138.6 × 深 123.2 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "baby-crib",
+      "name": "婴儿床",
+      "file": "model/BabyCrib.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

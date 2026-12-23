@@ -1,0 +1,33 @@
+{
+  "name": "单人沙发 Single Sofa",
+  "summary": "皮质单人沙发",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sofa-single.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 92.0 × 高 83.7 × 深 89.2 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "sofa-single",
+      "name": "单人沙发",
+      "file": "model/SofaSingle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

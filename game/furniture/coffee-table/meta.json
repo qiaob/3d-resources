@@ -1,0 +1,33 @@
+{
+  "name": "茶几 Coffee Table",
+  "summary": "客厅矮茶几，下层可放杂志",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/coffee-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.0 × 高 42.0 × 深 55.0 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "coffee-table",
+      "name": "茶几",
+      "file": "model/CoffeeTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "高脚凳 Bar Stool",
+  "summary": "吧台高脚凳，带脚踏圈",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bar-stool.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 36.1 × 高 78.2 × 深 36.4 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "bar-stool",
+      "name": "高脚凳",
+      "file": "model/BarStool.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

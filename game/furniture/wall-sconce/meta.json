@@ -1,0 +1,33 @@
+{
+  "name": "壁灯 Wall Sconce",
+  "summary": "铜制壁灯，玻璃罩",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wall-sconce.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 12.2 × 高 27.0 × 深 20.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "wall-sconce",
+      "name": "壁灯",
+      "file": "model/WallSconce.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

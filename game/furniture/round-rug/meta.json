@@ -1,0 +1,33 @@
+{
+  "name": "圆地毯 Round Rug",
+  "summary": "同心圆编织地毯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/round-rug.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 160.0 × 高 1.8 × 深 160.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "round-rug",
+      "name": "圆地毯",
+      "file": "model/RoundRug.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

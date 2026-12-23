@@ -1,0 +1,33 @@
+{
+  "name": "梳妆台 Vanity Table",
+  "summary": "带镜子的梳妆台和小凳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/vanity-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 95.0 × 高 145.1 × 深 80.0 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "vanity-table",
+      "name": "梳妆台",
+      "file": "model/VanityTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

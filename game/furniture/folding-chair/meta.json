@@ -1,0 +1,33 @@
+{
+  "name": "折叠椅 Folding Chair",
+  "summary": "金属架折叠椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/folding-chair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 45.0 × 高 83.2 × 深 51.2 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "folding-chair",
+      "name": "折叠椅",
+      "file": "model/FoldingChair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

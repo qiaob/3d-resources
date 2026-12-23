@@ -1,0 +1,33 @@
+{
+  "name": "五斗柜 Dresser",
+  "summary": "五层抽屉柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dresser.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 85.0 × 高 113.0 × 深 49.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "dresser",
+      "name": "五斗柜",
+      "file": "model/Dresser.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

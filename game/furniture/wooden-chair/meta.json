@@ -1,0 +1,33 @@
+{
+  "name": "木椅 Wooden Chair",
+  "summary": "四脚靠背木椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wooden-chair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 42.0 × 高 92.3 × 深 46.1 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "wooden-chair",
+      "name": "木椅",
+      "file": "model/WoodenChair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

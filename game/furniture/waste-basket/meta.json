@@ -1,0 +1,33 @@
+{
+  "name": "纸篓 Waste Basket",
+  "summary": "办公室纸篓，装着废纸团",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "现代",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/waste-basket.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 28.4 × 高 34.7 × 深 28.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "waste-basket",
+      "name": "纸篓",
+      "file": "model/WasteBasket.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

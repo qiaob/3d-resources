@@ -1,0 +1,33 @@
+{
+  "name": "办公椅 Office Chair",
+  "summary": "五爪滚轮办公椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/office-chair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 65.0 × 高 107.5 × 深 65.2 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "office-chair",
+      "name": "办公椅",
+      "file": "model/OfficeChair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
