@@ -1,0 +1,33 @@
+{
+  "name": "郁金香灯 Tulip Lamp",
+  "summary": "郁金香花形台灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "成套家具",
+    "少女风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cute-lamp-tulip.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 19.5 × 高 49.0 × 深 17.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "cute-lamp-tulip",
+      "name": "郁金香灯",
+      "file": "model/CuteLampTulip.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

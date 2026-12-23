@@ -1,0 +1,33 @@
+{
+  "name": "架子床 Canopy Bed",
+  "summary": "雕花架子床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "成套家具",
+    "新中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ming-canopy-bed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 210.0 × 高 221.0 × 深 190.0 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "ming-canopy-bed",
+      "name": "架子床",
+      "file": "model/MingCanopyBed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

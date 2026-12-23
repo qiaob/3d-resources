@@ -1,6 +1,6 @@
 # 完整清单
 
-共 2820 个资源、2847 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 2868 个资源、2895 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -14,7 +14,7 @@
 | 场景 | 53 | [查看](catalog/scenes.md) |
 | 道具 | 1078 | [第 1 页](catalog/props.md) · [第 2 页](catalog/props-2.md) · [第 3 页](catalog/props-3.md) |
 | 武器 | 185 | [查看](catalog/weapons.md) |
-| 家具 | 236 | [查看](catalog/furniture.md) |
+| 家具 | 284 | [查看](catalog/furniture.md) |
 | 设施 | 275 | [查看](catalog/facilities.md) |
 | 载具 | 131 | [查看](catalog/vehicles.md) |
 | 自然 | 280 | [查看](catalog/nature.md) |

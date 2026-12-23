@@ -1,0 +1,33 @@
+{
+  "name": "工业铁床 Industrial Bed",
+  "summary": "黑铁管床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "成套家具",
+    "工业风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/industrial-bed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 162.5 × 高 114.5 × 深 210.8 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "industrial-bed",
+      "name": "工业铁床",
+      "file": "model/IndustrialBed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
