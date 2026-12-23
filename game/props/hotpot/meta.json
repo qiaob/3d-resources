@@ -1,0 +1,33 @@
+{
+  "name": "火锅 Hot Pot",
+  "summary": "鸳鸯火锅，冒着热气",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hotpot.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 41.7 × 高 25.1 × 深 34.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "hotpot",
+      "name": "火锅",
+      "file": "model/Hotpot.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

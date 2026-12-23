@@ -1,0 +1,33 @@
+{
+  "name": "烤鱼 Grilled Fish",
+  "summary": "木签烤鱼",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "露营"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grilled-fish.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.2 × 高 34.0 × 深 4.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "grilled-fish",
+      "name": "烤鱼",
+      "file": "model/GrilledFish.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

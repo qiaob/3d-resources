@@ -1,0 +1,33 @@
+{
+  "name": "热狗 Hot Dog",
+  "summary": "挤着芥末酱的热狗",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hot-dog.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 19.2 × 高 6.2 × 深 9.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "hot-dog",
+      "name": "热狗",
+      "file": "model/HotDog.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

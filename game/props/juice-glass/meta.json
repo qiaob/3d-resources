@@ -1,0 +1,33 @@
+{
+  "name": "橙汁 Orange Juice",
+  "summary": "插着橙片的橙汁",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/juice-glass.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 9.2 × 高 15.2 × 深 7.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "juice-glass",
+      "name": "橙汁",
+      "file": "model/JuiceGlass.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

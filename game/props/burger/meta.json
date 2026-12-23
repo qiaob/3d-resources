@@ -1,0 +1,33 @@
+{
+  "name": "汉堡 Burger",
+  "summary": "双层芝士汉堡",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/burger.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 12.9 × 高 11.8 × 深 12.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "burger",
+      "name": "汉堡",
+      "file": "model/Burger.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
