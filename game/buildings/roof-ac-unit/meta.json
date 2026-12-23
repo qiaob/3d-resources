@@ -1,0 +1,35 @@
+{
+  "name": "屋顶空调机组 Rooftop AC Unit",
+  "summary": "屋顶空调外机，风扇可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "模块",
+    "屋顶"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/roof-ac-unit.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 130.0 × 高 99.0 × 深 100.9 cm",
+    "碰撞体": "1 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "roof-ac-unit",
+      "name": "屋顶空调机组",
+      "file": "model/RoofAcUnit.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

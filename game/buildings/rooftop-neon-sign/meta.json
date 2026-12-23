@@ -1,0 +1,33 @@
+{
+  "name": "霓虹招牌架 Rooftop Neon Sign",
+  "summary": "屋顶霓虹招牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rooftop-neon-sign.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 170.6 × 深 50.3 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "rooftop-neon-sign",
+      "name": "霓虹招牌架",
+      "file": "model/RooftopNeonSign.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

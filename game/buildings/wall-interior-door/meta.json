@@ -1,0 +1,35 @@
+{
+  "name": "白墙（门洞） Interior Wall with Doorway",
+  "summary": "带门套的室内墙，门扇可开",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "模块",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wall-interior-door.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 280.0 × 深 28.0 cm",
+    "碰撞体": "3 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "wall-interior-door",
+      "name": "白墙（门洞）",
+      "file": "model/WallInteriorDoor.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
