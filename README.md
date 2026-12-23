@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-108-d9822b" alt="资源 108"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-110-d9822b" alt="模型 110"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-111-d9822b" alt="资源 111"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-128-d9822b" alt="模型 128"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -36,10 +36,16 @@
 
 <!-- catalog:start -->
 
-### 角色、场景、可动模型
+### 场景、动作、可动模型
 
 <table>
-<tr><td align="center" width="20%"><a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili.jpg" width="100%" alt="栗栗"><br>栗栗</a></td><td align="center" width="20%"><a href="game/scenes/moon-castle"><img src="game/scenes/moon-castle/preview/thumbs/moon-castle.jpg" width="100%" alt="月塔城堡"><br>月塔城堡</a></td><td align="center" width="20%"><a href="print/articulated/mech-cat"><img src="print/articulated/mech-cat/preview/thumbs/mech-cat.jpg" width="100%" alt="机械猫"><br>机械猫</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/scenes/moon-castle"><img src="game/scenes/moon-castle/preview/thumbs/moon-castle.jpg" width="100%" alt="月塔城堡"><br>月塔城堡</a></td><td align="center" width="20%"><a href="game/animations/human-motion"><img src="game/animations/human-motion/preview/thumbs/human-motion.jpg" width="100%" alt="人体动作库"><br>人体动作库</a></td><td align="center" width="20%"><a href="print/articulated/mech-cat"><img src="print/articulated/mech-cat/preview/thumbs/mech-cat.jpg" width="100%" alt="机械猫"><br>机械猫</a></td></tr>
+</table>
+
+### 角色
+
+<table>
+<tr><td align="center" width="20%"><a href="game/characters/human-base-anime"><img src="game/characters/human-base-anime/preview/thumbs/human-anime-toddler.jpg" width="100%" alt="动漫人体白模"><br>动漫人体白模</a></td><td align="center" width="20%"><a href="game/characters/human-base-chibi"><img src="game/characters/human-base-chibi/preview/thumbs/human-chibi-toddler.jpg" width="100%" alt="Q版人体白模"><br>Q版人体白模</a></td><td align="center" width="20%"><a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili.jpg" width="100%" alt="栗栗"><br>栗栗</a></td></tr>
 </table>
 
 ### 道具

@@ -1,0 +1,43 @@
+{
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "license": "MIT",
+  "status": "可用，未在引擎实测",
+  "backdrop": "#e9e4dc",
+  "name": "人体动作库 Human Motion",
+  "summary": "待机、走、跑、坐、挥手，所有人体白模通用",
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "人物"
+  ],
+  "cover": "preview/preview.jpg",
+  "specs": {
+    "动作": "5 个，全部循环",
+    "适用": "动漫和 Q 版人体白模",
+    "骨骼": "54 根，VRM 人形命名"
+  },
+  "models": [
+    {
+      "id": "human-motion",
+      "name": "人体动作库",
+      "file": "model/HumanMotion.glb",
+      "note": "动漫比例",
+      "animation": "Walk",
+      "orbit": "-50deg 80deg auto"
+    },
+    {
+      "id": "human-motion-chibi",
+      "name": "人体动作库 Q版",
+      "file": "model/HumanMotion_Chibi.glb",
+      "note": "Q 版比例",
+      "animation": "Walk",
+      "orbit": "-50deg 80deg auto"
+    }
+  ]
+}

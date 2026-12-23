@@ -9,3 +9,4 @@ __pycache__/
 /game/**/source/baobox/
 /game/**/source/*.png
 /tools/produce/glb/
+/tools/human/out/

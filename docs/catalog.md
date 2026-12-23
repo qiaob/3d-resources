@@ -1,6 +1,6 @@
 # 完整清单
 
-共 108 个资源、110 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 111 个资源、128 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -8,6 +8,24 @@
 
 | 预览 | 模型 | 分类 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|---|--:|---|---|
+| <a href="../game/animations/human-motion"><img src="../game/animations/human-motion/preview/thumbs/human-motion.jpg" width="120" alt="人体动作库"></a> | [人体动作库](../game/animations/human-motion) | 动作 | 卡通渲染 | 26,716 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/animations/human-motion"><img src="../game/animations/human-motion/preview/thumbs/human-motion-chibi.jpg" width="120" alt="人体动作库 Q版"></a> | [人体动作库 Q版](../game/animations/human-motion)<br>属于 人体动作库 | 动作 | 卡通渲染 | 26,720 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-toddler.jpg" width="120" alt="动漫幼儿"></a> | [动漫幼儿](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 40,712 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-child.jpg" width="120" alt="动漫儿童"></a> | [动漫儿童](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 41,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-teen-male.jpg" width="120" alt="动漫少年男"></a> | [动漫少年男](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 42,020 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-teen-female.jpg" width="120" alt="动漫少年女"></a> | [动漫少年女](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 41,576 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-adult-male.jpg" width="120" alt="动漫成年男"></a> | [动漫成年男](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 42,008 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-adult-female.jpg" width="120" alt="动漫成年女"></a> | [动漫成年女](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 41,576 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-elder-male.jpg" width="120" alt="动漫老年男"></a> | [动漫老年男](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 37,612 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-anime"><img src="../game/characters/human-base-anime/preview/thumbs/human-anime-elder-female.jpg" width="120" alt="动漫老年女"></a> | [动漫老年女](../game/characters/human-base-anime)<br>属于 动漫人体白模 | 角色 | 卡通渲染 | 39,820 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-toddler.jpg" width="120" alt="Q版幼儿"></a> | [Q版幼儿](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 40,716 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-child.jpg" width="120" alt="Q版儿童"></a> | [Q版儿童](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 41,592 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-teen-male.jpg" width="120" alt="Q版少年男"></a> | [Q版少年男](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 42,020 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-teen-female.jpg" width="120" alt="Q版少年女"></a> | [Q版少年女](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 41,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-adult-male.jpg" width="120" alt="Q版成年男"></a> | [Q版成年男](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 42,012 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-adult-female.jpg" width="120" alt="Q版成年女"></a> | [Q版成年女](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 41,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-elder-male.jpg" width="120" alt="Q版老年男"></a> | [Q版老年男](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 37,616 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../game/characters/human-base-chibi"><img src="../game/characters/human-base-chibi/preview/thumbs/human-chibi-elder-female.jpg" width="120" alt="Q版老年女"></a> | [Q版老年女](../game/characters/human-base-chibi)<br>属于 Q版人体白模 | 角色 | 卡通渲染、Q 版 | 39,832 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../game/characters/lili"><img src="../game/characters/lili/preview/thumbs/lili.jpg" width="120" alt="栗栗"></a> | [栗栗](../game/characters/lili) | 角色 | Q 版、卡通渲染 | 63,380 | BLEND / FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/fruits/apple"><img src="../game/fruits/apple/preview/thumbs/apple.jpg" width="120" alt="苹果"></a> | [苹果](../game/fruits/apple) | 水果 | 卡通渲染 | 4,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/fruits/apricot"><img src="../game/fruits/apricot/preview/thumbs/apricot.jpg" width="120" alt="杏"></a> | [杏](../game/fruits/apricot) | 水果 | 卡通渲染 | 3,872 | FBX / GLB | 可用，未在引擎实测 |

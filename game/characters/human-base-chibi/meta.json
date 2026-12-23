@@ -1,0 +1,87 @@
+{
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "license": "MIT",
+  "status": "可用，未在引擎实测",
+  "backdrop": "#e9e4dc",
+  "name": "Q版人体白模 Human Base Chibi",
+  "summary": "Q 版比例的可复用人体底子，从幼儿到老年 8 个体型，带骨骼、表情和胖瘦调节",
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "人物"
+  ],
+  "cover": "preview/preview.jpg",
+  "specs": {
+    "体型": "8 个",
+    "身高": "95 到 176 cm",
+    "头身比": "约 2.9 到 4.3",
+    "三角面": "每个约 1.4 万，另有描边和头发",
+    "骨骼": "54 根，VRM 人形命名",
+    "变形": "13 个表情，另有胖、瘦"
+  },
+  "models": [
+    {
+      "id": "human-chibi-toddler",
+      "name": "Q版幼儿",
+      "file": "model/ChibiToddler.glb",
+      "note": "白模",
+      "orbit": "-20deg 80deg auto"
+    },
+    {
+      "id": "human-chibi-child",
+      "name": "Q版儿童",
+      "file": "model/ChibiChild.glb",
+      "note": "白模",
+      "orbit": "-20deg 80deg auto"
+    },
+    {
+      "id": "human-chibi-teen-male",
+      "name": "Q版少年男",
+      "file": "model/ChibiTeenMale.glb",
+      "note": "白模",
+      "orbit": "-20deg 80deg auto"
+    },
+    {
+      "id": "human-chibi-teen-female",
+      "name": "Q版少年女",
+      "file": "model/ChibiTeenFemale.glb",
+      "note": "白模",
+      "orbit": "-20deg 80deg auto"
+    },
+    {
+      "id": "human-chibi-adult-male",
+      "name": "Q版成年男",
+      "file": "model/ChibiAdultMale.glb",
+      "note": "白模",
+      "orbit": "-20deg 80deg auto"
+    },
+    {
+      "id": "human-chibi-adult-female",
+      "name": "Q版成年女",
+      "file": "model/ChibiAdultFemale.glb",
+      "note": "白模",
+      "orbit": "-20deg 80deg auto"
+    },
+    {
+      "id": "human-chibi-elder-male",
+      "name": "Q版老年男",
+      "file": "model/ChibiElderMale.glb",
+      "note": "白模",
+      "orbit": "-20deg 80deg auto"
+    },
+    {
+      "id": "human-chibi-elder-female",
+      "name": "Q版老年女",
+      "file": "model/ChibiElderFemale.glb",
+      "note": "白模",
+      "orbit": "-20deg 80deg auto"
+    }
+  ]
+}
