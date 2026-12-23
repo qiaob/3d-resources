@@ -1,0 +1,33 @@
+{
+  "name": "桅杆瞭望台 Mast with Crow Nest",
+  "summary": "带瞭望台和骷髅帆的桅杆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "海盗"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ship-mast-crowsnest.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.60 × 高 7.00 × 深 1.33 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "ship-mast-crowsnest",
+      "name": "桅杆瞭望台",
+      "file": "model/ShipMastCrowsnest.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

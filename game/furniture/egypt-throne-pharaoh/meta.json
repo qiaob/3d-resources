@@ -1,0 +1,33 @@
+{
+  "name": "法老王座 Pharaoh Throne",
+  "summary": "金狮扶手王座",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "古埃及"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/egypt-throne-pharaoh.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 110.0 × 高 156.8 × 深 95.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "egypt-throne-pharaoh",
+      "name": "法老王座",
+      "file": "model/EgyptThronePharaoh.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

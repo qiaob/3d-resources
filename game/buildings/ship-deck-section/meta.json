@@ -1,0 +1,33 @@
+{
+  "name": "甲板 Ship Deck",
+  "summary": "两米甲板带栏杆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "海盗"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ship-deck-section.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 199.5 × 高 103.0 × 深 200.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "ship-deck-section",
+      "name": "甲板",
+      "file": "model/ShipDeckSection.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

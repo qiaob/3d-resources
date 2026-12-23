@@ -1,0 +1,33 @@
+{
+  "name": "朗姆酒箱 Rum Crate",
+  "summary": "装着酒瓶的木箱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "海盗"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rum-crate-open.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 56.0 × 高 33.5 × 深 40.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "rum-crate-open",
+      "name": "朗姆酒箱",
+      "file": "model/RumCrateOpen.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

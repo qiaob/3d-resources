@@ -1,0 +1,33 @@
+{
+  "name": "酒馆圆桌 Tavern Round Table",
+  "summary": "放着酒杯的橡木圆桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "酒馆"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tavern-table-round.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 124.0 × 高 93.7 × 深 124.0 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "tavern-table-round",
+      "name": "酒馆圆桌",
+      "file": "model/TavernTableRound.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

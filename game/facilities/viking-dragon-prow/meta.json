@@ -1,0 +1,33 @@
+{
+  "name": "龙头船首 Dragon Prow",
+  "summary": "维京龙头船首木雕",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "维京"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/viking-dragon-prow.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 34.0 × 高 241.7 × 深 124.7 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "viking-dragon-prow",
+      "name": "龙头船首",
+      "file": "model/VikingDragonProw.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

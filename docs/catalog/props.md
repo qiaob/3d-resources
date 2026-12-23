@@ -1,6 +1,6 @@
 # 道具（第 1 页，共 3 页）
 
-共 1061 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1074 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 2 页](props-2.md) · [第 3 页](props-3.md)
 
@@ -237,6 +237,7 @@
 | <a href="../../game/props/curry-naan"><img src="../../game/props/curry-naan/preview/thumbs/curry-naan.jpg" width="120" alt="咖喱烤饼"></a> | [咖喱烤饼](../../game/props/curry-naan) | 卡通渲染 | 2,608 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/curry-rice"><img src="../../game/props/curry-rice/preview/thumbs/curry-rice.jpg" width="120" alt="咖喱饭"></a> | [咖喱饭](../../game/props/curry-rice) | 卡通渲染 | 6,116 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/cutting-board"><img src="../../game/props/cutting-board/preview/thumbs/cutting-board.jpg" width="120" alt="砧板和菜刀"></a> | [砧板和菜刀](../../game/props/cutting-board) | 卡通渲染 | 1,544 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/cyber-katana-rack"><img src="../../game/props/cyber-katana-rack/preview/thumbs/cyber-katana-rack.jpg" width="120" alt="武士刀霓虹架"></a> | [武士刀霓虹架](../../game/props/cyber-katana-rack) | 卡通渲染 | 2,088 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/dango-skewers"><img src="../../game/props/dango-skewers/preview/thumbs/dango-skewers.jpg" width="120" alt="三色团子"></a> | [三色团子](../../game/props/dango-skewers) | 卡通渲染 | 5,252 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/dart-wall-face"><img src="../../game/props/dart-wall-face/preview/thumbs/dart-wall-face.jpg" width="120" alt="毒箭石脸"></a> | [毒箭石脸](../../game/props/dart-wall-face) | 卡通渲染 | 2,308 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/data-chip"><img src="../../game/props/data-chip/preview/thumbs/data-chip.jpg" width="120" alt="数据芯片"></a> | [数据芯片](../../game/props/data-chip) | 卡通渲染 | 944 | FBX / GLB | 可用，未在引擎实测 |
@@ -279,6 +280,8 @@
 | <a href="../../game/props/egg-basket"><img src="../../game/props/egg-basket/preview/thumbs/egg-basket.jpg" width="120" alt="鸡蛋篮"></a> | [鸡蛋篮](../../game/props/egg-basket) | 卡通渲染 | 4,828 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/egg-carton"><img src="../../game/props/egg-carton/preview/thumbs/egg-carton.jpg" width="120" alt="鸡蛋盒"></a> | [鸡蛋盒](../../game/props/egg-carton) | 卡通渲染 | 3,200 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/eggs-benedict"><img src="../../game/props/eggs-benedict/preview/thumbs/eggs-benedict.jpg" width="120" alt="班尼迪克蛋"></a> | [班尼迪克蛋](../../game/props/eggs-benedict) | 卡通渲染 | 4,876 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/egypt-canopic-jars"><img src="../../game/props/egypt-canopic-jars/preview/thumbs/egypt-canopic-jars.jpg" width="120" alt="卡诺皮克罐"></a> | [卡诺皮克罐](../../game/props/egypt-canopic-jars) | 卡通渲染 | 4,916 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/egypt-sarcophagus"><img src="../../game/props/egypt-sarcophagus/preview/thumbs/egypt-sarcophagus.jpg" width="120" alt="法老棺"></a> | [法老棺](../../game/props/egypt-sarcophagus) | 卡通渲染 | 2,448 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/electric-bass"><img src="../../game/props/electric-bass/preview/thumbs/electric-bass.jpg" width="120" alt="电贝司"></a> | [电贝司](../../game/props/electric-bass) | 卡通渲染 | 2,400 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/electric-fan"><img src="../../game/props/electric-fan/preview/thumbs/electric-fan.jpg" width="120" alt="电风扇"></a> | [电风扇](../../game/props/electric-fan) | 卡通渲染 | 8,328 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/electric-floor"><img src="../../game/props/electric-floor/preview/thumbs/electric-floor.jpg" width="120" alt="电击地板"></a> | [电击地板](../../game/props/electric-floor) | 卡通渲染 | 1,944 | FBX / GLB | 可用，未在引擎实测 |
@@ -402,6 +405,8 @@
 | <a href="../../game/props/grand-piano"><img src="../../game/props/grand-piano/preview/thumbs/grand-piano.jpg" width="120" alt="三角钢琴"></a> | [三角钢琴](../../game/props/grand-piano) | 卡通渲染 | 4,888 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/grappling-hook"><img src="../../game/props/grappling-hook/preview/thumbs/grappling-hook.jpg" width="120" alt="飞爪"></a> | [飞爪](../../game/props/grappling-hook) | 卡通渲染 | 4,472 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/gravel-minecart"><img src="../../game/props/gravel-minecart/preview/thumbs/gravel-minecart.jpg" width="120" alt="矿车"></a> | [矿车](../../game/props/gravel-minecart) | 卡通渲染 | 4,972 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/greek-amphora-set"><img src="../../game/props/greek-amphora-set/preview/thumbs/greek-amphora-set.jpg" width="120" alt="陶瓶组"></a> | [陶瓶组](../../game/props/greek-amphora-set) | 卡通渲染 | 7,044 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/greek-lyre"><img src="../../game/props/greek-lyre/preview/thumbs/greek-lyre.jpg" width="120" alt="里拉琴"></a> | [里拉琴](../../game/props/greek-lyre) | 卡通渲染 | 2,832 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/grilled-fish"><img src="../../game/props/grilled-fish/preview/thumbs/grilled-fish.jpg" width="120" alt="烤鱼"></a> | [烤鱼](../../game/props/grilled-fish) | 卡通渲染 | 1,384 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/grocery-bag"><img src="../../game/props/grocery-bag/preview/thumbs/grocery-bag.jpg" width="120" alt="购物纸袋"></a> | [购物纸袋](../../game/props/grocery-bag) | 卡通渲染 | 3,120 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/gumball-machine"><img src="../../game/props/gumball-machine/preview/thumbs/gumball-machine.jpg" width="120" alt="口香糖球机"></a> | [口香糖球机](../../game/props/gumball-machine) | 卡通渲染 | 5,964 | FBX / GLB | 可用，未在引擎实测 |
@@ -501,8 +506,3 @@
 | <a href="../../game/props/ingot-copper"><img src="../../game/props/ingot-copper/preview/thumbs/ingot-copper.jpg" width="120" alt="铜锭"></a> | [铜锭](../../game/props/ingot-copper) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/ingot-gold"><img src="../../game/props/ingot-gold/preview/thumbs/ingot-gold.jpg" width="120" alt="金锭"></a> | [金锭](../../game/props/ingot-gold) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/ingot-iron"><img src="../../game/props/ingot-iron/preview/thumbs/ingot-iron.jpg" width="120" alt="铁锭"></a> | [铁锭](../../game/props/ingot-iron) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/ingot-mithril"><img src="../../game/props/ingot-mithril/preview/thumbs/ingot-mithril.jpg" width="120" alt="秘银锭"></a> | [秘银锭](../../game/props/ingot-mithril) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/ingot-obsidian"><img src="../../game/props/ingot-obsidian/preview/thumbs/ingot-obsidian.jpg" width="120" alt="黑曜锭"></a> | [黑曜锭](../../game/props/ingot-obsidian) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/ingot-silver"><img src="../../game/props/ingot-silver/preview/thumbs/ingot-silver.jpg" width="120" alt="银锭"></a> | [银锭](../../game/props/ingot-silver) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/ingot-stack"><img src="../../game/props/ingot-stack/preview/thumbs/ingot-stack.jpg" width="120" alt="金锭堆"></a> | [金锭堆](../../game/props/ingot-stack) | 卡通渲染 | 528 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/ink-seal"><img src="../../game/props/ink-seal/preview/thumbs/ink-seal.jpg" width="120" alt="印章"></a> | [印章](../../game/props/ink-seal) | 卡通渲染 | 2,004 | FBX / GLB | 可用，未在引擎实测 |

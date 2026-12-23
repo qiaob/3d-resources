@@ -1,0 +1,33 @@
+{
+  "name": "掷铁饼者 Discus Thrower Statue",
+  "summary": "大理石掷铁饼者像",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "古希腊"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/greek-statue-discus.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 95.2 × 高 193.0 × 深 63.1 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "greek-statue-discus",
+      "name": "掷铁饼者",
+      "file": "model/GreekStatueDiscus.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "面条贩卖机 Noodle Vending Machine",
+  "summary": "霓虹面条贩卖机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "赛博朋克"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cyber-vending-noodle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.0 × 高 197.4 × 深 88.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "cyber-vending-noodle",
+      "name": "面条贩卖机",
+      "file": "model/CyberVendingNoodle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

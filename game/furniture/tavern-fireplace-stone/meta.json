@@ -1,0 +1,33 @@
+{
+  "name": "酒馆石壁炉 Tavern Stone Hearth",
+  "summary": "大石壁炉和吊锅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "酒馆"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tavern-fireplace-stone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 210.0 × 高 278.0 × 深 74.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "tavern-fireplace-stone",
+      "name": "酒馆石壁炉",
+      "file": "model/TavernFireplaceStone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

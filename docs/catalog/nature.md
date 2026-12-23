@@ -1,6 +1,6 @@
 # 自然
 
-共 278 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 279 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -169,6 +169,7 @@
 | <a href="../../game/nature/maple-red"><img src="../../game/nature/maple-red/preview/thumbs/maple-red.jpg" width="120" alt="红枫树"></a> | [红枫树](../../game/nature/maple-red) | 卡通渲染 | 7,512 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/maple-tree"><img src="../../game/nature/maple-tree/preview/thumbs/maple-tree.jpg" width="120" alt="枫树"></a> | [枫树](../../game/nature/maple-tree) | 卡通渲染 | 8,264 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/marigold"><img src="../../game/nature/marigold/preview/thumbs/marigold.jpg" width="120" alt="万寿菊"></a> | [万寿菊](../../game/nature/marigold) | 卡通渲染 | 20,352 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/mine-gem-wall"><img src="../../game/nature/mine-gem-wall/preview/thumbs/mine-gem-wall.jpg" width="120" alt="宝石矿壁"></a> | [宝石矿壁](../../game/nature/mine-gem-wall) | 卡通渲染 | 2,048 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/mini-cactus-trio"><img src="../../game/nature/mini-cactus-trio/preview/thumbs/mini-cactus-trio.jpg" width="120" alt="迷你仙人掌组"></a> | [迷你仙人掌组](../../game/nature/mini-cactus-trio) | 卡通渲染 | 5,596 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/monstera-pot"><img src="../../game/nature/monstera-pot/preview/thumbs/monstera-pot.jpg" width="120" alt="龟背竹盆栽"></a> | [龟背竹盆栽](../../game/nature/monstera-pot) | 卡通渲染 | 4,124 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/mossy-boulder"><img src="../../game/nature/mossy-boulder/preview/thumbs/mossy-boulder.jpg" width="120" alt="苔藓巨石"></a> | [苔藓巨石](../../game/nature/mossy-boulder) | 卡通渲染 | 4,512 | FBX / GLB | 可用，未在引擎实测 |
