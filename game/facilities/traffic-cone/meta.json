@@ -1,0 +1,32 @@
+{
+  "name": "路锥 Traffic Cone",
+  "summary": "橙白反光路锥",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/traffic-cone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 36.0 × 高 67.5 × 深 36.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "traffic-cone",
+      "name": "路锥",
+      "file": "model/TrafficCone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

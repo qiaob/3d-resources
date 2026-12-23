@@ -1,0 +1,33 @@
+{
+  "name": "木栅栏 Wooden Fence",
+  "summary": "乡村横杆木栅栏，可拼接",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "农场"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wooden-fence.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 216.1 × 高 108.0 × 深 13.7 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "wooden-fence",
+      "name": "木栅栏",
+      "file": "model/WoodenFence.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "沙坑 Sandbox",
+  "summary": "木框沙坑，有沙堡、小桶和铲子",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "游乐场",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sandbox.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 170.0 × 高 46.0 × 深 170.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "sandbox",
+      "name": "沙坑",
+      "file": "model/Sandbox.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "篝火 Campfire",
+  "summary": "石头围着的篝火，火焰发光",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "露营"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/campfire.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 108.0 × 高 70.4 × 深 107.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "campfire",
+      "name": "篝火",
+      "file": "model/Campfire.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

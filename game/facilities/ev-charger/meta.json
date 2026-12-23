@@ -1,0 +1,32 @@
+{
+  "name": "充电桩 EV Charger",
+  "summary": "电动车充电桩，带充电枪",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ev-charger.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 67.4 × 高 164.0 × 深 42.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "ev-charger",
+      "name": "充电桩",
+      "file": "model/EvCharger.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

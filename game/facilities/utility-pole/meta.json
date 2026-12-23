@@ -1,0 +1,33 @@
+{
+  "name": "电线杆 Utility Pole",
+  "summary": "木质电线杆，带瓷瓶和变压器",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城市",
+    "乡村"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/utility-pole.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.90 × 高 6.52 × 深 0.66 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "utility-pole",
+      "name": "电线杆",
+      "file": "model/UtilityPole.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

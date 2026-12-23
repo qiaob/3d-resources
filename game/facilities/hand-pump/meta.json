@@ -1,0 +1,33 @@
+{
+  "name": "手压水泵 Hand Pump",
+  "summary": "老式手压水井",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hand-pump.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 60.0 × 高 115.6 × 深 109.5 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "hand-pump",
+      "name": "手压水泵",
+      "file": "model/HandPump.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

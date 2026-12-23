@@ -1,0 +1,33 @@
+{
+  "name": "停车标志 Stop Sign",
+  "summary": "八角形停车让行标志",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城市",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stop-sign.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 59.1 × 高 259.6 × 深 20.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "stop-sign",
+      "name": "停车标志",
+      "file": "model/StopSign.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

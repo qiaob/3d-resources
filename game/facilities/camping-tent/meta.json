@@ -1,0 +1,33 @@
+{
+  "name": "帐篷 Camping Tent",
+  "summary": "双人露营帐篷，门帘掀开",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "露营"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/camping-tent.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.10 × 高 1.41 × 深 3.48 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "camping-tent",
+      "name": "帐篷",
+      "file": "model/CampingTent.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

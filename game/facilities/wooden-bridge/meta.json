@@ -1,0 +1,33 @@
+{
+  "name": "木桥 Wooden Bridge",
+  "summary": "微拱的小木桥",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wooden-bridge.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.25 × 高 1.27 × 深 1.25 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "wooden-bridge",
+      "name": "木桥",
+      "file": "model/WoodenBridge.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "路灯 Street Lamp",
+  "summary": "现代单臂路灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城市",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/street-lamp.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 0.26 × 高 4.79 × 深 1.55 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "street-lamp",
+      "name": "路灯",
+      "file": "model/StreetLamp.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
