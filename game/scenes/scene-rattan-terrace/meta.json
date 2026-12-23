@@ -1,0 +1,33 @@
+{
+  "name": "藤编露台 Rattan Terrace",
+  "summary": "躺床、孔雀椅和绿植的露台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "度假"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-rattan-terrace.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.79 × 高 1.90 × 深 4.95 m",
+    "碰撞体": "14 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-rattan-terrace",
+      "name": "藤编露台",
+      "file": "model/SceneRattanTerrace.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

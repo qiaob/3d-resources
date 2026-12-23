@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-2979-d9822b" alt="资源 2979"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3006-d9822b" alt="模型 3006"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-2995-d9822b" alt="资源 2995"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3022-d9822b" alt="模型 3022"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -70,14 +70,14 @@
 
 [查看全部 276 个](docs/catalog/buildings.md)
 
-### 场景（51）
+### 场景（67）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/scenes/moon-castle"><img src="game/scenes/moon-castle/preview/thumbs/moon-castle.jpg" width="100%" alt="月塔城堡"><br>月塔城堡</a></td><td align="center" width="20%"><a href="game/scenes/scene-arcade-room"><img src="game/scenes/scene-arcade-room/preview/thumbs/scene-arcade-room.jpg" width="100%" alt="电玩厅"><br>电玩厅</a></td><td align="center" width="20%"><a href="game/scenes/scene-bathroom"><img src="game/scenes/scene-bathroom/preview/thumbs/scene-bathroom.jpg" width="100%" alt="浴室"><br>浴室</a></td><td align="center" width="20%"><a href="game/scenes/scene-bathroom-spa"><img src="game/scenes/scene-bathroom-spa/preview/thumbs/scene-bathroom-spa.jpg" width="100%" alt="现代浴室"><br>现代浴室</a></td><td align="center" width="20%"><a href="game/scenes/scene-battle-camp"><img src="game/scenes/scene-battle-camp/preview/thumbs/scene-battle-camp.jpg" width="100%" alt="行军营地"><br>行军营地</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/scenes/scene-beach"><img src="game/scenes/scene-beach/preview/thumbs/scene-beach.jpg" width="100%" alt="海滩假日"><br>海滩假日</a></td><td align="center" width="20%"><a href="game/scenes/scene-bedroom"><img src="game/scenes/scene-bedroom/preview/thumbs/scene-bedroom.jpg" width="100%" alt="温馨卧室"><br>温馨卧室</a></td><td align="center" width="20%"><a href="game/scenes/scene-cafe"><img src="game/scenes/scene-cafe/preview/thumbs/scene-cafe.jpg" width="100%" alt="街边咖啡馆"><br>街边咖啡馆</a></td><td align="center" width="20%"><a href="game/scenes/scene-campsite"><img src="game/scenes/scene-campsite/preview/thumbs/scene-campsite.jpg" width="100%" alt="林间营地"><br>林间营地</a></td><td align="center" width="20%"><a href="game/scenes/scene-candy-land"><img src="game/scenes/scene-candy-land/preview/thumbs/scene-candy-land.jpg" width="100%" alt="糖果国"><br>糖果国</a></td></tr>
 </table>
 
-[查看全部 51 个](docs/catalog/scenes.md)
+[查看全部 67 个](docs/catalog/scenes.md)
 
 ### 道具（1078）
 
