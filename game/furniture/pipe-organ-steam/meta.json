@@ -1,0 +1,33 @@
+{
+  "name": "蒸汽管风琴 Steam Pipe Organ",
+  "summary": "黄铜管风琴",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "蒸汽朋克"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pipe-organ-steam.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 190.0 × 高 225.0 × 深 99.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "pipe-organ-steam",
+      "name": "蒸汽管风琴",
+      "file": "model/PipeOrganSteam.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

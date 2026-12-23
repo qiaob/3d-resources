@@ -1,0 +1,33 @@
+{
+  "name": "飘动婚纱 Ghostly Gown",
+  "summary": "无头漂浮婚纱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "鬼屋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ghost-bride-dress.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 85.8 × 高 147.0 × 深 88.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "ghost-bride-dress",
+      "name": "飘动婚纱",
+      "file": "model/GhostBrideDress.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "角落蛛网 Corner Spider Web",
+  "summary": "墙角蜘蛛网和蜘蛛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "鬼屋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/spider-web-corner.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 90.4 × 高 90.4 × 深 6.6 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "spider-web-corner",
+      "name": "角落蛛网",
+      "file": "model/SpiderWebCorner.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

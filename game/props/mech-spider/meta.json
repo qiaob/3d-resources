@@ -1,0 +1,33 @@
+{
+  "name": "机械蜘蛛 Clockwork Spider",
+  "summary": "黄铜机械蜘蛛摆件",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "蒸汽朋克"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mech-spider.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 66.6 × 高 32.1 × 深 42.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "mech-spider",
+      "name": "机械蜘蛛",
+      "file": "model/MechSpider.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

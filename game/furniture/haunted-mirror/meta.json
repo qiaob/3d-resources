@@ -1,0 +1,33 @@
+{
+  "name": "闹鬼镜子 Haunted Mirror",
+  "summary": "映着鬼影的旧镜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "鬼屋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/haunted-mirror.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 89.8 × 高 182.6 × 深 40.5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "haunted-mirror",
+      "name": "闹鬼镜子",
+      "file": "model/HauntedMirror.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "猫头鹰讲台 Owl Podium",
+  "summary": "展翅猫头鹰托着书板的讲台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "主题",
+    "魔法学院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/owl-podium.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 76.1 × 高 133.0 × 深 64.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "owl-podium",
+      "name": "猫头鹰讲台",
+      "file": "model/OwlPodium.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
