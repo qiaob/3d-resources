@@ -1,0 +1,33 @@
+# 大白菜 Napa Cabbage
+
+整棵大白菜，竖放。
+
+![预览](preview/thumbs/napa-cabbage.jpg)
+
+## 规格
+
+| 项目 | 数值 |
+|---|---|
+| 本体尺寸 | 高 34.8 cm，直径 20.5 cm |
+| 整体尺寸 | 宽 20.3 × 高 34.7 × 深 20.7 cm |
+| 参考范围 | 高 30–50 cm，直径 20–35 cm，见 [UC Davis 大白菜资料](https://postharvest.ucdavis.edu/produce-facts-sheets/napa-cabbage) |
+| 三角面 | 32,144（模型和描边各 16,072） |
+| 材质数 / 贴图尺寸 | 2 个 / 1024 × 1024，已内嵌 |
+| 骨骼 / 动作 | 无，静态模型 |
+| 原点 | 底面中心，放在地面或桌面上即可 |
+| 单位和朝向 | 米，Y 轴朝上 |
+| 已测试的引擎 | 无 |
+
+## 导入
+
+`model/` 里有 GLB 和 FBX，内容相同，选一个用即可。
+
+描边是单独的网格 `NapaCabbage_Outline`，需要保持背面剔除；不想要描边，隐藏它就行。
+
+## 来源
+
+原创，由 [`tools/produce/`](../../../tools/produce) 里的脚本生成。
+
+## 许可
+
+[MIT](../../../LICENSE)。

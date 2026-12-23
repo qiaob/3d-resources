@@ -1,0 +1,34 @@
+{
+  "name": "红薯 Sweet Potato",
+  "summary": "红皮红薯，横放，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sweet-potato.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "长 12.7 cm，直径 5.2 cm",
+    "整体尺寸": "宽 12.7 × 高 5.3 × 深 5.1 cm",
+    "参考范围": "长 12.7 cm、直径 5.1 cm（5 × 2 英寸）"
+  },
+  "models": [
+    {
+      "id": "sweet-potato",
+      "name": "红薯",
+      "file": "model/SweetPotato.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

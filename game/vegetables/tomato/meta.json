@@ -1,0 +1,34 @@
+{
+  "name": "番茄 Tomato",
+  "summary": "红番茄，带绿萼，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tomato.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "直径 6.6 cm，高 5.2 cm",
+    "整体尺寸": "宽 6.6 × 高 6.4 × 深 6.6 cm",
+    "参考范围": "中等大小直径 6.6 cm（2⅗ 英寸）"
+  },
+  "models": [
+    {
+      "id": "tomato",
+      "name": "番茄",
+      "file": "model/Tomato.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

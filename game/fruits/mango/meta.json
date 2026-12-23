@@ -1,0 +1,34 @@
+{
+  "name": "芒果 Mango",
+  "summary": "黄芒果，横放，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mango.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "长 12 cm，宽 7.0 cm，厚 6.2 cm",
+    "整体尺寸": "宽 12.5 × 高 6.2 × 深 7.0 cm",
+    "参考范围": "长 7–16 cm"
+  },
+  "models": [
+    {
+      "id": "mango",
+      "name": "芒果",
+      "file": "model/Mango.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

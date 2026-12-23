@@ -1,0 +1,33 @@
+# 南瓜 Pumpkin
+
+橙色小南瓜。
+
+![预览](preview/thumbs/pumpkin.jpg)
+
+## 规格
+
+| 项目 | 数值 |
+|---|---|
+| 本体尺寸 | 直径 17.5 cm，不含柄高 12.3 cm |
+| 整体尺寸 | 宽 17.6 × 高 16.4 × 深 17.1 cm |
+| 参考范围 | 派用小南瓜直径 15–18 cm，见 [Specialty Produce：派用南瓜](https://specialtyproduce.com/produce/pumpkins/sugar_pie_organic_2566.php) |
+| 三角面 | 7,640（模型和描边各 3,820） |
+| 材质数 / 贴图尺寸 | 2 个 / 1024 × 1024，已内嵌 |
+| 骨骼 / 动作 | 无，静态模型 |
+| 原点 | 底面中心，放在地面或桌面上即可 |
+| 单位和朝向 | 米，Y 轴朝上 |
+| 已测试的引擎 | 无 |
+
+## 导入
+
+`model/` 里有 GLB 和 FBX，内容相同，选一个用即可。
+
+描边是单独的网格 `Pumpkin_Outline`，需要保持背面剔除；不想要描边，隐藏它就行。
+
+## 来源
+
+原创，由 [`tools/produce/`](../../../tools/produce) 里的脚本生成。
+
+## 许可
+
+[MIT](../../../LICENSE)。

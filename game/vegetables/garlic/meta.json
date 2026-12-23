@@ -1,0 +1,34 @@
+{
+  "name": "大蒜 Garlic",
+  "summary": "整头大蒜，带蒜梗，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/garlic.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "直径 5 cm，连梗高 6.4 cm",
+    "整体尺寸": "宽 5.1 × 高 6.5 × 深 5.0 cm",
+    "参考范围": "分级要求直径不小于 3.8 cm（1½ 英寸）"
+  },
+  "models": [
+    {
+      "id": "garlic",
+      "name": "大蒜",
+      "file": "model/Garlic.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

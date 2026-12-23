@@ -1,0 +1,34 @@
+{
+  "name": "猕猴桃 Kiwi",
+  "summary": "褐色带绒毛的猕猴桃，横放，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kiwi.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "长 6.6 cm，直径 5.1 cm",
+    "整体尺寸": "宽 6.8 × 高 5.1 × 深 5.1 cm",
+    "参考范围": "没有找到权威来源，按常见大小制作"
+  },
+  "models": [
+    {
+      "id": "kiwi",
+      "name": "猕猴桃",
+      "file": "model/Kiwi.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

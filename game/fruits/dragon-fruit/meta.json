@@ -1,0 +1,34 @@
+{
+  "name": "火龙果 Dragon Fruit",
+  "summary": "红皮火龙果，带绿尖鳞片，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dragon-fruit.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "果身长 12 cm，直径 8 cm",
+    "整体尺寸": "宽 11.0 × 高 13.9 × 深 10.9 cm",
+    "参考范围": "长 10–15 cm"
+  },
+  "models": [
+    {
+      "id": "dragon-fruit",
+      "name": "火龙果",
+      "file": "model/DragonFruit.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}
