@@ -1,0 +1,38 @@
+{
+  "name": "飞眼怪 Flying Eye",
+  "summary": "长着蝙蝠翅膀的大眼球，4 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "怪物",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 130.3 × 高 68.5 × 长 41.0 cm",
+    "骨骼": "13 根",
+    "动作": "飞、待机、攻击、倒地",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "floating-eye",
+      "name": "飞眼怪",
+      "file": "model/FloatingEye.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}
