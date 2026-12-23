@@ -1,0 +1,35 @@
+{
+  "name": "车库门外墙 Garage Door Facade",
+  "summary": "卷帘车库门，门片可上移",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "模块",
+    "外墙"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/facade-garage-door.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 199.2 × 高 279.6 × 深 25.0 cm",
+    "碰撞体": "4 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "facade-garage-door",
+      "name": "车库门外墙",
+      "file": "model/FacadeGarageDoor.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
