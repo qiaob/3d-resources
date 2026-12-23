@@ -1,0 +1,33 @@
+{
+  "name": "冒险者腰带 Adventurer Belt",
+  "summary": "挂着小包和药水的腰带",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "冒险",
+    "护甲"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/belt-adventurer.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 34.6 × 高 17.0 × 深 26.5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "belt-adventurer",
+      "name": "冒险者腰带",
+      "file": "model/BeltAdventurer.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

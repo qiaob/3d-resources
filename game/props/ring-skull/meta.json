@@ -1,0 +1,33 @@
+{
+  "name": "骷髅戒指 Skull Ring",
+  "summary": "银色骷髅戒指",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "冒险",
+    "首饰"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ring-skull.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 10.3 × 高 13.6 × 深 4.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "ring-skull",
+      "name": "骷髅戒指",
+      "file": "model/RingSkull.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "首领钥匙 Boss Key",
+  "summary": "带角红眼大钥匙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "冒险",
+    "钥匙"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/key-boss.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 13.5 × 高 29.2 × 深 5.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "key-boss",
+      "name": "首领钥匙",
+      "file": "model/KeyBoss.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

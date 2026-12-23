@@ -1,0 +1,33 @@
+{
+  "name": "暗黑战甲 Dark Armor",
+  "summary": "尖刺暗黑胸甲",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "冒险",
+    "护甲"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/armor-dark.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 65.0 × 高 68.7 × 深 30.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "armor-dark",
+      "name": "暗黑战甲",
+      "file": "model/ArmorDark.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

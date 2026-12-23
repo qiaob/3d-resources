@@ -1,0 +1,33 @@
+{
+  "name": "铁手套 Iron Gauntlets",
+  "summary": "一对铁手套",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "冒险",
+    "护甲"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gauntlets-iron.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 27.5 × 高 24.0 × 深 13.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "gauntlets-iron",
+      "name": "铁手套",
+      "file": "model/GauntletsIron.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

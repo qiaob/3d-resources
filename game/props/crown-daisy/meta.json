@@ -1,0 +1,33 @@
+{
+  "name": "雏菊花环 Daisy Crown",
+  "summary": "小花编成的花环",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "冒险",
+    "首饰"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crown-daisy.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 19.8 × 高 3.8 × 深 20.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "crown-daisy",
+      "name": "雏菊花环",
+      "file": "model/CrownDaisy.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
