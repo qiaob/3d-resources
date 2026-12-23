@@ -1,0 +1,33 @@
+{
+  "name": "神社石阶 Shrine Stone Steps",
+  "summary": "带石灯的神社石阶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "东方"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stone-steps-shrine.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 273.9 × 高 103.9 × 深 207.7 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "stone-steps-shrine",
+      "name": "神社石阶",
+      "file": "model/StoneStepsShrine.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

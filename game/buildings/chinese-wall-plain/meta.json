@@ -1,0 +1,33 @@
+{
+  "name": "白墙黛瓦 Garden Wall",
+  "summary": "白墙黛瓦院墙直段",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "东方"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chinese-wall-plain.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 267.0 × 深 83.5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "chinese-wall-plain",
+      "name": "白墙黛瓦",
+      "file": "model/ChineseWallPlain.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

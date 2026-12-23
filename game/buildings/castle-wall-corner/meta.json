@@ -1,0 +1,33 @@
+{
+  "name": "城墙转角 Castle Wall Corner",
+  "summary": "城墙转角块",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "城堡"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/castle-wall-corner.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.62 × 高 3.46 × 深 1.62 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "castle-wall-corner",
+      "name": "城墙转角",
+      "file": "model/CastleWallCorner.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

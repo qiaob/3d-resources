@@ -1,0 +1,33 @@
+{
+  "name": "水晶岩壁 Crystal Cave Wall",
+  "summary": "长着发光水晶的岩壁",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "洞穴"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cave-wall-crystal.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 260.0 × 深 120.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "cave-wall-crystal",
+      "name": "水晶岩壁",
+      "file": "model/CaveWallCrystal.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

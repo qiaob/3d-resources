@@ -1,0 +1,34 @@
+{
+  "name": "竹编庭门 Bamboo Garden Gate",
+  "summary": "日式竹编庭院门，可开",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "东方"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/japanese-garden-gate.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 170.0 × 高 227.8 × 深 76.1 cm",
+    "碰撞体": "4 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "japanese-garden-gate",
+      "name": "竹编庭门",
+      "file": "model/JapaneseGardenGate.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

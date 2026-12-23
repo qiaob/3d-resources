@@ -1,0 +1,33 @@
+{
+  "name": "石拱桥 Stone Arch Bridge",
+  "summary": "弯弯的石拱桥",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "桥梁"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bridge-stone-arch.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.37 × 高 1.93 × 深 1.86 m",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "bridge-stone-arch",
+      "name": "石拱桥",
+      "file": "model/BridgeStoneArch.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

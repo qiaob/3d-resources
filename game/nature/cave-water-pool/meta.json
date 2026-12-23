@@ -1,0 +1,33 @@
+{
+  "name": "地下水潭 Underground Pool",
+  "summary": "发光地下水潭",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "洞穴"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cave-water-pool.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 203.0 × 高 31.8 × 深 200.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "cave-water-pool",
+      "name": "地下水潭",
+      "file": "model/CaveWaterPool.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

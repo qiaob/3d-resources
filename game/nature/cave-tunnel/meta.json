@@ -1,0 +1,33 @@
+{
+  "name": "洞穴隧道口 Cave Tunnel",
+  "summary": "可穿过的隧道岩洞",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "洞穴"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cave-tunnel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.02 × 高 3.03 × 深 1.69 m",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "cave-tunnel",
+      "name": "洞穴隧道口",
+      "file": "model/CaveTunnel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

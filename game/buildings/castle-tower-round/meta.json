@@ -1,0 +1,33 @@
+{
+  "name": "圆塔楼 Round Tower",
+  "summary": "独立圆塔楼，可接城墙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "城堡"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/castle-tower-round.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.96 × 高 5.13 × 深 2.96 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "castle-tower-round",
+      "name": "圆塔楼",
+      "file": "model/CastleTowerRound.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

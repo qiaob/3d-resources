@@ -1,0 +1,33 @@
+{
+  "name": "弯道路面 Curved Road",
+  "summary": "四米格弯道",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "街区"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/road-curve-wide.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.00 × 高 0.12 × 深 4.00 m",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "road-curve-wide",
+      "name": "弯道路面",
+      "file": "model/RoadCurveWide.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

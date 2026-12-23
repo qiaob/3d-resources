@@ -1,0 +1,33 @@
+{
+  "name": "高架路段 Overpass Segment",
+  "summary": "带护栏的高架路段",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "模块",
+    "街区"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/road-bridge-overpass.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.00 × 高 3.90 × 深 8.00 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "road-bridge-overpass",
+      "name": "高架路段",
+      "file": "model/RoadBridgeOverpass.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
