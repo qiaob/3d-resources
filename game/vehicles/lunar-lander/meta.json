@@ -1,0 +1,33 @@
+{
+  "name": "登月舱 Lunar Lander",
+  "summary": "金箔四脚登月舱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "太空"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lunar-lander.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.19 × 高 3.86 × 深 3.19 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "lunar-lander",
+      "name": "登月舱",
+      "file": "model/LunarLander.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

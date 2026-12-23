@@ -1,0 +1,33 @@
+{
+  "name": "手推车 Hand Truck",
+  "summary": "装着纸箱的手推车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "代步"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hand-truck.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 53.5 × 高 124.0 × 深 46.1 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "hand-truck",
+      "name": "手推车",
+      "file": "model/HandTruck.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
