@@ -1,0 +1,33 @@
+{
+  "name": "面具架 Festival Mask Rack",
+  "summary": "挂满原创动物面具的架子",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "日式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/festival-mask-rack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 130.0 × 高 150.0 × 深 45.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "festival-mask-rack",
+      "name": "面具架",
+      "file": "model/FestivalMaskRack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

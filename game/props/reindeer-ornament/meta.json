@@ -1,0 +1,33 @@
+{
+  "name": "驯鹿摆件 Reindeer Ornament",
+  "summary": "系围巾的驯鹿摆件",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "圣诞"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/reindeer-ornament.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 26.2 × 高 80.1 × 深 48.7 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "reindeer-ornament",
+      "name": "驯鹿摆件",
+      "file": "model/ReindeerOrnament.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

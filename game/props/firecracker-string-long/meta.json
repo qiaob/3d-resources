@@ -1,0 +1,33 @@
+{
+  "name": "长串鞭炮 Long Firecracker String",
+  "summary": "竹竿挑着的长串鞭炮",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "春节"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/firecracker-string-long.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 47.2 × 高 190.5 × 深 6.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "firecracker-string-long",
+      "name": "长串鞭炮",
+      "file": "model/FirecrackerStringLong.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

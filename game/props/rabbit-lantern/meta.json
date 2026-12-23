@@ -1,0 +1,33 @@
+{
+  "name": "兔子灯 Rabbit Lantern",
+  "summary": "带轮子的发光兔子灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rabbit-lantern.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.8 × 高 45.6 × 深 66.6 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "rabbit-lantern",
+      "name": "兔子灯",
+      "file": "model/RabbitLantern.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "灯笼串 Lantern String",
+  "summary": "一串五个小红灯笼",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "春节"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/new-year-lantern-string.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.1 × 高 154.0 × 深 22.4 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "new-year-lantern-string",
+      "name": "灯笼串",
+      "file": "model/NewYearLanternString.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

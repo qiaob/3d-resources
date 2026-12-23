@@ -1,0 +1,33 @@
+{
+  "name": "汤圆 Tangyuan",
+  "summary": "一碗彩色汤圆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "节日",
+    "食物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tangyuan-bowl.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.6 × 高 9.7 × 深 18.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tangyuan-bowl",
+      "name": "汤圆",
+      "file": "model/TangyuanBowl.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
