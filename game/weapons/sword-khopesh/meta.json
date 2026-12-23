@@ -1,0 +1,33 @@
+{
+  "name": "镰形剑 Khopesh",
+  "summary": "古埃及镰形剑",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "刀剑"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sword-khopesh.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.2 × 高 70.5 × 深 3.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "sword-khopesh",
+      "name": "镰形剑",
+      "file": "model/SwordKhopesh.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

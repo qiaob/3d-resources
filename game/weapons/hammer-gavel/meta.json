@@ -1,0 +1,33 @@
+{
+  "name": "法官大锤 Giant Gavel",
+  "summary": "巨大法官木槌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "锤鞭"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hammer-gavel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 30.2 × 高 91.5 × 深 19.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "hammer-gavel",
+      "name": "法官大锤",
+      "file": "model/HammerGavel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

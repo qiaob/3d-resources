@@ -1,0 +1,33 @@
+{
+  "name": "吹箭筒 Blowgun",
+  "summary": "竹吹箭筒和飞针",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "忍具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/blowgun.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 12.4 × 高 88.0 × 深 4.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "blowgun",
+      "name": "吹箭筒",
+      "file": "model/Blowgun.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

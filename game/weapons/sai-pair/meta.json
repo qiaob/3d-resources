@@ -1,0 +1,33 @@
+{
+  "name": "铁尺双钗 Sai Pair",
+  "summary": "一对三叉铁尺",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "忍具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sai-pair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 29.1 × 高 47.8 × 深 2.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "sai-pair",
+      "name": "铁尺双钗",
+      "file": "model/SaiPair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
