@@ -1,0 +1,33 @@
+{
+  "name": "大棚 Polytunnel",
+  "summary": "拱形塑料大棚和苗床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/greenhouse-tunnel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.06 × 高 1.93 × 深 4.45 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "greenhouse-tunnel",
+      "name": "大棚",
+      "file": "model/GreenhouseTunnel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

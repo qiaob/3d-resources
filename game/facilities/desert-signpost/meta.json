@@ -1,0 +1,33 @@
+{
+  "name": "荒漠路牌 Desert Signpost",
+  "summary": "歪木牌、仙人掌和牛头骨",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "西部",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/desert-signpost.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 184.4 × 高 176.3 × 深 110.4 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "desert-signpost",
+      "name": "荒漠路牌",
+      "file": "model/DesertSignpost.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

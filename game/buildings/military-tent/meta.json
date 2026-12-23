@@ -1,0 +1,33 @@
+{
+  "name": "军用帐篷 Military Tent",
+  "summary": "大号军用帐篷",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "军事",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/military-tent.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.02 × 高 2.58 × 深 4.27 m",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "military-tent",
+      "name": "军用帐篷",
+      "file": "model/MilitaryTent.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

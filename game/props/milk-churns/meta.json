@@ -1,0 +1,33 @@
+{
+  "name": "牛奶桶 Milk Churns",
+  "summary": "三个铝制牛奶桶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/milk-churns.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 89.3 × 高 64.0 × 深 75.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "milk-churns",
+      "name": "牛奶桶",
+      "file": "model/MilkChurns.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
