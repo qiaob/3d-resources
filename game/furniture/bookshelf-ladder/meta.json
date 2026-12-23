@@ -1,0 +1,33 @@
+{
+  "name": "梯形置物架 Ladder Shelf",
+  "summary": "斜靠式四层置物架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "现代",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bookshelf-ladder.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 69.6 × 高 169.3 × 深 46.1 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "bookshelf-ladder",
+      "name": "梯形置物架",
+      "file": "model/BookshelfLadder.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "脉冲步枪 Pulse Rifle",
+  "summary": "白橙配色脉冲步枪",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科幻",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/blaster-rifle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.4 × 高 26.5 × 深 83.8 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "blaster-rifle",
+      "name": "脉冲步枪",
+      "file": "model/BlasterRifle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

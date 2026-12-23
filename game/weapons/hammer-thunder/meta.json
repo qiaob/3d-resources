@@ -1,0 +1,33 @@
+{
+  "name": "雷霆锤 Storm Hammer",
+  "summary": "带闪电纹的方头大锤，原创造型",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hammer-thunder.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 40.0 × 高 89.8 × 深 21.5 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "hammer-thunder",
+      "name": "雷霆锤",
+      "file": "model/HammerThunder.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

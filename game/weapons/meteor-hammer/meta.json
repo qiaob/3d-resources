@@ -1,0 +1,33 @@
+{
+  "name": "流星锤 Meteor Hammer",
+  "summary": "长链两端的铜锤",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/meteor-hammer.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 41.3 × 高 85.8 × 深 10.9 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "meteor-hammer",
+      "name": "流星锤",
+      "file": "model/MeteorHammer.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

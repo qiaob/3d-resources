@@ -1,0 +1,33 @@
+{
+  "name": "小麦 Wheat",
+  "summary": "成熟的金色小麦丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crop-wheat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 63.2 × 高 88.5 × 深 61.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "crop-wheat",
+      "name": "小麦",
+      "file": "model/CropWheat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

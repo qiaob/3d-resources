@@ -1,0 +1,33 @@
+{
+  "name": "拳套 Boxing Gloves",
+  "summary": "一对红色拳击手套",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/boxing-gloves.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 29.2 × 高 21.2 × 深 12.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "boxing-gloves",
+      "name": "拳套",
+      "file": "model/BoxingGloves.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

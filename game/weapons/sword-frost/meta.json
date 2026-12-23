@@ -1,0 +1,33 @@
+{
+  "name": "冰霜剑 Frost Sword",
+  "summary": "冰晶剑身，发冷光",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "武器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sword-frost.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 27.7 × 高 97.5 × 深 4.4 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "sword-frost",
+      "name": "冰霜剑",
+      "file": "model/SwordFrost.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
