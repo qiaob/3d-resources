@@ -1,0 +1,33 @@
+{
+  "name": "维京长船 Viking Longship",
+  "summary": "龙头长船和条纹帆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "海洋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/viking-longship.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.53 × 高 4.05 × 深 7.96 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "viking-longship",
+      "name": "维京长船",
+      "file": "model/VikingLongship.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "渔船 Fishing Trawler",
+  "summary": "蓝白拖网渔船",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "海洋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fishing-trawler.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.30 × 高 4.20 × 深 6.40 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "fishing-trawler",
+      "name": "渔船",
+      "file": "model/FishingTrawler.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
