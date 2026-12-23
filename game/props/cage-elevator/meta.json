@@ -1,0 +1,34 @@
+{
+  "name": "升降梯笼 Cage Elevator",
+  "summary": "木制升降梯，轿厢可上下",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "矿洞"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cage-elevator.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.62 × 高 3.62 × 深 1.62 m",
+    "碰撞体": "6 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "cage-elevator",
+      "name": "升降梯笼",
+      "file": "model/CageElevator.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

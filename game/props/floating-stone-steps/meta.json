@@ -1,0 +1,33 @@
+{
+  "name": "悬浮石阶 Floating Stone Steps",
+  "summary": "五级发光悬浮石阶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/floating-stone-steps.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.02 × 高 2.03 × 深 1.26 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "floating-stone-steps",
+      "name": "悬浮石阶",
+      "file": "model/FloatingStoneSteps.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

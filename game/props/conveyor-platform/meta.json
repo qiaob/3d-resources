@@ -1,0 +1,33 @@
+{
+  "name": "传送带平台 Conveyor Platform",
+  "summary": "带箭头的传送带平台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "平台"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/conveyor-platform.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 254.0 × 高 34.0 × 深 90.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "conveyor-platform",
+      "name": "传送带平台",
+      "file": "model/ConveyorPlatform.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
