@@ -6,7 +6,7 @@ sys.path.append(str(Path(__file__).resolve().parents[1]/'produce'))
 from kit import REG,Item
 import numpy as np
 ROOT=Path(__file__).resolve().parents[2]
-for m in('weapons','furniture','plants','street','pickups','household','structures','food','extras'):
+for m in('weapons','furniture','plants','street','pickups','household','structures','food','vehicles','extras'):
     if (Path(__file__).parent/f'{m}.py').exists(): importlib.import_module(m)
 camel=lambda i:''.join(w.capitalize() for w in i.split('-'))
 ORI=dict(base='底面中心，放在地面或桌面上即可',grip='握把中心，方便直接挂到手上；刃尖朝 +Y',center='物体中心',wall='背面中心，贴墙放；正面朝 +Z',hang='顶部挂点，向下悬挂',grid='模块中心的底部，按 2 m 网格摆放即可对齐',floor='模块中心，可走的表面在 y=0，按 2 m 网格摆放',hinge='合页一侧的底部，绕 Y 轴旋转即可开关',pivot='转轴中心，绕 Z 轴摆动',corner='墙角（左上角），向右下展开')
@@ -20,7 +20,7 @@ def make(i):
 def pack(i):
     from collision import hull,glb
     r=REG[i]; k,b=make(i); n=camel(i); d=ROOT/'game'/r['cat']/i; (d/'model').mkdir(parents=True,exist_ok=True); (d/'model'/f'{n}.glb').write_bytes(b); H=[hull(p) for p in k.hulls]; (d/'model'/f'{n}_Collision.glb').write_bytes(glb(n+'_Collision',H)); w,h,z=k.dims*100; f=lambda x:f'{x/100:.2f}' if max(w,h,z)>=300 else f'{x:.1f}'; u='m' if max(w,h,z)>=300 else 'cm'; size=f'宽 {f(w)} × 高 {f(h)} × 深 {f(z)} {u}'; nh,nt=len(H),sum(len(x[1]) for x in H); mats=1+any(c[0]=='e' for c in k.pal)+any(c[0]=='g' for c in k.pal)*1+(not all(c[0] in'eg' for c in k.pal))
-    (d/'meta.json').write_text(json.dumps(dict(name=f"{r['zh']} {r['en']}",summary=r['desc'],platforms=['手机','电脑','网页'],styles=['卡通渲染'],themes=r['themes'],status='可用，未在引擎实测',license='MIT',cover=f'preview/thumbs/{i}.jpg',backdrop='#e9e4dc',specs={'尺寸':size,'碰撞体':f'{nh} 个凸包'},models=[dict(id=i,name=r['zh'],file=f'model/{n}.glb',note='',orbit=r.get('orbit','-30deg 72deg auto'))]),ensure_ascii=False,indent=2)+'\n','utf8')
+    (d/'meta.json').write_text(json.dumps(dict(name=f"{r['zh']} {r['en']}",summary=r['desc'],platforms=['手机','电脑','网页'],styles=['卡通渲染'],themes=r['themes'],status='可用，未在引擎实测',license='MIT',cover=f'preview/thumbs/{i}.jpg',backdrop='#e9e4dc',specs={'尺寸':size,'碰撞体':f'{nh} 个凸包',**({'可动部件':f'{len(k.parts)} 个'} if k.parts else {})},models=[dict(id=i,name=r['zh'],file=f'model/{n}.glb',note='',orbit=r.get('orbit','-30deg 72deg auto'))]),ensure_ascii=False,indent=2)+'\n','utf8')
     glow='\n带发光或半透明部分，分别是材质 `_Glow`、`_Glass`。\n' if any(c[0] in'eg' for c in k.pal) else ''
     (d/'README.md').write_text(f'''# {r['zh']} {r['en']}
 
@@ -36,7 +36,7 @@ def pack(i):
 | 三角面 | {k.tris:,}，另有描边 {k.outl:,} |
 | 贴图 | 1 张 256 × 256 色板，已内嵌 |
 | 碰撞体 | {nh} 个凸包，{nt} 面，在 `{n}_Collision` 里 |
-| 骨骼 / 动作 | 无，静态模型 |
+| 骨骼 / 动作 | {'无骨骼。可动部件是单独的节点：'+'、'.join(f'`{n}_{q}`' for q in k.parts)+'，原点在转轴上，直接旋转即可' if k.parts else '无，静态模型'} |
 | 原点 | {ORI[r['origin']]} |
 | 单位和朝向 | 米，Y 轴朝上，正面朝 +Z |
 | 已测试的引擎 | 无 |

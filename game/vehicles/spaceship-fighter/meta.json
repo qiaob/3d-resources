@@ -1,0 +1,33 @@
+{
+  "name": "星际战机 Star Fighter",
+  "summary": "原创外形单座太空战机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "太空"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/spaceship-fighter.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.02 × 高 2.45 × 深 5.38 m",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "spaceship-fighter",
+      "name": "星际战机",
+      "file": "model/SpaceshipFighter.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

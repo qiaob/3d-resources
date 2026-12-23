@@ -1,0 +1,33 @@
+{
+  "name": "独木舟 Canoe",
+  "summary": "红色独木舟",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "水边"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/canoe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 0.82 × 高 0.56 × 深 4.20 m",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "canoe",
+      "name": "独木舟",
+      "file": "model/Canoe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

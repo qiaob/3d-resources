@@ -1,0 +1,35 @@
+{
+  "name": "木板车 Wooden Cart",
+  "summary": "两轮木板车，装着干草",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "农场",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wooden-cart.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.57 × 高 1.22 × 深 3.21 m",
+    "碰撞体": "8 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "wooden-cart",
+      "name": "木板车",
+      "file": "model/WoodenCart.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

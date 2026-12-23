@@ -1,6 +1,6 @@
 # 完整清单
 
-共 633 个资源、660 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 685 个资源、712 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -622,6 +622,58 @@
 | <a href="../game/vegetables/winter-melon"><img src="../game/vegetables/winter-melon/preview/thumbs/winter-melon.jpg" width="120" alt="冬瓜"></a> | [冬瓜](../game/vegetables/winter-melon) | 蔬菜 | 卡通渲染 | 4,732 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vegetables/yam"><img src="../game/vegetables/yam/preview/thumbs/yam.jpg" width="120" alt="山药"></a> | [山药](../game/vegetables/yam) | 蔬菜 | 卡通渲染 | 9,792 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/vegetables/zucchini"><img src="../game/vegetables/zucchini/preview/thumbs/zucchini.jpg" width="120" alt="西葫芦"></a> | [西葫芦](../game/vegetables/zucchini) | 蔬菜 | 卡通渲染 | 4,120 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/airplane-passenger"><img src="../game/vehicles/airplane-passenger/preview/thumbs/airplane-passenger.jpg" width="120" alt="客机"></a> | [客机](../game/vehicles/airplane-passenger) | 载具 | 卡通渲染 | 8,504 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/airship"><img src="../game/vehicles/airship/preview/thumbs/airship.jpg" width="120" alt="飞艇"></a> | [飞艇](../game/vehicles/airship) | 载具 | 卡通渲染 | 8,748 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/ambulance"><img src="../game/vehicles/ambulance/preview/thumbs/ambulance.jpg" width="120" alt="救护车"></a> | [救护车](../game/vehicles/ambulance) | 载具 | 卡通渲染 | 7,624 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/bicycle"><img src="../game/vehicles/bicycle/preview/thumbs/bicycle.jpg" width="120" alt="自行车"></a> | [自行车](../game/vehicles/bicycle) | 载具 | 卡通渲染 | 9,368 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/biplane"><img src="../game/vehicles/biplane/preview/thumbs/biplane.jpg" width="120" alt="双翼飞机"></a> | [双翼飞机](../game/vehicles/biplane) | 载具 | 卡通渲染 | 7,192 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/bulldozer"><img src="../game/vehicles/bulldozer/preview/thumbs/bulldozer.jpg" width="120" alt="推土机"></a> | [推土机](../game/vehicles/bulldozer) | 载具 | 卡通渲染 | 6,968 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/bus-city"><img src="../game/vehicles/bus-city/preview/thumbs/bus-city.jpg" width="120" alt="公交车"></a> | [公交车](../game/vehicles/bus-city) | 载具 | 卡通渲染 | 7,384 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/canoe"><img src="../game/vehicles/canoe/preview/thumbs/canoe.jpg" width="120" alt="独木舟"></a> | [独木舟](../game/vehicles/canoe) | 载具 | 卡通渲染 | 2,848 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/car-mini"><img src="../game/vehicles/car-mini/preview/thumbs/car-mini.jpg" width="120" alt="小型两厢车"></a> | [小型两厢车](../game/vehicles/car-mini) | 载具 | 卡通渲染 | 8,520 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/car-sedan"><img src="../game/vehicles/car-sedan/preview/thumbs/car-sedan.jpg" width="120" alt="轿车"></a> | [轿车](../game/vehicles/car-sedan) | 载具 | 卡通渲染 | 8,208 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/carriage-royal"><img src="../game/vehicles/carriage-royal/preview/thumbs/carriage-royal.jpg" width="120" alt="南瓜马车"></a> | [南瓜马车](../game/vehicles/carriage-royal) | 载具 | 卡通渲染 | 12,892 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/cement-mixer"><img src="../game/vehicles/cement-mixer/preview/thumbs/cement-mixer.jpg" width="120" alt="混凝土搅拌车"></a> | [混凝土搅拌车](../game/vehicles/cement-mixer) | 载具 | 卡通渲染 | 13,204 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/excavator"><img src="../game/vehicles/excavator/preview/thumbs/excavator.jpg" width="120" alt="挖掘机"></a> | [挖掘机](../game/vehicles/excavator) | 载具 | 卡通渲染 | 8,768 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/fire-truck"><img src="../game/vehicles/fire-truck/preview/thumbs/fire-truck.jpg" width="120" alt="消防车"></a> | [消防车](../game/vehicles/fire-truck) | 载具 | 卡通渲染 | 15,176 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/food-truck"><img src="../game/vehicles/food-truck/preview/thumbs/food-truck.jpg" width="120" alt="餐车"></a> | [餐车](../game/vehicles/food-truck) | 载具 | 卡通渲染 | 9,812 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/forklift"><img src="../game/vehicles/forklift/preview/thumbs/forklift.jpg" width="120" alt="叉车"></a> | [叉车](../game/vehicles/forklift) | 载具 | 卡通渲染 | 12,608 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/garbage-truck"><img src="../game/vehicles/garbage-truck/preview/thumbs/garbage-truck.jpg" width="120" alt="垃圾车"></a> | [垃圾车](../game/vehicles/garbage-truck) | 载具 | 卡通渲染 | 9,288 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/golf-cart"><img src="../game/vehicles/golf-cart/preview/thumbs/golf-cart.jpg" width="120" alt="高尔夫球车"></a> | [高尔夫球车](../game/vehicles/golf-cart) | 载具 | 卡通渲染 | 14,448 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/helicopter"><img src="../game/vehicles/helicopter/preview/thumbs/helicopter.jpg" width="120" alt="直升机"></a> | [直升机](../game/vehicles/helicopter) | 载具 | 卡通渲染 | 6,616 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/hot-air-balloon"><img src="../game/vehicles/hot-air-balloon/preview/thumbs/hot-air-balloon.jpg" width="120" alt="热气球"></a> | [热气球](../game/vehicles/hot-air-balloon) | 载具 | 卡通渲染 | 7,056 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/ice-cream-truck"><img src="../game/vehicles/ice-cream-truck/preview/thumbs/ice-cream-truck.jpg" width="120" alt="冰淇淋车"></a> | [冰淇淋车](../game/vehicles/ice-cream-truck) | 载具 | 卡通渲染 | 10,536 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/kick-scooter"><img src="../game/vehicles/kick-scooter/preview/thumbs/kick-scooter.jpg" width="120" alt="滑板车"></a> | [滑板车](../game/vehicles/kick-scooter) | 载具 | 卡通渲染 | 3,656 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/motorcycle"><img src="../game/vehicles/motorcycle/preview/thumbs/motorcycle.jpg" width="120" alt="摩托车"></a> | [摩托车](../game/vehicles/motorcycle) | 载具 | 卡通渲染 | 11,848 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/pickup-truck"><img src="../game/vehicles/pickup-truck/preview/thumbs/pickup-truck.jpg" width="120" alt="皮卡"></a> | [皮卡](../game/vehicles/pickup-truck) | 载具 | 卡通渲染 | 8,672 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/pirate-ship"><img src="../game/vehicles/pirate-ship/preview/thumbs/pirate-ship.jpg" width="120" alt="海盗船"></a> | [海盗船](../game/vehicles/pirate-ship) | 载具 | 卡通渲染 | 17,664 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/police-car"><img src="../game/vehicles/police-car/preview/thumbs/police-car.jpg" width="120" alt="警车"></a> | [警车](../game/vehicles/police-car) | 载具 | 卡通渲染 | 8,696 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/race-car"><img src="../game/vehicles/race-car/preview/thumbs/race-car.jpg" width="120" alt="方程式赛车"></a> | [方程式赛车](../game/vehicles/race-car) | 载具 | 卡通渲染 | 8,840 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/raft"><img src="../game/vehicles/raft/preview/thumbs/raft.jpg" width="120" alt="木筏"></a> | [木筏](../game/vehicles/raft) | 载具 | 卡通渲染 | 9,752 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/rail-track"><img src="../game/vehicles/rail-track/preview/thumbs/rail-track.jpg" width="120" alt="铁轨"></a> | [铁轨](../game/vehicles/rail-track) | 载具 | 卡通渲染 | 1,264 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/rocket"><img src="../game/vehicles/rocket/preview/thumbs/rocket.jpg" width="120" alt="火箭"></a> | [火箭](../game/vehicles/rocket) | 载具 | 卡通渲染 | 4,224 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/rowboat"><img src="../game/vehicles/rowboat/preview/thumbs/rowboat.jpg" width="120" alt="小木船"></a> | [小木船](../game/vehicles/rowboat) | 载具 | 卡通渲染 | 3,244 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/sailboat"><img src="../game/vehicles/sailboat/preview/thumbs/sailboat.jpg" width="120" alt="帆船"></a> | [帆船](../game/vehicles/sailboat) | 载具 | 卡通渲染 | 5,764 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/school-bus"><img src="../game/vehicles/school-bus/preview/thumbs/school-bus.jpg" width="120" alt="校车"></a> | [校车](../game/vehicles/school-bus) | 载具 | 卡通渲染 | 9,336 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/scooter-moped"><img src="../game/vehicles/scooter-moped/preview/thumbs/scooter-moped.jpg" width="120" alt="踏板摩托"></a> | [踏板摩托](../game/vehicles/scooter-moped) | 载具 | 卡通渲染 | 6,368 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/shopping-cart"><img src="../game/vehicles/shopping-cart/preview/thumbs/shopping-cart.jpg" width="120" alt="购物车"></a> | [购物车](../game/vehicles/shopping-cart) | 载具 | 卡通渲染 | 9,312 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/sleigh"><img src="../game/vehicles/sleigh/preview/thumbs/sleigh.jpg" width="120" alt="雪橇"></a> | [雪橇](../game/vehicles/sleigh) | 载具 | 卡通渲染 | 8,676 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/spaceship-fighter"><img src="../game/vehicles/spaceship-fighter/preview/thumbs/spaceship-fighter.jpg" width="120" alt="星际战机"></a> | [星际战机](../game/vehicles/spaceship-fighter) | 载具 | 卡通渲染 | 3,204 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/speedboat"><img src="../game/vehicles/speedboat/preview/thumbs/speedboat.jpg" width="120" alt="快艇"></a> | [快艇](../game/vehicles/speedboat) | 载具 | 卡通渲染 | 9,652 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/sports-car"><img src="../game/vehicles/sports-car/preview/thumbs/sports-car.jpg" width="120" alt="跑车"></a> | [跑车](../game/vehicles/sports-car) | 载具 | 卡通渲染 | 8,008 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/steam-locomotive"><img src="../game/vehicles/steam-locomotive/preview/thumbs/steam-locomotive.jpg" width="120" alt="蒸汽火车头"></a> | [蒸汽火车头](../game/vehicles/steam-locomotive) | 载具 | 卡通渲染 | 15,820 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/submarine"><img src="../game/vehicles/submarine/preview/thumbs/submarine.jpg" width="120" alt="潜水艇"></a> | [潜水艇](../game/vehicles/submarine) | 载具 | 卡通渲染 | 15,296 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/suv-jeep"><img src="../game/vehicles/suv-jeep/preview/thumbs/suv-jeep.jpg" width="120" alt="越野车"></a> | [越野车](../game/vehicles/suv-jeep) | 载具 | 卡通渲染 | 11,288 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/tank-cartoon"><img src="../game/vehicles/tank-cartoon/preview/thumbs/tank-cartoon.jpg" width="120" alt="卡通坦克"></a> | [卡通坦克](../game/vehicles/tank-cartoon) | 载具 | 卡通渲染 | 10,288 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/tanker-truck"><img src="../game/vehicles/tanker-truck/preview/thumbs/tanker-truck.jpg" width="120" alt="油罐车"></a> | [油罐车](../game/vehicles/tanker-truck) | 载具 | 卡通渲染 | 14,872 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/taxi"><img src="../game/vehicles/taxi/preview/thumbs/taxi.jpg" width="120" alt="出租车"></a> | [出租车](../game/vehicles/taxi) | 载具 | 卡通渲染 | 12,136 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/tractor"><img src="../game/vehicles/tractor/preview/thumbs/tractor.jpg" width="120" alt="拖拉机"></a> | [拖拉机](../game/vehicles/tractor) | 载具 | 卡通渲染 | 13,296 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/train-carriage"><img src="../game/vehicles/train-carriage/preview/thumbs/train-carriage.jpg" width="120" alt="火车车厢"></a> | [火车车厢](../game/vehicles/train-carriage) | 载具 | 卡通渲染 | 7,536 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/tricycle"><img src="../game/vehicles/tricycle/preview/thumbs/tricycle.jpg" width="120" alt="儿童三轮车"></a> | [儿童三轮车](../game/vehicles/tricycle) | 载具 | 卡通渲染 | 7,304 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/truck-box"><img src="../game/vehicles/truck-box/preview/thumbs/truck-box.jpg" width="120" alt="厢式货车"></a> | [厢式货车](../game/vehicles/truck-box) | 载具 | 卡通渲染 | 8,400 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/ufo"><img src="../game/vehicles/ufo/preview/thumbs/ufo.jpg" width="120" alt="飞碟"></a> | [飞碟](../game/vehicles/ufo) | 载具 | 卡通渲染 | 8,442 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/van-minibus"><img src="../game/vehicles/van-minibus/preview/thumbs/van-minibus.jpg" width="120" alt="面包车"></a> | [面包车](../game/vehicles/van-minibus) | 载具 | 卡通渲染 | 8,888 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../game/vehicles/wooden-cart"><img src="../game/vehicles/wooden-cart/preview/thumbs/wooden-cart.jpg" width="120" alt="木板车"></a> | [木板车](../game/vehicles/wooden-cart) | 载具 | 卡通渲染 | 8,088 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/weapons/arrow"><img src="../game/weapons/arrow/preview/thumbs/arrow.jpg" width="120" alt="箭"></a> | [箭](../game/weapons/arrow) | 武器 | 卡通渲染 | 352 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/weapons/baseball-bat"><img src="../game/weapons/baseball-bat/preview/thumbs/baseball-bat.jpg" width="120" alt="棒球棍"></a> | [棒球棍](../game/weapons/baseball-bat) | 武器 | 卡通渲染 | 1,148 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../game/weapons/battle-axe"><img src="../game/weapons/battle-axe/preview/thumbs/battle-axe.jpg" width="120" alt="双刃战斧"></a> | [双刃战斧](../game/weapons/battle-axe) | 武器 | 卡通渲染 | 3,740 | FBX / GLB | 可用，未在引擎实测 |

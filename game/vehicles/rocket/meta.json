@@ -1,0 +1,33 @@
+{
+  "name": "火箭 Rocket",
+  "summary": "红白卡通火箭",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "太空"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rocket.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.71 × 高 5.92 × 深 2.49 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "rocket",
+      "name": "火箭",
+      "file": "model/Rocket.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

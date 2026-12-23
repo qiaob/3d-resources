@@ -1,0 +1,34 @@
+{
+  "name": "南瓜马车 Pumpkin Carriage",
+  "summary": "童话南瓜马车，金色车轮",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "童话"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/carriage-royal.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.20 × 高 2.63 × 深 3.35 m",
+    "碰撞体": "7 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "carriage-royal",
+      "name": "南瓜马车",
+      "file": "model/CarriageRoyal.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

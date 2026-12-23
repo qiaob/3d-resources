@@ -1,0 +1,34 @@
+{
+  "name": "儿童三轮车 Tricycle",
+  "summary": "红色儿童三轮车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "玩具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tricycle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 50.4 × 高 62.0 × 深 85.5 cm",
+    "碰撞体": "6 个凸包",
+    "可动部件": "3 个"
+  },
+  "models": [
+    {
+      "id": "tricycle",
+      "name": "儿童三轮车",
+      "file": "model/Tricycle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

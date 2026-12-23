@@ -1,0 +1,34 @@
+{
+  "name": "警车 Police Car",
+  "summary": "黑白警车，红蓝警灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/police-car.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.92 × 高 1.57 × 深 4.35 m",
+    "碰撞体": "6 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "police-car",
+      "name": "警车",
+      "file": "model/PoliceCar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
