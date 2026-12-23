@@ -1,0 +1,34 @@
+{
+  "name": "魔王城 Dark Castle",
+  "summary": "尖刺黑塔和紫光的魔王城",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地标",
+    "奇幻",
+    "恐怖"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dark-castle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.61 × 高 6.30 × 深 3.94 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "dark-castle",
+      "name": "魔王城",
+      "file": "model/DarkCastle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

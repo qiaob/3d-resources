@@ -1,0 +1,33 @@
+{
+  "name": "圆形竞技场 Ancient Arena",
+  "summary": "双层拱券的古代竞技场",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地标",
+    "历史"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/colosseum-arena.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.70 × 高 1.90 × 深 5.42 m",
+    "碰撞体": "17 个凸包"
+  },
+  "models": [
+    {
+      "id": "colosseum-arena",
+      "name": "圆形竞技场",
+      "file": "model/ColosseumArena.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "天文台 Observatory",
+  "summary": "开缝圆顶的天文台，圆顶可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地标",
+    "科普",
+    "科幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/observatory-dome.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.53 × 高 3.16 × 深 3.20 m",
+    "碰撞体": "3 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "observatory-dome",
+      "name": "天文台",
+      "file": "model/ObservatoryDome.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

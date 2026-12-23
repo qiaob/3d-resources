@@ -1,0 +1,33 @@
+{
+  "name": "树屋 Treehouse",
+  "summary": "绕着大树的双层树屋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地标",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/treehouse-village.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.72 × 高 5.34 × 深 2.82 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "treehouse-village",
+      "name": "树屋",
+      "file": "model/TreehouseVillage.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "宫殿大殿 Chinese Palace Hall",
+  "summary": "重檐黄瓦红墙大殿",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地标",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/chinese-palace-hall.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.40 × 高 3.75 × 深 3.46 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "chinese-palace-hall",
+      "name": "宫殿大殿",
+      "file": "model/ChinesePalaceHall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
