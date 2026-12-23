@@ -3,7 +3,7 @@ import sys,argparse,importlib,json
 from pathlib import Path
 from rig import *
 ROOT=Path(__file__).resolve().parents[2]
-for m in('animals','birds','monsters','more','more2'):
+for m in('animals','birds','monsters','more','more2','more3'):
     if (Path(__file__).parent/f'{m}.py').exists(): importlib.import_module(m)
 camel=lambda i:''.join(w.capitalize() for w in i.split('-'))
 def make(i):
