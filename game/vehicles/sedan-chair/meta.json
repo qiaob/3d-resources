@@ -1,0 +1,33 @@
+{
+  "name": "花轿 Bridal Sedan",
+  "summary": "抬新娘的红花轿",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sedan-chair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.40 × 高 2.03 × 深 3.40 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "sedan-chair",
+      "name": "花轿",
+      "file": "model/SedanChair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

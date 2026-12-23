@@ -1,0 +1,33 @@
+{
+  "name": "舞狮头 Lion Dance Head",
+  "summary": "喜庆的舞狮狮头",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lion-dance-head.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 82.9 × 高 87.7 × 深 69.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "lion-dance-head",
+      "name": "舞狮头",
+      "file": "model/LionDanceHead.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

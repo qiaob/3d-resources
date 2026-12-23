@@ -1,0 +1,33 @@
+{
+  "name": "月亮门 Moon Gate",
+  "summary": "粉墙黛瓦的圆形门洞",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "建筑"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/moon-gate.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.30 × 高 3.16 × 深 0.62 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "moon-gate",
+      "name": "月亮门",
+      "file": "model/MoonGate.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

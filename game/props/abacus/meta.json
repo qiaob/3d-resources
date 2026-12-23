@@ -1,0 +1,33 @@
+{
+  "name": "算盘 Abacus",
+  "summary": "红木算盘",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/abacus.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 35.4 × 高 2.2 × 深 18.4 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "abacus",
+      "name": "算盘",
+      "file": "model/Abacus.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

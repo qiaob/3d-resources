@@ -1,0 +1,33 @@
+{
+  "name": "供桌 Altar Table",
+  "summary": "摆着供果香炉的供桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/incense-stand-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 150.0 × 高 116.5 × 深 53.3 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "incense-stand-table",
+      "name": "供桌",
+      "file": "model/IncenseStandTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "玉如意 Jade Ruyi",
+  "summary": "祥云头玉如意",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/jade-ruyi.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 13.2 × 高 49.2 × 深 6.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "jade-ruyi",
+      "name": "玉如意",
+      "file": "model/JadeRuyi.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

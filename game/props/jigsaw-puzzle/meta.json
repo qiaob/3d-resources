@@ -1,0 +1,33 @@
+{
+  "name": "拼图 Jigsaw Puzzle",
+  "summary": "差一块就拼好的拼图",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "桌游",
+    "玩具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/jigsaw-puzzle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 28.8 × 高 0.6 × 深 24.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "jigsaw-puzzle",
+      "name": "拼图",
+      "file": "model/JigsawPuzzle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

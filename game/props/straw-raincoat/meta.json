@@ -1,0 +1,33 @@
+{
+  "name": "蓑衣 Straw Raincoat",
+  "summary": "挂在木架上的蓑衣",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "中式"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/straw-raincoat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 72.9 × 高 125.0 × 深 45.5 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "straw-raincoat",
+      "name": "蓑衣",
+      "file": "model/StrawRaincoat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

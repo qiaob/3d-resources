@@ -1,0 +1,33 @@
+{
+  "name": "古琴 Guqin",
+  "summary": "七弦古琴和琴桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器",
+    "音乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/guqin.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 135.0 × 高 77.4 × 深 42.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "guqin",
+      "name": "古琴",
+      "file": "model/Guqin.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

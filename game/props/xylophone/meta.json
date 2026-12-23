@@ -1,0 +1,33 @@
+{
+  "name": "木琴 Xylophone",
+  "summary": "彩色木琴和琴槌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器",
+    "玩具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/xylophone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 40.0 × 高 6.4 × 深 26.0 cm",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "xylophone",
+      "name": "木琴",
+      "file": "model/Xylophone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
