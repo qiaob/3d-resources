@@ -1,0 +1,33 @@
+{
+  "name": "冰冻弹 Ice Grenade",
+  "summary": "冰晶冷冻弹",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "投掷"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ice-grenade.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 10.2 × 高 12.7 × 深 10.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "ice-grenade",
+      "name": "冰冻弹",
+      "file": "model/IceGrenade.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

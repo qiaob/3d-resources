@@ -1,0 +1,33 @@
+{
+  "name": "寒冰法杖 Ice Staff",
+  "summary": "冰晶环绕的法杖",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/staff-ice.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 26.8 × 高 174.0 × 深 26.4 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "staff-ice",
+      "name": "寒冰法杖",
+      "file": "model/StaffIce.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

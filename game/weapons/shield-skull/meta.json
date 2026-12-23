@@ -1,0 +1,33 @@
+{
+  "name": "骷髅盾 Skull Shield",
+  "summary": "骷髅头装饰的黑盾",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shield-skull.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 56.0 × 高 78.0 × 深 19.1 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "shield-skull",
+      "name": "骷髅盾",
+      "file": "model/ShieldSkull.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

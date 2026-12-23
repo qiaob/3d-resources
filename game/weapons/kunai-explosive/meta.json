@@ -1,0 +1,33 @@
+{
+  "name": "起爆苦无 Explosive Kunai",
+  "summary": "绑着符纸的苦无",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "投掷"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kunai-explosive.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.8 × 高 28.2 × 深 2.4 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "kunai-explosive",
+      "name": "起爆苦无",
+      "file": "model/KunaiExplosive.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

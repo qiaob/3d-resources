@@ -1,0 +1,33 @@
+{
+  "name": "烈焰法杖 Fire Staff",
+  "summary": "龙爪托火球的法杖",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/staff-fire.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 22.3 × 高 171.0 × 深 22.3 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "staff-fire",
+      "name": "烈焰法杖",
+      "file": "model/StaffFire.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
