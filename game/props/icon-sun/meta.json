@@ -1,0 +1,33 @@
+{
+  "name": "太阳 Sun",
+  "summary": "带光芒的太阳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "图标",
+    "天气"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/icon-sun.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 55.2 × 高 58.0 × 深 24.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "icon-sun",
+      "name": "太阳",
+      "file": "model/IconSun.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

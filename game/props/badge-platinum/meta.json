@@ -1,0 +1,33 @@
+{
+  "name": "铂金徽章 Platinum Badge",
+  "summary": "铂金徽章段位徽章",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "图标",
+    "徽章"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/badge-platinum.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 62.0 × 高 46.3 × 深 15.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "badge-platinum",
+      "name": "铂金徽章",
+      "file": "model/BadgePlatinum.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

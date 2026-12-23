@@ -1,0 +1,33 @@
+{
+  "name": "晕 Dizzy",
+  "summary": "晕表情球",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "图标",
+    "表情"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/emoji-dizzy.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 42.9 × 高 45.7 × 深 40.1 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "emoji-dizzy",
+      "name": "晕",
+      "file": "model/EmojiDizzy.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

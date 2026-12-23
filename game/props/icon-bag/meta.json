@@ -1,0 +1,33 @@
+{
+  "name": "背包图标 Backpack Icon",
+  "summary": "背包界面图标",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "图标",
+    "操作"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/icon-bag.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 32.0 × 高 39.3 × 深 24.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "icon-bag",
+      "name": "背包图标",
+      "file": "model/IconBag.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

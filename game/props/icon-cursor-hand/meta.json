@@ -1,0 +1,33 @@
+{
+  "name": "手指光标 Hand Cursor",
+  "summary": "指向的手",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "图标",
+    "操作"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/icon-cursor-hand.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 27.9 × 高 44.0 × 深 17.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "icon-cursor-hand",
+      "name": "手指光标",
+      "file": "model/IconCursorHand.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

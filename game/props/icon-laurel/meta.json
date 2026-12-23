@@ -1,0 +1,33 @@
+{
+  "name": "桂叶奖章 Laurel Medal",
+  "summary": "桂叶围绕的星章",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "图标",
+    "奖励"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/icon-laurel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 53.1 × 高 46.4 × 深 6.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "icon-laurel",
+      "name": "桂叶奖章",
+      "file": "model/IconLaurel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
