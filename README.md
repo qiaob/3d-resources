@@ -7,6 +7,7 @@
 | 预览 | 名称 | 位置 | 格式 | 说明 |
 |---|---|---|---|---|
 | <img src="characters/lili/preview/preview.jpg" width="160"> | 栗栗 Lili | [characters/lili](characters/lili) | GLB / FBX / Blend | 松鼠少女桌面宠物，57 根骨骼，17 段动作，含 Baobox 适配版 |
+| <img src="scenes/moon-castle/preview/preview.jpg" width="160"> | 月塔城堡 Moon Castle | [scenes/moon-castle](scenes/moon-castle) | GLB / FBX | 手绘风童话城堡，手机游戏用，含两级 LOD 和碰撞体 |
 
 ## 目录
 
