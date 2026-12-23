@@ -1,0 +1,34 @@
+{
+  "name": "六角直路 Hex Road Straight",
+  "summary": "穿过草地的直路",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地块",
+    "六角",
+    "战棋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hex-road-straight.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 170.6 × 高 63.5 × 深 197.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "hex-road-straight",
+      "name": "六角直路",
+      "file": "model/HexRoadStraight.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

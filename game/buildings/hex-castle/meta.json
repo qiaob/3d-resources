@@ -1,0 +1,34 @@
+{
+  "name": "六角城堡 Hex Castle",
+  "summary": "城堡地块",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地块",
+    "六角",
+    "战棋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hex-castle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 170.6 × 高 162.0 × 深 197.0 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "hex-castle",
+      "name": "六角城堡",
+      "file": "model/HexCastle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

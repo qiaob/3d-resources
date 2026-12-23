@@ -1,0 +1,34 @@
+{
+  "name": "地牢火把墙 Dungeon Torch Wall",
+  "summary": "挂火把的地牢墙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "地块",
+    "模块",
+    "地牢"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dungeon-wall-torch.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 199.2 × 高 279.2 × 深 51.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "dungeon-wall-torch",
+      "name": "地牢火把墙",
+      "file": "model/DungeonWallTorch.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
