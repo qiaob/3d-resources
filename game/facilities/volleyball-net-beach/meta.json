@@ -1,0 +1,33 @@
+{
+  "name": "沙滩排球网 Beach Volleyball Net",
+  "summary": "沙滩排球网",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "运动"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/volleyball-net-beach.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.44 × 高 2.59 × 深 0.76 m",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "volleyball-net-beach",
+      "name": "沙滩排球网",
+      "file": "model/VolleyballNetBeach.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

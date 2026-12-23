@@ -1,0 +1,33 @@
+{
+  "name": "急救担架 Ambulance Stretcher",
+  "summary": "带轮急救担架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "医院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stretcher-ambulance.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 65.6 × 高 110.2 × 深 191.0 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "stretcher-ambulance",
+      "name": "急救担架",
+      "file": "model/StretcherAmbulance.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

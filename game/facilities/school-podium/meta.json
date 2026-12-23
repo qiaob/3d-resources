@@ -1,0 +1,33 @@
+{
+  "name": "升旗台 Flag Podium",
+  "summary": "升旗台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "学校"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/school-podium.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.35 × 高 5.66 × 深 2.20 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "school-podium",
+      "name": "升旗台",
+      "file": "model/SchoolPodium.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

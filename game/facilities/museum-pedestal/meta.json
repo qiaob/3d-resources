@@ -1,0 +1,33 @@
+{
+  "name": "展品底座 Museum Pedestal",
+  "summary": "玻璃罩里的花瓶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "博物馆"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/museum-pedestal.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 60.0 × 高 160.0 × 深 60.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "museum-pedestal",
+      "name": "展品底座",
+      "file": "model/MuseumPedestal.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

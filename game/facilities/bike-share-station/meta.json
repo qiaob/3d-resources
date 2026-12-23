@@ -1,0 +1,33 @@
+{
+  "name": "共享单车桩 Bike Share Dock",
+  "summary": "共享单车停车桩",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "街道"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bike-share-station.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 262.0 × 高 155.0 × 深 55.0 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "bike-share-station",
+      "name": "共享单车桩",
+      "file": "model/BikeShareStation.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

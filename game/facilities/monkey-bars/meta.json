@@ -1,0 +1,33 @@
+{
+  "name": "云梯 Monkey Bars",
+  "summary": "彩色云梯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "学校"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/monkey-bars.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 246.8 × 高 203.3 × 深 76.9 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "monkey-bars",
+      "name": "云梯",
+      "file": "model/MonkeyBars.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

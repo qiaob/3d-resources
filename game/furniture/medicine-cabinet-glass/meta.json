@@ -1,0 +1,33 @@
+{
+  "name": "药品柜 Medicine Cabinet",
+  "summary": "玻璃门药品柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "医院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/medicine-cabinet-glass.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.0 × 高 180.0 × 深 49.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "medicine-cabinet-glass",
+      "name": "药品柜",
+      "file": "model/MedicineCabinetGlass.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

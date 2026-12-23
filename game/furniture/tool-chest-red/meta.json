@@ -1,0 +1,33 @@
+{
+  "name": "工具柜 Tool Chest",
+  "summary": "红色工具抽屉柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "工程"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tool-chest-red.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 95.0 × 高 117.8 × 深 47.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tool-chest-red",
+      "name": "工具柜",
+      "file": "model/ToolChestRed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

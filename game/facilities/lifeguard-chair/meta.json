@@ -1,0 +1,33 @@
+{
+  "name": "救生员椅 Lifeguard Chair",
+  "summary": "高脚救生员椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "运动"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lifeguard-chair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 104.0 × 高 247.1 × 深 107.9 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "lifeguard-chair",
+      "name": "救生员椅",
+      "file": "model/LifeguardChair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

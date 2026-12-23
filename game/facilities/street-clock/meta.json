@@ -1,0 +1,33 @@
+{
+  "name": "街钟 Street Clock",
+  "summary": "四面立柱街钟",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "街道"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/street-clock.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 0.56 × 高 3.52 × 深 0.56 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "street-clock",
+      "name": "街钟",
+      "file": "model/StreetClock.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
