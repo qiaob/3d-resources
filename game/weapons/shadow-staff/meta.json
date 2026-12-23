@@ -1,0 +1,33 @@
+{
+  "name": "暗影法杖 Shadow Staff",
+  "summary": "暗影元素法杖",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "暗影"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shadow-staff.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 32.0 × 高 183.2 × 深 13.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "shadow-staff",
+      "name": "暗影法杖",
+      "file": "model/ShadowStaff.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "雷霆长弓 Storm Bow",
+  "summary": "雷霆元素长弓",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "雷霆"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/storm-bow.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 25.2 × 高 131.0 × 深 4.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "storm-bow",
+      "name": "雷霆长弓",
+      "file": "model/StormBow.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "圣光长矛 Radiant Spear",
+  "summary": "圣光元素长矛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "圣光"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/radiant-spear.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.8 × 高 224.0 × 深 5.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "radiant-spear",
+      "name": "圣光长矛",
+      "file": "model/RadiantSpear.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

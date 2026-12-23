@@ -1,0 +1,33 @@
+{
+  "name": "圣光盾牌 Radiant Shield",
+  "summary": "圣光元素盾牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "圣光"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/radiant-shield.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 50.0 × 高 72.0 × 深 23.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "radiant-shield",
+      "name": "圣光盾牌",
+      "file": "model/RadiantShield.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

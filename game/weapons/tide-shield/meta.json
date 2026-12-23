@@ -1,0 +1,33 @@
+{
+  "name": "潮汐盾牌 Tide Shield",
+  "summary": "潮汐元素盾牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "元素套装",
+    "潮汐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tide-shield.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 66.7 × 高 69.6 × 深 17.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tide-shield",
+      "name": "潮汐盾牌",
+      "file": "model/TideShield.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
