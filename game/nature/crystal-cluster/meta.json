@@ -1,0 +1,33 @@
+{
+  "name": "水晶簇 Crystal Cluster",
+  "summary": "发光的紫色水晶簇",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crystal-cluster.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 57.6 × 高 72.9 × 深 60.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "crystal-cluster",
+      "name": "水晶簇",
+      "file": "model/CrystalCluster.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

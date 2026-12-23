@@ -1,0 +1,33 @@
+{
+  "name": "椰子树 Coconut Palm",
+  "summary": "弯腰的椰子树，挂着椰子",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "海滩"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/coconut-palm.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.09 × 高 3.71 × 深 3.13 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "coconut-palm",
+      "name": "椰子树",
+      "file": "model/CoconutPalm.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

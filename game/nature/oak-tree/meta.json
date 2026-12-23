@@ -1,0 +1,33 @@
+{
+  "name": "橡树 Oak Tree",
+  "summary": "枝叶茂密的大橡树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/oak-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.96 × 高 4.86 × 深 3.94 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "oak-tree",
+      "name": "橡树",
+      "file": "model/OakTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

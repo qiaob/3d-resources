@@ -1,0 +1,33 @@
+{
+  "name": "倒木 Fallen Log",
+  "summary": "横倒的空心原木，长着青苔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fallen-log.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 154.1 × 高 62.0 × 深 47.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "fallen-log",
+      "name": "倒木",
+      "file": "model/FallenLog.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

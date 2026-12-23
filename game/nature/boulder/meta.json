@@ -1,0 +1,33 @@
+{
+  "name": "大石头 Boulder",
+  "summary": "半人高的大石头，长着青苔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/boulder.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 160.3 × 高 82.0 × 深 89.3 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "boulder",
+      "name": "大石头",
+      "file": "model/Boulder.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

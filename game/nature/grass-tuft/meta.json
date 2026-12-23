@@ -1,0 +1,33 @@
+{
+  "name": "草丛 Grass Tuft",
+  "summary": "一小簇青草",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grass-tuft.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 68.8 × 高 28.3 × 深 54.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "grass-tuft",
+      "name": "草丛",
+      "file": "model/GrassTuft.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

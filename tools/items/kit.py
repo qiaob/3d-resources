@@ -203,11 +203,11 @@ class Item:
                 kind=m.c[fx][0] if m.c[fx][0] in'eg' else 'o'; T[kind].append(r)
                 if kind!='g': OT.append(r[::-1])
             n0+=len(K)
-        P=np.array(P)+off;Nn=np.array(Nn);ON=np.array(ON); assert len(pal)<=64,len(pal)
+        P=np.array(P)+off;Nn=np.array(Nn);ON=np.array(ON); Gd=8 if len(pal)<=64 else 16; Cs=256//Gd; assert len(pal)<=Gd*Gd,len(pal)
         im=Image.new('RGB',(256,256)); 
         for i,c in enumerate(pal):
-            h=c[-7:]; top,bot=tone(h,.10),tone(h,-.12); a=np.array([[int(x[j:j+2],16) for j in(1,3,5)] for x in(top,bot)],float); t=np.clip((np.arange(32)-3)/25,0,1)[:,None]; cell=np.repeat((a[0]*(1-t)+a[1]*t)[:,None],32,1).round().astype(np.uint8); im.paste(Image.fromarray(cell),(i%8*32,i//8*32))
-        uv=np.array([((c%8*32+16)/256,(c//8*32+3+25*min(max(t,0),1)+.5)/256) for c,t in UV]); s.tris=sum(map(len,T.values())); s.outl=len(OT); s.off=off; s.pal=pal
+            h=c[-7:]; top,bot=tone(h,.10),tone(h,-.12); a=np.array([[int(x[j:j+2],16) for j in(1,3,5)] for x in(top,bot)],float); t=np.clip((np.arange(Cs)-3)/(Cs-7),0,1)[:,None]; cell=np.repeat((a[0]*(1-t)+a[1]*t)[:,None],Cs,1).round().astype(np.uint8); im.paste(Image.fromarray(cell),(i%Gd*Cs,i//Gd*Cs))
+        uv=np.array([((c%Gd*Cs+Cs/2)/256,(c//Gd*Cs+3+(Cs-7)*min(max(t,0),1)+.5)/256) for c,t in UV]); s.tris=sum(map(len,T.values())); s.outl=len(OT); s.off=off; s.pal=pal
         H=[np.concatenate(x)+off for x in s.h.values()]; vol=lambda p:_vol(p)
         if len(H)>maxh: # 合并体积最小的
             H=sorted(H,key=lambda p:-vol(p)); H=H[:maxh-1]+[np.concatenate(H[maxh-1:])]

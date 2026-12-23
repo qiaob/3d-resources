@@ -1,0 +1,33 @@
+{
+  "name": "白桦树 Birch Tree",
+  "summary": "白色树皮的细高白桦",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/birch-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.69 × 高 4.50 × 深 1.45 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "birch-tree",
+      "name": "白桦树",
+      "file": "model/BirchTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

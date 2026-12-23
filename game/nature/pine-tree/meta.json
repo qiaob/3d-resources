@@ -1,0 +1,33 @@
+{
+  "name": "松树 Pine Tree",
+  "summary": "四层尖塔形松树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pine-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.32 × 高 3.95 × 深 2.30 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "pine-tree",
+      "name": "松树",
+      "file": "model/PineTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

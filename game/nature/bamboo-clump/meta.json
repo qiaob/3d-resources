@@ -1,0 +1,33 @@
+{
+  "name": "竹丛 Bamboo Clump",
+  "summary": "一小片竹子",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bamboo-clump.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.85 × 高 3.91 × 深 1.90 m",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "bamboo-clump",
+      "name": "竹丛",
+      "file": "model/BambooClump.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "球形修剪树 Topiary Tree",
+  "summary": "三层球形修剪树，种在石盆里",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花园"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/topiary.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 69.2 × 高 189.0 × 深 67.2 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "topiary",
+      "name": "球形修剪树",
+      "file": "model/Topiary.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

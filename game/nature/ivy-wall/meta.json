@@ -1,0 +1,33 @@
+{
+  "name": "常春藤 Climbing Ivy",
+  "summary": "贴墙攀爬的常春藤，可贴在墙面",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花园"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ivy-wall.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 105.9 × 高 142.1 × 深 13.3 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "ivy-wall",
+      "name": "常春藤",
+      "file": "model/IvyWall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
