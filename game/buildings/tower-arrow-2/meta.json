@@ -1,0 +1,34 @@
+{
+  "name": "箭塔·二级 Arrow Tower Lv2",
+  "summary": "弩机可转的箭塔，升级外观",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "塔防",
+    "防御塔"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tower-arrow-2.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 166.0 × 高 208.0 × 深 150.0 cm",
+    "碰撞体": "3 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "tower-arrow-2",
+      "name": "箭塔·二级",
+      "file": "model/TowerArrow2.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

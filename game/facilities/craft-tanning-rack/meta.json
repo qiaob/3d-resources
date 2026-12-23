@@ -1,0 +1,33 @@
+{
+  "name": "鞣皮架 Tanning Rack",
+  "summary": "绷着兽皮的木架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "生存",
+    "制作"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/craft-tanning-rack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 144.0 × 高 161.2 × 深 56.2 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "craft-tanning-rack",
+      "name": "鞣皮架",
+      "file": "model/CraftTanningRack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

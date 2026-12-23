@@ -1,11 +1,12 @@
 # 道具（第 2 页，共 3 页）
 
-共 1078 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1079 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 1 页](props.md) · [第 3 页](props-3.md)
 
 | 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|--:|---|---|
+| <a href="../../game/props/impact-star"><img src="../../game/props/impact-star/preview/thumbs/impact-star.jpg" width="120" alt="打击特效"></a> | [打击特效](../../game/props/impact-star) | 卡通渲染 | 408 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/incense-burner"><img src="../../game/props/incense-burner/preview/thumbs/incense-burner.jpg" width="120" alt="香炉"></a> | [香炉](../../game/props/incense-burner) | 卡通渲染 | 3,152 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/ingot-copper"><img src="../../game/props/ingot-copper/preview/thumbs/ingot-copper.jpg" width="120" alt="铜锭"></a> | [铜锭](../../game/props/ingot-copper) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/ingot-gold"><img src="../../game/props/ingot-gold/preview/thumbs/ingot-gold.jpg" width="120" alt="金锭"></a> | [金锭](../../game/props/ingot-gold) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
@@ -505,4 +506,3 @@
 | <a href="../../game/props/toilet-paper"><img src="../../game/props/toilet-paper/preview/thumbs/toilet-paper.jpg" width="120" alt="卷纸架"></a> | [卷纸架](../../game/props/toilet-paper) | 卡通渲染 | 1,432 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/token-pawns"><img src="../../game/props/token-pawns/preview/thumbs/token-pawns.jpg" width="120" alt="棋子小人"></a> | [棋子小人](../../game/props/token-pawns) | 卡通渲染 | 3,048 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/tool-axe-wood"><img src="../../game/props/tool-axe-wood/preview/thumbs/tool-axe-wood.jpg" width="120" alt="伐木斧"></a> | [伐木斧](../../game/props/tool-axe-wood) | 卡通渲染 | 884 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/tool-butterfly-net"><img src="../../game/props/tool-butterfly-net/preview/thumbs/tool-butterfly-net.jpg" width="120" alt="捕虫网"></a> | [捕虫网](../../game/props/tool-butterfly-net) | 卡通渲染 | 4,920 | FBX / GLB | 可用，未在引擎实测 |

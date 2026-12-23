@@ -1,0 +1,33 @@
+{
+  "name": "毒液塔·三级 Poison Tower Lv3",
+  "summary": "冒泡的毒液坩埚塔，升级外观",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "塔防",
+    "防御塔"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tower-poison-3.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 170.7 × 高 286.1 × 深 155.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tower-poison-3",
+      "name": "毒液塔·三级",
+      "file": "model/TowerPoison3.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

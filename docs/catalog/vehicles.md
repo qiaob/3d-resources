@@ -1,6 +1,6 @@
 # 载具
 
-共 131 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 132 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -33,6 +33,7 @@
 | <a href="../../game/vehicles/cement-mixer"><img src="../../game/vehicles/cement-mixer/preview/thumbs/cement-mixer.jpg" width="120" alt="混凝土搅拌车"></a> | [混凝土搅拌车](../../game/vehicles/cement-mixer) | 卡通渲染 | 13,204 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/combine-harvester"><img src="../../game/vehicles/combine-harvester/preview/thumbs/combine-harvester.jpg" width="120" alt="联合收割机"></a> | [联合收割机](../../game/vehicles/combine-harvester) | 卡通渲染 | 5,680 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/covered-wagon"><img src="../../game/vehicles/covered-wagon/preview/thumbs/covered-wagon.jpg" width="120" alt="大篷车"></a> | [大篷车](../../game/vehicles/covered-wagon) | 卡通渲染 | 8,636 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/vehicles/craft-raft-small"><img src="../../game/vehicles/craft-raft-small/preview/thumbs/craft-raft-small.jpg" width="120" alt="木筏"></a> | [木筏](../../game/vehicles/craft-raft-small) | 卡通渲染 | 3,896 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/cruise-ship"><img src="../../game/vehicles/cruise-ship/preview/thumbs/cruise-ship.jpg" width="120" alt="邮轮"></a> | [邮轮](../../game/vehicles/cruise-ship) | 卡通渲染 | 9,112 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/double-decker-bus"><img src="../../game/vehicles/double-decker-bus/preview/thumbs/double-decker-bus.jpg" width="120" alt="双层巴士"></a> | [双层巴士](../../game/vehicles/double-decker-bus) | 卡通渲染 | 3,800 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/drag-racer"><img src="../../game/vehicles/drag-racer/preview/thumbs/drag-racer.jpg" width="120" alt="直线加速赛车"></a> | [直线加速赛车](../../game/vehicles/drag-racer) | 卡通渲染 | 5,160 | FBX / GLB | 可用，未在引擎实测 |

@@ -1,6 +1,6 @@
 # 设施
 
-共 275 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 284 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -58,6 +58,15 @@
 | <a href="../../game/facilities/compost-bin"><img src="../../game/facilities/compost-bin/preview/thumbs/compost-bin.jpg" width="120" alt="堆肥箱"></a> | [堆肥箱](../../game/facilities/compost-bin) | 卡通渲染 | 3,544 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/conveyor-belt"><img src="../../game/facilities/conveyor-belt/preview/thumbs/conveyor-belt.jpg" width="120" alt="传送带"></a> | [传送带](../../game/facilities/conveyor-belt) | 卡通渲染 | 1,664 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/cotton-candy-cart"><img src="../../game/facilities/cotton-candy-cart/preview/thumbs/cotton-candy-cart.jpg" width="120" alt="棉花糖车"></a> | [棉花糖车](../../game/facilities/cotton-candy-cart) | 卡通渲染 | 6,340 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/craft-bear-trap"><img src="../../game/facilities/craft-bear-trap/preview/thumbs/craft-bear-trap.jpg" width="120" alt="捕兽夹"></a> | [捕兽夹](../../game/facilities/craft-bear-trap) | 卡通渲染 | 2,592 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/craft-bench-advanced"><img src="../../game/facilities/craft-bench-advanced/preview/thumbs/craft-bench-advanced.jpg" width="120" alt="高级工作台"></a> | [高级工作台](../../game/facilities/craft-bench-advanced) | 卡通渲染 | 2,400 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/craft-bench-crude"><img src="../../game/facilities/craft-bench-crude/preview/thumbs/craft-bench-crude.jpg" width="120" alt="简易工作台"></a> | [简易工作台](../../game/facilities/craft-bench-crude) | 卡通渲染 | 1,376 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/craft-clay-furnace"><img src="../../game/facilities/craft-clay-furnace/preview/thumbs/craft-clay-furnace.jpg" width="120" alt="土熔炉"></a> | [土熔炉](../../game/facilities/craft-clay-furnace) | 卡通渲染 | 1,716 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/craft-loom-simple"><img src="../../game/facilities/craft-loom-simple/preview/thumbs/craft-loom-simple.jpg" width="120" alt="织布机"></a> | [织布机](../../game/facilities/craft-loom-simple) | 卡通渲染 | 1,824 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/craft-rain-collector"><img src="../../game/facilities/craft-rain-collector/preview/thumbs/craft-rain-collector.jpg" width="120" alt="集雨器"></a> | [集雨器](../../game/facilities/craft-rain-collector) | 卡通渲染 | 2,084 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/craft-spike-pit"><img src="../../game/facilities/craft-spike-pit/preview/thumbs/craft-spike-pit.jpg" width="120" alt="尖刺陷坑"></a> | [尖刺陷坑](../../game/facilities/craft-spike-pit) | 卡通渲染 | 1,688 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/craft-storage-hut"><img src="../../game/facilities/craft-storage-hut/preview/thumbs/craft-storage-hut.jpg" width="120" alt="储物棚"></a> | [储物棚](../../game/facilities/craft-storage-hut) | 卡通渲染 | 2,636 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/craft-tanning-rack"><img src="../../game/facilities/craft-tanning-rack/preview/thumbs/craft-tanning-rack.jpg" width="120" alt="鞣皮架"></a> | [鞣皮架](../../game/facilities/craft-tanning-rack) | 卡通渲染 | 736 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/crane-tower"><img src="../../game/facilities/crane-tower/preview/thumbs/crane-tower.jpg" width="120" alt="塔吊"></a> | [塔吊](../../game/facilities/crane-tower) | 卡通渲染 | 4,888 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/cross-gravestone"><img src="../../game/facilities/cross-gravestone/preview/thumbs/cross-gravestone.jpg" width="120" alt="十字墓碑"></a> | [十字墓碑](../../game/facilities/cross-gravestone) | 卡通渲染 | 4,320 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/crystal-obelisk"><img src="../../game/facilities/crystal-obelisk/preview/thumbs/crystal-obelisk.jpg" width="120" alt="水晶方碑"></a> | [水晶方碑](../../game/facilities/crystal-obelisk) | 卡通渲染 | 1,732 | FBX / GLB | 可用，未在引擎实测 |

@@ -1,0 +1,33 @@
+{
+  "name": "织布机 Simple Loom",
+  "summary": "挂着布的立式织机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "生存",
+    "制作"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/craft-loom-simple.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 120.0 × 高 150.0 × 深 60.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "craft-loom-simple",
+      "name": "织布机",
+      "file": "model/CraftLoomSimple.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
