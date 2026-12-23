@@ -1,0 +1,33 @@
+{
+  "name": "双杠 Parallel Bars",
+  "summary": "体操双杠",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gym-parallel-bars.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 110.0 × 高 162.6 × 深 260.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "gym-parallel-bars",
+      "name": "双杠",
+      "file": "model/GymParallelBars.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

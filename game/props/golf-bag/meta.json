@@ -1,0 +1,33 @@
+{
+  "name": "高尔夫球包 Golf Bag",
+  "summary": "装满球杆的球包",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/golf-bag.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 30.4 × 高 123.5 × 深 44.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "golf-bag",
+      "name": "高尔夫球包",
+      "file": "model/GolfBag.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

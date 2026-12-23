@@ -1,0 +1,33 @@
+{
+  "name": "爆米花车 Popcorn Cart",
+  "summary": "红白条纹爆米花车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "游乐园",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fair-popcorn-cart.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.0 × 高 181.2 × 深 67.8 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "fair-popcorn-cart",
+      "name": "爆米花车",
+      "file": "model/FairPopcornCart.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "高跷 Stilts",
+  "summary": "一对彩条高跷",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "游乐园",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fair-stilts.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 42.0 × 高 180.0 × 深 20.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "fair-stilts",
+      "name": "高跷",
+      "file": "model/FairStilts.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

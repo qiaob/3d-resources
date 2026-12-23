@@ -1,0 +1,33 @@
+{
+  "name": "裁判椅 Umpire Chair",
+  "summary": "带遮阳伞的高裁判椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tennis-umpire-chair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.24 × 高 3.02 × 深 1.24 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "tennis-umpire-chair",
+      "name": "裁判椅",
+      "file": "model/TennisUmpireChair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

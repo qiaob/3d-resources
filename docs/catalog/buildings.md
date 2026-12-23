@@ -1,6 +1,6 @@
 # 建筑
 
-共 273 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 276 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -96,6 +96,8 @@
 | <a href="../../game/buildings/facade-office-window"><img src="../../game/buildings/facade-office-window/preview/thumbs/facade-office-window.jpg" width="120" alt="写字楼外墙"></a> | [写字楼外墙](../../game/buildings/facade-office-window) | 卡通渲染 | 760 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/facade-shopfront"><img src="../../game/buildings/facade-shopfront/preview/thumbs/facade-shopfront.jpg" width="120" alt="商店橱窗外墙"></a> | [商店橱窗外墙](../../game/buildings/facade-shopfront) | 卡通渲染 | 1,336 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/facade-stucco-round-door"><img src="../../game/buildings/facade-stucco-round-door/preview/thumbs/facade-stucco-round-door.jpg" width="120" alt="地中海外墙"></a> | [地中海外墙](../../game/buildings/facade-stucco-round-door) | 卡通渲染 | 4,100 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/fair-entrance-gate"><img src="../../game/buildings/fair-entrance-gate/preview/thumbs/fair-entrance-gate.jpg" width="120" alt="乐园大门"></a> | [乐园大门](../../game/buildings/fair-entrance-gate) | 卡通渲染 | 7,900 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/fair-tent-striped-small"><img src="../../game/buildings/fair-tent-striped-small/preview/thumbs/fair-tent-striped-small.jpg" width="120" alt="条纹摊位帐篷"></a> | [条纹摊位帐篷](../../game/buildings/fair-tent-striped-small) | 卡通渲染 | 1,536 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/floor-bath-mosaic"><img src="../../game/buildings/floor-bath-mosaic/preview/thumbs/floor-bath-mosaic.jpg" width="120" alt="马赛克地砖"></a> | [马赛克地砖](../../game/buildings/floor-bath-mosaic) | 卡通渲染 | 600 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/floor-carpet"><img src="../../game/buildings/floor-carpet/preview/thumbs/floor-carpet.jpg" width="120" alt="地毯地面"></a> | [地毯地面](../../game/buildings/floor-carpet) | 卡通渲染 | 1,008 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/floor-checker"><img src="../../game/buildings/floor-checker/preview/thumbs/floor-checker.jpg" width="120" alt="棋盘格地砖"></a> | [棋盘格地砖](../../game/buildings/floor-checker) | 卡通渲染 | 1,432 | FBX / GLB | 可用，未在引擎实测 |
@@ -181,6 +183,7 @@
 | <a href="../../game/buildings/rail-straight"><img src="../../game/buildings/rail-straight/preview/thumbs/rail-straight.jpg" width="120" alt="铁轨直段"></a> | [铁轨直段](../../game/buildings/rail-straight) | 卡通渲染 | 1,696 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/ramen-house"><img src="../../game/buildings/ramen-house/preview/thumbs/ramen-house.jpg" width="120" alt="拉面小馆"></a> | [拉面小馆](../../game/buildings/ramen-house) | 卡通渲染 | 12,900 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/revolving-door"><img src="../../game/buildings/revolving-door/preview/thumbs/revolving-door.jpg" width="120" alt="旋转门"></a> | [旋转门](../../game/buildings/revolving-door) | 卡通渲染 | 3,336 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/ride-haunted-house"><img src="../../game/buildings/ride-haunted-house/preview/thumbs/ride-haunted-house.jpg" width="120" alt="鬼屋"></a> | [鬼屋](../../game/buildings/ride-haunted-house) | 卡通渲染 | 3,060 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/road-bridge-overpass"><img src="../../game/buildings/road-bridge-overpass/preview/thumbs/road-bridge-overpass.jpg" width="120" alt="高架路段"></a> | [高架路段](../../game/buildings/road-bridge-overpass) | 卡通渲染 | 760 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/road-corner"><img src="../../game/buildings/road-corner/preview/thumbs/road-corner.jpg" width="120" alt="弯路"></a> | [弯路](../../game/buildings/road-corner) | 卡通渲染 | 640 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/road-cross"><img src="../../game/buildings/road-cross/preview/thumbs/road-cross.jpg" width="120" alt="十字路口"></a> | [十字路口](../../game/buildings/road-cross) | 卡通渲染 | 600 | FBX / GLB | 可用，未在引擎实测 |

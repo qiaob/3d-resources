@@ -1,6 +1,6 @@
 # 载具
 
-共 129 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 131 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -40,6 +40,8 @@
 | <a href="../../game/vehicles/drone-delivery"><img src="../../game/vehicles/drone-delivery/preview/thumbs/drone-delivery.jpg" width="120" alt="送货无人机"></a> | [送货无人机](../../game/vehicles/drone-delivery) | 卡通渲染 | 3,988 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/dump-truck"><img src="../../game/vehicles/dump-truck/preview/thumbs/dump-truck.jpg" width="120" alt="自卸车"></a> | [自卸车](../../game/vehicles/dump-truck) | 卡通渲染 | 5,536 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/excavator"><img src="../../game/vehicles/excavator/preview/thumbs/excavator.jpg" width="120" alt="挖掘机"></a> | [挖掘机](../../game/vehicles/excavator) | 卡通渲染 | 8,768 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/vehicles/fair-kiddie-train"><img src="../../game/vehicles/fair-kiddie-train/preview/thumbs/fair-kiddie-train.jpg" width="120" alt="小火车"></a> | [小火车](../../game/vehicles/fair-kiddie-train) | 卡通渲染 | 6,724 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/vehicles/fair-unicycle"><img src="../../game/vehicles/fair-unicycle/preview/thumbs/fair-unicycle.jpg" width="120" alt="独轮车"></a> | [独轮车](../../game/vehicles/fair-unicycle) | 卡通渲染 | 3,880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/farm-trailer-hay"><img src="../../game/vehicles/farm-trailer-hay/preview/thumbs/farm-trailer-hay.jpg" width="120" alt="干草拖车"></a> | [干草拖车](../../game/vehicles/farm-trailer-hay) | 卡通渲染 | 5,136 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/fighter-jet"><img src="../../game/vehicles/fighter-jet/preview/thumbs/fighter-jet.jpg" width="120" alt="战斗机"></a> | [战斗机](../../game/vehicles/fighter-jet) | 卡通渲染 | 5,648 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/fire-truck"><img src="../../game/vehicles/fire-truck/preview/thumbs/fire-truck.jpg" width="120" alt="消防车"></a> | [消防车](../../game/vehicles/fire-truck) | 卡通渲染 | 15,176 | FBX / GLB | 可用，未在引擎实测 |

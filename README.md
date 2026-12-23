@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-2780-d9822b" alt="资源 2780"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-2807-d9822b" alt="模型 2807"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-2820-d9822b" alt="资源 2820"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-2847-d9822b" alt="模型 2847"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -61,14 +61,14 @@
 
 [查看全部 193 个](docs/catalog/creatures.md)
 
-### 建筑（273）
+### 建筑（276）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/buildings/airlock-door"><img src="game/buildings/airlock-door/preview/thumbs/airlock-door.jpg" width="100%" alt="气闸门"><br>气闸门</a></td><td align="center" width="20%"><a href="game/buildings/arcade-center"><img src="game/buildings/arcade-center/preview/thumbs/arcade-center.jpg" width="100%" alt="电玩城"><br>电玩城</a></td><td align="center" width="20%"><a href="game/buildings/arch-monument"><img src="game/buildings/arch-monument/preview/thumbs/arch-monument.jpg" width="100%" alt="凯旋门"><br>凯旋门</a></td><td align="center" width="20%"><a href="game/buildings/atlantis-gate"><img src="game/buildings/atlantis-gate/preview/thumbs/atlantis-gate.jpg" width="100%" alt="海底城门"><br>海底城门</a></td><td align="center" width="20%"><a href="game/buildings/awning-striped"><img src="game/buildings/awning-striped/preview/thumbs/awning-striped.jpg" width="100%" alt="条纹遮阳篷"><br>条纹遮阳篷</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/buildings/barn-red"><img src="game/buildings/barn-red/preview/thumbs/barn-red.jpg" width="100%" alt="红色谷仓"><br>红色谷仓</a></td><td align="center" width="20%"><a href="game/buildings/blacksmith-hut"><img src="game/buildings/blacksmith-hut/preview/thumbs/blacksmith-hut.jpg" width="100%" alt="铁匠铺"><br>铁匠铺</a></td><td align="center" width="20%"><a href="game/buildings/bridge-chinese-red"><img src="game/buildings/bridge-chinese-red/preview/thumbs/bridge-chinese-red.jpg" width="100%" alt="朱栏拱桥"><br>朱栏拱桥</a></td><td align="center" width="20%"><a href="game/buildings/bridge-log-simple"><img src="game/buildings/bridge-log-simple/preview/thumbs/bridge-log-simple.jpg" width="100%" alt="独木桥"><br>独木桥</a></td><td align="center" width="20%"><a href="game/buildings/bridge-road"><img src="game/buildings/bridge-road/preview/thumbs/bridge-road.jpg" width="100%" alt="公路桥"><br>公路桥</a></td></tr>
 </table>
 
-[查看全部 273 个](docs/catalog/buildings.md)
+[查看全部 276 个](docs/catalog/buildings.md)
 
 ### 场景（51）
 
@@ -79,14 +79,14 @@
 
 [查看全部 51 个](docs/catalog/scenes.md)
 
-### 道具（1074）
+### 道具（1078）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/props/abacus"><img src="game/props/abacus/preview/thumbs/abacus.jpg" width="100%" alt="算盘"><br>算盘</a></td><td align="center" width="20%"><a href="game/props/accordion"><img src="game/props/accordion/preview/thumbs/accordion.jpg" width="100%" alt="手风琴"><br>手风琴</a></td><td align="center" width="20%"><a href="game/props/acorn"><img src="game/props/acorn/preview/thumbs/acorn.jpg" width="100%" alt="橡果"><br>橡果</a></td><td align="center" width="20%"><a href="game/props/acoustic-guitar"><img src="game/props/acoustic-guitar/preview/thumbs/acoustic-guitar.jpg" width="100%" alt="木吉他"><br>木吉他</a></td><td align="center" width="20%"><a href="game/props/air-fryer"><img src="game/props/air-fryer/preview/thumbs/air-fryer.jpg" width="100%" alt="空气炸锅"><br>空气炸锅</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/props/alarm-clock"><img src="game/props/alarm-clock/preview/thumbs/alarm-clock.jpg" width="100%" alt="闹钟"><br>闹钟</a></td><td align="center" width="20%"><a href="game/props/altar-stone"><img src="game/props/altar-stone/preview/thumbs/altar-stone.jpg" width="100%" alt="石祭坛"><br>石祭坛</a></td><td align="center" width="20%"><a href="game/props/american-football"><img src="game/props/american-football/preview/thumbs/american-football.jpg" width="100%" alt="橄榄球"><br>橄榄球</a></td><td align="center" width="20%"><a href="game/props/ammo-box"><img src="game/props/ammo-box/preview/thumbs/ammo-box.jpg" width="100%" alt="弹药箱"><br>弹药箱</a></td><td align="center" width="20%"><a href="game/props/amulet"><img src="game/props/amulet/preview/thumbs/amulet.jpg" width="100%" alt="护身符"><br>护身符</a></td></tr>
 </table>
 
-[查看全部 1074 个](docs/catalog/props.md)
+[查看全部 1078 个](docs/catalog/props.md)
 
 ### 武器（185）
 
@@ -97,41 +97,41 @@
 
 [查看全部 185 个](docs/catalog/weapons.md)
 
-### 家具（233）
+### 家具（236）
 
 <table>
-<tr><td align="center" width="20%"><a href="game/furniture/adirondack-chair"><img src="game/furniture/adirondack-chair/preview/thumbs/adirondack-chair.jpg" width="100%" alt="阿迪朗达克椅"><br>阿迪朗达克椅</a></td><td align="center" width="20%"><a href="game/furniture/air-conditioner"><img src="game/furniture/air-conditioner/preview/thumbs/air-conditioner.jpg" width="100%" alt="空调挂机"><br>空调挂机</a></td><td align="center" width="20%"><a href="game/furniture/alchemy-set"><img src="game/furniture/alchemy-set/preview/thumbs/alchemy-set.jpg" width="100%" alt="炼金台"><br>炼金台</a></td><td align="center" width="20%"><a href="game/furniture/altar-table"><img src="game/furniture/altar-table/preview/thumbs/altar-table.jpg" width="100%" alt="翘头案"><br>翘头案</a></td><td align="center" width="20%"><a href="game/furniture/aquarium"><img src="game/furniture/aquarium/preview/thumbs/aquarium.jpg" width="100%" alt="水族箱"><br>水族箱</a></td></tr>
-<tr><td align="center" width="20%"><a href="game/furniture/arc-floor-lamp"><img src="game/furniture/arc-floor-lamp/preview/thumbs/arc-floor-lamp.jpg" width="100%" alt="弧形落地灯"><br>弧形落地灯</a></td><td align="center" width="20%"><a href="game/furniture/arcade-machine"><img src="game/furniture/arcade-machine/preview/thumbs/arcade-machine.jpg" width="100%" alt="街机"><br>街机</a></td><td align="center" width="20%"><a href="game/furniture/armchair"><img src="game/furniture/armchair/preview/thumbs/armchair.jpg" width="100%" alt="扶手椅"><br>扶手椅</a></td><td align="center" width="20%"><a href="game/furniture/astrology-table"><img src="game/furniture/astrology-table/preview/thumbs/astrology-table.jpg" width="100%" alt="占卜桌"><br>占卜桌</a></td><td align="center" width="20%"><a href="game/furniture/baby-changing-table"><img src="game/furniture/baby-changing-table/preview/thumbs/baby-changing-table.jpg" width="100%" alt="尿布台"><br>尿布台</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/furniture/adirondack-chair"><img src="game/furniture/adirondack-chair/preview/thumbs/adirondack-chair.jpg" width="100%" alt="阿迪朗达克椅"><br>阿迪朗达克椅</a></td><td align="center" width="20%"><a href="game/furniture/air-conditioner"><img src="game/furniture/air-conditioner/preview/thumbs/air-conditioner.jpg" width="100%" alt="空调挂机"><br>空调挂机</a></td><td align="center" width="20%"><a href="game/furniture/air-hockey-table"><img src="game/furniture/air-hockey-table/preview/thumbs/air-hockey-table.jpg" width="100%" alt="空气曲棍球桌"><br>空气曲棍球桌</a></td><td align="center" width="20%"><a href="game/furniture/alchemy-set"><img src="game/furniture/alchemy-set/preview/thumbs/alchemy-set.jpg" width="100%" alt="炼金台"><br>炼金台</a></td><td align="center" width="20%"><a href="game/furniture/altar-table"><img src="game/furniture/altar-table/preview/thumbs/altar-table.jpg" width="100%" alt="翘头案"><br>翘头案</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/furniture/aquarium"><img src="game/furniture/aquarium/preview/thumbs/aquarium.jpg" width="100%" alt="水族箱"><br>水族箱</a></td><td align="center" width="20%"><a href="game/furniture/arc-floor-lamp"><img src="game/furniture/arc-floor-lamp/preview/thumbs/arc-floor-lamp.jpg" width="100%" alt="弧形落地灯"><br>弧形落地灯</a></td><td align="center" width="20%"><a href="game/furniture/arcade-machine"><img src="game/furniture/arcade-machine/preview/thumbs/arcade-machine.jpg" width="100%" alt="街机"><br>街机</a></td><td align="center" width="20%"><a href="game/furniture/armchair"><img src="game/furniture/armchair/preview/thumbs/armchair.jpg" width="100%" alt="扶手椅"><br>扶手椅</a></td><td align="center" width="20%"><a href="game/furniture/astrology-table"><img src="game/furniture/astrology-table/preview/thumbs/astrology-table.jpg" width="100%" alt="占卜桌"><br>占卜桌</a></td></tr>
 </table>
 
-[查看全部 233 个](docs/catalog/furniture.md)
+[查看全部 236 个](docs/catalog/furniture.md)
 
-### 设施（248）
+### 设施（275）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/facilities/airport-check-in"><img src="game/facilities/airport-check-in/preview/thumbs/airport-check-in.jpg" width="100%" alt="值机柜台"><br>值机柜台</a></td><td align="center" width="20%"><a href="game/facilities/airport-stairs"><img src="game/facilities/airport-stairs/preview/thumbs/airport-stairs.jpg" width="100%" alt="登机梯"><br>登机梯</a></td><td align="center" width="20%"><a href="game/facilities/ammo-shelf"><img src="game/facilities/ammo-shelf/preview/thumbs/ammo-shelf.jpg" width="100%" alt="弹药架"><br>弹药架</a></td><td align="center" width="20%"><a href="game/facilities/anchor-monument"><img src="game/facilities/anchor-monument/preview/thumbs/anchor-monument.jpg" width="100%" alt="船锚装饰柱"><br>船锚装饰柱</a></td><td align="center" width="20%"><a href="game/facilities/ancient-statue-head"><img src="game/facilities/ancient-statue-head/preview/thumbs/ancient-statue-head.jpg" width="100%" alt="巨型石像头"><br>巨型石像头</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/facilities/antenna-tower"><img src="game/facilities/antenna-tower/preview/thumbs/antenna-tower.jpg" width="100%" alt="通信塔"><br>通信塔</a></td><td align="center" width="20%"><a href="game/facilities/anti-tank-hedgehog"><img src="game/facilities/anti-tank-hedgehog/preview/thumbs/anti-tank-hedgehog.jpg" width="100%" alt="拒马"><br>拒马</a></td><td align="center" width="20%"><a href="game/facilities/archery-target"><img src="game/facilities/archery-target/preview/thumbs/archery-target.jpg" width="100%" alt="箭靶"><br>箭靶</a></td><td align="center" width="20%"><a href="game/facilities/armillary-sphere"><img src="game/facilities/armillary-sphere/preview/thumbs/armillary-sphere.jpg" width="100%" alt="浑天仪"><br>浑天仪</a></td><td align="center" width="20%"><a href="game/facilities/assembly-line-station"><img src="game/facilities/assembly-line-station/preview/thumbs/assembly-line-station.jpg" width="100%" alt="流水线工位"><br>流水线工位</a></td></tr>
 </table>
 
-[查看全部 248 个](docs/catalog/facilities.md)
+[查看全部 275 个](docs/catalog/facilities.md)
 
-### 载具（129）
+### 载具（131）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/vehicles/airplane-passenger"><img src="game/vehicles/airplane-passenger/preview/thumbs/airplane-passenger.jpg" width="100%" alt="客机"><br>客机</a></td><td align="center" width="20%"><a href="game/vehicles/airship"><img src="game/vehicles/airship/preview/thumbs/airship.jpg" width="100%" alt="飞艇"><br>飞艇</a></td><td align="center" width="20%"><a href="game/vehicles/airship-steampunk"><img src="game/vehicles/airship-steampunk/preview/thumbs/airship-steampunk.jpg" width="100%" alt="蒸汽飞艇"><br>蒸汽飞艇</a></td><td align="center" width="20%"><a href="game/vehicles/ambulance"><img src="game/vehicles/ambulance/preview/thumbs/ambulance.jpg" width="100%" alt="救护车"><br>救护车</a></td><td align="center" width="20%"><a href="game/vehicles/apc-wheeled"><img src="game/vehicles/apc-wheeled/preview/thumbs/apc-wheeled.jpg" width="100%" alt="轮式装甲车"><br>轮式装甲车</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/vehicles/atv-quad"><img src="game/vehicles/atv-quad/preview/thumbs/atv-quad.jpg" width="100%" alt="四轮摩托"><br>四轮摩托</a></td><td align="center" width="20%"><a href="game/vehicles/baby-stroller"><img src="game/vehicles/baby-stroller/preview/thumbs/baby-stroller.jpg" width="100%" alt="婴儿车"><br>婴儿车</a></td><td align="center" width="20%"><a href="game/vehicles/ballista"><img src="game/vehicles/ballista/preview/thumbs/ballista.jpg" width="100%" alt="攻城弩"><br>攻城弩</a></td><td align="center" width="20%"><a href="game/vehicles/battering-ram"><img src="game/vehicles/battering-ram/preview/thumbs/battering-ram.jpg" width="100%" alt="攻城锤"><br>攻城锤</a></td><td align="center" width="20%"><a href="game/vehicles/bicycle"><img src="game/vehicles/bicycle/preview/thumbs/bicycle.jpg" width="100%" alt="自行车"><br>自行车</a></td></tr>
 </table>
 
-[查看全部 129 个](docs/catalog/vehicles.md)
+[查看全部 131 个](docs/catalog/vehicles.md)
 
-### 自然（279）
+### 自然（280）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/nature/acacia-tree"><img src="game/nature/acacia-tree/preview/thumbs/acacia-tree.jpg" width="100%" alt="金合欢树"><br>金合欢树</a></td><td align="center" width="20%"><a href="game/nature/alien-egg-cluster"><img src="game/nature/alien-egg-cluster/preview/thumbs/alien-egg-cluster.jpg" width="100%" alt="外星卵"><br>外星卵</a></td><td align="center" width="20%"><a href="game/nature/alien-plant"><img src="game/nature/alien-plant/preview/thumbs/alien-plant.jpg" width="100%" alt="外星植物"><br>外星植物</a></td><td align="center" width="20%"><a href="game/nature/aloe-vera"><img src="game/nature/aloe-vera/preview/thumbs/aloe-vera.jpg" width="100%" alt="芦荟"><br>芦荟</a></td><td align="center" width="20%"><a href="game/nature/anemone"><img src="game/nature/anemone/preview/thumbs/anemone.jpg" width="100%" alt="海葵"><br>海葵</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/nature/animal-skull"><img src="game/nature/animal-skull/preview/thumbs/animal-skull.jpg" width="100%" alt="兽骨头颅"><br>兽骨头颅</a></td><td align="center" width="20%"><a href="game/nature/apple-tree"><img src="game/nature/apple-tree/preview/thumbs/apple-tree.jpg" width="100%" alt="苹果树"><br>苹果树</a></td><td align="center" width="20%"><a href="game/nature/ash-tree"><img src="game/nature/ash-tree/preview/thumbs/ash-tree.jpg" width="100%" alt="焦枯树"><br>焦枯树</a></td><td align="center" width="20%"><a href="game/nature/bamboo-clump"><img src="game/nature/bamboo-clump/preview/thumbs/bamboo-clump.jpg" width="100%" alt="竹丛"><br>竹丛</a></td><td align="center" width="20%"><a href="game/nature/banana-tree"><img src="game/nature/banana-tree/preview/thumbs/banana-tree.jpg" width="100%" alt="香蕉树"><br>香蕉树</a></td></tr>
 </table>
 
-[查看全部 279 个](docs/catalog/nature.md)
+[查看全部 280 个](docs/catalog/nature.md)
 
 ### 水果（50）
 
