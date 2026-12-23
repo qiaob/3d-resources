@@ -1,0 +1,33 @@
+{
+  "name": "骑士帐篷 Knight Pavilion",
+  "summary": "条纹尖顶骑士帐",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "中世纪",
+    "比武"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/joust-lance-rack-tent.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.00 × 高 3.85 × 深 3.00 m",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "joust-lance-rack-tent",
+      "name": "骑士帐篷",
+      "file": "model/JoustLanceRackTent.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

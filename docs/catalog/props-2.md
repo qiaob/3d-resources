@@ -1,11 +1,12 @@
 # 道具（第 2 页，共 3 页）
 
-共 1172 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1177 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 1 页](props.md) · [第 3 页](props-3.md)
 
 | 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|--:|---|---|
+| <a href="../../game/props/icon-cursor-hand"><img src="../../game/props/icon-cursor-hand/preview/thumbs/icon-cursor-hand.jpg" width="120" alt="手指光标"></a> | [手指光标](../../game/props/icon-cursor-hand) | 卡通渲染 | 3,032 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-diamond"><img src="../../game/props/icon-diamond/preview/thumbs/icon-diamond.jpg" width="120" alt="钻石图标"></a> | [钻石图标](../../game/props/icon-diamond) | 卡通渲染 | 92 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-friends"><img src="../../game/props/icon-friends/preview/thumbs/icon-friends.jpg" width="120" alt="好友"></a> | [好友](../../game/props/icon-friends) | 卡通渲染 | 1,704 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-gift"><img src="../../game/props/icon-gift/preview/thumbs/icon-gift.jpg" width="120" alt="礼物图标"></a> | [礼物图标](../../game/props/icon-gift) | 卡通渲染 | 1,520 | FBX / GLB | 可用，未在引擎实测 |
@@ -441,6 +442,7 @@
 | <a href="../../game/props/sheng"><img src="../../game/props/sheng/preview/thumbs/sheng.jpg" width="120" alt="笙"></a> | [笙](../../game/props/sheng) | 卡通渲染 | 2,700 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/shield-bubble"><img src="../../game/props/shield-bubble/preview/thumbs/shield-bubble.jpg" width="120" alt="护盾泡泡"></a> | [护盾泡泡](../../game/props/shield-bubble) | 卡通渲染 | 4,904 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/shield-pickup"><img src="../../game/props/shield-pickup/preview/thumbs/shield-pickup.jpg" width="120" alt="护盾图标"></a> | [护盾图标](../../game/props/shield-pickup) | 卡通渲染 | 416 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/shield-wall-display"><img src="../../game/props/shield-wall-display/preview/thumbs/shield-wall-display.jpg" width="120" alt="盾剑壁饰"></a> | [盾剑壁饰](../../game/props/shield-wall-display) | 卡通渲染 | 1,160 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/ship-figurehead-dolphin"><img src="../../game/props/ship-figurehead-dolphin/preview/thumbs/ship-figurehead-dolphin.jpg" width="120" alt="海豚船首像"></a> | [海豚船首像](../../game/props/ship-figurehead-dolphin) | 卡通渲染 | 2,568 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/ship-wheel"><img src="../../game/props/ship-wheel/preview/thumbs/ship-wheel.jpg" width="120" alt="船舵"></a> | [船舵](../../game/props/ship-wheel) | 卡通渲染 | 3,088 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/shirt-hawaiian"><img src="../../game/props/shirt-hawaiian/preview/thumbs/shirt-hawaiian.jpg" width="120" alt="夏威夷衬衫"></a> | [夏威夷衬衫](../../game/props/shirt-hawaiian) | 卡通渲染 | 3,056 | FBX / GLB | 可用，未在引擎实测 |
@@ -504,5 +506,3 @@
 | <a href="../../game/props/spring-rolls"><img src="../../game/props/spring-rolls/preview/thumbs/spring-rolls.jpg" width="120" alt="春卷"></a> | [春卷](../../game/props/spring-rolls) | 卡通渲染 | 3,904 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/spring-toy"><img src="../../game/props/spring-toy/preview/thumbs/spring-toy.jpg" width="120" alt="彩虹弹簧"></a> | [彩虹弹簧](../../game/props/spring-toy) | 卡通渲染 | 12,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/sprinkler"><img src="../../game/props/sprinkler/preview/thumbs/sprinkler.jpg" width="120" alt="洒水器"></a> | [洒水器](../../game/props/sprinkler) | 卡通渲染 | 2,192 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/spyglass"><img src="../../game/props/spyglass/preview/thumbs/spyglass.jpg" width="120" alt="单筒望远镜"></a> | [单筒望远镜](../../game/props/spyglass) | 卡通渲染 | 3,124 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/stacking-rings"><img src="../../game/props/stacking-rings/preview/thumbs/stacking-rings.jpg" width="120" alt="叠叠乐圆环"></a> | [叠叠乐圆环](../../game/props/stacking-rings) | 卡通渲染 | 5,544 | FBX / GLB | 可用，未在引擎实测 |

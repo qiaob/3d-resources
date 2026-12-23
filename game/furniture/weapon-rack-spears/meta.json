@@ -1,0 +1,33 @@
+{
+  "name": "长枪架 Spear Rack",
+  "summary": "插着六支长枪的木架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "中世纪",
+    "军械"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/weapon-rack-spears.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 140.0 × 高 241.7 × 深 40.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "weapon-rack-spears",
+      "name": "长枪架",
+      "file": "model/WeaponRackSpears.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

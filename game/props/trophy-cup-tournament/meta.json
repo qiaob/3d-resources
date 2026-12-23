@@ -1,0 +1,33 @@
+{
+  "name": "比武奖杯 Tournament Trophy",
+  "summary": "双龙耳镶宝石奖杯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "中世纪",
+    "比武"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/trophy-cup-tournament.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 32.2 × 高 35.4 × 深 19.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "trophy-cup-tournament",
+      "name": "比武奖杯",
+      "file": "model/TrophyCupTournament.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

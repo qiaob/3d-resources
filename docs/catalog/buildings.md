@@ -1,6 +1,6 @@
 # 建筑
 
-共 350 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 351 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -180,6 +180,7 @@
 | <a href="../../game/buildings/interior-staircase"><img src="../../game/buildings/interior-staircase/preview/thumbs/interior-staircase.jpg" width="120" alt="室内木楼梯"></a> | [室内木楼梯](../../game/buildings/interior-staircase) | 卡通渲染 | 3,408 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/jail-cell-bars"><img src="../../game/buildings/jail-cell-bars/preview/thumbs/jail-cell-bars.jpg" width="120" alt="牢房铁栏"></a> | [牢房铁栏](../../game/buildings/jail-cell-bars) | 卡通渲染 | 2,680 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/japanese-garden-gate"><img src="../../game/buildings/japanese-garden-gate/preview/thumbs/japanese-garden-gate.jpg" width="120" alt="竹编庭门"></a> | [竹编庭门](../../game/buildings/japanese-garden-gate) | 卡通渲染 | 2,208 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/joust-lance-rack-tent"><img src="../../game/buildings/joust-lance-rack-tent/preview/thumbs/joust-lance-rack-tent.jpg" width="120" alt="骑士帐篷"></a> | [骑士帐篷](../../game/buildings/joust-lance-rack-tent) | 卡通渲染 | 1,728 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/jp-castle-keep"><img src="../../game/buildings/jp-castle-keep/preview/thumbs/jp-castle-keep.jpg" width="120" alt="天守阁"></a> | [天守阁](../../game/buildings/jp-castle-keep) | 卡通渲染 | 1,780 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/ladder-wood"><img src="../../game/buildings/ladder-wood/preview/thumbs/ladder-wood.jpg" width="120" alt="木梯子"></a> | [木梯子](../../game/buildings/ladder-wood) | 卡通渲染 | 2,056 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/lighthouse"><img src="../../game/buildings/lighthouse/preview/thumbs/lighthouse.jpg" width="120" alt="灯塔"></a> | [灯塔](../../game/buildings/lighthouse) | 卡通渲染 | 5,496 | FBX / GLB | 可用，未在引擎实测 |

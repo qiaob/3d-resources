@@ -1,0 +1,33 @@
+{
+  "name": "长条凳 Feast Bench",
+  "summary": "宴会厅长条木凳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "中世纪",
+    "城堡"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/feast-bench-long.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 240.0 × 高 46.0 × 深 32.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "feast-bench-long",
+      "name": "长条凳",
+      "file": "model/FeastBenchLong.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

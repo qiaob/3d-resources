@@ -1,6 +1,6 @@
 # 载具
 
-共 159 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 160 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -31,6 +31,7 @@
 | <a href="../../game/vehicles/cargo-drone-pallet"><img src="../../game/vehicles/cargo-drone-pallet/preview/thumbs/cargo-drone-pallet.jpg" width="120" alt="货运无人机"></a> | [货运无人机](../../game/vehicles/cargo-drone-pallet) | 卡通渲染 | 2,552 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/cargo-ship"><img src="../../game/vehicles/cargo-ship/preview/thumbs/cargo-ship.jpg" width="120" alt="集装箱货轮"></a> | [集装箱货轮](../../game/vehicles/cargo-ship) | 卡通渲染 | 2,616 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/carriage-royal"><img src="../../game/vehicles/carriage-royal/preview/thumbs/carriage-royal.jpg" width="120" alt="南瓜马车"></a> | [南瓜马车](../../game/vehicles/carriage-royal) | 卡通渲染 | 12,892 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/vehicles/cart-merchant-wagon"><img src="../../game/vehicles/cart-merchant-wagon/preview/thumbs/cart-merchant-wagon.jpg" width="120" alt="行商篷车"></a> | [行商篷车](../../game/vehicles/cart-merchant-wagon) | 卡通渲染 | 5,652 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/catapult"><img src="../../game/vehicles/catapult/preview/thumbs/catapult.jpg" width="120" alt="投石车"></a> | [投石车](../../game/vehicles/catapult) | 卡通渲染 | 5,956 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/cement-mixer"><img src="../../game/vehicles/cement-mixer/preview/thumbs/cement-mixer.jpg" width="120" alt="混凝土搅拌车"></a> | [混凝土搅拌车](../../game/vehicles/cement-mixer) | 卡通渲染 | 13,204 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/chibi-bus-school"><img src="../../game/vehicles/chibi-bus-school/preview/thumbs/chibi-bus-school.jpg" width="120" alt="Q版校车"></a> | [Q版校车](../../game/vehicles/chibi-bus-school) | 卡通渲染 | 6,076 | FBX / GLB | 可用，未在引擎实测 |
