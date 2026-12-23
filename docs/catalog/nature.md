@@ -1,14 +1,19 @@
 # 自然
 
-共 327 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 332 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
 | 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|--:|---|---|
 | <a href="../../game/nature/acacia-tree"><img src="../../game/nature/acacia-tree/preview/thumbs/acacia-tree.jpg" width="120" alt="金合欢树"></a> | [金合欢树](../../game/nature/acacia-tree) | 卡通渲染 | 5,752 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/alien-crater-small"><img src="../../game/nature/alien-crater-small/preview/thumbs/alien-crater-small.jpg" width="120" alt="陨石坑"></a> | [陨石坑](../../game/nature/alien-crater-small) | 卡通渲染 | 1,188 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/alien-egg-cluster"><img src="../../game/nature/alien-egg-cluster/preview/thumbs/alien-egg-cluster.jpg" width="120" alt="外星卵"></a> | [外星卵](../../game/nature/alien-egg-cluster) | 卡通渲染 | 10,200 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/alien-plant"><img src="../../game/nature/alien-plant/preview/thumbs/alien-plant.jpg" width="120" alt="外星植物"></a> | [外星植物](../../game/nature/alien-plant) | 卡通渲染 | 6,272 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/alien-plant-spiral"><img src="../../game/nature/alien-plant-spiral/preview/thumbs/alien-plant-spiral.jpg" width="120" alt="螺旋外星草"></a> | [螺旋外星草](../../game/nature/alien-plant-spiral) | 卡通渲染 | 4,160 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/alien-pod-hatching"><img src="../../game/nature/alien-pod-hatching/preview/thumbs/alien-pod-hatching.jpg" width="120" alt="孵化舱卵"></a> | [孵化舱卵](../../game/nature/alien-pod-hatching) | 卡通渲染 | 3,700 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/alien-rock-pillars"><img src="../../game/nature/alien-rock-pillars/preview/thumbs/alien-rock-pillars.jpg" width="120" alt="外星石柱"></a> | [外星石柱](../../game/nature/alien-rock-pillars) | 卡通渲染 | 2,856 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/alien-tree-bubble"><img src="../../game/nature/alien-tree-bubble/preview/thumbs/alien-tree-bubble.jpg" width="120" alt="气泡外星树"></a> | [气泡外星树](../../game/nature/alien-tree-bubble) | 卡通渲染 | 3,224 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/aloe-vera"><img src="../../game/nature/aloe-vera/preview/thumbs/aloe-vera.jpg" width="120" alt="芦荟"></a> | [芦荟](../../game/nature/aloe-vera) | 卡通渲染 | 3,340 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/anemone"><img src="../../game/nature/anemone/preview/thumbs/anemone.jpg" width="120" alt="海葵"></a> | [海葵](../../game/nature/anemone) | 卡通渲染 | 8,916 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/animal-skull"><img src="../../game/nature/animal-skull/preview/thumbs/animal-skull.jpg" width="120" alt="兽骨头颅"></a> | [兽骨头颅](../../game/nature/animal-skull) | 卡通渲染 | 3,640 | FBX / GLB | 可用，未在引擎实测 |

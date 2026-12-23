@@ -1,0 +1,35 @@
+{
+  "name": "基地滑门 Base Sliding Door",
+  "summary": "双扇自动门，左右滑开",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "科幻",
+    "太空",
+    "模块"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/base-door-sliding.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 282.0 × 深 39.0 cm",
+    "碰撞体": "5 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "base-door-sliding",
+      "name": "基地滑门",
+      "file": "model/BaseDoorSliding.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
