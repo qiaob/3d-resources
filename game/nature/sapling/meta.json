@@ -1,0 +1,33 @@
+{
+  "name": "树苗 Sapling",
+  "summary": "刚种下的小树苗，带土堆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "农场"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sapling.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 43.1 × 高 61.5 × 深 43.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "sapling",
+      "name": "树苗",
+      "file": "model/Sapling.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

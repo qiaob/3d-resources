@@ -1,0 +1,33 @@
+{
+  "name": "冰块 Ice Rock",
+  "summary": "半透明的尖冰块",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "冬季"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ice-rock.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 94.9 × 高 115.4 × 深 99.3 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "ice-rock",
+      "name": "冰块",
+      "file": "model/IceRock.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

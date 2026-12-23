@@ -1,0 +1,33 @@
+{
+  "name": "芦苇 Reeds",
+  "summary": "水边的香蒲芦苇",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "水边"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/reeds.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 151.2 × 高 165.0 × 深 151.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "reeds",
+      "name": "芦苇",
+      "file": "model/Reeds.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "银杏树 Ginkgo Tree",
+  "summary": "金黄的银杏",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "秋季"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ginkgo-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.69 × 高 4.77 × 深 2.75 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "ginkgo-tree",
+      "name": "银杏树",
+      "file": "model/GinkgoTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

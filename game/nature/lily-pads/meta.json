@@ -1,0 +1,33 @@
+{
+  "name": "睡莲叶 Lily Pads",
+  "summary": "漂在水面的睡莲叶，青蛙落脚用",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "水边"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lily-pads.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 96.9 × 高 10.1 × 深 96.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "lily-pads",
+      "name": "睡莲叶",
+      "file": "model/LilyPads.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

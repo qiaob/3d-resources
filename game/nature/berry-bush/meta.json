@@ -1,0 +1,33 @@
+{
+  "name": "浆果丛 Berry Bush",
+  "summary": "结着蓝紫色浆果的矮丛，可采集",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "拾取物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/berry-bush.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 112.2 × 高 65.9 × 深 86.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "berry-bush",
+      "name": "浆果丛",
+      "file": "model/BerryBush.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

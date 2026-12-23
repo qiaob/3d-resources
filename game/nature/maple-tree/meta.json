@@ -1,0 +1,33 @@
+{
+  "name": "枫树 Maple Tree",
+  "summary": "秋天的红枫，地上有落叶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "秋季"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/maple-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.21 × 高 3.97 × 深 3.18 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "maple-tree",
+      "name": "枫树",
+      "file": "model/MapleTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

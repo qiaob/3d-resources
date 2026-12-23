@@ -1,0 +1,33 @@
+{
+  "name": "珊瑚 Coral",
+  "summary": "海底的彩色珊瑚",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "海底"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/coral.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 64.6 × 高 53.4 × 深 50.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "coral",
+      "name": "珊瑚",
+      "file": "model/Coral.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

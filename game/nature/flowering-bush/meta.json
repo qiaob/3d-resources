@@ -1,0 +1,33 @@
+{
+  "name": "开花灌木 Flowering Bush",
+  "summary": "开满粉花的灌木",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flowering-bush.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 148.1 × 高 86.8 × 深 118.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "flowering-bush",
+      "name": "开花灌木",
+      "file": "model/FloweringBush.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "柳树 Willow Tree",
+  "summary": "垂柳，枝条垂到水边",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/willow-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.62 × 高 3.62 × 深 2.69 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "willow-tree",
+      "name": "柳树",
+      "file": "model/WillowTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
