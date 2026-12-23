@@ -1,0 +1,33 @@
+{
+  "name": "烟雾弹丸 Smoke Pellets",
+  "summary": "纸包烟雾弹",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "忍具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/smoke-pellets.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 10.1 × 高 5.6 × 深 9.4 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "smoke-pellets",
+      "name": "烟雾弹丸",
+      "file": "model/SmokePellets.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

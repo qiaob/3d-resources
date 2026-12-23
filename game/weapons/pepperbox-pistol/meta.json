@@ -1,0 +1,35 @@
+{
+  "name": "胡椒瓶手枪 Pepperbox Pistol",
+  "summary": "多管转轮古董手枪，枪管可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "火器",
+    "蒸汽朋克"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pepperbox-pistol.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.2 × 高 18.4 × 深 27.5 cm",
+    "碰撞体": "3 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "pepperbox-pistol",
+      "name": "胡椒瓶手枪",
+      "file": "model/PepperboxPistol.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

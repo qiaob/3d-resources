@@ -1,0 +1,35 @@
+{
+  "name": "蝴蝶刀 Butterfly Knife",
+  "summary": "展开的蝴蝶刀，双柄可转",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "武器",
+    "刀剑",
+    "短兵"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/butterfly-knife.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.0 × 高 25.5 × 深 1.3 cm",
+    "碰撞体": "3 个凸包",
+    "可动部件": "2 个"
+  },
+  "models": [
+    {
+      "id": "butterfly-knife",
+      "name": "蝴蝶刀",
+      "file": "model/ButterflyKnife.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
