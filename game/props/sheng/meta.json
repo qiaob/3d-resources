@@ -1,0 +1,33 @@
+{
+  "name": "笙 Sheng",
+  "summary": "竹管笙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器",
+    "民乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sheng.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 18.1 × 高 47.9 × 深 11.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "sheng",
+      "name": "笙",
+      "file": "model/Sheng.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # 家具
 
-共 322 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 329 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -34,6 +34,7 @@
 | <a href="../../game/furniture/blackboard"><img src="../../game/furniture/blackboard/preview/thumbs/blackboard.jpg" width="120" alt="黑板"></a> | [黑板](../../game/furniture/blackboard) | 卡通渲染 | 1,712 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/blacksmith-table"><img src="../../game/furniture/blacksmith-table/preview/thumbs/blacksmith-table.jpg" width="120" alt="铁匠工作台"></a> | [铁匠工作台](../../game/furniture/blacksmith-table) | 卡通渲染 | 1,744 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/bone-throne"><img src="../../game/furniture/bone-throne/preview/thumbs/bone-throne.jpg" width="120" alt="骸骨王座"></a> | [骸骨王座](../../game/furniture/bone-throne) | 卡通渲染 | 8,920 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/furniture/bongo-conga-pair"><img src="../../game/furniture/bongo-conga-pair/preview/thumbs/bongo-conga-pair.jpg" width="120" alt="康加鼓"></a> | [康加鼓](../../game/furniture/bongo-conga-pair) | 卡通渲染 | 3,656 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/book-display-table"><img src="../../game/furniture/book-display-table/preview/thumbs/book-display-table.jpg" width="120" alt="新书展台"></a> | [新书展台](../../game/furniture/book-display-table) | 卡通渲染 | 3,304 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/bookcase-cube"><img src="../../game/furniture/bookcase-cube/preview/thumbs/bookcase-cube.jpg" width="120" alt="格子柜"></a> | [格子柜](../../game/furniture/bookcase-cube) | 卡通渲染 | 4,248 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/bookshelf"><img src="../../game/furniture/bookshelf/preview/thumbs/bookshelf.jpg" width="120" alt="书架"></a> | [书架](../../game/furniture/bookshelf) | 卡通渲染 | 10,124 | FBX / GLB | 可用，未在引擎实测 |
@@ -61,6 +62,7 @@
 | <a href="../../game/furniture/checkout-counter"><img src="../../game/furniture/checkout-counter/preview/thumbs/checkout-counter.jpg" width="120" alt="收银台"></a> | [收银台](../../game/furniture/checkout-counter) | 卡通渲染 | 1,180 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/checkout-lane"><img src="../../game/furniture/checkout-lane/preview/thumbs/checkout-lane.jpg" width="120" alt="收银通道"></a> | [收银通道](../../game/furniture/checkout-lane) | 卡通渲染 | 1,524 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/chest-of-drawers-rustic"><img src="../../game/furniture/chest-of-drawers-rustic/preview/thumbs/chest-of-drawers-rustic.jpg" width="120" alt="铁角斗柜"></a> | [铁角斗柜](../../game/furniture/chest-of-drawers-rustic) | 卡通渲染 | 3,192 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/furniture/chinese-drum-stand"><img src="../../game/furniture/chinese-drum-stand/preview/thumbs/chinese-drum-stand.jpg" width="120" alt="堂鼓"></a> | [堂鼓](../../game/furniture/chinese-drum-stand) | 卡通渲染 | 5,248 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/cinema-popcorn-counter"><img src="../../game/furniture/cinema-popcorn-counter/preview/thumbs/cinema-popcorn-counter.jpg" width="120" alt="影院小卖部"></a> | [影院小卖部](../../game/furniture/cinema-popcorn-counter) | 卡通渲染 | 2,012 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/cinema-seat-row"><img src="../../game/furniture/cinema-seat-row/preview/thumbs/cinema-seat-row.jpg" width="120" alt="影院座椅"></a> | [影院座椅](../../game/furniture/cinema-seat-row) | 卡通渲染 | 7,576 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/cinema-seats"><img src="../../game/furniture/cinema-seats/preview/thumbs/cinema-seats.jpg" width="120" alt="影院座椅"></a> | [影院座椅](../../game/furniture/cinema-seats) | 卡通渲染 | 9,096 | FBX / GLB | 可用，未在引擎实测 |
@@ -96,6 +98,7 @@
 | <a href="../../game/furniture/display-cabinet"><img src="../../game/furniture/display-cabinet/preview/thumbs/display-cabinet.jpg" width="120" alt="玻璃展示柜"></a> | [玻璃展示柜](../../game/furniture/display-cabinet) | 卡通渲染 | 2,760 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/display-shelf"><img src="../../game/furniture/display-shelf/preview/thumbs/display-shelf.jpg" width="120" alt="商品货架"></a> | [商品货架](../../game/furniture/display-shelf) | 卡通渲染 | 5,912 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/dj-booth-neon"><img src="../../game/furniture/dj-booth-neon/preview/thumbs/dj-booth-neon.jpg" width="120" alt="DJ 台"></a> | [DJ 台](../../game/furniture/dj-booth-neon) | 卡通渲染 | 3,924 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/furniture/djembe"><img src="../../game/furniture/djembe/preview/thumbs/djembe.jpg" width="120" alt="金贝鼓"></a> | [金贝鼓](../../game/furniture/djembe) | 卡通渲染 | 3,108 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/dollhouse"><img src="../../game/furniture/dollhouse/preview/thumbs/dollhouse.jpg" width="120" alt="娃娃屋"></a> | [娃娃屋](../../game/furniture/dollhouse) | 卡通渲染 | 2,416 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/double-bed"><img src="../../game/furniture/double-bed/preview/thumbs/double-bed.jpg" width="120" alt="双人床"></a> | [双人床](../../game/furniture/double-bed) | 卡通渲染 | 7,096 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/dresser"><img src="../../game/furniture/dresser/preview/thumbs/dresser.jpg" width="120" alt="五斗柜"></a> | [五斗柜](../../game/furniture/dresser) | 卡通渲染 | 2,968 | FBX / GLB | 可用，未在引擎实测 |
@@ -188,6 +191,7 @@
 | <a href="../../game/furniture/magic-mirror-stand"><img src="../../game/furniture/magic-mirror-stand/preview/thumbs/magic-mirror-stand.jpg" width="120" alt="魔镜"></a> | [魔镜](../../game/furniture/magic-mirror-stand) | 卡通渲染 | 5,272 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/mannequin-dress"><img src="../../game/furniture/mannequin-dress/preview/thumbs/mannequin-dress.jpg" width="120" alt="橱窗模特"></a> | [橱窗模特](../../game/furniture/mannequin-dress) | 卡通渲染 | 3,640 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/map-table-round"><img src="../../game/furniture/map-table-round/preview/thumbs/map-table-round.jpg" width="120" alt="圆桌会议桌"></a> | [圆桌会议桌](../../game/furniture/map-table-round) | 卡通渲染 | 3,192 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/furniture/marimba"><img src="../../game/furniture/marimba/preview/thumbs/marimba.jpg" width="120" alt="马林巴"></a> | [马林巴](../../game/furniture/marimba) | 卡通渲染 | 5,664 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/marshmallow-stool"><img src="../../game/furniture/marshmallow-stool/preview/thumbs/marshmallow-stool.jpg" width="120" alt="棉花糖凳"></a> | [棉花糖凳](../../game/furniture/marshmallow-stool) | 卡通渲染 | 1,128 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/master-chair"><img src="../../game/furniture/master-chair/preview/thumbs/master-chair.jpg" width="120" alt="太师椅"></a> | [太师椅](../../game/furniture/master-chair) | 卡通渲染 | 1,104 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/medicine-cabinet-glass"><img src="../../game/furniture/medicine-cabinet-glass/preview/thumbs/medicine-cabinet-glass.jpg" width="120" alt="药品柜"></a> | [药品柜](../../game/furniture/medicine-cabinet-glass) | 卡通渲染 | 5,728 | FBX / GLB | 可用，未在引擎实测 |
@@ -199,6 +203,7 @@
 | <a href="../../game/furniture/ming-floor-lantern"><img src="../../game/furniture/ming-floor-lantern/preview/thumbs/ming-floor-lantern.jpg" width="120" alt="中式落地宫灯"></a> | [中式落地宫灯](../../game/furniture/ming-floor-lantern) | 卡通渲染 | 1,396 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/ming-round-stool"><img src="../../game/furniture/ming-round-stool/preview/thumbs/ming-round-stool.jpg" width="120" alt="鼓凳"></a> | [鼓凳](../../game/furniture/ming-round-stool) | 卡通渲染 | 4,972 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/mission-control-desk"><img src="../../game/furniture/mission-control-desk/preview/thumbs/mission-control-desk.jpg" width="120" alt="指挥台"></a> | [指挥台](../../game/furniture/mission-control-desk) | 卡通渲染 | 7,056 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/furniture/mixing-console"><img src="../../game/furniture/mixing-console/preview/thumbs/mixing-console.jpg" width="120" alt="调音台"></a> | [调音台](../../game/furniture/mixing-console) | 卡通渲染 | 11,624 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/moon-festival-altar"><img src="../../game/furniture/moon-festival-altar/preview/thumbs/moon-festival-altar.jpg" width="120" alt="拜月桌"></a> | [拜月桌](../../game/furniture/moon-festival-altar) | 卡通渲染 | 4,744 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/nail-salon-table"><img src="../../game/furniture/nail-salon-table/preview/thumbs/nail-salon-table.jpg" width="120" alt="美甲桌"></a> | [美甲桌](../../game/furniture/nail-salon-table) | 卡通渲染 | 3,848 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/nightstand"><img src="../../game/furniture/nightstand/preview/thumbs/nightstand.jpg" width="120" alt="床头柜"></a> | [床头柜](../../game/furniture/nightstand) | 卡通渲染 | 1,104 | FBX / GLB | 可用，未在引擎实测 |
@@ -298,6 +303,7 @@
 | <a href="../../game/furniture/tavern-fireplace-stone"><img src="../../game/furniture/tavern-fireplace-stone/preview/thumbs/tavern-fireplace-stone.jpg" width="120" alt="酒馆石壁炉"></a> | [酒馆石壁炉](../../game/furniture/tavern-fireplace-stone) | 卡通渲染 | 2,608 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/tavern-table-round"><img src="../../game/furniture/tavern-table-round/preview/thumbs/tavern-table-round.jpg" width="120" alt="酒馆圆桌"></a> | [酒馆圆桌](../../game/furniture/tavern-table-round) | 卡通渲染 | 5,028 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/tennis-umpire-chair"><img src="../../game/furniture/tennis-umpire-chair/preview/thumbs/tennis-umpire-chair.jpg" width="120" alt="裁判椅"></a> | [裁判椅](../../game/furniture/tennis-umpire-chair) | 卡通渲染 | 1,224 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/furniture/timpani"><img src="../../game/furniture/timpani/preview/thumbs/timpani.jpg" width="120" alt="定音鼓"></a> | [定音鼓](../../game/furniture/timpani) | 卡通渲染 | 3,904 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/tool-chest-red"><img src="../../game/furniture/tool-chest-red/preview/thumbs/tool-chest-red.jpg" width="120" alt="工具柜"></a> | [工具柜](../../game/furniture/tool-chest-red) | 卡通渲染 | 2,712 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/toy-box"><img src="../../game/furniture/toy-box/preview/thumbs/toy-box.jpg" width="120" alt="玩具箱"></a> | [玩具箱](../../game/furniture/toy-box) | 卡通渲染 | 2,720 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/toy-kitchen"><img src="../../game/furniture/toy-kitchen/preview/thumbs/toy-kitchen.jpg" width="120" alt="儿童玩具厨房"></a> | [儿童玩具厨房](../../game/furniture/toy-kitchen) | 卡通渲染 | 3,368 | FBX / GLB | 可用，未在引擎实测 |
@@ -328,3 +334,4 @@
 | <a href="../../game/furniture/window-curtain"><img src="../../game/furniture/window-curtain/preview/thumbs/window-curtain.jpg" width="120" alt="窗帘"></a> | [窗帘](../../game/furniture/window-curtain) | 卡通渲染 | 7,960 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/wooden-chair"><img src="../../game/furniture/wooden-chair/preview/thumbs/wooden-chair.jpg" width="120" alt="木椅"></a> | [木椅](../../game/furniture/wooden-chair) | 卡通渲染 | 1,376 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/writing-desk"><img src="../../game/furniture/writing-desk/preview/thumbs/writing-desk.jpg" width="120" alt="书桌"></a> | [书桌](../../game/furniture/writing-desk) | 卡通渲染 | 2,400 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/furniture/yangqin"><img src="../../game/furniture/yangqin/preview/thumbs/yangqin.jpg" width="120" alt="扬琴"></a> | [扬琴](../../game/furniture/yangqin) | 卡通渲染 | 1,440 | FBX / GLB | 可用，未在引擎实测 |

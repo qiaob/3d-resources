@@ -1,0 +1,33 @@
+{
+  "name": "葫芦丝 Hulusi",
+  "summary": "葫芦与竹管的葫芦丝",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器",
+    "民乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hulusi.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 9.0 × 高 51.0 × 深 8.9 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "hulusi",
+      "name": "葫芦丝",
+      "file": "model/Hulusi.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
