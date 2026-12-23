@@ -1,0 +1,35 @@
+{
+  "name": "口蘑 Button Mushroom",
+  "summary": "单朵白口蘑，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/button-mushroom.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "菌盖直径 4.0 cm，总高 3.8 cm",
+    "整体尺寸": "宽 4.0 × 高 3.8 × 深 4.0 cm",
+    "参考范围": "没有找到权威来源，按常见大小制作",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "button-mushroom",
+      "name": "口蘑",
+      "file": "model/ButtonMushroom.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "花菜 Cauliflower",
+  "summary": "外叶半包的白花菜，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cauliflower.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "花球直径约 15.8 cm，含外叶 18.9 cm",
+    "整体尺寸": "宽 18.9 × 高 14.3 × 深 18.6 cm",
+    "参考范围": "花球直径 15–30 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "cauliflower",
+      "name": "花菜",
+      "file": "model/Cauliflower.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

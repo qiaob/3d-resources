@@ -1,0 +1,35 @@
+{
+  "name": "枇杷 Loquat",
+  "summary": "三颗一串的枇杷，带两片长叶，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/loquat.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "单颗直径 3.5 cm，高 4.5 cm",
+    "整体尺寸": "宽 11.4 × 高 8.4 × 深 6.2 cm",
+    "参考范围": "没有找到权威来源，按常见大小制作",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "loquat",
+      "name": "枇杷",
+      "file": "model/Loquat.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

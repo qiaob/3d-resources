@@ -1,0 +1,35 @@
+{
+  "name": "菠萝蜜 Jackfruit",
+  "summary": "带短刺的菠萝蜜，横放，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/jackfruit.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "含刺长约 62 cm，直径 32.7 cm",
+    "整体尺寸": "宽 68.6 × 高 32.7 × 深 32.6 cm",
+    "参考范围": "常见约长 91 cm、宽 46 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "jackfruit",
+      "name": "菠萝蜜",
+      "file": "model/Jackfruit.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

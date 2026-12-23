@@ -16,7 +16,8 @@
   "cover": "preview/thumbs/red-tassel-spear.jpg",
   "backdrop": "#f1dcc0",
   "specs": {
-    "尺寸": "宽 9.1 × 高 101.6 × 深 9.1 cm"
+    "尺寸": "宽 9.1 × 高 101.6 × 深 9.1 cm",
+    "碰撞体": "4 个凸包"
   },
   "models": [
     {

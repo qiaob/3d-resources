@@ -1,0 +1,35 @@
+{
+  "name": "苤蓝 Kohlrabi",
+  "summary": "带叶的绿苤蓝，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kohlrabi.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "球茎直径 8.1 cm，高 7.6 cm",
+    "整体尺寸": "宽 24.4 × 高 19.9 × 深 25.2 cm",
+    "参考范围": "直径 7–10 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "kohlrabi",
+      "name": "苤蓝",
+      "file": "model/Kohlrabi.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

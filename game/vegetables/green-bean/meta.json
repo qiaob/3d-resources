@@ -1,0 +1,35 @@
+{
+  "name": "四季豆 Green Bean",
+  "summary": "三根四季豆，横放，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/green-bean.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "单根长 13.5 cm，直径 0.9 cm",
+    "整体尺寸": "宽 16.2 × 高 2.1 × 深 1.9 cm",
+    "参考范围": "没有找到权威来源，按常见大小制作",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "green-bean",
+      "name": "四季豆",
+      "file": "model/GreenBean.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

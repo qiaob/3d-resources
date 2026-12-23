@@ -70,6 +70,7 @@ for use in USES.values():
 
 # 首页：徽章和缩略图。每个资源一格，资源很少的分类合并成一组
 COLS = 5
+SHOW = 10  # 每类先显示这么多，其余折叠
 firsts = {}
 for r in rows: firsts.setdefault(r['dir'], r)
 groups = {}
@@ -84,9 +85,14 @@ def cell(r):
     return f'<td align="center" width="{100 // COLS}%"><a href="{r["dir"]}"><img src="{r["thumb"]}" width="100%" alt="{name}"><br>{name}</a></td>'
 grid = []
 for k, v in groups.items():
-    grid += [f'### {k}', '', '<table>']
-    for i in range(0, len(v), COLS): grid.append('<tr>' + ''.join(map(cell, v[i:i + COLS])) + '</tr>')
-    grid += ['</table>', '']
+    grid += [f'### {k}（{len(v)}）' if len(v) > SHOW else f'### {k}', '']
+    for part in (v[:SHOW], v[SHOW:]):
+        if not part: continue
+        if len(v) > SHOW and part[0] is v[SHOW]: grid += ['<details>', f'<summary>展开其余 {len(part)} 个</summary>', '']
+        grid.append('<table>')
+        for i in range(0, len(part), COLS): grid.append('<tr>' + ''.join(map(cell, part[i:i + COLS])) + '</tr>')
+        grid += ['</table>', '']
+        if len(v) > SHOW and part[0] is v[SHOW]: grid += ['</details>', '']
 badge = lambda label, value, color: f'<img src="https://img.shields.io/badge/{quote(label)}-{quote(value)}-{color}" alt="{label} {value}">'
 CHECK = 'https://github.com/qiaob/3d-resources/actions/workflows/check.yml'
 badges = [f'<a href="{CHECK}"><img src="{CHECK}/badge.svg?branch=main" alt="检查"></a>', f'<a href="docs/catalog.md">{badge("资源", str(n_assets), "d9822b")}</a>', f'<a href="docs/catalog.md">{badge("模型", str(len(rows)), "d9822b")}</a>', badge('格式', 'GLB | FBX | STL | 3MF', '4a7c59'), f'<a href="LICENSE">{badge("协议", "MIT", "3b6ea5")}</a>']

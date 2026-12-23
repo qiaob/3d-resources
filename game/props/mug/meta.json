@@ -16,7 +16,8 @@
   "cover": "preview/thumbs/mug.jpg",
   "backdrop": "#f1dcc0",
   "specs": {
-    "尺寸": "宽 9.0 × 高 5.9 × 深 6.5 cm"
+    "尺寸": "宽 9.0 × 高 5.9 × 深 6.5 cm",
+    "碰撞体": "10 个凸包"
   },
   "models": [
     {

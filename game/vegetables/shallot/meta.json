@@ -1,0 +1,35 @@
+{
+  "name": "红葱头 Shallot",
+  "summary": "一大一小两颗红葱头，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shallot.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "大的直径 3.4 cm，高 5.4 cm",
+    "整体尺寸": "宽 5.6 × 高 5.5 × 深 3.7 cm",
+    "参考范围": "没有找到权威来源，按常见大小制作",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "shallot",
+      "name": "红葱头",
+      "file": "model/Shallot.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

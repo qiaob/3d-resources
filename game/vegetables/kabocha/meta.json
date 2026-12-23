@@ -1,0 +1,35 @@
+{
+  "name": "贝贝南瓜 Kabocha",
+  "summary": "深绿带浅条纹的栗南瓜，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "蔬菜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kabocha.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "直径 16.9 cm，不含瓜蒂高 11.5 cm",
+    "整体尺寸": "宽 16.9 × 高 14.2 × 深 16.9 cm",
+    "参考范围": "宽约 18 cm，高约 13 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "kabocha",
+      "name": "贝贝南瓜",
+      "file": "model/Kabocha.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

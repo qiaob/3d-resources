@@ -1,6 +1,11 @@
 import sys,os,time
 from fruits import F
 from vegs import G
+from fruits2 import F2
+F={**F,**F2}
+try:
+    from vegs2 import G2; G={**G,**G2}
+except ImportError: pass
 from kit import *
 import kit
 def camel(i): return ''.join(w.capitalize() for w in i.split('-'))

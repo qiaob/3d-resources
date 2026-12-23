@@ -1,0 +1,35 @@
+{
+  "name": "龙眼 Longan",
+  "summary": "三颗一串的龙眼，带枝和叶，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/longan.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "单颗直径 2.6 cm",
+    "整体尺寸": "宽 6.2 × 高 6.0 × 深 4.6 cm",
+    "参考范围": "直径 2.2–3.6 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "longan",
+      "name": "龙眼",
+      "file": "model/Longan.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}

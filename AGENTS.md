@@ -39,6 +39,7 @@
 | | 游戏模型 | 3D 打印件 |
 |---|---|---|
 | 必须有 | GLB，贴图内嵌 | 3MF 或 STL；另放一个预览用的 GLB 到 `preview/` |
+| 碰撞体 | 道具、水果、蔬菜必须有 `<名称>_Collision.glb`，用低面数凸包，可用 `tools/produce/collision.py` 生成；其他类型按需要 | 不需要 |
 | 建议有 | FBX | STEP |
 | 单位 | 米，Y 轴朝上，正面朝 +Z | 毫米 |
 | 原点 | 底面中心，放上地面就能用 | 不要求 |
@@ -80,6 +81,7 @@ node tools/validate_glb.cjs         # 用 Khronos 校验器检查 GLB
 | 检查 | 常见错误的处理 |
 |---|---|
 | 目录、命名、必填项 | 按提示改 `meta.json` 或文件夹名 |
+| 缺少碰撞体 | 运行 `python tools/produce/collision.py <id>`，或自行制作 |
 | 缩略图缺失 | 运行 `python tools/thumbs.py <模型 id>` |
 | 生成的文件不是最新 | 运行 `python tools/build_catalog.py`，把改动一起提交 |
 | GLB 引用外部贴图 | 重新导出，选择内嵌贴图 |

@@ -1,0 +1,35 @@
+{
+  "name": "红毛丹 Rambutan",
+  "summary": "带软刺的红毛丹，按真实尺寸制作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "水果"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rambutan.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "本体尺寸": "不含软刺直径 4.0 cm，高 4.5 cm",
+    "整体尺寸": "宽 5.8 × 高 6.8 × 深 5.8 cm",
+    "参考范围": "直径 3–5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "rambutan",
+      "name": "红毛丹",
+      "file": "model/Rambutan.glb",
+      "note": "",
+      "orbit": "-30deg 70deg auto"
+    }
+  ]
+}
