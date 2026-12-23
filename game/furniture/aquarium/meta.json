@@ -1,0 +1,33 @@
+{
+  "name": "水族箱 Aquarium",
+  "summary": "有小鱼和水草的鱼缸",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "宠物",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/aquarium.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 72.0 × 高 46.0 × 深 36.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "aquarium",
+      "name": "水族箱",
+      "file": "model/Aquarium.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "宠物窝 Pet Bed",
+  "summary": "软垫宠物窝",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "宠物",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pet-bed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 78.9 × 高 15.4 × 深 65.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "pet-bed",
+      "name": "宠物窝",
+      "file": "model/PetBed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

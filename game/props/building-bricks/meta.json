@@ -1,0 +1,33 @@
+{
+  "name": "拼插积木 Building Bricks",
+  "summary": "拼插小房子和散落积木",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "玩具",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/building-bricks.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.3 × 高 10.5 × 深 17.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "building-bricks",
+      "name": "拼插积木",
+      "file": "model/BuildingBricks.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

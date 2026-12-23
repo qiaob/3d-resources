@@ -1,0 +1,33 @@
+{
+  "name": "卷尺 Tape Measure",
+  "summary": "黄色钢卷尺",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工具",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tape-measure.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 19.2 × 高 7.2 × 深 3.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tape-measure",
+      "name": "卷尺",
+      "file": "model/TapeMeasure.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "针线盒 Sewing Kit",
+  "summary": "藤编针线盒",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工具",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sewing-kit.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.7 × 高 8.1 × 深 20.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "sewing-kit",
+      "name": "针线盒",
+      "file": "model/SewingKit.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

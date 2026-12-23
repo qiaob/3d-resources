@@ -1,0 +1,33 @@
+{
+  "name": "黄雨衣 Yellow Raincoat",
+  "summary": "亮黄色雨衣",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "服饰",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/raincoat-yellow.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 76.0 × 高 91.0 × 深 20.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "raincoat-yellow",
+      "name": "黄雨衣",
+      "file": "model/RaincoatYellow.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

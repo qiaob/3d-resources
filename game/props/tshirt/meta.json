@@ -1,0 +1,33 @@
+{
+  "name": "T 恤 T-shirt",
+  "summary": "印星星的蓝 T 恤",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "服饰",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tshirt.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 76.0 × 高 70.1 × 深 6.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tshirt",
+      "name": "T 恤",
+      "file": "model/Tshirt.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
