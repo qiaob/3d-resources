@@ -1,0 +1,33 @@
+{
+  "name": "多云 Partly Cloudy",
+  "summary": "云后露出太阳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "图标",
+    "天气"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/icon-cloudy.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 66.0 × 高 54.5 × 深 37.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "icon-cloudy",
+      "name": "多云",
+      "file": "model/IconCloudy.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

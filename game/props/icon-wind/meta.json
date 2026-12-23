@@ -1,0 +1,33 @@
+{
+  "name": "刮风 Wind",
+  "summary": "卷曲风线",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "图标",
+    "天气"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/icon-wind.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 43.8 × 高 41.0 × 深 4.1 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "icon-wind",
+      "name": "刮风",
+      "file": "model/IconWind.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

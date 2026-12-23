@@ -1,0 +1,33 @@
+{
+  "name": "地图图标 Map Icon",
+  "summary": "折叠地图和定位针",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "图标",
+    "操作"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/icon-map.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 41.9 × 高 34.5 × 深 14.2 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "icon-map",
+      "name": "地图图标",
+      "file": "model/IconMap.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
