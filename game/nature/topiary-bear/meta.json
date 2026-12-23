@@ -1,0 +1,33 @@
+{
+  "name": "小熊造型树 Bear Topiary",
+  "summary": "修剪成小熊的灌木",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "庭院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/topiary-bear.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 62.5 × 高 109.6 × 深 50.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "topiary-bear",
+      "name": "小熊造型树",
+      "file": "model/TopiaryBear.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

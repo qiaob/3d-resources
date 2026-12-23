@@ -1,0 +1,33 @@
+{
+  "name": "鸟窝 Bird Nest",
+  "summary": "树枝上的鸟窝和蓝鸟蛋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bird-nest.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 88.0 × 高 19.0 × 深 25.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "bird-nest",
+      "name": "鸟窝",
+      "file": "model/BirdNest.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

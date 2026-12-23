@@ -1,0 +1,33 @@
+{
+  "name": "白杨树 Poplar Tree",
+  "summary": "笔直的白杨",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "树木"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/poplar-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 0.91 × 高 3.87 × 深 0.80 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "poplar-tree",
+      "name": "白杨树",
+      "file": "model/PoplarTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

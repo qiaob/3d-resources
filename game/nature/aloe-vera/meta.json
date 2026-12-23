@@ -1,0 +1,33 @@
+{
+  "name": "芦荟 Aloe Vera",
+  "summary": "盆栽芦荟",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "植物",
+    "家居"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/aloe-vera.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 33.0 × 高 37.0 × 深 30.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "aloe-vera",
+      "name": "芦荟",
+      "file": "model/AloeVera.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

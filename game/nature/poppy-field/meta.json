@@ -1,0 +1,33 @@
+{
+  "name": "虞美人 Poppies",
+  "summary": "红色虞美人花丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花卉"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/poppy-field.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 71.3 × 高 46.5 × 深 67.8 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "poppy-field",
+      "name": "虞美人",
+      "file": "model/PoppyField.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

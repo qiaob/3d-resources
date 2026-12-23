@@ -1,0 +1,33 @@
+{
+  "name": "吊兰 Hanging Pothos",
+  "summary": "吊盆绿萝",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "植物",
+    "家居"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hanging-pothos.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 47.0 × 高 101.1 × 深 46.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "hanging-pothos",
+      "name": "吊兰",
+      "file": "model/HangingPothos.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

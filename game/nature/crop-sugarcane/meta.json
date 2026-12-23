@@ -1,0 +1,33 @@
+{
+  "name": "甘蔗丛 Sugarcane",
+  "summary": "甘蔗丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "植物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crop-sugarcane.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 119.0 × 高 158.4 × 深 110.7 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "crop-sugarcane",
+      "name": "甘蔗丛",
+      "file": "model/CropSugarcane.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
