@@ -1,0 +1,33 @@
+{
+  "name": "吊桥 Rope Bridge",
+  "summary": "木板绳索吊桥",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rope-bridge.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.38 × 高 1.55 × 深 1.17 m",
+    "碰撞体": "11 个凸包"
+  },
+  "models": [
+    {
+      "id": "rope-bridge",
+      "name": "吊桥",
+      "file": "model/RopeBridge.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

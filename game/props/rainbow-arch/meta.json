@@ -1,0 +1,33 @@
+{
+  "name": "彩虹 Rainbow Arch",
+  "summary": "两朵云托着的彩虹",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "童话"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rainbow-arch.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.43 × 高 1.58 × 深 0.67 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "rainbow-arch",
+      "name": "彩虹",
+      "file": "model/RainbowArch.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

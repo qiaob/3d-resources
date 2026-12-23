@@ -1,0 +1,33 @@
+{
+  "name": "箭孔石像 Arrow Trap",
+  "summary": "从石像嘴里射箭的机关",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "地牢"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/arrow-trap.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 60.0 × 高 70.0 × 深 65.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "arrow-trap",
+      "name": "箭孔石像",
+      "file": "model/ArrowTrap.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

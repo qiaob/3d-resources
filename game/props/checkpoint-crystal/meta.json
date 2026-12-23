@@ -1,0 +1,34 @@
+{
+  "name": "存档水晶 Save Crystal",
+  "summary": "发光的存档水晶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/checkpoint-crystal.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 84.0 × 高 122.0 × 深 84.0 cm",
+    "碰撞体": "3 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "checkpoint-crystal",
+      "name": "存档水晶",
+      "file": "model/CheckpointCrystal.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "推箱 Push Block",
+  "summary": "带符号的可推石箱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "解谜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/push-block-rune.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 101.4 × 高 95.0 × 深 101.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "push-block-rune",
+      "name": "推箱",
+      "file": "model/PushBlockRune.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

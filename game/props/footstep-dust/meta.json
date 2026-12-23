@@ -1,0 +1,33 @@
+{
+  "name": "脚步尘土 Footstep Dust",
+  "summary": "跑步扬起的尘土团",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "关卡",
+    "特效"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/footstep-dust.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 54.8 × 高 30.2 × 深 24.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "footstep-dust",
+      "name": "脚步尘土",
+      "file": "model/FootstepDust.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
