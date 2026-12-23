@@ -1,0 +1,33 @@
+{
+  "name": "蹦床 Trampoline",
+  "summary": "圆形户外蹦床",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/trampoline.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 269.6 × 高 221.4 × 深 273.4 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "trampoline",
+      "name": "蹦床",
+      "file": "model/Trampoline.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

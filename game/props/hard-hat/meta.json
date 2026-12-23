@@ -1,0 +1,33 @@
+{
+  "name": "安全帽 Hard Hat",
+  "summary": "黄色工地安全帽",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "装备"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hard-hat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 25.6 × 高 14.9 × 深 31.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "hard-hat",
+      "name": "安全帽",
+      "file": "model/HardHat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

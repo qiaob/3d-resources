@@ -1,0 +1,33 @@
+{
+  "name": "雨靴 Rain Boots",
+  "summary": "黄色雨靴",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "装备"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rain-boots.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 27.8 × 高 29.5 × 深 24.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "rain-boots",
+      "name": "雨靴",
+      "file": "model/RainBoots.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

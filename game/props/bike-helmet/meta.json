@@ -1,0 +1,33 @@
+{
+  "name": "自行车头盔 Bike Helmet",
+  "summary": "蓝白骑行头盔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "装备"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bike-helmet.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 24.9 × 高 25.4 × 深 31.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "bike-helmet",
+      "name": "自行车头盔",
+      "file": "model/BikeHelmet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

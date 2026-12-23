@@ -1,0 +1,33 @@
+{
+  "name": "斜挎包 Satchel",
+  "summary": "棕色斜挎包",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "装备"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/satchel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 35.8 × 高 53.9 × 深 10.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "satchel",
+      "name": "斜挎包",
+      "file": "model/Satchel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

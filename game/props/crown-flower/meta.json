@@ -1,0 +1,33 @@
+{
+  "name": "花环头饰 Flower Crown",
+  "summary": "鲜花编的头环",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/crown-flower.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 29.9 × 高 6.0 × 深 29.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "crown-flower",
+      "name": "花环头饰",
+      "file": "model/CrownFlower.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

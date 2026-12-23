@@ -1,0 +1,33 @@
+{
+  "name": "呼啦圈 Hula Hoop",
+  "summary": "彩条呼啦圈",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hula-hoop.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 86.8 × 高 2.8 × 深 86.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "hula-hoop",
+      "name": "呼啦圈",
+      "file": "model/HulaHoop.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
