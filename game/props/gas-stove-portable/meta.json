@@ -1,0 +1,33 @@
+{
+  "name": "卡式炉 Portable Gas Stove",
+  "summary": "卡式炉，蓝色火苗",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "厨房",
+    "露营"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gas-stove-portable.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 34.0 × 高 12.2 × 深 28.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "gas-stove-portable",
+      "name": "卡式炉",
+      "file": "model/GasStovePortable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

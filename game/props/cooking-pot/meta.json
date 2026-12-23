@@ -1,0 +1,33 @@
+{
+  "name": "汤锅 Cooking Pot",
+  "summary": "红色带盖汤锅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "厨房",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cooking-pot.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 36.1 × 高 23.2 × 深 27.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "cooking-pot",
+      "name": "汤锅",
+      "file": "model/CookingPot.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

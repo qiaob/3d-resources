@@ -1,0 +1,32 @@
+{
+  "name": "风筝 Kite",
+  "summary": "菱形风筝，带飘带尾巴",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "玩具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kite.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 60.0 × 高 156.0 × 深 5.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "kite",
+      "name": "风筝",
+      "file": "model/Kite.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

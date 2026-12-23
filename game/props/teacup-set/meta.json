@@ -1,0 +1,33 @@
+{
+  "name": "茶杯 Teacup",
+  "summary": "带杯碟的瓷茶杯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "厨房",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/teacup-set.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 14.9 × 高 6.2 × 深 15.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "teacup-set",
+      "name": "茶杯",
+      "file": "model/TeacupSet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

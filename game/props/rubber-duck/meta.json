@@ -1,0 +1,32 @@
+{
+  "name": "小黄鸭 Rubber Duck",
+  "summary": "洗澡玩具小黄鸭",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "玩具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rubber-duck.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 11.2 × 高 12.3 × 深 15.7 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "rubber-duck",
+      "name": "小黄鸭",
+      "file": "model/RubberDuck.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "架子鼓 Drum Kit",
+  "summary": "五鼓两镲套鼓",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "乐器"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/drum-kit.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 174.0 × 高 115.7 × 深 81.1 cm",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "drum-kit",
+      "name": "架子鼓",
+      "file": "model/DrumKit.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

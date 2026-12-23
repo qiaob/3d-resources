@@ -1,0 +1,33 @@
+{
+  "name": "独轮手推车 Wheelbarrow",
+  "summary": "装着泥土的独轮车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工具",
+    "农场"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wheelbarrow.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 66.0 × 高 62.7 × 深 191.4 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "wheelbarrow",
+      "name": "独轮手推车",
+      "file": "model/Wheelbarrow.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

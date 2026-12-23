@@ -1,0 +1,33 @@
+{
+  "name": "扫帚和簸箕 Broom & Dustpan",
+  "summary": "扫帚靠在簸箕旁",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "工具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/broom-dustpan.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 60.0 × 高 133.0 × 深 40.5 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "broom-dustpan",
+      "name": "扫帚和簸箕",
+      "file": "model/BroomDustpan.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
