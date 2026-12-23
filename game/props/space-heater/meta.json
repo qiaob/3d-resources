@@ -1,0 +1,33 @@
+{
+  "name": "取暖器 Space Heater",
+  "summary": "发热管取暖器",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/space-heater.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 40.0 × 高 51.0 × 深 20.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "space-heater",
+      "name": "取暖器",
+      "file": "model/SpaceHeater.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

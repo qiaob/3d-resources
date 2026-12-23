@@ -1,0 +1,33 @@
+{
+  "name": "浴室柜 Bathroom Vanity",
+  "summary": "带镜子的浴室洗手柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "卫浴"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bathroom-vanity.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 93.0 × 高 212.5 × 深 51.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "bathroom-vanity",
+      "name": "浴室柜",
+      "file": "model/BathroomVanity.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

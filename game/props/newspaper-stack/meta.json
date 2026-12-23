@@ -1,0 +1,33 @@
+{
+  "name": "报纸堆 Newspaper Stack",
+  "summary": "捆扎的一摞报纸",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/newspaper-stack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 30.5 × 高 13.6 × 深 22.7 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "newspaper-stack",
+      "name": "报纸堆",
+      "file": "model/NewspaperStack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

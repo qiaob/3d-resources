@@ -1,0 +1,33 @@
+{
+  "name": "衣架 Clothes Hangers",
+  "summary": "三只衣架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/clothes-hangers.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 42.0 × 高 22.0 × 深 17.9 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "clothes-hangers",
+      "name": "衣架",
+      "file": "model/ClothesHangers.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

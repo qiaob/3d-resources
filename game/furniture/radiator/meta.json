@@ -1,0 +1,33 @@
+{
+  "name": "暖气片 Radiator",
+  "summary": "老式铸铁暖气片",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "卫浴"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/radiator.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 92.5 × 高 61.0 × 深 15.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "radiator",
+      "name": "暖气片",
+      "file": "model/Radiator.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
