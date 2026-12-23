@@ -1,0 +1,39 @@
+{
+  "name": "巫妖王 Lich King",
+  "summary": "浮空骷髅巫妖，5 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "怪物",
+    "恐怖",
+    "首领"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 57.9 × 高 124.3 × 长 52.0 cm",
+    "骨骼": "18 根",
+    "动作": "待机、攻击、受击、倒地、移动",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "boss-lich",
+      "name": "巫妖王",
+      "file": "model/BossLich.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}
