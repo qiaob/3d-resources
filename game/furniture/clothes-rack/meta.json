@@ -1,0 +1,33 @@
+{
+  "name": "服装架 Clothes Rack",
+  "summary": "挂满衣服的龙门架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "商店",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/clothes-rack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 128.0 × 高 147.4 × 深 48.1 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "clothes-rack",
+      "name": "服装架",
+      "file": "model/ClothesRack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

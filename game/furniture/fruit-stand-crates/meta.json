@@ -1,0 +1,33 @@
+{
+  "name": "水果货架 Fruit Stand",
+  "summary": "斜面水果货架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "商店",
+    "市集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fruit-stand-crates.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 165.0 × 高 95.1 × 深 80.7 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "fruit-stand-crates",
+      "name": "水果货架",
+      "file": "model/FruitStandCrates.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

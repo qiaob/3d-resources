@@ -1,0 +1,33 @@
+{
+  "name": "体操垫 Gym Mats",
+  "summary": "叠起的体操垫",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "学校",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gym-mats.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 101.4 × 高 40.0 × 深 63.7 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "gym-mats",
+      "name": "体操垫",
+      "file": "model/GymMats.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

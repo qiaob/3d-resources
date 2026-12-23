@@ -1,0 +1,33 @@
+{
+  "name": "课桌椅 Classroom Desk and Chair",
+  "summary": "连体课桌椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "学校",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/student-desk-set.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 65.0 × 高 89.2 × 深 107.1 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "student-desk-set",
+      "name": "课桌椅",
+      "file": "model/StudentDeskSet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "候车椅 Waiting Room Chairs",
+  "summary": "四连排候车椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "车站",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/waiting-chairs.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 230.0 × 高 89.0 × 深 58.2 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "waiting-chairs",
+      "name": "候车椅",
+      "file": "model/WaitingChairs.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

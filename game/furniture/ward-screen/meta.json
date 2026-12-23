@@ -1,0 +1,33 @@
+{
+  "name": "病房屏风 Ward Screen",
+  "summary": "三折布帘屏风",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "医院",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ward-screen.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 181.9 × 高 170.0 × 深 19.4 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "ward-screen",
+      "name": "病房屏风",
+      "file": "model/WardScreen.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

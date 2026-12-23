@@ -1,0 +1,33 @@
+{
+  "name": "办公隔间 Office Cubicle",
+  "summary": "带电脑的办公隔间",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "办公",
+    "室内"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/office-cubicle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 180.0 × 高 128.0 × 深 85.5 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "office-cubicle",
+      "name": "办公隔间",
+      "file": "model/OfficeCubicle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

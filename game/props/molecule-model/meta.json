@@ -1,0 +1,33 @@
+{
+  "name": "分子模型 Molecule Model",
+  "summary": "球棍分子模型",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "学校",
+    "实验室"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/molecule-model.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 26.5 × 高 23.3 × 深 15.5 cm",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "molecule-model",
+      "name": "分子模型",
+      "file": "model/MoleculeModel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
