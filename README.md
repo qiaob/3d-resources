@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3021-d9822b" alt="资源 3021"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3048-d9822b" alt="模型 3048"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3045-d9822b" alt="资源 3045"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3072-d9822b" alt="模型 3072"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -61,14 +61,14 @@
 
 [查看全部 219 个](docs/catalog/creatures.md)
 
-### 建筑（276）
+### 建筑（300）
 
 <table>
-<tr><td align="center" width="20%"><a href="game/buildings/airlock-door"><img src="game/buildings/airlock-door/preview/thumbs/airlock-door.jpg" width="100%" alt="气闸门"><br>气闸门</a></td><td align="center" width="20%"><a href="game/buildings/arcade-center"><img src="game/buildings/arcade-center/preview/thumbs/arcade-center.jpg" width="100%" alt="电玩城"><br>电玩城</a></td><td align="center" width="20%"><a href="game/buildings/arch-monument"><img src="game/buildings/arch-monument/preview/thumbs/arch-monument.jpg" width="100%" alt="凯旋门"><br>凯旋门</a></td><td align="center" width="20%"><a href="game/buildings/atlantis-gate"><img src="game/buildings/atlantis-gate/preview/thumbs/atlantis-gate.jpg" width="100%" alt="海底城门"><br>海底城门</a></td><td align="center" width="20%"><a href="game/buildings/awning-striped"><img src="game/buildings/awning-striped/preview/thumbs/awning-striped.jpg" width="100%" alt="条纹遮阳篷"><br>条纹遮阳篷</a></td></tr>
-<tr><td align="center" width="20%"><a href="game/buildings/barn-red"><img src="game/buildings/barn-red/preview/thumbs/barn-red.jpg" width="100%" alt="红色谷仓"><br>红色谷仓</a></td><td align="center" width="20%"><a href="game/buildings/blacksmith-hut"><img src="game/buildings/blacksmith-hut/preview/thumbs/blacksmith-hut.jpg" width="100%" alt="铁匠铺"><br>铁匠铺</a></td><td align="center" width="20%"><a href="game/buildings/bridge-chinese-red"><img src="game/buildings/bridge-chinese-red/preview/thumbs/bridge-chinese-red.jpg" width="100%" alt="朱栏拱桥"><br>朱栏拱桥</a></td><td align="center" width="20%"><a href="game/buildings/bridge-log-simple"><img src="game/buildings/bridge-log-simple/preview/thumbs/bridge-log-simple.jpg" width="100%" alt="独木桥"><br>独木桥</a></td><td align="center" width="20%"><a href="game/buildings/bridge-road"><img src="game/buildings/bridge-road/preview/thumbs/bridge-road.jpg" width="100%" alt="公路桥"><br>公路桥</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/buildings/airlock-door"><img src="game/buildings/airlock-door/preview/thumbs/airlock-door.jpg" width="100%" alt="气闸门"><br>气闸门</a></td><td align="center" width="20%"><a href="game/buildings/airport-terminal"><img src="game/buildings/airport-terminal/preview/thumbs/airport-terminal.jpg" width="100%" alt="航站楼"><br>航站楼</a></td><td align="center" width="20%"><a href="game/buildings/arcade-center"><img src="game/buildings/arcade-center/preview/thumbs/arcade-center.jpg" width="100%" alt="电玩城"><br>电玩城</a></td><td align="center" width="20%"><a href="game/buildings/arch-monument"><img src="game/buildings/arch-monument/preview/thumbs/arch-monument.jpg" width="100%" alt="凯旋门"><br>凯旋门</a></td><td align="center" width="20%"><a href="game/buildings/atlantis-gate"><img src="game/buildings/atlantis-gate/preview/thumbs/atlantis-gate.jpg" width="100%" alt="海底城门"><br>海底城门</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/buildings/awning-striped"><img src="game/buildings/awning-striped/preview/thumbs/awning-striped.jpg" width="100%" alt="条纹遮阳篷"><br>条纹遮阳篷</a></td><td align="center" width="20%"><a href="game/buildings/barn-red"><img src="game/buildings/barn-red/preview/thumbs/barn-red.jpg" width="100%" alt="红色谷仓"><br>红色谷仓</a></td><td align="center" width="20%"><a href="game/buildings/blacksmith-hut"><img src="game/buildings/blacksmith-hut/preview/thumbs/blacksmith-hut.jpg" width="100%" alt="铁匠铺"><br>铁匠铺</a></td><td align="center" width="20%"><a href="game/buildings/bridge-chinese-red"><img src="game/buildings/bridge-chinese-red/preview/thumbs/bridge-chinese-red.jpg" width="100%" alt="朱栏拱桥"><br>朱栏拱桥</a></td><td align="center" width="20%"><a href="game/buildings/bridge-log-simple"><img src="game/buildings/bridge-log-simple/preview/thumbs/bridge-log-simple.jpg" width="100%" alt="独木桥"><br>独木桥</a></td></tr>
 </table>
 
-[查看全部 276 个](docs/catalog/buildings.md)
+[查看全部 300 个](docs/catalog/buildings.md)
 
 ### 场景（67）
 
