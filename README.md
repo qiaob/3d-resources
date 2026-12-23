@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-2995-d9822b" alt="资源 2995"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3022-d9822b" alt="模型 3022"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3021-d9822b" alt="资源 3021"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3048-d9822b" alt="模型 3048"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -52,14 +52,14 @@
 
 [查看全部 13 个](docs/catalog/characters.md)
 
-### 生物（193）
+### 生物（219）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/creatures/acorn-knight"><img src="game/creatures/acorn-knight/preview/thumbs/acorn-knight.jpg" width="100%" alt="橡果小兵"><br>橡果小兵</a></td><td align="center" width="20%"><a href="game/creatures/alpaca"><img src="game/creatures/alpaca/preview/thumbs/alpaca.jpg" width="100%" alt="羊驼"><br>羊驼</a></td><td align="center" width="20%"><a href="game/creatures/anteater"><img src="game/creatures/anteater/preview/thumbs/anteater.jpg" width="100%" alt="食蚁兽"><br>食蚁兽</a></td><td align="center" width="20%"><a href="game/creatures/armadillo"><img src="game/creatures/armadillo/preview/thumbs/armadillo.jpg" width="100%" alt="犰狳"><br>犰狳</a></td><td align="center" width="20%"><a href="game/creatures/badger"><img src="game/creatures/badger/preview/thumbs/badger.jpg" width="100%" alt="獾"><br>獾</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/creatures/bat"><img src="game/creatures/bat/preview/thumbs/bat.jpg" width="100%" alt="蝙蝠"><br>蝙蝠</a></td><td align="center" width="20%"><a href="game/creatures/bat-imp"><img src="game/creatures/bat-imp/preview/thumbs/bat-imp.jpg" width="100%" alt="小蝙蝠怪"><br>小蝙蝠怪</a></td><td align="center" width="20%"><a href="game/creatures/bear-brown"><img src="game/creatures/bear-brown/preview/thumbs/bear-brown.jpg" width="100%" alt="棕熊"><br>棕熊</a></td><td align="center" width="20%"><a href="game/creatures/bear-polar"><img src="game/creatures/bear-polar/preview/thumbs/bear-polar.jpg" width="100%" alt="北极熊"><br>北极熊</a></td><td align="center" width="20%"><a href="game/creatures/beaver"><img src="game/creatures/beaver/preview/thumbs/beaver.jpg" width="100%" alt="河狸"><br>河狸</a></td></tr>
 </table>
 
-[查看全部 193 个](docs/catalog/creatures.md)
+[查看全部 219 个](docs/catalog/creatures.md)
 
 ### 建筑（276）
 
