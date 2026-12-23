@@ -1,0 +1,33 @@
+{
+  "name": "机械猫 Mech Cat",
+  "summary": "可 3D 打印的机械猫摆件，关节可摆姿势，带机械翅膀",
+  "platforms": [
+    "FDM 打印"
+  ],
+  "styles": [
+    "硬表面"
+  ],
+  "themes": [
+    "机械",
+    "科幻"
+  ],
+  "status": "未实物打印",
+  "license": "原创",
+  "cover": "preview/preview.png",
+  "backdrop": "#d9dbde",
+  "specs": {
+    "尺寸": "长约 16 厘米，高约 11 厘米",
+    "打印件": "48 个",
+    "材料": "PLA + PETG，约 52 克（不含支撑）",
+    "五金": "M2 螺丝 16 颗、螺母 16 颗"
+  },
+  "models": [
+    {
+      "id": "mech-cat",
+      "name": "机械猫",
+      "file": "preview/mech-cat.glb",
+      "note": "由 STEP 转换，仅供预览；打印请用 3MF",
+      "orbit": "-40deg 70deg 88%"
+    }
+  ]
+}

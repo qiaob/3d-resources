@@ -1,0 +1,49 @@
+{
+  "name": "月塔城堡 Moon Castle",
+  "summary": "手绘风童话城堡，建在岩石岛上，含两级 LOD 和碰撞体",
+  "platforms": [
+    "手机"
+  ],
+  "styles": [
+    "手绘",
+    "低多边形"
+  ],
+  "themes": [
+    "童话",
+    "建筑"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "原创",
+  "cover": "preview/preview.jpg",
+  "backdrop": "#a9d3dc",
+  "specs": {
+    "占地": "95 × 127 米",
+    "材质": "7 个",
+    "贴图": "最大 1024",
+    "碰撞体": "35 个凸包"
+  },
+  "models": [
+    {
+      "id": "moon-castle",
+      "name": "月塔城堡 近景",
+      "file": "model/MoonCastle_LOD0.glb",
+      "note": "LOD0",
+      "orbit": "-32deg 68deg 72%"
+    },
+    {
+      "id": "moon-castle-lod1",
+      "name": "月塔城堡 远景",
+      "file": "model/MoonCastle_LOD1.glb",
+      "note": "LOD1",
+      "orbit": "-32deg 68deg 72%"
+    },
+    {
+      "id": "moon-castle-collision",
+      "name": "月塔城堡 碰撞体",
+      "file": "model/MoonCastle_Collision.glb",
+      "note": "只用于碰撞，不显示",
+      "orbit": "-32deg 68deg 72%",
+      "exposure": 0.45
+    }
+  ]
+}

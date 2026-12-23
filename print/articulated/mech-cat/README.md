@@ -12,6 +12,7 @@
 | `model/mech-cat-print-plate-2-petg.3mf` | 打印第 2 盘：PETG 尾巴，已排版 |
 | `model/mech-cat.step` | 整体 CAD 文件，可继续编辑 |
 | `model/mech-cat-assembled.stl` | 组装好的整体外形，只供查看，不能直接打印成可动的 |
+| `preview/mech-cat.glb` | 素材库网页用的预览模型，由 STEP 转换，不用于打印 |
 | `source/` | Partdown 源文件，`main.asm.txt` 是总装，`build_it.tab.txt` 是组装步骤 |
 
 ## 规格

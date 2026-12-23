@@ -4,6 +4,7 @@
 *.blend binary
 *.usdz binary
 *.stl binary
+*.3mf binary
 *.hdr binary
 *.exr binary
 *.png binary

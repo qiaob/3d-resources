@@ -1,0 +1,69 @@
+{
+  "name": "栗栗 Lili",
+  "summary": "松鼠少女桌面宠物，带骨骼和动作，含 Baobox 适配版",
+  "platforms": [
+    "桌面宠物"
+  ],
+  "styles": [
+    "Q 版",
+    "卡通渲染"
+  ],
+  "themes": [
+    "动物",
+    "日常"
+  ],
+  "status": "可用",
+  "license": "原创",
+  "cover": "preview/preview.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "骨骼": "57 根",
+    "动作": "17 段",
+    "适配": "Baobox"
+  },
+  "models": [
+    {
+      "id": "lili",
+      "name": "栗栗",
+      "file": "apps/baobox/lili/model.glb",
+      "note": "预览用的是 Baobox 版，通用版见 model/Lili.glb",
+      "animation": "Idle",
+      "orbit": "-25deg 80deg 105%"
+    },
+    {
+      "id": "lili-table",
+      "name": "桌子",
+      "file": "model/props/Table.glb",
+      "note": "栗栗的道具",
+      "category": "props"
+    },
+    {
+      "id": "lili-cushion",
+      "name": "坐垫",
+      "file": "model/props/Cushion.glb",
+      "note": "栗栗的道具",
+      "category": "props"
+    },
+    {
+      "id": "lili-cup",
+      "name": "水杯",
+      "file": "model/props/Cup.glb",
+      "note": "栗栗的道具",
+      "category": "props"
+    },
+    {
+      "id": "lili-spear",
+      "name": "红缨枪",
+      "file": "model/props/Spear.glb",
+      "note": "栗栗的道具",
+      "category": "props"
+    },
+    {
+      "id": "lili-acorn",
+      "name": "橡果",
+      "file": "model/props/Acorn.glb",
+      "note": "栗栗的道具",
+      "category": "props"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "中文名 English Name",
+  "summary": "一句话说明",
+  "platforms": ["手机"],
+  "styles": ["手绘"],
+  "themes": ["童话"],
+  "status": "草稿",
+  "license": "原创",
+  "cover": "preview/preview.jpg",
+  "backdrop": "#d9dbde",
+  "specs": { "尺寸": "" },
+  "models": [
+    { "id": "asset-id", "name": "模型名", "file": "model/Asset.glb", "note": "" }
+  ]
+}
