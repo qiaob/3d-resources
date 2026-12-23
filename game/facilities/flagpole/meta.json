@@ -1,0 +1,33 @@
+{
+  "name": "旗杆 Flagpole",
+  "summary": "旗杆和飘扬的旗子，原创图案，可换色",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城市",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flagpole.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.77 × 高 5.10 × 深 0.90 m",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "flagpole",
+      "name": "旗杆",
+      "file": "model/Flagpole.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

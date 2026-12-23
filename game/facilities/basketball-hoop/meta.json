@@ -1,0 +1,33 @@
+{
+  "name": "篮球架 Basketball Hoop",
+  "summary": "户外篮球架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/basketball-hoop.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.80 × 高 3.95 × 深 2.09 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "basketball-hoop",
+      "name": "篮球架",
+      "file": "model/BasketballHoop.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

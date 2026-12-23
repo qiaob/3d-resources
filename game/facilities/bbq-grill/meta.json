@@ -1,0 +1,33 @@
+{
+  "name": "烧烤架 BBQ Grill",
+  "summary": "圆形炭烤炉，烤着肉串",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "露营",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bbq-grill.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 82.0 × 高 90.4 × 深 62.3 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "bbq-grill",
+      "name": "烧烤架",
+      "file": "model/BbqGrill.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

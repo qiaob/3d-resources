@@ -1,0 +1,33 @@
+{
+  "name": "木路标 Wooden Signpost",
+  "summary": "指向三个方向的木头路标",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wooden-signpost.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 114.0 × 高 210.4 × 深 43.5 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "wooden-signpost",
+      "name": "木路标",
+      "file": "model/WoodenSignpost.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

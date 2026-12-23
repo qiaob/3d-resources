@@ -1,0 +1,33 @@
+{
+  "name": "复古路灯 Vintage Street Lamp",
+  "summary": "欧式双头复古路灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城市",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/vintage-lamp.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.11 × 高 3.00 × 深 0.40 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "vintage-lamp",
+      "name": "复古路灯",
+      "file": "model/VintageLamp.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

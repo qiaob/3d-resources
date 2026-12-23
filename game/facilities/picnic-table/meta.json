@@ -1,0 +1,33 @@
+{
+  "name": "野餐桌 Picnic Table",
+  "summary": "带长凳的木制野餐桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "城市",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/picnic-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 180.0 × 高 77.5 × 深 163.7 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "picnic-table",
+      "name": "野餐桌",
+      "file": "model/PicnicTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

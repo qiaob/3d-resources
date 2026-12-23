@@ -1,0 +1,33 @@
+{
+  "name": "沙滩椅 Beach Chair",
+  "summary": "木架帆布躺椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海滩",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beach-chair.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 62.0 × 高 95.1 × 深 116.9 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "beach-chair",
+      "name": "沙滩椅",
+      "file": "model/BeachChair.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

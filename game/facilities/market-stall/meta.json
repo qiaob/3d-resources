@@ -1,0 +1,33 @@
+{
+  "name": "市集摊位 Market Stall",
+  "summary": "条纹棚顶的集市摊位，摆着蔬果筐",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/market-stall.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 212.8 × 高 221.8 × 深 137.7 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "market-stall",
+      "name": "市集摊位",
+      "file": "model/MarketStall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

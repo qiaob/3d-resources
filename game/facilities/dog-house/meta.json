@@ -1,0 +1,33 @@
+{
+  "name": "狗屋 Dog House",
+  "summary": "红顶小狗屋，带食盆",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/dog-house.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 123.0 × 高 98.4 × 深 135.4 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "dog-house",
+      "name": "狗屋",
+      "file": "model/DogHouse.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

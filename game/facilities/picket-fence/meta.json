@@ -1,0 +1,33 @@
+{
+  "name": "白色尖桩栅栏 Picket Fence",
+  "summary": "花园白色尖桩栅栏，可拼接",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "农场"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/picket-fence.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 203.0 × 高 92.0 × 深 10.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "picket-fence",
+      "name": "白色尖桩栅栏",
+      "file": "model/PicketFence.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

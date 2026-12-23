@@ -1,0 +1,33 @@
+{
+  "name": "木码头 Wooden Dock",
+  "summary": "伸向水面的木栈桥，可拼接",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "水边",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wooden-dock.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 115.0 × 深 149.1 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "wooden-dock",
+      "name": "木码头",
+      "file": "model/WoodenDock.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

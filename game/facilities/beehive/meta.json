@@ -1,0 +1,33 @@
+{
+  "name": "蜂箱 Beehive",
+  "summary": "双层木蜂箱，有几只蜜蜂",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beehive.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 64.9 × 高 84.1 × 深 68.7 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "beehive",
+      "name": "蜂箱",
+      "file": "model/Beehive.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
