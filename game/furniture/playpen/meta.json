@@ -1,0 +1,33 @@
+{
+  "name": "围栏 Playpen",
+  "summary": "彩色儿童围栏",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "儿童"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/playpen.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 125.5 × 高 58.0 × 深 112.0 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "playpen",
+      "name": "围栏",
+      "file": "model/Playpen.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

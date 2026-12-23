@@ -1,0 +1,33 @@
+{
+  "name": "玄关桌 Console Table",
+  "summary": "细长玄关桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "客厅"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/console-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 110.0 × 高 123.2 × 深 34.7 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "console-table",
+      "name": "玄关桌",
+      "file": "model/ConsoleTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

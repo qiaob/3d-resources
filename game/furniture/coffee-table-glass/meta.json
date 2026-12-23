@@ -1,0 +1,33 @@
+{
+  "name": "玻璃茶几 Glass Coffee Table",
+  "summary": "圆角玻璃茶几",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家具",
+    "客厅"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/coffee-table-glass.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 110.0 × 高 55.7 × 深 60.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "coffee-table-glass",
+      "name": "玻璃茶几",
+      "file": "model/CoffeeTableGlass.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
