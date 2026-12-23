@@ -1,0 +1,33 @@
+{
+  "name": "瑜伽垫 Yoga Mat",
+  "summary": "半卷的瑜伽垫和水瓶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/yoga-mat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 75.8 × 高 20.7 × 深 110.3 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "yoga-mat",
+      "name": "瑜伽垫",
+      "file": "model/YogaMat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

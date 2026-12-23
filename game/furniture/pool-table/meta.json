@@ -1,0 +1,33 @@
+{
+  "name": "台球桌 Pool Table",
+  "summary": "绿呢台球桌，摆好球",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pool-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.42 × 高 0.96 × 深 3.03 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "pool-table",
+      "name": "台球桌",
+      "file": "model/PoolTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

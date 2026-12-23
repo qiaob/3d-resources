@@ -1,0 +1,33 @@
+{
+  "name": "街机 Arcade Machine",
+  "summary": "原创画面复古街机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "玩具",
+    "家具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/arcade-machine.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 72.0 × 高 186.0 × 深 78.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "arcade-machine",
+      "name": "街机",
+      "file": "model/ArcadeMachine.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

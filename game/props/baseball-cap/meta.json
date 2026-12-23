@@ -1,0 +1,33 @@
+{
+  "name": "棒球帽 Baseball Cap",
+  "summary": "蓝色棒球帽",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "装备"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/baseball-cap.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.5 × 高 14.7 × 深 30.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "baseball-cap",
+      "name": "棒球帽",
+      "file": "model/BaseballCap.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

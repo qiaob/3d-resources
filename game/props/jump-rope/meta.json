@@ -1,0 +1,33 @@
+{
+  "name": "跳绳 Jump Rope",
+  "summary": "木柄跳绳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/jump-rope.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 36.7 × 高 2.8 × 深 43.6 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "jump-rope",
+      "name": "跳绳",
+      "file": "model/JumpRope.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

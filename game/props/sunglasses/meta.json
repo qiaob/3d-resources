@@ -1,0 +1,33 @@
+{
+  "name": "墨镜 Sunglasses",
+  "summary": "黑框墨镜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "装备"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sunglasses.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 16.4 × 高 4.2 × 深 13.3 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "sunglasses",
+      "name": "墨镜",
+      "file": "model/Sunglasses.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

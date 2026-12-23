@@ -1,0 +1,33 @@
+{
+  "name": "猫耳发箍 Cat Ear Headband",
+  "summary": "猫耳发箍",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "装备"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cat-ears.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 21.2 × 高 17.1 × 深 3.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "cat-ears",
+      "name": "猫耳发箍",
+      "file": "model/CatEars.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

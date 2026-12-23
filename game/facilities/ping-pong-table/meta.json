@@ -1,0 +1,33 @@
+{
+  "name": "乒乓球桌 Ping Pong Table",
+  "summary": "标准尺寸乒乓球桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ping-pong-table.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 173.9 × 高 92.0 × 深 274.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "ping-pong-table",
+      "name": "乒乓球桌",
+      "file": "model/PingPongTable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

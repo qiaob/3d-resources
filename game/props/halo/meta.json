@@ -1,0 +1,33 @@
+{
+  "name": "天使光环 Halo",
+  "summary": "发光的天使光环",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/halo.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 22.2 × 高 2.2 × 深 22.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "halo",
+      "name": "天使光环",
+      "file": "model/Halo.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

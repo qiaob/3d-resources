@@ -6,16 +6,16 @@ sys.path.append(str(Path(__file__).resolve().parents[1]/'produce'))
 from kit import REG,Item
 import numpy as np
 ROOT=Path(__file__).resolve().parents[2]
-for m in('weapons','furniture','plants','street','pickups','household','structures','food','vehicles','themes','scifi','extras'):
+for m in('weapons','furniture','plants','street','pickups','household','structures','food','vehicles','themes','scifi','wear','extras'):
     if (Path(__file__).parent/f'{m}.py').exists(): importlib.import_module(m)
 camel=lambda i:''.join(w.capitalize() for w in i.split('-'))
 ORI=dict(base='底面中心，放在地面或桌面上即可',grip='握把中心，方便直接挂到手上；刃尖朝 +Y',center='物体中心',wall='背面中心，贴墙放；正面朝 +Z',hang='顶部挂点，向下悬挂',grid='模块中心的底部，按 2 m 网格摆放即可对齐',floor='模块中心，可走的表面在 y=0，按 2 m 网格摆放',hinge='合页一侧的底部，绕 Y 轴旋转即可开关',pivot='转轴中心，绕 Z 轴摆动',pipe='管道中心线交点，端口在 ±0.5 m 处',corner='墙角（左上角），向右下展开')
 def make(i):
     r=REG[i]; k=Item(); r['fn'](k)
     if r['origin']=='wall':
-        a=np.concatenate([m.v for m in k.p]); o=np.array([-(a[:,0].min()+a[:,0].max())/2,-(a[:,1].min()+a[:,1].max())/2,-a[:,2].min()]); k.p=[m.at(*o) for m in k.p]; k.h={q:[v+o for v in x] for q,x in k.h.items()}
+        a=np.concatenate([m.v for m in k.p]); o=np.array([-(a[:,0].min()+a[:,0].max())/2,-(a[:,1].min()+a[:,1].max())/2,-a[:,2].min()]); k.p=[m.at(*o) for m in k.p]; k.h={q:[v+o for v in x] for q,x in k.h.items()}; k.parts={q:v+o for q,v in k.parts.items()}
     if r['origin']=='hang':
-        a=np.concatenate([m.v for m in k.p]); o=np.array([0,-a[:,1].max(),0]); k.p=[m.at(*o) for m in k.p]; k.h={q:[v+o for v in x] for q,x in k.h.items()}
+        a=np.concatenate([m.v for m in k.p]); o=np.array([0,-a[:,1].max(),0]); k.p=[m.at(*o) for m in k.p]; k.h={q:[v+o for v in x] for q,x in k.h.items()}; k.parts={q:v+o for q,v in k.parts.items()}
     b=k.build(camel(i),'base' if r['origin']=='base' else 'keep',**r['kw']); return k,b
 def pack(i):
     from collision import hull,glb

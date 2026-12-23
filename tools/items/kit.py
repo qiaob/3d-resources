@@ -76,8 +76,9 @@ def lathe(prof,c,n=20,cols=None,sq=1.):
         for j in range(n):
             k=(j+1)%n; t=[rows[i][j],rows[i][k],rows[i+1][k],rows[i+1][j]]; t=[x for a,x in enumerate(t) if x!=t[a-1]]
             if len(set(t))>2: f.append(tuple(t));cc.append(q)
-    if prof[0][0]>1e-6: f.append(tuple(rows[0][::-1]));cc.append(cols[0] if cols else c)
-    if prof[-1][0]>1e-6: f.append(tuple(rows[-1]));cc.append(cols[-1] if cols else c)
+    shut=abs(prof[0][0]-prof[-1][0])+abs(prof[0][1]-prof[-1][1])<1e-9  # 截面首尾相接时是空心的，不封口
+    if prof[0][0]>1e-6 and not shut: f.append(tuple(rows[0][::-1]));cc.append(cols[0] if cols else c)
+    if prof[-1][0]>1e-6 and not shut: f.append(tuple(rows[-1]));cc.append(cols[-1] if cols else c)
     return M(v,f,cc)
 def cyl(r,h,c,r2=None,n=20,b=None,base=True):
     r2=r if r2 is None else r2; b=min(r,r2,h)*.14 if b is None else b; hi=tone(c,.22)
@@ -238,6 +239,7 @@ def write(name,P,N,uv,G,PO,piv,im):
         J['materials'].append(m); mats[k]=len(J['materials'])-1; return mats[k]
     J['nodes']=[];J['scenes'][0]['nodes']=[]
     for q,T in G.items():
+        if not T['vs']: continue  # 全部网格都属于可动部件
         vs=np.array(T['vs']); mp=np.zeros(len(P),int); mp[vs]=np.arange(len(vs)); o=piv.get(q,np.zeros(3)); it='<u2' if len(vs)<65535 else '<u4'; ix=lambda t:acc(mp[np.array(t)].astype(it).reshape(-1),'SCALAR',t=34963); nm=name+(f'_{q}' if q else '')
         at=dict(POSITION=acc(f4(P[vs]-o),'VEC3',1),NORMAL=acc(f4(N[vs]),'VEC3'),TEXCOORD_0=acc(f4(uv[vs]),'VEC2')); pr=[dict(attributes=at,indices=ix(T[k]),material=mat(k)) for k in'oeg' if T[k]]
         J['meshes'].append(dict(name=nm,primitives=pr)); a=len(J['nodes']); J['nodes'].append(dict(name=nm,mesh=len(J['meshes'])-1)); J['scenes'][0]['nodes'].append(a)

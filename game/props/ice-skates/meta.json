@@ -1,0 +1,33 @@
+{
+  "name": "冰鞋 Ice Skates",
+  "summary": "白色花样冰鞋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "运动"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ice-skates.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 23.1 × 高 25.0 × 深 25.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "ice-skates",
+      "name": "冰鞋",
+      "file": "model/IceSkates.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

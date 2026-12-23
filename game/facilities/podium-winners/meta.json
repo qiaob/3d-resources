@@ -1,0 +1,33 @@
+{
+  "name": "领奖台 Winners Podium",
+  "summary": "一二三名领奖台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "道具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/podium-winners.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 255.0 × 高 62.5 × 深 76.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "podium-winners",
+      "name": "领奖台",
+      "file": "model/PodiumWinners.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
