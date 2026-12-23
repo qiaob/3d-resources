@@ -1,0 +1,33 @@
+{
+  "name": "伐木斧 Woodcutting Axe",
+  "summary": "砍树用的斧头",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "工具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tool-axe-wood.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 16.6 × 高 76.1 × 深 3.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "tool-axe-wood",
+      "name": "伐木斧",
+      "file": "model/ToolAxeWood.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

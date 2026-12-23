@@ -1,0 +1,33 @@
+{
+  "name": "羽毛 Feathers",
+  "summary": "几根彩色羽毛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/feathers.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 25.6 × 高 6.6 × 深 29.7 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "feathers",
+      "name": "羽毛",
+      "file": "model/Feathers.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "木板堆 Plank Stack",
+  "summary": "码好的木板",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/planks-stack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 56.0 × 高 17.9 × 深 100.3 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "planks-stack",
+      "name": "木板堆",
+      "file": "model/PlanksStack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

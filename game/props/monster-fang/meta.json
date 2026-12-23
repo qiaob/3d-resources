@@ -1,0 +1,33 @@
+{
+  "name": "怪物獠牙 Monster Fang",
+  "summary": "一颗弯獠牙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/monster-fang.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 13.0 × 高 16.7 × 深 7.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "monster-fang",
+      "name": "怪物獠牙",
+      "file": "model/MonsterFang.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

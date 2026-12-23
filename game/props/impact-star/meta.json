@@ -1,0 +1,33 @@
+{
+  "name": "打击特效 Impact Burst",
+  "summary": "漫画式打击爆炸星",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "标记",
+    "关卡"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/impact-star.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 70.9 × 高 69.8 × 深 7.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "impact-star",
+      "name": "打击特效",
+      "file": "model/ImpactStar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

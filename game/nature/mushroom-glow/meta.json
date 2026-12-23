@@ -1,0 +1,33 @@
+{
+  "name": "发光蘑菇 Glowing Mushrooms",
+  "summary": "夜里发光的蓝蘑菇，可采集",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mushroom-glow.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 23.8 × 高 21.3 × 深 22.3 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "mushroom-glow",
+      "name": "发光蘑菇",
+      "file": "model/MushroomGlow.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
