@@ -1,0 +1,33 @@
+{
+  "name": "茶壶屋 Teapot House",
+  "summary": "茶壶形状的童话小屋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "童话"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/teapot-house.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.49 × 高 3.86 × 深 4.10 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "teapot-house",
+      "name": "茶壶屋",
+      "file": "model/TeapotHouse.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

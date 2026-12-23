@@ -1,0 +1,33 @@
+{
+  "name": "英雄雕像广场 Hero Statue Plaza",
+  "summary": "举剑英雄铜像",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "地标"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/statue-hero-monument.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.00 × 高 5.56 × 深 4.00 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "statue-hero-monument",
+      "name": "英雄雕像广场",
+      "file": "model/StatueHeroMonument.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "殖民地主基地 Colony Hub",
+  "summary": "六边形殖民主基地",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "科幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/space-colony-hub.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 8.96 × 高 4.60 × 深 8.24 m",
+    "碰撞体": "11 个凸包"
+  },
+  "models": [
+    {
+      "id": "space-colony-hub",
+      "name": "殖民地主基地",
+      "file": "model/SpaceColonyHub.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

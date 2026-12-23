@@ -1,0 +1,33 @@
+{
+  "name": "房车小屋 Trailer Home",
+  "summary": "带遮阳篷的房车住宅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "住宅"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/trailer-home.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.92 × 高 3.50 × 深 3.56 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "trailer-home",
+      "name": "房车小屋",
+      "file": "model/TrailerHome.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

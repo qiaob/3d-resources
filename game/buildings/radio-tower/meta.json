@@ -1,0 +1,33 @@
+{
+  "name": "广播塔 Broadcast Tower",
+  "summary": "红白相间的广播塔",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建筑",
+    "地标"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/radio-tower.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.39 × 高 14.86 × 深 2.39 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "radio-tower",
+      "name": "广播塔",
+      "file": "model/RadioTower.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
