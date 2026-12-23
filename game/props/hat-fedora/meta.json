@@ -1,0 +1,33 @@
+{
+  "name": "软呢帽 Fedora",
+  "summary": "棕色软呢帽",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "帽子"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hat-fedora.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 31.8 × 高 10.8 × 深 35.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "hat-fedora",
+      "name": "软呢帽",
+      "file": "model/HatFedora.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

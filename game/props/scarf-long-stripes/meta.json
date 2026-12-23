@@ -1,0 +1,33 @@
+{
+  "name": "条纹长围巾 Striped Scarf",
+  "summary": "盘起来的长围巾",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "衣服"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scarf-long-stripes.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 34.4 × 高 17.5 × 深 37.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "scarf-long-stripes",
+      "name": "条纹长围巾",
+      "file": "model/ScarfLongStripes.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

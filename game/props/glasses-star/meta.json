@@ -1,0 +1,33 @@
+{
+  "name": "星星墨镜 Star Sunglasses",
+  "summary": "黄框星星墨镜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "眼镜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/glasses-star.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 15.4 × 高 7.0 × 深 14.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "glasses-star",
+      "name": "星星墨镜",
+      "file": "model/GlassesStar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

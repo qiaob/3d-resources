@@ -1,0 +1,33 @@
+{
+  "name": "爱心墨镜 Heart Sunglasses",
+  "summary": "粉框爱心墨镜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "眼镜"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/glasses-heart.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 14.5 × 高 5.9 × 深 14.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "glasses-heart",
+      "name": "爱心墨镜",
+      "file": "model/GlassesHeart.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

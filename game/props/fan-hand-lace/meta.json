@@ -1,0 +1,33 @@
+{
+  "name": "蕾丝折扇 Lace Hand Fan",
+  "summary": "蕾丝小折扇",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "配饰"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fan-hand-lace.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 32.2 × 高 19.2 × 深 2.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "fan-hand-lace",
+      "name": "蕾丝折扇",
+      "file": "model/FanHandLace.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

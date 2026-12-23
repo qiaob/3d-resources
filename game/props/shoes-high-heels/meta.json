@@ -1,0 +1,33 @@
+{
+  "name": "高跟鞋 High Heels",
+  "summary": "红色高跟鞋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "穿戴",
+    "鞋子"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shoes-high-heels.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 11.2 × 高 10.3 × 深 15.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "shoes-high-heels",
+      "name": "高跟鞋",
+      "file": "model/ShoesHighHeels.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
