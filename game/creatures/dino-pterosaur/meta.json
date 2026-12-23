@@ -1,0 +1,38 @@
+{
+  "name": "翼龙 Pterosaur",
+  "summary": "展翅滑翔的翼龙，5 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "恐龙"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 205.0 × 高 42.4 × 长 79.3 cm",
+    "骨骼": "11 根",
+    "动作": "飞、滑翔、向前飞、攻击、倒地",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "dino-pterosaur",
+      "name": "翼龙",
+      "file": "model/DinoPterosaur.glb",
+      "note": "",
+      "animation": "fly",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "河豚 Pufferfish",
+  "summary": "圆鼓鼓的带刺河豚，4 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "海洋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 28.4 × 高 23.3 × 长 24.3 cm",
+    "骨骼": "7 根",
+    "动作": "游、待机、鼓气、倒地",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "fish-puffer",
+      "name": "河豚",
+      "file": "model/FishPuffer.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "鸵鸟 Ostrich",
+  "summary": "长腿飞奔的鸵鸟，6 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 61.6 × 高 177.8 × 长 91.5 cm",
+    "骨骼": "17 根",
+    "动作": "待机、走、跑、吃、攻击、倒地",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "ostrich",
+      "name": "鸵鸟",
+      "file": "model/Ostrich.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}
