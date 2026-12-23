@@ -1,0 +1,33 @@
+{
+  "name": "现代浴室 Modern Bathroom",
+  "summary": "淋浴房、浴缸和浴室柜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "室内",
+    "卫浴"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-bathroom-spa.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.27 × 高 2.85 × 深 4.22 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-bathroom-spa",
+      "name": "现代浴室",
+      "file": "model/SceneBathroomSpa.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
