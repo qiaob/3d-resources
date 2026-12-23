@@ -1,0 +1,33 @@
+{
+  "name": "海滩假日 Beach Holiday",
+  "summary": "椰子树、阳伞和躺椅",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "海滩"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-beach.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.21 × 高 3.47 × 深 4.93 m",
+    "碰撞体": "12 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-beach",
+      "name": "海滩假日",
+      "file": "model/SceneBeach.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

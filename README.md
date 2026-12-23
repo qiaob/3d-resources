@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-1542-d9822b" alt="资源 1542"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-1569-d9822b" alt="模型 1569"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-1560-d9822b" alt="资源 1560"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-1587-d9822b" alt="模型 1587"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -37,10 +37,10 @@
 
 <!-- catalog:start -->
 
-### 场景、动作、可动模型
+### 动作、可动模型
 
 <table>
-<tr><td align="center" width="20%"><a href="game/scenes/moon-castle"><img src="game/scenes/moon-castle/preview/thumbs/moon-castle.jpg" width="100%" alt="月塔城堡"><br>月塔城堡</a></td><td align="center" width="20%"><a href="game/animations/human-motion"><img src="game/animations/human-motion/preview/thumbs/human-motion.jpg" width="100%" alt="人体动作库"><br>人体动作库</a></td><td align="center" width="20%"><a href="print/articulated/mech-cat"><img src="print/articulated/mech-cat/preview/thumbs/mech-cat.jpg" width="100%" alt="机械猫"><br>机械猫</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/animations/human-motion"><img src="game/animations/human-motion/preview/thumbs/human-motion.jpg" width="100%" alt="人体动作库"><br>人体动作库</a></td><td align="center" width="20%"><a href="print/articulated/mech-cat"><img src="print/articulated/mech-cat/preview/thumbs/mech-cat.jpg" width="100%" alt="机械猫"><br>机械猫</a></td></tr>
 </table>
 
 ### 角色（13）
@@ -135,6 +135,23 @@
 <tr><td align="center" width="20%"><a href="game/buildings/wall-plain-interior"><img src="game/buildings/wall-plain-interior/preview/thumbs/wall-plain-interior.jpg" width="100%" alt="白墙"><br>白墙</a></td><td align="center" width="20%"><a href="game/buildings/wall-shoji"><img src="game/buildings/wall-shoji/preview/thumbs/wall-shoji.jpg" width="100%" alt="障子墙"><br>障子墙</a></td><td align="center" width="20%"><a href="game/buildings/wall-subway-tile"><img src="game/buildings/wall-subway-tile/preview/thumbs/wall-subway-tile.jpg" width="100%" alt="地铁砖墙"><br>地铁砖墙</a></td><td align="center" width="20%"><a href="game/buildings/wall-wallpaper-floral"><img src="game/buildings/wall-wallpaper-floral/preview/thumbs/wall-wallpaper-floral.jpg" width="100%" alt="碎花墙纸墙"><br>碎花墙纸墙</a></td><td align="center" width="20%"><a href="game/buildings/wall-wallpaper-stripe"><img src="game/buildings/wall-wallpaper-stripe/preview/thumbs/wall-wallpaper-stripe.jpg" width="100%" alt="条纹墙纸墙"><br>条纹墙纸墙</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/buildings/wall-wood-panel"><img src="game/buildings/wall-wood-panel/preview/thumbs/wall-wood-panel.jpg" width="100%" alt="木饰面墙"><br>木饰面墙</a></td><td align="center" width="20%"><a href="game/buildings/watchtower-wood"><img src="game/buildings/watchtower-wood/preview/thumbs/watchtower-wood.jpg" width="100%" alt="木瞭望塔"><br>木瞭望塔</a></td><td align="center" width="20%"><a href="game/buildings/windmill-dutch"><img src="game/buildings/windmill-dutch/preview/thumbs/windmill-dutch.jpg" width="100%" alt="风车磨坊"><br>风车磨坊</a></td><td align="center" width="20%"><a href="game/buildings/window-round"><img src="game/buildings/window-round/preview/thumbs/window-round.jpg" width="100%" alt="圆窗"><br>圆窗</a></td><td align="center" width="20%"><a href="game/buildings/window-shutter"><img src="game/buildings/window-shutter/preview/thumbs/window-shutter.jpg" width="100%" alt="百叶窗"><br>百叶窗</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/buildings/witch-hut"><img src="game/buildings/witch-hut/preview/thumbs/witch-hut.jpg" width="100%" alt="女巫小屋"><br>女巫小屋</a></td></tr>
+</table>
+
+</details>
+
+### 场景（19）
+
+<table>
+<tr><td align="center" width="20%"><a href="game/scenes/moon-castle"><img src="game/scenes/moon-castle/preview/thumbs/moon-castle.jpg" width="100%" alt="月塔城堡"><br>月塔城堡</a></td><td align="center" width="20%"><a href="game/scenes/scene-bathroom"><img src="game/scenes/scene-bathroom/preview/thumbs/scene-bathroom.jpg" width="100%" alt="浴室"><br>浴室</a></td><td align="center" width="20%"><a href="game/scenes/scene-beach"><img src="game/scenes/scene-beach/preview/thumbs/scene-beach.jpg" width="100%" alt="海滩假日"><br>海滩假日</a></td><td align="center" width="20%"><a href="game/scenes/scene-bedroom"><img src="game/scenes/scene-bedroom/preview/thumbs/scene-bedroom.jpg" width="100%" alt="温馨卧室"><br>温馨卧室</a></td><td align="center" width="20%"><a href="game/scenes/scene-campsite"><img src="game/scenes/scene-campsite/preview/thumbs/scene-campsite.jpg" width="100%" alt="林间营地"><br>林间营地</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/scenes/scene-classroom"><img src="game/scenes/scene-classroom/preview/thumbs/scene-classroom.jpg" width="100%" alt="小学教室"><br>小学教室</a></td><td align="center" width="20%"><a href="game/scenes/scene-farm"><img src="game/scenes/scene-farm/preview/thumbs/scene-farm.jpg" width="100%" alt="农场一角"><br>农场一角</a></td><td align="center" width="20%"><a href="game/scenes/scene-forge"><img src="game/scenes/scene-forge/preview/thumbs/scene-forge.jpg" width="100%" alt="铁匠工坊"><br>铁匠工坊</a></td><td align="center" width="20%"><a href="game/scenes/scene-graveyard"><img src="game/scenes/scene-graveyard/preview/thumbs/scene-graveyard.jpg" width="100%" alt="万圣墓园"><br>万圣墓园</a></td><td align="center" width="20%"><a href="game/scenes/scene-hospital"><img src="game/scenes/scene-hospital/preview/thumbs/scene-hospital.jpg" width="100%" alt="病房"><br>病房</a></td></tr>
+</table>
+
+<details>
+<summary>展开其余 9 个</summary>
+
+<table>
+<tr><td align="center" width="20%"><a href="game/scenes/scene-kitchen"><img src="game/scenes/scene-kitchen/preview/thumbs/scene-kitchen.jpg" width="100%" alt="家庭厨房"><br>家庭厨房</a></td><td align="center" width="20%"><a href="game/scenes/scene-living-room"><img src="game/scenes/scene-living-room/preview/thumbs/scene-living-room.jpg" width="100%" alt="现代客厅"><br>现代客厅</a></td><td align="center" width="20%"><a href="game/scenes/scene-playground"><img src="game/scenes/scene-playground/preview/thumbs/scene-playground.jpg" width="100%" alt="儿童乐园"><br>儿童乐园</a></td><td align="center" width="20%"><a href="game/scenes/scene-spaceship-bridge"><img src="game/scenes/scene-spaceship-bridge/preview/thumbs/scene-spaceship-bridge.jpg" width="100%" alt="飞船舰桥"><br>飞船舰桥</a></td><td align="center" width="20%"><a href="game/scenes/scene-street-corner"><img src="game/scenes/scene-street-corner/preview/thumbs/scene-street-corner.jpg" width="100%" alt="街角咖啡座"><br>街角咖啡座</a></td></tr>
+<tr><td align="center" width="20%"><a href="game/scenes/scene-study"><img src="game/scenes/scene-study/preview/thumbs/scene-study.jpg" width="100%" alt="图书馆角落"><br>图书馆角落</a></td><td align="center" width="20%"><a href="game/scenes/scene-tavern"><img src="game/scenes/scene-tavern/preview/thumbs/scene-tavern.jpg" width="100%" alt="冒险者酒馆"><br>冒险者酒馆</a></td><td align="center" width="20%"><a href="game/scenes/scene-witch-room"><img src="game/scenes/scene-witch-room/preview/thumbs/scene-witch-room.jpg" width="100%" alt="女巫小屋内景"><br>女巫小屋内景</a></td><td align="center" width="20%"><a href="game/scenes/scene-zen-garden"><img src="game/scenes/scene-zen-garden/preview/thumbs/scene-zen-garden.jpg" width="100%" alt="中式庭院"><br>中式庭院</a></td></tr>
 </table>
 
 </details>

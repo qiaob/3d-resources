@@ -1,0 +1,33 @@
+{
+  "name": "万圣墓园 Halloween Graveyard",
+  "summary": "墓碑、枯树和南瓜灯",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "万圣节"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-graveyard.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.66 × 高 2.55 × 深 4.40 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-graveyard",
+      "name": "万圣墓园",
+      "file": "model/SceneGraveyard.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

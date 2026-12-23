@@ -1,0 +1,33 @@
+{
+  "name": "中式庭院 Chinese Courtyard",
+  "summary": "月亮门、锦鲤池和盆景",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-zen-garden.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.77 × 高 3.48 × 深 5.29 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-zen-garden",
+      "name": "中式庭院",
+      "file": "model/SceneZenGarden.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
