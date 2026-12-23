@@ -1,0 +1,33 @@
+{
+  "name": "跨栏架 Hurdles",
+  "summary": "两只跨栏架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "运动"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hurdles.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 110.0 × 高 87.1 × 深 175.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "hurdles",
+      "name": "跨栏架",
+      "file": "model/Hurdles.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

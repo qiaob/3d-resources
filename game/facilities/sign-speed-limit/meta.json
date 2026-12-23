@@ -1,0 +1,33 @@
+{
+  "name": "限速标志 Speed Limit Sign",
+  "summary": "限速 40 圆牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "街道"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sign-speed-limit.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 60.0 × 高 240.0 × 深 9.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "sign-speed-limit",
+      "name": "限速标志",
+      "file": "model/SignSpeedLimit.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

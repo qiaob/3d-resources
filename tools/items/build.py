@@ -6,7 +6,7 @@ sys.path.append(str(Path(__file__).resolve().parents[1]/'produce'))
 from kit import REG,Item
 import numpy as np
 ROOT=Path(__file__).resolve().parents[2]
-for m in('weapons','furniture','plants','street','pickups','household','structures','food','vehicles','themes','scifi','wear','city','arms','materials','biomes','eastern','interiors','fantasy','frontier','food2','rooms','scenes','flora','wheels','leisure','arcade','armory','tilesets','season','houses','scenes2','living','furn2','garden','relics','extras'):
+for m in('weapons','furniture','plants','street','pickups','household','structures','food','vehicles','themes','scifi','wear','city','arms','materials','biomes','eastern','interiors','fantasy','frontier','food2','rooms','scenes','flora','wheels','leisure','arcade','armory','tilesets','season','houses','scenes2','living','furn2','garden','relics','civic','extras'):
     if (Path(__file__).parent/f'{m}.py').exists(): importlib.import_module(m)
 camel=lambda i:''.join(w.capitalize() for w in i.split('-'))
 ORI=dict(keep='场景中心的地面',base='底面中心，放在地面或桌面上即可',grip='握把中心，方便直接挂到手上；刃尖朝 +Y',center='物体中心',wall='背面中心，贴墙放；正面朝 +Z',hang='顶部挂点，向下悬挂',grid='模块中心的底部，按 2 m 网格摆放即可对齐',floor='模块中心，可走的表面在 y=0，按 2 m 网格摆放',hinge='合页一侧的底部，绕 Y 轴旋转即可开关',pivot='转轴中心，绕 Z 轴摆动',pipe='管道中心线交点，端口在 ±0.5 m 处',corner='墙角（左上角），向右下展开')

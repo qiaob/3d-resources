@@ -1,0 +1,33 @@
+{
+  "name": "医院导诊台 Hospital Reception",
+  "summary": "弧形导诊台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "医院"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hospital-reception.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.32 × 高 1.31 × 深 1.29 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "hospital-reception",
+      "name": "医院导诊台",
+      "file": "model/HospitalReception.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

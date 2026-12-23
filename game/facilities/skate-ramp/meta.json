@@ -1,0 +1,33 @@
+{
+  "name": "滑板坡道 Skate Ramp",
+  "summary": "四分之一滑板坡",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "运动"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/skate-ramp.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 240.0 × 高 202.0 × 深 240.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "skate-ramp",
+      "name": "滑板坡道",
+      "file": "model/SkateRamp.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

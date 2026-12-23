@@ -1,0 +1,33 @@
+{
+  "name": "篮球半场 Basketball Half Court",
+  "summary": "画好线的篮球半场地面",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "公共",
+    "运动"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/basketball-court.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 8.00 × 高 0.09 × 深 7.00 m",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "basketball-court",
+      "name": "篮球半场",
+      "file": "model/BasketballCourt.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
