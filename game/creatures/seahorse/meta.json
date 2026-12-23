@@ -1,0 +1,38 @@
+{
+  "name": "海马 Seahorse",
+  "summary": "卷尾巴的海马，5 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "海洋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 9.2 × 高 32.6 × 长 15.0 cm",
+    "骨骼": "10 根",
+    "动作": "游、待机、快速游、攻击、倒地",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "seahorse",
+      "name": "海马",
+      "file": "model/Seahorse.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}
