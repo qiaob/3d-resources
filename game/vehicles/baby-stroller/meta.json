@@ -1,0 +1,33 @@
+{
+  "name": "婴儿车 Baby Stroller",
+  "summary": "带遮篷的婴儿车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "代步"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/baby-stroller.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 56.3 × 高 104.0 × 深 98.5 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "baby-stroller",
+      "name": "婴儿车",
+      "file": "model/BabyStroller.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

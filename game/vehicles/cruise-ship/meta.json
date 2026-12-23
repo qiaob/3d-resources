@@ -1,0 +1,33 @@
+{
+  "name": "邮轮 Cruise Ship",
+  "summary": "多层甲板小邮轮",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "海洋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cruise-ship.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.03 × 高 5.25 × 深 11.78 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "cruise-ship",
+      "name": "邮轮",
+      "file": "model/CruiseShip.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "战斗机 Fighter Jet",
+  "summary": "双尾喷气战斗机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "军事"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fighter-jet.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.80 × 高 3.06 × 深 9.46 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "fighter-jet",
+      "name": "战斗机",
+      "file": "model/FighterJet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
