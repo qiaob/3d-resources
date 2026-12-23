@@ -1,0 +1,33 @@
+{
+  "name": "水晶花 Crystal Flower",
+  "summary": "晶莹的水晶花",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "奇异"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/plant-crystal-flower.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 25.9 × 高 64.9 × 深 27.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "plant-crystal-flower",
+      "name": "水晶花",
+      "file": "model/PlantCrystalFlower.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

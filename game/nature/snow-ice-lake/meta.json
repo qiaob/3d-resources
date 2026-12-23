@@ -1,0 +1,33 @@
+{
+  "name": "冰湖地块 Frozen Lake Tile",
+  "summary": "有裂纹的冰面",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "雪地"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/snow-ice-lake.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 27.8 × 深 200.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "snow-ice-lake",
+      "name": "冰湖地块",
+      "file": "model/SnowIceLake.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "雪砖堆 Snow Bricks",
+  "summary": "码好的雪砖",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "雪地"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/snow-igloo-blocks.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 130.0 × 高 64.0 × 深 26.0 cm",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "snow-igloo-blocks",
+      "name": "雪砖堆",
+      "file": "model/SnowIglooBlocks.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

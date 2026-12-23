@@ -1,0 +1,33 @@
+{
+  "name": "笑脸石 Smiling Stone",
+  "summary": "带笑脸的圆石头",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "岩石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rock-face-stone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 91.8 × 高 77.3 × 深 88.3 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "rock-face-stone",
+      "name": "笑脸石",
+      "file": "model/RockFaceStone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

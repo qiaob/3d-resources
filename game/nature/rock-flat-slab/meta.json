@@ -1,0 +1,33 @@
+{
+  "name": "扁石板 Flat Rock",
+  "summary": "可以坐的扁平大石",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "岩石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rock-flat-slab.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 196.4 × 高 42.1 × 深 132.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "rock-flat-slab",
+      "name": "扁石板",
+      "file": "model/RockFlatSlab.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

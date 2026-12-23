@@ -1,0 +1,33 @@
+{
+  "name": "水仙花 Daffodils",
+  "summary": "黄色喇叭水仙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花草"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flowers-daffodil.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 74.4 × 高 44.9 × 深 87.8 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "flowers-daffodil",
+      "name": "水仙花",
+      "file": "model/FlowersDaffodil.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "水晶晶洞 Geode Rock",
+  "summary": "裂开露出紫晶的岩石",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "岩石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rock-crystal-geode.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 139.6 × 高 131.9 × 深 98.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "rock-crystal-geode",
+      "name": "水晶晶洞",
+      "file": "model/RockCrystalGeode.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
