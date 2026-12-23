@@ -1,0 +1,33 @@
+{
+  "name": "树池座椅 Tree Pit Bench",
+  "summary": "围着大树的圆形座椅树池",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花坛"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flower-bed-tree-pit.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.50 × 高 3.41 × 深 2.21 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "flower-bed-tree-pit",
+      "name": "树池座椅",
+      "file": "model/FlowerBedTreePit.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

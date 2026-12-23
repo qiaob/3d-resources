@@ -1,0 +1,33 @@
+{
+  "name": "低面数雪松 Low-poly Snow Fir",
+  "summary": "顶着雪的低面数松树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "低多边形"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lowpoly-tree-snow.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 156.0 × 高 259.0 × 深 152.1 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "lowpoly-tree-snow",
+      "name": "低面数雪松",
+      "file": "model/LowpolyTreeSnow.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

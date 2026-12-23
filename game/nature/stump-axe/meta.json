@@ -1,0 +1,33 @@
+{
+  "name": "插斧树桩 Stump with Axe",
+  "summary": "插着斧头的树桩",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "木材"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stump-axe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 108.6 × 高 108.3 × 深 83.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "stump-axe",
+      "name": "插斧树桩",
+      "file": "model/StumpAxe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

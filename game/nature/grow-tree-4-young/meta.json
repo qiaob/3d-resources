@@ -1,0 +1,33 @@
+{
+  "name": "树苗·小树 Tree Stage 4 Young Tree",
+  "summary": "长出树冠的小树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "成长阶段"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-tree-4-young.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 123.2 × 高 195.9 × 深 112.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-tree-4-young",
+      "name": "树苗·小树",
+      "file": "model/GrowTree4Young.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "松树丛 Pine Cluster",
+  "summary": "五棵高低不同的松树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "树丛"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grove-pine-cluster.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.60 × 高 3.66 × 深 3.17 m",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "grove-pine-cluster",
+      "name": "松树丛",
+      "file": "model/GrovePineCluster.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

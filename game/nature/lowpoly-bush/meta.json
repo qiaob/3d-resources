@@ -1,0 +1,33 @@
+{
+  "name": "低面数灌木 Low-poly Bush",
+  "summary": "低面数灌木丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "低多边形"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lowpoly-bush.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 137.2 × 高 59.9 × 深 68.2 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "lowpoly-bush",
+      "name": "低面数灌木",
+      "file": "model/LowpolyBush.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

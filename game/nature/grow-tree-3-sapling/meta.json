@@ -1,0 +1,33 @@
+{
+  "name": "树苗·幼树 Tree Stage 3 Sapling",
+  "summary": "带支撑杆的幼树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "成长阶段"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-tree-3-sapling.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 65.3 × 高 99.2 × 深 60.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-tree-3-sapling",
+      "name": "树苗·幼树",
+      "file": "model/GrowTree3Sapling.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

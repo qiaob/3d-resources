@@ -1,0 +1,33 @@
+{
+  "name": "波浪花坛 Wavy Flower Bed",
+  "summary": "曲线边的彩带花坛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "花坛"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flower-bed-wave.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.00 × 高 0.35 × 深 1.54 m",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "flower-bed-wave",
+      "name": "波浪花坛",
+      "file": "model/FlowerBedWave.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

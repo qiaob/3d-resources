@@ -1,0 +1,33 @@
+{
+  "name": "中空倒木 Hollow Log",
+  "summary": "可钻过去的中空倒木",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "木材"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/log-hollow-moss.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 240.0 × 高 146.3 × 深 122.3 cm",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "log-hollow-moss",
+      "name": "中空倒木",
+      "file": "model/LogHollowMoss.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
