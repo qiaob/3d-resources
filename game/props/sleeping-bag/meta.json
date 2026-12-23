@@ -1,0 +1,33 @@
+{
+  "name": "睡袋 Sleeping Bag",
+  "summary": "摊开的橙色睡袋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "露营",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sleeping-bag.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 72.0 × 高 19.0 × 深 174.1 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "sleeping-bag",
+      "name": "睡袋",
+      "file": "model/SleepingBag.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

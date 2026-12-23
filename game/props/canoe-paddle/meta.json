@@ -1,0 +1,33 @@
+{
+  "name": "船桨 Paddle",
+  "summary": "单叶木船桨",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "露营",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/canoe-paddle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 17.0 × 高 153.8 × 深 3.5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "canoe-paddle",
+      "name": "船桨",
+      "file": "model/CanoePaddle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

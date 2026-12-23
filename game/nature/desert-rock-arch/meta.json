@@ -1,0 +1,33 @@
+{
+  "name": "风蚀拱岩 Desert Rock Arch",
+  "summary": "沙漠里的天然石拱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "沙漠",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/desert-rock-arch.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.22 × 高 2.45 × 深 2.39 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "desert-rock-arch",
+      "name": "风蚀拱岩",
+      "file": "model/DesertRockArch.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

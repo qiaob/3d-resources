@@ -1,0 +1,33 @@
+{
+  "name": "海草 Seaweed",
+  "summary": "摇曳的海草丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/seaweed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 54.8 × 高 118.0 × 深 44.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "seaweed",
+      "name": "海草",
+      "file": "model/Seaweed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

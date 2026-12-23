@@ -1,0 +1,33 @@
+{
+  "name": "落叶堆 Leaf Pile",
+  "summary": "扫成堆的落叶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "秋天",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/leaf-pile.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 151.0 × 高 31.9 × 深 142.3 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "leaf-pile",
+      "name": "落叶堆",
+      "file": "model/LeafPile.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

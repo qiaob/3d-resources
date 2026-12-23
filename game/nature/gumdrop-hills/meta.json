@@ -1,0 +1,33 @@
+{
+  "name": "软糖山 Gumdrop Hills",
+  "summary": "彩色软糖小丘",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "糖果",
+    "童话"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/gumdrop-hills.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 191.3 × 高 56.6 × 深 122.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "gumdrop-hills",
+      "name": "软糖山",
+      "file": "model/GumdropHills.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "沉船残骸 Shipwreck",
+  "summary": "半埋的船骨和宝箱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sunken-treasure.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.05 × 高 1.10 × 深 2.75 m",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "sunken-treasure",
+      "name": "沉船残骸",
+      "file": "model/SunkenTreasure.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "沼泽枯树 Swamp Tree",
+  "summary": "垂着藤蔓的沼泽怪树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "沼泽",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/swamp-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.21 × 高 3.17 × 深 1.96 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "swamp-tree",
+      "name": "沼泽枯树",
+      "file": "model/SwampTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

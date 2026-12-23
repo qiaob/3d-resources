@@ -1,0 +1,33 @@
+{
+  "name": "石笋 Stalagmites",
+  "summary": "地面石笋群",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "洞穴",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stalagmites.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 98.2 × 高 130.0 × 深 96.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "stalagmites",
+      "name": "石笋",
+      "file": "model/Stalagmites.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

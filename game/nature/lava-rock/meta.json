@@ -1,0 +1,33 @@
+{
+  "name": "熔岩石 Lava Rock",
+  "summary": "裂缝发光的岩石",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "火山",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lava-rock.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 91.5 × 高 46.4 × 深 90.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "lava-rock",
+      "name": "熔岩石",
+      "file": "model/LavaRock.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
