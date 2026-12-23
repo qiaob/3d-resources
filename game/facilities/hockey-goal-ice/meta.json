@@ -1,0 +1,33 @@
+{
+  "name": "冰球球门 Ice Hockey Goal",
+  "summary": "红框冰球门",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/hockey-goal-ice.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 191.0 × 高 125.5 × 深 100.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "hockey-goal-ice",
+      "name": "冰球球门",
+      "file": "model/HockeyGoalIce.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

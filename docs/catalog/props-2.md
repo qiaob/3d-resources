@@ -1,11 +1,15 @@
 # 道具（第 2 页，共 3 页）
 
-共 1074 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1078 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 1 页](props.md) · [第 3 页](props-3.md)
 
 | 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|--:|---|---|
+| <a href="../../game/props/incense-burner"><img src="../../game/props/incense-burner/preview/thumbs/incense-burner.jpg" width="120" alt="香炉"></a> | [香炉](../../game/props/incense-burner) | 卡通渲染 | 3,152 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/ingot-copper"><img src="../../game/props/ingot-copper/preview/thumbs/ingot-copper.jpg" width="120" alt="铜锭"></a> | [铜锭](../../game/props/ingot-copper) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/ingot-gold"><img src="../../game/props/ingot-gold/preview/thumbs/ingot-gold.jpg" width="120" alt="金锭"></a> | [金锭](../../game/props/ingot-gold) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/ingot-iron"><img src="../../game/props/ingot-iron/preview/thumbs/ingot-iron.jpg" width="120" alt="铁锭"></a> | [铁锭](../../game/props/ingot-iron) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/ingot-mithril"><img src="../../game/props/ingot-mithril/preview/thumbs/ingot-mithril.jpg" width="120" alt="秘银锭"></a> | [秘银锭](../../game/props/ingot-mithril) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/ingot-obsidian"><img src="../../game/props/ingot-obsidian/preview/thumbs/ingot-obsidian.jpg" width="120" alt="黑曜锭"></a> | [黑曜锭](../../game/props/ingot-obsidian) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/ingot-silver"><img src="../../game/props/ingot-silver/preview/thumbs/ingot-silver.jpg" width="120" alt="银锭"></a> | [银锭](../../game/props/ingot-silver) | 卡通渲染 | 48 | FBX / GLB | 可用，未在引擎实测 |
@@ -502,7 +506,3 @@
 | <a href="../../game/props/token-pawns"><img src="../../game/props/token-pawns/preview/thumbs/token-pawns.jpg" width="120" alt="棋子小人"></a> | [棋子小人](../../game/props/token-pawns) | 卡通渲染 | 3,048 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/tool-axe-wood"><img src="../../game/props/tool-axe-wood/preview/thumbs/tool-axe-wood.jpg" width="120" alt="伐木斧"></a> | [伐木斧](../../game/props/tool-axe-wood) | 卡通渲染 | 884 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/tool-butterfly-net"><img src="../../game/props/tool-butterfly-net/preview/thumbs/tool-butterfly-net.jpg" width="120" alt="捕虫网"></a> | [捕虫网](../../game/props/tool-butterfly-net) | 卡通渲染 | 4,920 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/tool-hoe"><img src="../../game/props/tool-hoe/preview/thumbs/tool-hoe.jpg" width="120" alt="锄头"></a> | [锄头](../../game/props/tool-hoe) | 卡通渲染 | 360 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/tool-pickaxe"><img src="../../game/props/tool-pickaxe/preview/thumbs/tool-pickaxe.jpg" width="120" alt="镐"></a> | [镐](../../game/props/tool-pickaxe) | 卡通渲染 | 1,080 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/tool-sickle"><img src="../../game/props/tool-sickle/preview/thumbs/tool-sickle.jpg" width="120" alt="小镰刀"></a> | [小镰刀](../../game/props/tool-sickle) | 卡通渲染 | 884 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/toolbox"><img src="../../game/props/toolbox/preview/thumbs/toolbox.jpg" width="120" alt="工具箱"></a> | [工具箱](../../game/props/toolbox) | 卡通渲染 | 912 | FBX / GLB | 可用，未在引擎实测 |

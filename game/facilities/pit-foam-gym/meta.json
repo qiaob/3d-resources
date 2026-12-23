@@ -1,0 +1,33 @@
+{
+  "name": "海绵池 Foam Pit",
+  "summary": "装满彩色海绵块的池子",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pit-foam-gym.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 220.0 × 高 56.2 × 深 196.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "pit-foam-gym",
+      "name": "海绵池",
+      "file": "model/PitFoamGym.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,11 +1,15 @@
 # 道具（第 3 页，共 3 页）
 
-共 1074 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1078 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 1 页](props.md) · [第 2 页](props-2.md)
 
 | 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|--:|---|---|
+| <a href="../../game/props/tool-hoe"><img src="../../game/props/tool-hoe/preview/thumbs/tool-hoe.jpg" width="120" alt="锄头"></a> | [锄头](../../game/props/tool-hoe) | 卡通渲染 | 360 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/tool-pickaxe"><img src="../../game/props/tool-pickaxe/preview/thumbs/tool-pickaxe.jpg" width="120" alt="镐"></a> | [镐](../../game/props/tool-pickaxe) | 卡通渲染 | 1,080 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/tool-sickle"><img src="../../game/props/tool-sickle/preview/thumbs/tool-sickle.jpg" width="120" alt="小镰刀"></a> | [小镰刀](../../game/props/tool-sickle) | 卡通渲染 | 884 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/toolbox"><img src="../../game/props/toolbox/preview/thumbs/toolbox.jpg" width="120" alt="工具箱"></a> | [工具箱](../../game/props/toolbox) | 卡通渲染 | 912 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/toothbrush-cup"><img src="../../game/props/toothbrush-cup/preview/thumbs/toothbrush-cup.jpg" width="120" alt="牙刷杯"></a> | [牙刷杯](../../game/props/toothbrush-cup) | 卡通渲染 | 1,084 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/top-hat"><img src="../../game/props/top-hat/preview/thumbs/top-hat.jpg" width="120" alt="高礼帽"></a> | [高礼帽](../../game/props/top-hat) | 卡通渲染 | 948 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/torch"><img src="../../game/props/torch/preview/thumbs/torch.jpg" width="120" alt="火把"></a> | [火把](../../game/props/torch) | 卡通渲染 | 1,368 | FBX / GLB | 可用，未在引擎实测 |

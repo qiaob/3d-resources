@@ -1,0 +1,33 @@
+{
+  "name": "橄榄球门柱 Rugby Posts",
+  "summary": "H 形门柱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rugby-posts.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.13 × 高 5.50 × 深 0.34 m",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "rugby-posts",
+      "name": "橄榄球门柱",
+      "file": "model/RugbyPosts.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

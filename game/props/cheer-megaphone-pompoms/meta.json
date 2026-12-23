@@ -1,0 +1,33 @@
+{
+  "name": "啦啦队道具 Cheer Set",
+  "summary": "扩音筒和彩球",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/cheer-megaphone-pompoms.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 82.2 × 高 33.7 × 深 30.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "cheer-megaphone-pompoms",
+      "name": "啦啦队道具",
+      "file": "model/CheerMegaphonePompoms.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "条纹摊位帐篷 Striped Fair Tent",
+  "summary": "尖顶条纹小帐篷",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "游乐园",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fair-tent-striped-small.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.24 × 高 3.80 × 深 3.24 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "fair-tent-striped-small",
+      "name": "条纹摊位帐篷",
+      "file": "model/FairTentStripedSmall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "高尔夫果岭 Golf Green",
+  "summary": "带旗杆和球洞的果岭",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/golf-hole-green.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 298.3 × 高 168.0 × 深 265.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "golf-hole-green",
+      "name": "高尔夫果岭",
+      "file": "model/GolfHoleGreen.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

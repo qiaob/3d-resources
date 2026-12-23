@@ -1,6 +1,6 @@
 # 自然
 
-共 279 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 280 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -126,6 +126,7 @@
 | <a href="../../game/nature/giant-mushroom"><img src="../../game/nature/giant-mushroom/preview/thumbs/giant-mushroom.jpg" width="120" alt="巨型蘑菇"></a> | [巨型蘑菇](../../game/nature/giant-mushroom) | 卡通渲染 | 4,048 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/ginkgo-tree"><img src="../../game/nature/ginkgo-tree/preview/thumbs/ginkgo-tree.jpg" width="120" alt="银杏树"></a> | [银杏树](../../game/nature/ginkgo-tree) | 卡通渲染 | 8,728 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/gold-ore"><img src="../../game/nature/gold-ore/preview/thumbs/gold-ore.jpg" width="120" alt="金矿石"></a> | [金矿石](../../game/nature/gold-ore) | 卡通渲染 | 2,088 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/golf-hole-green"><img src="../../game/nature/golf-hole-green/preview/thumbs/golf-hole-green.jpg" width="120" alt="高尔夫果岭"></a> | [高尔夫果岭](../../game/nature/golf-hole-green) | 卡通渲染 | 3,192 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/grass-pampas"><img src="../../game/nature/grass-pampas/preview/thumbs/grass-pampas.jpg" width="120" alt="蒲苇"></a> | [蒲苇](../../game/nature/grass-pampas) | 卡通渲染 | 3,968 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/grass-tile"><img src="../../game/nature/grass-tile/preview/thumbs/grass-tile.jpg" width="120" alt="草坪块"></a> | [草坪块](../../game/nature/grass-tile) | 卡通渲染 | 8,880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/grass-tuft"><img src="../../game/nature/grass-tuft/preview/thumbs/grass-tuft.jpg" width="120" alt="草丛"></a> | [草丛](../../game/nature/grass-tuft) | 卡通渲染 | 2,912 | FBX / GLB | 可用，未在引擎实测 |

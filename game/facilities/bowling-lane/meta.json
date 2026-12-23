@@ -1,0 +1,33 @@
+{
+  "name": "保龄球道 Bowling Lane",
+  "summary": "球道与十个球瓶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动",
+    "娱乐"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bowling-lane.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.50 × 高 0.51 × 深 6.09 m",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "bowling-lane",
+      "name": "保龄球道",
+      "file": "model/BowlingLane.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
