@@ -11,7 +11,7 @@
 | 位置 | 内容 |
 |---|---|
 | `apps/baobox/lili/` | [Baobox](https://github.com/qiaob/baobox_mac) 适配版：`pet.json` + `model.glb` |
-| `model/` | 通用版：GLB、FBX、Blender 源文件，`props/` 是单独的静态道具，另有动作与表情说明 |
+| `model/` | 通用版：GLB、FBX、Blender 源文件，另有动作与表情说明 |
 | `source/` | 生成模型和动作的 Python 脚本 |
 
 ## 在 Baobox 里使用
@@ -27,13 +27,23 @@
 
 走和跑是原地动作，位移由程序控制。
 
+## 道具
+
+主模型里已自带全部道具，播放对应动作会自动出现。需要单独使用时，各有独立资源：
+
+- [桌子](../../props/low-table)
+- [坐垫](../../props/seat-cushion)
+- [水杯](../../props/mug)
+- [红缨枪](../../props/red-tassel-spear)
+- [橡果](../../props/acorn)
+
 ## 重新生成
 
 ```sh
 cd source
 pip install numpy scipy pillow cairocffi bpy
 python tex.py              # 贴图
-python export.py           # 通用版 -> out/
+python export.py           # 通用版 -> out/，道具 -> out/props/
 python export.py baobox    # Baobox 版 -> baobox/lili/model.glb
 python conv.py             # out/Lili.glb -> FBX / Blend
 ```

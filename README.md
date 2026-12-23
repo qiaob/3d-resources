@@ -15,11 +15,11 @@
 | 预览 | 模型 | 分类 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|---|---|---|---|
 | <a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili.jpg" width="140"></a> | [栗栗](game/characters/lili) | 角色 | Q 版、卡通渲染 | 63,380 | BLEND / FBX / GLB | 可用 |
-| <a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili-table.jpg" width="140"></a> | [桌子](game/characters/lili)<br>属于 栗栗 | 道具 | Q 版、卡通渲染 | 2,352 | BLEND / FBX / GLB | 可用 |
-| <a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili-cushion.jpg" width="140"></a> | [坐垫](game/characters/lili)<br>属于 栗栗 | 道具 | Q 版、卡通渲染 | 2,688 | BLEND / FBX / GLB | 可用 |
-| <a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili-cup.jpg" width="140"></a> | [水杯](game/characters/lili)<br>属于 栗栗 | 道具 | Q 版、卡通渲染 | 1,440 | BLEND / FBX / GLB | 可用 |
-| <a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili-spear.jpg" width="140"></a> | [红缨枪](game/characters/lili)<br>属于 栗栗 | 道具 | Q 版、卡通渲染 | 5,944 | BLEND / FBX / GLB | 可用 |
-| <a href="game/characters/lili"><img src="game/characters/lili/preview/thumbs/lili-acorn.jpg" width="140"></a> | [橡果](game/characters/lili)<br>属于 栗栗 | 道具 | Q 版、卡通渲染 | 1,492 | BLEND / FBX / GLB | 可用 |
+| <a href="game/props/acorn"><img src="game/props/acorn/preview/thumbs/acorn.jpg" width="140"></a> | [橡果](game/props/acorn) | 道具 | Q 版、卡通渲染 | 1,492 | BLEND / FBX / GLB | 可用，未在引擎实测 |
+| <a href="game/props/low-table"><img src="game/props/low-table/preview/thumbs/low-table.jpg" width="140"></a> | [桌子](game/props/low-table) | 道具 | Q 版、卡通渲染 | 2,352 | BLEND / FBX / GLB | 可用，未在引擎实测 |
+| <a href="game/props/mug"><img src="game/props/mug/preview/thumbs/mug.jpg" width="140"></a> | [水杯](game/props/mug) | 道具 | Q 版、卡通渲染 | 1,440 | BLEND / FBX / GLB | 可用，未在引擎实测 |
+| <a href="game/props/red-tassel-spear"><img src="game/props/red-tassel-spear/preview/thumbs/red-tassel-spear.jpg" width="140"></a> | [红缨枪](game/props/red-tassel-spear) | 道具 | Q 版、卡通渲染 | 5,944 | BLEND / FBX / GLB | 可用，未在引擎实测 |
+| <a href="game/props/seat-cushion"><img src="game/props/seat-cushion/preview/thumbs/seat-cushion.jpg" width="140"></a> | [坐垫](game/props/seat-cushion) | 道具 | Q 版、卡通渲染 | 2,688 | BLEND / FBX / GLB | 可用，未在引擎实测 |
 | <a href="game/scenes/moon-castle"><img src="game/scenes/moon-castle/preview/thumbs/moon-castle.jpg" width="140"></a> | [月塔城堡 近景](game/scenes/moon-castle)<br>属于 月塔城堡 | 场景 | 手绘、低多边形 | 23,944 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="game/scenes/moon-castle"><img src="game/scenes/moon-castle/preview/thumbs/moon-castle-lod1.jpg" width="140"></a> | [月塔城堡 远景](game/scenes/moon-castle)<br>属于 月塔城堡 | 场景 | 手绘、低多边形 | 10,046 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="game/scenes/moon-castle"><img src="game/scenes/moon-castle/preview/thumbs/moon-castle-collision.jpg" width="140"></a> | [月塔城堡 碰撞体](game/scenes/moon-castle)<br>属于 月塔城堡 | 场景 | 手绘、低多边形 | 1,042 | FBX / GLB | 可用，未在引擎实测 |

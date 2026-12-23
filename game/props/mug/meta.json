@@ -1,0 +1,29 @@
+{
+  "name": "水杯 Mug",
+  "summary": "带把手的马克杯，里面有水面",
+  "platforms": [
+    "桌面宠物"
+  ],
+  "styles": [
+    "Q 版",
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mug.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "尺寸": "宽 9.0 × 高 5.9 × 深 6.5 cm"
+  },
+  "models": [
+    {
+      "id": "mug",
+      "name": "水杯",
+      "file": "model/Mug.glb",
+      "note": ""
+    }
+  ]
+}

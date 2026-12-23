@@ -1,0 +1,29 @@
+{
+  "name": "红缨枪 Red Tassel Spear",
+  "summary": "红色枪杆、钢枪头、红缨，枪尖朝 +Y",
+  "platforms": [
+    "桌面宠物"
+  ],
+  "styles": [
+    "Q 版",
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/red-tassel-spear.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "尺寸": "宽 9.1 × 高 101.6 × 深 9.1 cm"
+  },
+  "models": [
+    {
+      "id": "red-tassel-spear",
+      "name": "红缨枪",
+      "file": "model/RedTasselSpear.glb",
+      "note": ""
+    }
+  ]
+}

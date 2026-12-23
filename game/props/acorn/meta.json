@@ -1,0 +1,29 @@
+{
+  "name": "橡果 Acorn",
+  "summary": "带帽子和果柄的橡果",
+  "platforms": [
+    "桌面宠物"
+  ],
+  "styles": [
+    "Q 版",
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/acorn.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "尺寸": "宽 8.4 × 高 11.2 × 深 8.4 cm"
+  },
+  "models": [
+    {
+      "id": "acorn",
+      "name": "橡果",
+      "file": "model/Acorn.glb",
+      "note": ""
+    }
+  ]
+}

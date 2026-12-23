@@ -1,0 +1,29 @@
+{
+  "name": "坐垫 Seat Cushion",
+  "summary": "方形坐垫，四角带金色小扣",
+  "platforms": [
+    "桌面宠物"
+  ],
+  "styles": [
+    "Q 版",
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/seat-cushion.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "尺寸": "宽 31.6 × 高 4.0 × 深 31.6 cm"
+  },
+  "models": [
+    {
+      "id": "seat-cushion",
+      "name": "坐垫",
+      "file": "model/SeatCushion.glb",
+      "note": ""
+    }
+  ]
+}

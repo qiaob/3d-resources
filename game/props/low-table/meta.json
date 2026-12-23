@@ -1,0 +1,29 @@
+{
+  "name": "桌子 Low Table",
+  "summary": "圆角矮桌，适合席地而坐",
+  "platforms": [
+    "桌面宠物"
+  ],
+  "styles": [
+    "Q 版",
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/low-table.jpg",
+  "backdrop": "#f1dcc0",
+  "specs": {
+    "尺寸": "宽 50.0 × 高 18.3 × 深 30.0 cm"
+  },
+  "models": [
+    {
+      "id": "low-table",
+      "name": "桌子",
+      "file": "model/LowTable.glb",
+      "note": ""
+    }
+  ]
+}
