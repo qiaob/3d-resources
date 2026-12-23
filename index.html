@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8"><title>3D 素材库</title>
-<meta name="claude:search" content="3D 模型素材库：一张列出全部模型的表格，点一行就能在上方的查看器里旋转、缩放、播放动作。可以按用途、风格筛选和搜索，显示三角面、格式、状态和文件列表。">
+<meta name="claude:search" content="3D 模型素材库：一张列出全部模型的表格，点一行就能在上方的查看器里旋转、缩放、播放动作。可以按分类、用途、风格筛选和搜索，显示三角面、格式、状态和文件列表。">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#f2f2f2);--dim:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#d9d9d9,#333);--sel:light-dark(#111,#f2f2f2);--on:light-dark(#fff,#111);--red:light-dark(#d4002a,#ff5a72)}
@@ -42,7 +42,7 @@ dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 18px;mar
 @media(max-width:1250px){.wide{display:none}}
 @media(max-width:899px){#lib{padding:14px 16px 60px}.row{flex-wrap:nowrap;overflow-x:auto;margin-right:-16px;padding-right:16px}.row button{flex:none}td img{width:88px;height:66px}}
 </style>
-<section id="lib"><div id="bar"><input id="q" type="search" placeholder="搜索名称、风格、题材" aria-label="搜索"><div class="row" id="use" aria-label="用途"></div><div class="row" id="style" aria-label="风格"></div><p id="n" role="status"></p></div>
+<section id="lib"><div id="bar"><input id="q" type="search" placeholder="搜索名称、风格、题材" aria-label="搜索"><div class="row" id="cat" aria-label="分类"></div><div class="row" id="use" aria-label="用途"></div><div class="row" id="style" aria-label="风格"></div><p id="n" role="status"></p></div>
 <table><thead><tr><th>预览</th><th>模型</th><th>用途</th><th class="wide">风格</th><th class="wide">三角面</th></tr></thead><tbody id="rows"></tbody></table>
 <section id="info" hidden></section></section></main>
 <script>/* 贴图改用 <img> 解码，避免受限环境拦截 blob 请求 */self.createImageBitmap=undefined</script>
@@ -50,14 +50,15 @@ dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 18px;mar
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),mb=b=>b>1e6?(b/1e6).toFixed(1)+' MB':Math.ceil(b/1e3)+' KB';
 const REPO='https://github.com/qiaob/3d-resources/blob/main/';
-let all=[],cur=null,mv=null,use='全部',sty='全部';
+let all=[],cur=null,mv=null,use='全部',sty='全部',cat='全部';
 const spinOK=!matchMedia('(prefers-reduced-motion:reduce)').matches;let spin=spinOK;
 const has3D=(()=>{try{return !!document.createElement('canvas').getContext('webgl2')}catch{return false}})();
 /* 预览区偏窄时拉远镜头，避免宽模型两侧被裁 */
 const orbit=m=>{const v=$('view');return v.clientWidth<v.clientHeight*1.05?m.orbit.replace(/(\d+)%$/,(_,n)=>Math.max(+n,105)+'%'):m.orbit};
-const chips=(id,list,get,set)=>{$(id).innerHTML=['全部',...list].map(x=>`<button type="button" aria-pressed="${x===get()}">${esc(x==='全部'?(id==='use'?'全部用途':'全部风格'):x)}</button>`).join('');[...$(id).children].forEach((b,i)=>b.onclick=()=>{set(['全部',...list][i]);chips(id,list,get,set);list_()})};
+const ALL={cat:'全部分类',use:'全部用途',style:'全部风格'};
+const chips=(id,list,get,set)=>{$(id).innerHTML=['全部',...list].map(x=>`<button type="button" aria-pressed="${x===get()}">${esc(x==='全部'?ALL[id]:id==='cat'?`${x} ${all.filter(m=>m.category===x).length}`:x)}</button>`).join('');[...$(id).children].forEach((b,i)=>b.onclick=()=>{set(['全部',...list][i]);chips(id,list,get,set);list_()})};
 const list_=()=>{const q=$('q').value.trim().toLowerCase();
- const r=all.filter(m=>(use==='全部'||m.use===use)&&(sty==='全部'||m.styles.includes(sty))&&(!q||[m.name,m.asset,m.note,m.category,m.summary,...m.styles,...m.themes,...m.platforms,...m.formats].join(' ').toLowerCase().includes(q)));
+ const r=all.filter(m=>(cat==='全部'||m.category===cat)&&(use==='全部'||m.use===use)&&(sty==='全部'||m.styles.includes(sty))&&(!q||[m.name,m.asset,m.note,m.category,m.summary,...m.styles,...m.themes,...m.platforms,...m.formats].join(' ').toLowerCase().includes(q)));
  $('n').textContent=r.length?`${r.length} 个模型`:'没有符合条件的模型，换个词或清除筛选试试';
  $('rows').innerHTML=r.map(m=>`<tr data-id="${esc(m.id)}" aria-selected="${m===cur}"><td><img src="${esc(m.thumb)}" alt="" loading="lazy" width="104" height="78"></td><td><button type="button" class="open">${esc(m.name)}</button><small>${esc(m.note||m.summary)}</small></td><td class="use">${esc(m.use)}<small>${esc(m.category)}</small></td><td class="wide">${m.styles.map(esc).join('、')}</td><td class="wide num">${m.triangles.toLocaleString()}</td></tr>`).join('')};
 const show=(m,push)=>{cur=m;document.querySelectorAll('#rows tr').forEach(t=>t.setAttribute('aria-selected',t.dataset.id===m.id));
@@ -78,5 +79,6 @@ const info=m=>{const S={风格:m.styles.join('、'),题材:m.themes.join('、'),
  $('info').hidden=false;$('info').innerHTML=`<h2>${esc(m.asset)}</h2><p>${esc(m.summary)}</p><dl>${Object.entries(S).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><ul id="files">${m.files.map(f=>`<li><a href="${REPO+f.path.split('/').map(encodeURIComponent).join('/')}" target="_blank" rel="noopener">${esc(f.path.slice(m.dir.length+1))}</a><span>${mb(f.size)}</span></li>`).join('')}</ul>`};
 $('rows').onclick=e=>{const t=e.target.closest('tr');if(t)show(all.find(m=>m.id===t.dataset.id),true)};$('q').oninput=list_;
 const hash=()=>all.find(m=>m.id===location.hash.slice(1));addEventListener('hashchange',()=>{const m=hash();if(m&&m!==cur)show(m)});
-fetch('catalog.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{all=d;const u=k=>[...new Set(d.flatMap(m=>m[k]))];chips('use',u('use'),()=>use,x=>use=x);chips('style',u('styles'),()=>sty,x=>sty=x);cur=hash()||all[0];list_();show(cur)}).catch(()=>{$('msg').textContent='清单没有载入。本地查看请先在仓库目录运行 python3 -m http.server，再打开 http://localhost:8000'});
+/* no-cache：每次都向服务器确认清单有没有更新，避免一直显示旧清单 */
+fetch('catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{all=d;const u=k=>[...new Set(d.flatMap(m=>m[k]))];const cs=[...new Set(d.map(m=>m.category))];chips('cat',cs,()=>cat,x=>cat=x);chips('use',u('use'),()=>use,x=>use=x);chips('style',u('styles'),()=>sty,x=>sty=x);cur=hash()||all[0];list_();show(cur)}).catch(()=>{$('msg').textContent='清单没有载入。本地查看请先在仓库目录运行 python3 -m http.server，再打开 http://localhost:8000'});
 }</script></body></html>
