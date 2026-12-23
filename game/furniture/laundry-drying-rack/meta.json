@@ -1,0 +1,33 @@
+{
+  "name": "晾衣架 Drying Rack",
+  "summary": "挂着衣服的折叠晾衣架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "卫浴"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/laundry-drying-rack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 108.4 × 高 103.5 × 深 92.3 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "laundry-drying-rack",
+      "name": "晾衣架",
+      "file": "model/LaundryDryingRack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "门垫 Welcome Mat",
+  "summary": "写着 HELLO 的门垫",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/welcome-mat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 75.0 × 高 1.9 × 深 45.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "welcome-mat",
+      "name": "门垫",
+      "file": "model/WelcomeMat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

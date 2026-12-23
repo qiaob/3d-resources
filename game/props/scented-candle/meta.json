@@ -1,0 +1,33 @@
+{
+  "name": "香薰蜡烛 Scented Candle",
+  "summary": "玻璃罐香薰蜡烛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "洗护"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scented-candle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.4 × 高 9.4 × 深 7.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "scented-candle",
+      "name": "香薰蜡烛",
+      "file": "model/ScentedCandle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

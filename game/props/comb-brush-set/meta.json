@@ -1,0 +1,33 @@
+{
+  "name": "梳子套装 Comb and Brush",
+  "summary": "气垫梳和排梳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "洗护"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/comb-brush-set.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 18.4 × 高 4.8 × 深 22.4 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "comb-brush-set",
+      "name": "梳子套装",
+      "file": "model/CombBrushSet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

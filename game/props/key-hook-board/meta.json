@@ -1,0 +1,33 @@
+{
+  "name": "钥匙挂板 Key Hook Board",
+  "summary": "挂着钥匙的木板",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/key-hook-board.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 32.0 × 高 14.4 × 深 5.1 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "key-hook-board",
+      "name": "钥匙挂板",
+      "file": "model/KeyHookBoard.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

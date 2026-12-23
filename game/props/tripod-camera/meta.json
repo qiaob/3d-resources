@@ -1,0 +1,33 @@
+{
+  "name": "相机三脚架 Camera on Tripod",
+  "summary": "三脚架上的相机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "家居",
+    "数码"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tripod-camera.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 64.0 × 高 139.8 × 深 55.7 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "tripod-camera",
+      "name": "相机三脚架",
+      "file": "model/TripodCamera.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
