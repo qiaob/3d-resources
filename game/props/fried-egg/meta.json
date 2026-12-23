@@ -1,0 +1,33 @@
+{
+  "name": "煎蛋 Fried Egg",
+  "summary": "单个煎蛋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fried-egg.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 11.8 × 高 2.8 × 深 10.9 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "fried-egg",
+      "name": "煎蛋",
+      "file": "model/FriedEgg.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

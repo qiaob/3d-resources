@@ -1,0 +1,33 @@
+{
+  "name": "烤火鸡 Roast Turkey",
+  "summary": "盘子上的整只烤鸡",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "食物",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/roast-turkey.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 40.0 × 高 17.0 × 深 33.7 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "roast-turkey",
+      "name": "烤火鸡",
+      "file": "model/RoastTurkey.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
