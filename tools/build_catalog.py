@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""读取各资源的 meta.json，生成 catalog.json 和 README 里的清单，并检查缺漏。只用标准库。"""
+"""读取各资源的 meta.json，生成 catalog.json、docs/catalog.md 和 README 里的徽章与预览，并检查缺漏。只用标准库。"""
 import json, struct, sys
 from pathlib import Path
+from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 USES = {'game': '游戏', 'print': '3D 打印'}
 CATS = {'characters': '角色', 'creatures': '生物', 'buildings': '建筑', 'scenes': '场景', 'props': '道具', 'vehicles': '载具',
@@ -54,17 +55,45 @@ ids = [r['id'] for r in rows]
 problems += [f'模型 id 重复：{i}' for i in sorted({i for i in ids if ids.count(i) > 1})]
 (ROOT / 'catalog.json').write_text('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False) for r in rows) + '\n]\n', 'utf8')
 
-out = []
+# 完整清单 docs/catalog.md
+n_assets = len({r['dir'] for r in rows})
+out = ['# 完整清单', '', f'共 {n_assets} 个资源、{len(rows)} 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。', '', '[返回首页](../README.md) · [在线预览](https://qiaob.github.io/3d-resources/)', '']
 for use in USES.values():
     R = [r for r in rows if r['use'] == use]
     if not R: continue
-    out += [f'### {use}', '', '| 预览 | 模型 | 分类 | 风格 | 三角面 | 格式 | 状态 |', '|---|---|---|---|---|---|---|']
+    out += [f'## {use}', '', '| 预览 | 模型 | 分类 | 风格 | 三角面 | 格式 | 状态 |', '|---|---|---|---|--:|---|---|']
     for r in R:
         sub = '' if r['name'] in r['asset'] else f'<br>属于 {r["asset"].split()[0]}'
-        out.append(f'| <a href="{r["dir"]}"><img src="{r["thumb"]}" width="140"></a> | [{r["name"]}]({r["dir"]}){sub} | {r["category"]} | {"、".join(r["styles"])} | {r["triangles"]:,} | {" / ".join(r["formats"])} | {r["status"]} |')
+        out.append(f'| <a href="../{r["dir"]}"><img src="../{r["thumb"]}" width="120" alt="{r["name"]}"></a> | [{r["name"]}](../{r["dir"]}){sub} | {r["category"]} | {"、".join(r["styles"])} | {r["triangles"]:,} | {" / ".join(r["formats"])} | {r["status"]} |')
     out.append('')
-p = ROOT / 'README.md'; s = p.read_text('utf8'); a, b = '<!-- catalog:start -->', '<!-- catalog:end -->'
-p.write_text(s[:s.index(a) + len(a)] + '\n\n' + '\n'.join(out) + '\n' + s[s.index(b):], 'utf8')
+(ROOT / 'docs' / 'catalog.md').write_text('\n'.join(out).rstrip() + '\n', 'utf8')
+
+# 首页：徽章和缩略图。每个资源一格，资源很少的分类合并成一组
+COLS = 5
+firsts = {}
+for r in rows: firsts.setdefault(r['dir'], r)
+groups = {}
+for r in firsts.values(): groups.setdefault(CATS[r['dir'].split('/')[1]], []).append(r)
+groups = {k: groups[k] for k in CATS.values() if k in groups}
+few = [k for k, v in groups.items() if len(v) < 3]
+if len(few) > 1:
+    merged = [r for k in few for r in groups.pop(k)]
+    groups = {'、'.join(few): merged, **groups}
+def cell(r):
+    name = r['asset'].split()[0]
+    return f'<td align="center" width="{100 // COLS}%"><a href="{r["dir"]}"><img src="{r["thumb"]}" width="100%" alt="{name}"><br>{name}</a></td>'
+grid = []
+for k, v in groups.items():
+    grid += [f'### {k}', '', '<table>']
+    for i in range(0, len(v), COLS): grid.append('<tr>' + ''.join(map(cell, v[i:i + COLS])) + '</tr>')
+    grid += ['</table>', '']
+badge = lambda label, value, color: f'<img src="https://img.shields.io/badge/{quote(label)}-{quote(value)}-{color}" alt="{label} {value}">'
+badges = [f'<a href="docs/catalog.md">{badge("资源", str(n_assets), "d9822b")}</a>', f'<a href="docs/catalog.md">{badge("模型", str(len(rows)), "d9822b")}</a>', badge('格式', 'GLB | FBX | STL | 3MF', '4a7c59'), f'<a href="LICENSE">{badge("协议", "MIT", "3b6ea5")}</a>']
+p = ROOT / 'README.md'; s = p.read_text('utf8')
+def put(s, key, body):
+    a, b = f'<!-- {key}:start -->', f'<!-- {key}:end -->'
+    return s[:s.index(a) + len(a)] + '\n' + body + '\n' + s[s.index(b):]
+s = put(s, 'badges', '\n'.join(badges)); s = put(s, 'catalog', '\n' + '\n'.join(grid)); p.write_text(s, 'utf8')
 print(f'{len({r["dir"] for r in rows})} 个资源，{len(rows)} 个模型')
 for x in problems: print('!', x)
 sys.exit(bool(problems))

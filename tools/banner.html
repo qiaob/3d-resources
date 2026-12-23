@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>banner</title><body style="margin:0"><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","jsm/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';import{GLTFLoader}from'jsm/loaders/GLTFLoader.js';
+const W=1600,H=640,L=new GLTFLoader(),s=new T.Scene(),bg='#f1dcc0';s.background=new T.Color(bg);
+s.add(new T.HemisphereLight('#fff','#ffe2cc',2.3));const d=new T.DirectionalLight('#fff',1.7);d.position.set(-2,4,3);d.castShadow=true;d.shadow.mapSize.set(2048,2048);Object.assign(d.shadow.camera,{left:-4,right:4,top:4,bottom:-4});d.shadow.radius=6;s.add(d);
+const fl=new T.Mesh(new T.PlaneGeometry(60,60),new T.ShadowMaterial({opacity:.16}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;s.add(fl);
+// 路径, 目标高度(米), x, z, 朝向, 动作, 时刻
+const f=n=>n.split('-').map(w=>w[0].toUpperCase()+w.slice(1)).join(''),F=(n,h,x,z,r=0)=>[`game/fruits/${n}/model/${f(n)}.glb`,h,x,z,r],V=(n,h,x,z,r=0)=>[`game/vegetables/${n}/model/${f(n)}.glb`,h,x,z,r];
+const items=[['game/scenes/moon-castle/model/MoonCastle_LOD0.glb',2.12,2.2,-1.9,-.45],['game/characters/lili/apps/baobox/lili/model.glb',1.12,.75,.35,-.1,'Wave',1],['print/articulated/mech-cat/preview/mech-cat.glb',.62,1.75,.55,-.6],
+F('pineapple',.74,-.12,-.05),F('watermelon',.40,.02,.62,.25),V('pumpkin',.40,2.62,.45),F('apple',.24,1.27,1.0),F('banana',.17,.62,1.12,.2),V('carrot',.17,2.2,1.12,.3),F('strawberry',.19,1.72,1.18),V('tomato',.22,2.98,.8),V('eggplant',.15,2.62,1.3,-.2),F('orange',.22,-.42,.55),V('broccoli',.42,3.05,.1)];
+for(const [u,h,x,z,r,a,t] of items){const g=await L.loadAsync('/'+u),o=g.scene;if(a){const m=new T.AnimationMixer(o);m.clipAction(T.AnimationClip.findByName(g.animations,a)).play();m.setTime(t)}
+ o.traverse(k=>{if(k.isMesh){k.castShadow=!/Outline/.test(k.name);k.frustumCulled=false}});const b=new T.Box3().setFromObject(o),z0=b.getSize(new T.Vector3()),c=b.getCenter(new T.Vector3()),k=h/z0.y;o.position.set(-c.x*k,-b.min.y*k,-c.z*k);o.scale.multiplyScalar(k);const p=new T.Group();p.add(o);p.position.set(x,0,z);p.rotation.y=r;s.add(p)}
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.setPixelRatio(1);r.setSize(W,H);document.body.append(r.domElement);
+const c=new T.PerspectiveCamera(22,W/H,.1,60);c.position.set(.55,1.35,6.9);c.lookAt(.55,.80,0);r.render(s,c);window.out=r.domElement.toDataURL('image/png')</script>

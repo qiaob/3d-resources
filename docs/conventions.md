@@ -87,7 +87,7 @@
 
 1. 建好文件夹，放入文件，复制模板填写 `README.md` 和 `meta.json`。外部下载的要写明来源和许可。
 2. `python tools/thumbs.py` 生成缩略图。
-3. `python tools/build_catalog.py` 更新 `catalog.json` 和首页清单，并检查缺漏。
+3. `python tools/build_catalog.py` 更新 `catalog.json`、[完整清单](catalog.md)和首页预览，并检查缺漏。
 
 单个文件不要超过 100 MB（GitHub 上限），超过的用 Git LFS。
 
@@ -95,5 +95,5 @@
 
 - 新资源在单独的分支上做，检查通过后再合并到 `main`。推送到 `main` 后，素材库网页会自动更新。
 - 一次提交只做一件事，说明写清收录或修改了什么。
-- 不要手改 `catalog.json` 和首页清单，它们由脚本生成。合并时有冲突，重新运行脚本即可。
+- 不要手改 `catalog.json`、`docs/catalog.md` 和首页的徽章、预览图，它们由脚本生成。合并时有冲突，重新运行脚本即可。
 - 不要提交密钥、个人信息和临时文件。

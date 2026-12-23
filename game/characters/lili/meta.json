@@ -12,7 +12,7 @@
     "动物",
     "日常"
   ],
-  "status": "可用",
+  "status": "可用，未在引擎实测",
   "license": "MIT",
   "cover": "preview/preview.jpg",
   "backdrop": "#f1dcc0",
