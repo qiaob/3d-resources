@@ -1,0 +1,33 @@
+{
+  "name": "滑翔机 Glider",
+  "summary": "白色长翼滑翔机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "航空"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/glider-plane.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 9.20 × 高 1.20 × 深 4.67 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "glider-plane",
+      "name": "滑翔机",
+      "file": "model/GliderPlane.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

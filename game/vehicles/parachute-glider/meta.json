@@ -1,0 +1,33 @@
+{
+  "name": "滑翔伞 Paraglider",
+  "summary": "彩虹滑翔伞",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "航空"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/parachute-glider.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.39 × 高 2.81 × 深 1.10 m",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "parachute-glider",
+      "name": "滑翔伞",
+      "file": "model/ParachuteGlider.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "天鹅脚踏船 Swan Pedal Boat",
+  "summary": "公园天鹅脚踏船",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "海洋"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pedal-swan-boat.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.83 × 高 2.00 × 深 3.16 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "pedal-swan-boat",
+      "name": "天鹅脚踏船",
+      "file": "model/PedalSwanBoat.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

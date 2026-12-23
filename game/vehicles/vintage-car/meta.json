@@ -1,0 +1,34 @@
+{
+  "name": "老爷车 Vintage Car",
+  "summary": "红色敞篷老爷车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "载具",
+    "城市"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/vintage-car.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.78 × 高 1.54 × 深 4.00 m",
+    "碰撞体": "11 个凸包",
+    "可动部件": "4 个"
+  },
+  "models": [
+    {
+      "id": "vintage-car",
+      "name": "老爷车",
+      "file": "model/VintageCar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
