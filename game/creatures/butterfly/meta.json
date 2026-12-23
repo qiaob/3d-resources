@@ -1,0 +1,38 @@
+{
+  "name": "蝴蝶 Butterfly",
+  "summary": "橙黑花纹蝴蝶，2 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 18.4 × 高 3.2 × 长 13.2 cm",
+    "骨骼": "4 根",
+    "动作": "飞、停歇",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "butterfly",
+      "name": "蝴蝶",
+      "file": "model/Butterfly.glb",
+      "note": "",
+      "animation": "fly",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}

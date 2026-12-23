@@ -1,0 +1,38 @@
+{
+  "name": "蜜蜂 Bee",
+  "summary": "圆滚滚的小蜜蜂，4 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "自然"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 15.1 × 高 9.7 × 长 16.0 cm",
+    "骨骼": "7 根",
+    "动作": "飞、向前飞、攻击、倒地",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "bee",
+      "name": "蜜蜂",
+      "file": "model/Bee.glb",
+      "note": "",
+      "animation": "fly",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}
