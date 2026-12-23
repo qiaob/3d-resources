@@ -1,0 +1,33 @@
+{
+  "name": "头戴耳机 Headphones",
+  "summary": "头戴式耳机",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "数码",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/headphones.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.7 × 高 19.5 × 深 8.4 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "headphones",
+      "name": "头戴耳机",
+      "file": "model/Headphones.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "大铁锅 Cauldron",
+  "summary": "架在火上的巫师大锅，冒着绿泡",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "厨房",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/stew-cauldron.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 77.0 × 高 86.2 × 深 64.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "stew-cauldron",
+      "name": "大铁锅",
+      "file": "model/StewCauldron.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

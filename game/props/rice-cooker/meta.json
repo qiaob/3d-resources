@@ -1,0 +1,33 @@
+{
+  "name": "电饭煲 Rice Cooker",
+  "summary": "圆角白色电饭煲",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "厨房",
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/rice-cooker.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 27.0 × 高 27.6 × 深 30.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "rice-cooker",
+      "name": "电饭煲",
+      "file": "model/RiceCooker.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

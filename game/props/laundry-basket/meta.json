@@ -1,0 +1,32 @@
+{
+  "name": "洗衣篮 Laundry Basket",
+  "summary": "藤编洗衣篮，装着衣服",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/laundry-basket.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 48.4 × 高 47.4 × 深 48.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "laundry-basket",
+      "name": "洗衣篮",
+      "file": "model/LaundryBasket.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

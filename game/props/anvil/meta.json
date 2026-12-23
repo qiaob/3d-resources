@@ -1,0 +1,33 @@
+{
+  "name": "铁砧 Anvil",
+  "summary": "架在木桩上的铁砧，放着小锤",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工具",
+    "奇幻"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/anvil.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 52.0 × 高 65.5 × 深 44.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "anvil",
+      "name": "铁砧",
+      "file": "model/Anvil.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

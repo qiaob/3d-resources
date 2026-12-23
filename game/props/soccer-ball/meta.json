@@ -1,0 +1,32 @@
+{
+  "name": "足球 Soccer Ball",
+  "summary": "黑白足球",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "运动"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/soccer-ball.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 22.4 × 高 22.4 × 深 22.4 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "soccer-ball",
+      "name": "足球",
+      "file": "model/SoccerBall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

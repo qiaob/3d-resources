@@ -1,0 +1,32 @@
+{
+  "name": "陀螺 Spinning Top",
+  "summary": "木陀螺",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "玩具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/spinning-top.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 8.6 × 高 10.2 × 深 8.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "spinning-top",
+      "name": "陀螺",
+      "file": "model/SpinningTop.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
