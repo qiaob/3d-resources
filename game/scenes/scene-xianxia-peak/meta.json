@@ -1,0 +1,33 @@
+{
+  "name": "仙山炼丹台 Immortal Alchemy Peak",
+  "summary": "玉阙云门、炼丹炉和悬剑",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "仙侠"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-xianxia-peak.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.41 × 高 3.97 × 深 5.20 m",
+    "碰撞体": "11 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-xianxia-peak",
+      "name": "仙山炼丹台",
+      "file": "model/SceneXianxiaPeak.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

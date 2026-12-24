@@ -1,0 +1,33 @@
+{
+  "name": "比武场 Jousting Field",
+  "summary": "隔栏、帐篷和旋转靶人",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "中世纪"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-joust-field.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.40 × 高 3.21 × 深 5.03 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-joust-field",
+      "name": "比武场",
+      "file": "model/SceneJoustField.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
