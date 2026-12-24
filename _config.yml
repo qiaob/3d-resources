@@ -20,6 +20,6 @@ exclude:
   - "*.txt"
   - "*.py"
   - "*/meta.json"
-# 这个碰撞模型本身也在素材库里展示
+# 这个碰撞模型本身也在素材库里展示（include 只认文件名，不认路径）
 include:
-  - game/scenes/moon-castle/model/MoonCastle_Collision.glb
+  - MoonCastle_Collision.glb
