@@ -167,6 +167,39 @@ class Wear:
             s.tube(lambda P,N,x=x:[O+hh*A(x*(e[0]+R[0]*math.cos(t)),e[1]-.01+R[1]*math.sin(t),zf-.05*max(0,math.cos(t)*1.)) for t in np.arange(14)*2*PI/14],.0105*hh/.28*.28,color,seg=6,n=24,closed=True,normal=(0,0,1),head=1)
             s.tube(lambda P,N,x=x:[O+hh*A(x*(e[0]+R[0]),e[1],zf-.05),O+hh*A(x*.425,e[1]+.005,.18),O+hh*A(x*.44,e[1]+.01,-.06)],.0085*hh/.28*.28,color,seg=6,n=8,normal=(0,1,0),head=1)
         s.tube(lambda P,N:[O+hh*A(-(e[0]-R[0]),e[1]+.005,zf),O+hh*A(0,e[1]+.018,zf+.006),O+hh*A(e[0]-R[0],e[1]+.005,zf)],.0095*hh/.28*.28,color,seg=6,n=6,normal=(0,1,0),head=1)
+    # ---- 帽子、背包、腰包
+    def lathe(s,prof,color,center,sc=(1,1,1),n=26,rot=0.,**bones):
+        """旋转体。prof: 从上到下 [(半径,高)]，center(P,N) 是原点，rot 绕 X 轴后仰(弧度)"""
+        q=np.array(prof,float); a=np.arange(n)*2*PI/n; V=np.stack([np.outer(q[:,0],np.cos(a)),np.repeat(q[:,1:2],n,1),np.outer(q[:,0],np.sin(a))],2).reshape(-1,3)*np.array(sc); c,d=math.cos(rot),math.sin(rot); V=V@np.array([[1,0,0],[0,c,d],[0,-d,c]])
+        F=[(i*n+j,i*n+(j+1)%n,(i+1)*n+(j+1)%n,(i+1)*n+j) for i in range(len(q)-1) for j in range(n)]; s.geo(lambda P,N:V+np.array(center(P,N)),F,color,s.w(len(V),**(bones or dict(head=1))))
+    def block(s,center,size,color,e=.35,**bones):
+        """圆角方块：背包、腰包、头灯"""
+        nu,nv=20,10; pw=lambda x:np.sign(x)*abs(x)**e; V=np.array([(pw(math.sin(PI*i/nv))*pw(math.cos(2*PI*j/nu)),pw(math.cos(PI*i/nv)),pw(math.sin(PI*i/nv))*pw(math.sin(2*PI*j/nu))) for i in range(nv+1) for j in range(nu)])*np.array(size)/2
+        F=[(i*nu+j,i*nu+(j+1)%nu,(i+1)*nu+(j+1)%nu,(i+1)*nu+j) for i in range(nv) for j in range(nu)]; s.geo(lambda P,N:V+np.array(center(P,N)),F,color,s.w(len(V),**(bones or dict(upperChest=1))))
+    def hat(s,kind,color,band=None,y=.70,rot=.10):
+        """kind: straw 草帽, bucket 渔夫帽, hard 安全帽, beanie 毛线帽, cap 鸭舌帽, bandana 头巾。尺寸以头高为 1"""
+        h=s.C.hh; O=s.C.O; c=lambda P,N:O+h*A(0,y,-.045); R=.555; z=(1*h,h,1.04*h); L=lambda p,col,**k:s.lathe(p,col,c,z,rot=-rot,**k)
+        dome=lambda H,r=R,e=.55,n=8:[(r*math.sin(PI/2*i/n)**e,H*math.cos(PI/2*i/n)) for i in range(n+1)]
+        if kind=='straw': L([(0,.40),(.20,.40),(.34,.385),(.43,.33),(.50,.17),(.555,.02),(.74,-.015),(.93,-.065),(.95,-.085),(.92,-.092),(.74,-.045),(.54,-.02),(.50,-.0)],color); L([(.505,.155),(.532,.150),(.578,.03),(.560,.02)],band or '#c8503f')
+        elif kind=='bucket': L([(0,.40),(.30,.40),(.40,.385),(.45,.33),(.555,.06),(.60,.02),(.72,-.14),(.735,-.165),(.70,-.160),(.56,.0),(.53,.0)],color); L([(.545,.125),(.568,.12),(.580,.07),(.56,.065)],band or color)
+        elif kind=='hard': L(dome(.42)+[(.60,.0),(.605,-.025),(.54,-.03)],color); s.tube(lambda P,N:[c(P,N)+h*A(0,.44*math.sin(t)-rot*.5*math.cos(t)*-1*-1,.585*math.cos(t)) for t in np.linspace(.25,PI-.25,9)],.045*h,color,seg=8,n=20,flat=.6,normal=(1,0,0),head=1); s.block(lambda P,N:c(P,N)+h*A(0,.035,.60),(h*.62,h*.045,h*.30),color,.6,head=1)
+        elif kind=='beanie': L(dome(.44,R,.62)+[(R,-.04)],color); L([(.55,.115),(.592,.10),(.600,.03),(.596,-.04),(.56,-.055),(.53,-.05)],band or color); s.ball(lambda P,N:c(P,N)+h*A(0,.47,-.05),.085*h,band or color,head=1)
+        elif kind=='cap': L(dome(.41,R,.6)+[(R+.005,-.035),(.53,-.035)],color); s.block(lambda P,N:c(P,N)+h*A(0,.03,.66),(h*.74,h*.05,h*.46),band or color,.75,head=1); s.ball(lambda P,N:c(P,N)+h*A(0,.42,-.03),.035*h,band or color,(1,.6,1),head=1)
+        elif kind=='bandana': L(dome(.41,R-.01,.62)+[(R+.012,-.02),(R+.016,-.06),(.53,-.065)],color); s.ball(lambda P,N:c(P,N)+h*A(0,-.02,-.60),.07*h,color,head=1); [s.tube(lambda P,N,x=x:[c(P,N)+h*A(0,-.02,-.60),c(P,N)+h*A(x*.10,-.12,-.66),c(P,N)+h*A(x*.16,-.27,-.66)],[.03*h,.06*h,.015*h],color,seg=7,n=8,flat=.4,head=1) for x in(-1,1)]
+        s.hatc=c
+    def belt(s,color,off=.026,v=.300,w=.022,buckle='#d8b050',pouch=None):
+        s.shell(s.tor&(s.v>v-w)&(s.v<v+w),off,color,smooth=2,cover=False,hem=.006); s.block(lambda P,N:s.front(P,s.ybody(P,v))+A(0,0,off+.004),(.040,.030,.012),buckle,hips=1)
+        if pouch:
+            for x in(-1,1): s.block(lambda P,N,x=x:s.side(P,s.ybody(P,v)-.045,x)+A(x*(off+.018),0,0),(.045,.095,.085),pouch,hips=1); s.block(lambda P,N,x=x:s.side(P,s.ybody(P,v)-.045,x)+A(x*(off+.021),.030,0),(.050,.036,.092),color,hips=1)
+    def side(s,P,y,x):
+        q=np.unique([v for i in np.nonzero(s.tor)[0] for v in s.F[i]]); p=P[q]; p=p[abs(p[:,1]-y)<.03]; return A(x*abs(p[:,0]).max(),y,(p[:,2].max()+p[:,2].min())/2)
+    def pack(s,color,flap,roll=None,v=.62,size=(.27,.33,.13),off=.02):
+        """背包：主体、盖子、前袋、肩带、顶上的铺盖卷"""
+        W,H,D=size; c=lambda P,N:s.front(P,s.ybody(P,v),back=True)+A(0,0,-off-D/2); b=dict(upperChest=.6,chest=.4)
+        s.block(c,(W,H,D),color,**b); s.block(lambda P,N:c(P,N)+A(0,H*.33,-.008),(W*1.04,H*.38,D*1.08),flap,**b); s.block(lambda P,N:c(P,N)+A(0,-H*.20,-D*.52),(W*.62,H*.36,D*.34),flap,**b); s.block(lambda P,N:c(P,N)+A(0,H*.12,-D*.60),(W*.10,H*.16,.012),'#d8b050',**b)
+        if roll: s.tube(lambda P,N:[c(P,N)+A(-W*.62,H*.58,0),c(P,N)+A(W*.62,H*.58,0)],[D*.42,D*.42],roll,seg=12,n=6,normal=(0,1,0),**b); [s.tube(lambda P,N,x=x:[c(P,N)+A(x*W*.32,H*.58,0),c(P,N)+A(x*W*.40,H*.58,0)],[D*.46,D*.46],flap,seg=12,n=4,normal=(0,1,0),**b) for x in(-1,1)]
+        s.shell(s.tor&(s.v>.50)&(s.v<.905)&(((s.fc>.075)&(s.fc<.135))|((s.fc>.36)&(s.fc<.425))),off+.006,flap,smooth=2,cover=False,hem=.007)
+    def gloves(s,color,off=.0045): s.shell((s.part=='handL')|(s.part=='handR'),off,color,smooth=0,hem=.003)
     # ---- 汇总
     def finish(s):
         m=s.m; nb=s.nb; N=s.make.normals; P0=m['Pn']; res=[]

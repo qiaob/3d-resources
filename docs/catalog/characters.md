@@ -1,6 +1,6 @@
 # 角色
 
-共 37 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 53 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -10,6 +10,8 @@
 | <a href="../../game/characters/ache"><img src="../../game/characters/ache/preview/thumbs/ache-chibi.jpg" width="120" alt="阿澈 Q版"></a> | [阿澈 Q版](../../game/characters/ache)<br>属于 阿澈 | 卡通渲染、Q 版 | 54,580 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/chenyu"><img src="../../game/characters/chenyu/preview/thumbs/chenyu-anime.jpg" width="120" alt="陈屿 动漫"></a> | [陈屿 动漫](../../game/characters/chenyu)<br>属于 陈屿 | 卡通渲染、Q 版 | 49,008 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/chenyu"><img src="../../game/characters/chenyu/preview/thumbs/chenyu-chibi.jpg" width="120" alt="陈屿 Q版"></a> | [陈屿 Q版](../../game/characters/chenyu)<br>属于 陈屿 | 卡通渲染、Q 版 | 49,012 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/chiyu"><img src="../../game/characters/chiyu/preview/thumbs/chiyu-anime.jpg" width="120" alt="池鱼 动漫"></a> | [池鱼 动漫](../../game/characters/chiyu)<br>属于 池鱼 | 卡通渲染、Q 版 | 51,172 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/chiyu"><img src="../../game/characters/chiyu/preview/thumbs/chiyu-chibi.jpg" width="120" alt="池鱼 Q版"></a> | [池鱼 Q版](../../game/characters/chiyu)<br>属于 池鱼 | 卡通渲染、Q 版 | 51,172 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/doudou"><img src="../../game/characters/doudou/preview/thumbs/doudou-anime.jpg" width="120" alt="豆豆 动漫"></a> | [豆豆 动漫](../../game/characters/doudou)<br>属于 豆豆 | 卡通渲染、Q 版 | 48,384 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/doudou"><img src="../../game/characters/doudou/preview/thumbs/doudou-chibi.jpg" width="120" alt="豆豆 Q版"></a> | [豆豆 Q版](../../game/characters/doudou)<br>属于 豆豆 | 卡通渲染、Q 版 | 48,388 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/duoduo"><img src="../../game/characters/duoduo/preview/thumbs/duoduo-anime.jpg" width="120" alt="朵朵 动漫"></a> | [朵朵 动漫](../../game/characters/duoduo)<br>属于 朵朵 | 卡通渲染、Q 版 | 53,660 | FBX / GLB / VRM | 可用，未在引擎实测 |
@@ -35,11 +37,25 @@
 | <a href="../../game/characters/lili"><img src="../../game/characters/lili/preview/thumbs/lili.jpg" width="120" alt="栗栗"></a> | [栗栗](../../game/characters/lili) | Q 版、卡通渲染 | 63,380 | BLEND / FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/characters/linwan"><img src="../../game/characters/linwan/preview/thumbs/linwan-anime.jpg" width="120" alt="林晚 动漫"></a> | [林晚 动漫](../../game/characters/linwan)<br>属于 林晚 | 卡通渲染、Q 版 | 50,032 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/linwan"><img src="../../game/characters/linwan/preview/thumbs/linwan-chibi.jpg" width="120" alt="林晚 Q版"></a> | [林晚 Q版](../../game/characters/linwan)<br>属于 林晚 | 卡通渲染、Q 版 | 50,036 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/luye"><img src="../../game/characters/luye/preview/thumbs/luye-anime.jpg" width="120" alt="陆野 动漫"></a> | [陆野 动漫](../../game/characters/luye)<br>属于 陆野 | 卡通渲染、Q 版 | 61,112 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/luye"><img src="../../game/characters/luye/preview/thumbs/luye-chibi.jpg" width="120" alt="陆野 Q版"></a> | [陆野 Q版](../../game/characters/luye)<br>属于 陆野 | 卡通渲染、Q 版 | 61,116 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/maisui"><img src="../../game/characters/maisui/preview/thumbs/maisui-anime.jpg" width="120" alt="麦穗 动漫"></a> | [麦穗 动漫](../../game/characters/maisui)<br>属于 麦穗 | 卡通渲染、Q 版 | 53,120 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/maisui"><img src="../../game/characters/maisui/preview/thumbs/maisui-chibi.jpg" width="120" alt="麦穗 Q版"></a> | [麦穗 Q版](../../game/characters/maisui)<br>属于 麦穗 | 卡通渲染、Q 版 | 53,348 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/mujin"><img src="../../game/characters/mujin/preview/thumbs/mujin-anime.jpg" width="120" alt="木槿 动漫"></a> | [木槿 动漫](../../game/characters/mujin)<br>属于 木槿 | 卡通渲染、Q 版 | 56,040 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/mujin"><img src="../../game/characters/mujin/preview/thumbs/mujin-chibi.jpg" width="120" alt="木槿 Q版"></a> | [木槿 Q版](../../game/characters/mujin)<br>属于 木槿 | 卡通渲染、Q 版 | 56,044 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/nuonuo"><img src="../../game/characters/nuonuo/preview/thumbs/nuonuo-anime.jpg" width="120" alt="糯糯 动漫"></a> | [糯糯 动漫](../../game/characters/nuonuo)<br>属于 糯糯 | 卡通渲染、Q 版 | 51,184 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/nuonuo"><img src="../../game/characters/nuonuo/preview/thumbs/nuonuo-chibi.jpg" width="120" alt="糯糯 Q版"></a> | [糯糯 Q版](../../game/characters/nuonuo)<br>属于 糯糯 | 卡通渲染、Q 版 | 51,188 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/qiupopo"><img src="../../game/characters/qiupopo/preview/thumbs/qiupopo-anime.jpg" width="120" alt="秋婆婆 动漫"></a> | [秋婆婆 动漫](../../game/characters/qiupopo)<br>属于 秋婆婆 | 卡通渲染、Q 版 | 53,964 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/qiupopo"><img src="../../game/characters/qiupopo/preview/thumbs/qiupopo-chibi.jpg" width="120" alt="秋婆婆 Q版"></a> | [秋婆婆 Q版](../../game/characters/qiupopo)<br>属于 秋婆婆 | 卡通渲染、Q 版 | 53,976 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/shilei"><img src="../../game/characters/shilei/preview/thumbs/shilei-anime.jpg" width="120" alt="石磊 动漫"></a> | [石磊 动漫](../../game/characters/shilei)<br>属于 石磊 | 卡通渲染、Q 版 | 59,040 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/shilei"><img src="../../game/characters/shilei/preview/thumbs/shilei-chibi.jpg" width="120" alt="石磊 Q版"></a> | [石磊 Q版](../../game/characters/shilei)<br>属于 石磊 | 卡通渲染、Q 版 | 59,044 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/tiansheng"><img src="../../game/characters/tiansheng/preview/thumbs/tiansheng-anime.jpg" width="120" alt="田生 动漫"></a> | [田生 动漫](../../game/characters/tiansheng)<br>属于 田生 | 卡通渲染、Q 版 | 49,208 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/tiansheng"><img src="../../game/characters/tiansheng/preview/thumbs/tiansheng-chibi.jpg" width="120" alt="田生 Q版"></a> | [田生 Q版](../../game/characters/tiansheng)<br>属于 田生 | 卡通渲染、Q 版 | 49,212 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/xiaohe"><img src="../../game/characters/xiaohe/preview/thumbs/xiaohe-anime.jpg" width="120" alt="小禾 动漫"></a> | [小禾 动漫](../../game/characters/xiaohe)<br>属于 小禾 | 卡通渲染、Q 版 | 51,228 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/xiaohe"><img src="../../game/characters/xiaohe/preview/thumbs/xiaohe-chibi.jpg" width="120" alt="小禾 Q版"></a> | [小禾 Q版](../../game/characters/xiaohe)<br>属于 小禾 | 卡通渲染、Q 版 | 51,240 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/xiaoman"><img src="../../game/characters/xiaoman/preview/thumbs/xiaoman-anime.jpg" width="120" alt="小满 动漫"></a> | [小满 动漫](../../game/characters/xiaoman)<br>属于 小满 | 卡通渲染、Q 版 | 48,048 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/xiaoman"><img src="../../game/characters/xiaoman/preview/thumbs/xiaoman-chibi.jpg" width="120" alt="小满 Q版"></a> | [小满 Q版](../../game/characters/xiaoman)<br>属于 小满 | 卡通渲染、Q 版 | 48,056 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/xiaoyu"><img src="../../game/characters/xiaoyu/preview/thumbs/xiaoyu-anime.jpg" width="120" alt="小雨 动漫"></a> | [小雨 动漫](../../game/characters/xiaoyu)<br>属于 小雨 | 卡通渲染、Q 版 | 53,880 | FBX / GLB / VRM | 可用，未在引擎实测 |
 | <a href="../../game/characters/xiaoyu"><img src="../../game/characters/xiaoyu/preview/thumbs/xiaoyu-chibi.jpg" width="120" alt="小雨 Q版"></a> | [小雨 Q版](../../game/characters/xiaoyu)<br>属于 小雨 | 卡通渲染、Q 版 | 54,108 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/xunan"><img src="../../game/characters/xunan/preview/thumbs/xunan-anime.jpg" width="120" alt="许南 动漫"></a> | [许南 动漫](../../game/characters/xunan)<br>属于 许南 | 卡通渲染、Q 版 | 61,704 | FBX / GLB / VRM | 可用，未在引擎实测 |
+| <a href="../../game/characters/xunan"><img src="../../game/characters/xunan/preview/thumbs/xunan-chibi.jpg" width="120" alt="许南 Q版"></a> | [许南 Q版](../../game/characters/xunan)<br>属于 许南 | 卡通渲染、Q 版 | 61,708 | FBX / GLB / VRM | 可用，未在引擎实测 |

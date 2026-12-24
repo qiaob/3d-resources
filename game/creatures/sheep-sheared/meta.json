@@ -1,0 +1,38 @@
+{
+  "name": "剪毛后的绵羊 Sheared Sheep",
+  "summary": "刚剪完毛的绵羊，体型和绵羊一致，剪毛后替换用，8 个动作",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染",
+    "Q 版"
+  ],
+  "themes": [
+    "动物",
+    "农场"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/actions.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 30.7 × 高 64.4 × 长 90.8 cm",
+    "骨骼": "24 根",
+    "动作": "待机、走、跑、吃、攻击、跳、睡觉、倒地",
+    "碰撞体": "8 个凸包"
+  },
+  "models": [
+    {
+      "id": "sheep-sheared",
+      "name": "剪毛后的绵羊",
+      "file": "model/SheepSheared.glb",
+      "note": "",
+      "animation": "idle",
+      "orbit": "-40deg 80deg auto"
+    }
+  ]
+}

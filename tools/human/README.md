@@ -35,7 +35,7 @@ python pack.py out spec.jsonl
 | 文件 | 作用 |
 |---|---|
 | `outfit.py` | 衣服和配饰。从身体表面取面、外扩，权重和胖瘦变形直接继承身体 |
-| `characters.py` | 10 个角色的体型、发型、穿着，加新角色改这里 |
+| `characters.py` | 18 个角色的体型、发型、穿着，加新角色改这里 |
 | `preview.py` | 用卡通着色渲染预览图和缩略图 |
 | `pack_characters.py` | 整理进 `game/`，写说明 |
 

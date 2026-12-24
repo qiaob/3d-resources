@@ -4,6 +4,7 @@ from pathlib import Path
 import bodies; from characters import CAST; from preview import view
 ROOT=Path(__file__).resolve().parents[2]; SRC=Path(sys.argv[1]).resolve(); SP={(r['id'],r['style']):r for r in map(json.loads,open(sys.argv[2]))}
 for i,(b,zh,en,who,hs,hc,bd,fn,desc) in CAST.items():
+    if (i,'anime') not in SP: continue
     d=ROOT/'game/characters'/i; (d/'model').mkdir(parents=True,exist_ok=True); (d/'preview/thumbs').mkdir(parents=True,exist_ok=True); R=[SP[i,s] for s in('anime','chibi')]
     for r in R:
         for e in('glb','fbx','vrm'): shutil.copy(SRC/f"{r['name']}.{e}",d/'model')
@@ -14,7 +15,7 @@ for i,(b,zh,en,who,hs,hc,bd,fn,desc) in CAST.items():
         view([dict(u=u,a='Idle',yaw=.35,c=(0,h*.52,0),s=h*1.14)],1,480,360).save(d/f"preview/thumbs/{i}-{r['style']}.jpg",quality=88)
     view(J,8,220,420).save(d/'preview/preview.jpg',quality=90)
     a,c=R; fem=who[-1]=='女'
-    (d/'meta.json').write_text(json.dumps(dict(name=f'{zh} {en}',summary=f'{who}角色，{desc}；动漫和 Q 版两种比例',platforms=['手机','电脑','网页','桌面宠物'],styles=['卡通渲染','Q 版'],themes=['人物','现代','日常'],status='可用，未在引擎实测',license='MIT',cover='preview/preview.jpg',backdrop='#e9e4dc',
+    (d/'meta.json').write_text(json.dumps(dict(name=f'{zh} {en}',summary=f'{who}角色，{desc}；动漫和 Q 版两种比例',platforms=['手机','电脑','网页','桌面宠物'],styles=['卡通渲染','Q 版'],themes=['人物','农场','求生'] if 'hat' in fn.__code__.co_names else ['人物','现代','日常'],status='可用，未在引擎实测',license='MIT',cover='preview/preview.jpg',backdrop='#e9e4dc',
       specs={'身份':who,'身高':f"{a['height']} cm",'头身比':f"动漫 {bodies.STYLES['anime'][b]['heads']:.1f}，Q 版 {bodies.STYLES['chibi'][b]['heads']:.1f}",'三角面':f"约 {round(a['total']/1e4,1)} 万，含描边",'骨骼':'54 根，VRM 人形命名','表情':'13 个，另有胖、瘦','动作':'见人体动作库'},
       models=[dict(id=f"{i}-{r['style']}",name=f"{zh} {'动漫' if r['style']=='anime' else 'Q版'}",file=f"model/{r['name']}.glb",note='',orbit='20deg 82deg auto') for r in R]),ensure_ascii=False,indent=2)+'\n','utf8')
     row=lambda r:f"| {'动漫' if r['style']=='anime' else 'Q 版'} | `{r['name']}` | {r['height']} cm | {r['hips']:.3f} m | {r['tris']['body']+r['tris']['_Hair']+r['tris']['_Outfit']:,} | {r['total']:,} |"
@@ -53,7 +54,7 @@ for i,(b,zh,en,who,hs,hc,bd,fn,desc) in CAST.items():
 
 ## 局限
 
-头发{'和裙子' if 'skirt' in fn.__code__.co_names else ''}没有飘动用的骨骼{'；坐下时裙摆保持筒形，不会垂下来' if 'skirt' in fn.__code__.co_names else ''}。没有牙齿和舌头。
+头发{'和裙子' if 'skirt' in fn.__code__.co_names else ''}没有飘动用的骨骼{'；坐下时裙摆保持筒形，不会垂下来' if 'skirt' in fn.__code__.co_names else ''}。{'帽子、背包和腰包属于衣服网格，不能单独摘下。' if 'hat' in fn.__code__.co_names else ''}没有牙齿和舌头。
 
 ## 来源
 
