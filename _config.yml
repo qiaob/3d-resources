@@ -1,0 +1,25 @@
+# 网页只发布在线预览要用的文件（GLB、缩略图、清单和页面），GitHub Pages 站点上限约 1 GB。
+# 下面这些仍在仓库里，从网页的「下载」按钮跳到 GitHub 对应目录获取。
+exclude:
+  - tools
+  - docs
+  - .github
+  - "*.fbx"
+  - "*.vrm"
+  - "*.blend"
+  - "*.stl"
+  - "*.3mf"
+  - "*.step"
+  - "*_Collision.glb"
+  - "*/source/*"
+  - "*/preview/*.png"
+  - "*/actions.jpg"
+  - "*/preview.jpg"
+  - "*.mp4"
+  - "*.md"
+  - "*.txt"
+  - "*.py"
+  - "*/meta.json"
+# 这个碰撞模型本身也在素材库里展示
+include:
+  - game/scenes/moon-castle/model/MoonCastle_Collision.glb

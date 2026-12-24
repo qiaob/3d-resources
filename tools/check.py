@@ -93,6 +93,12 @@ for f in tracked:
     if out: err(f, f'引用了外部文件 {out[0]}，请把贴图内嵌进 GLB')
     if j.get('extensionsRequired'): warn(f, f'需要扩展 {"、".join(j["extensionsRequired"])}，部分软件打不开')
 
+# 网页要发布的预览文件总量（GitHub Pages 站点上限约 1 GB，见 _config.yml）
+if (ROOT / 'catalog.json').exists():
+    web = {m[k] for m in json.loads((ROOT / 'catalog.json').read_text('utf8')) for k in ('file', 'thumb')}
+    mb = sum((ROOT / p).stat().st_size for p in web if (ROOT / p).exists()) / 1e6
+    if mb > 950: warn('_config.yml', f'网页预览文件共 {mb:.0f} MB，接近 GitHub Pages 的 1 GB 上限')
+
 # 4. Markdown 里的本地链接
 for f in tracked:
     if not f.endswith('.md') or f.startswith('docs/templates/'): continue

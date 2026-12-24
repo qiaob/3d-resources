@@ -18,12 +18,13 @@ main{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr)}
 #still{width:100%;height:100%;object-fit:contain;display:block}
 #msg{position:absolute;left:16px;right:16px;bottom:8px;font-size:14px}
 #cap{padding:12px 20px 18px}#cap h1{font-size:clamp(24px,2.6vw,38px);line-height:1.1;font-weight:800}#cap p{font-size:15px;margin-top:4px;color:#333}
-#ctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}#ctl:empty{display:none}
+#acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}#ctl{display:flex;gap:8px;flex-wrap:wrap}#ctl:empty{display:none}
+#dl{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:#d4002a;color:#fff;font-size:16px;font-weight:700;text-decoration:none}#dl[hidden]{display:none}#dl:hover{background:#a80021}
 #ctl button,#ctl select{min-height:44px;padding:0 14px;border:1.5px solid #111;background:transparent;color:#111;border-radius:0;font-size:16px}#ctl option{color:#111;background:#fff}#ctl button[aria-pressed=true]{background:#111;color:#fff}
-@media(max-width:899px){main{display:block}#stage{height:46vh;height:46svh;z-index:2}#cap{padding:4px 16px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}#cap h1{font-size:20px;flex:1}#cap p{display:none}#ctl{margin:0}#ctl button,#ctl select{padding:0 10px;font-size:16px}}
+@media(max-width:899px){main{display:block}#stage{height:46vh;height:46svh;z-index:2}#cap{padding:4px 16px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}#cap h1{font-size:20px;flex:1}#cap p{display:none}#acts{margin:0}#ctl button,#ctl select,#dl{padding:0 10px;font-size:16px}}
 </style>
 <main><section id="stage" aria-label="3D 预览"><div id="view"><p id="msg" role="status">正在载入素材清单…</p></div>
-<div id="cap"><h1 id="title">3D 素材库</h1><p id="sub"></p><div id="ctl"></div></div></section>
+<div id="cap"><h1 id="title">3D 素材库</h1><p id="sub"></p><div id="acts"><div id="ctl"></div><a id="dl" target="_blank" rel="noopener" hidden>下载</a></div></div></section>
 <style>
 #lib{padding:22px max(20px,2vw) 60px}
 #bar{display:grid;gap:10px;margin-bottom:14px}#q{width:100%;height:46px;padding:0 12px;border:1.5px solid var(--ink);background:var(--bg);border-radius:0;font-size:16px}
@@ -50,7 +51,7 @@ dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 18px;mar
 <script type="module" src="gallery/model-viewer.min.js"></script>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),mb=b=>b>1e6?(b/1e6).toFixed(1)+' MB':Math.ceil(b/1e3)+' KB';
-const REPO='https://github.com/qiaob/3d-resources/blob/main/';
+const REPO='https://github.com/qiaob/3d-resources/',at=(k,p)=>REPO+k+'/main/'+p.split('/').map(encodeURIComponent).join('/');
 let hits=[],shown=0,all=[],cur=null,mv=null,use='全部',sty='全部',cat='全部';
 const spinOK=!matchMedia('(prefers-reduced-motion:reduce)').matches;let spin=spinOK;
 const has3D=(()=>{try{return !!document.createElement('canvas').getContext('webgl2')}catch{return false}})();
@@ -65,7 +66,7 @@ const list_=()=>{const q=$('q').value.trim().toLowerCase();
 /* 模型有几千个，列表分批画，滚到底再接着画 */
 const more_=()=>{const r=hits.slice(shown,shown+100);shown+=r.length;$('rows').insertAdjacentHTML('beforeend',r.map(m=>`<tr data-id="${esc(m.id)}" aria-selected="${m===cur}"><td><img src="${esc(m.thumb)}" alt="" loading="lazy" width="104" height="78"></td><td><button type="button" class="open">${esc(m.name)}</button><small>${esc(m.note||m.summary)}</small></td><td class="use">${esc(m.use)}<small>${esc(m.category)}</small></td><td class="wide">${m.styles.map(esc).join('、')}</td><td class="wide num">${m.triangles.toLocaleString()}</td></tr>`).join(''));$('end').hidden=shown>=hits.length};
 const show=(m,push)=>{cur=m;document.querySelectorAll('#rows tr').forEach(t=>t.setAttribute('aria-selected',t.dataset.id===m.id));
- $('stage').style.setProperty('--stage',m.backdrop);$('title').textContent=m.name;$('sub').textContent=m.summary;$('ctl').innerHTML='';$('msg').textContent='正在载入模型，'+mb(m.size);
+ $('stage').style.setProperty('--stage',m.backdrop);$('title').textContent=m.name;$('sub').textContent=m.summary;$('ctl').innerHTML='';$('dl').href=at('tree',m.dir);$('dl').hidden=false;$('dl').title='到 GitHub 下载 '+m.formats.join('、');$('msg').textContent='正在载入模型，'+mb(m.size);
  mv?.remove();mv=null;$('still')?.remove();
  if(!has3D){const i=new Image;i.id='still';i.src=m.thumb;i.alt=m.name+' 的预览图';$('view').prepend(i);$('msg').textContent='当前浏览器不支持 3D 显示（WebGL），这里显示静态预览图';info(m);if(push)try{history.replaceState(null,'','#'+m.id)}catch{}return}
  const v=mv=document.createElement('model-viewer');
@@ -79,7 +80,7 @@ const ctl=(m,v)=>{const c=$('ctl');c.innerHTML=(m.animations.length?`<select id=
  $('spin').onclick=e=>{spin=!spin;v.toggleAttribute('auto-rotate',spin);e.currentTarget.setAttribute('aria-pressed',spin)};
  $('reset').onclick=()=>{v.resetTurntableRotation(0);v.cameraOrbit='auto auto auto';v.cameraTarget='auto auto auto';v.fieldOfView='auto';requestAnimationFrame(()=>{v.cameraOrbit=orbit(m)})}};
 const info=m=>{const S={风格:m.styles.join('、'),题材:m.themes.join('、'),平台:m.platforms.join('、'),状态:m.status,许可:m.license,三角面:m.triangles.toLocaleString(),...m.specs};
- $('info').hidden=false;$('info').innerHTML=`<h2>${esc(m.asset)}</h2><p>${esc(m.summary)}</p><dl>${Object.entries(S).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><ul id="files">${m.files.map(f=>`<li><a href="${REPO+f.path.split('/').map(encodeURIComponent).join('/')}" target="_blank" rel="noopener">${esc(f.path.slice(m.dir.length+1))}</a><span>${mb(f.size)}</span></li>`).join('')}</ul>`};
+ $('info').hidden=false;$('info').innerHTML=`<h2>${esc(m.asset)}</h2><p>${esc(m.summary)}</p><dl>${Object.entries(S).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><ul id="files">${m.files.map(f=>`<li><a href="${at('blob',f.path)}" target="_blank" rel="noopener">${esc(f.path.slice(m.dir.length+1))}</a><span>${mb(f.size)}</span></li>`).join('')}</ul>`};
 $('end').onclick=()=>more_();new IntersectionObserver(e=>{if(e[0].isIntersecting&&shown<hits.length)more_()},{rootMargin:'600px'}).observe($('end'));$('rows').onclick=e=>{const t=e.target.closest('tr');if(t)show(all.find(m=>m.id===t.dataset.id),true)};$('q').oninput=list_;
 const hash=()=>all.find(m=>m.id===location.hash.slice(1));addEventListener('hashchange',()=>{const m=hash();if(m&&m!==cur)show(m)});
 /* no-cache：每次都向服务器确认清单有没有更新，避免一直显示旧清单 */
