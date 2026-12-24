@@ -11,16 +11,16 @@
 | 名称 | 内容 | 播放 | 时长 | 关键时刻 | 道具 |
 |---|---|---|--:|---|---|
 | `SwordIdle` | 持剑戒备 | 循环 | 2.4 秒 |  | [长剑](../../../game/weapons/longsword) |
-| `SwordSlash1` | 劈砍（右上到左下） | 一次 | 0.9 秒 | 命中 0.44 秒 | [长剑](../../../game/weapons/longsword) |
-| `SwordSlash2` | 反手横斩（左到右） | 一次 | 0.9 秒 | 命中 0.42 秒 | [长剑](../../../game/weapons/longsword) |
-| `SwordStab` | 突刺 | 一次 | 0.9 秒 | 命中 0.42 秒 | [长剑](../../../game/weapons/longsword) |
+| `SwordSlash1` | 劈砍（右上到左下） | 一次 | 1.1 秒 | 命中 0.48 秒 | [长剑](../../../game/weapons/longsword) |
+| `SwordSlash2` | 反手横斩（左到右） | 一次 | 1.1 秒 | 命中 0.44 秒 | [长剑](../../../game/weapons/longsword) |
+| `SwordStab` | 突刺 | 一次 | 1.1 秒 | 命中 0.45 秒 | [长剑](../../../game/weapons/longsword) |
 | `SwordDraw` | 拔剑 | 一次 | 1.2 秒 | 出鞘 0.45 秒 | [长剑](../../../game/weapons/longsword) |
 | `SwordBlock` | 举剑格挡 | 循环 | 1.2 秒 |  | [长剑](../../../game/weapons/longsword) |
 | `SwordShieldIdle` | 持剑盾戒备 | 循环 | 2.4 秒 |  | [长剑](../../../game/weapons/longsword)、[圆盾](../../../game/weapons/round-shield) |
 | `ShieldBlock` | 举盾防御 | 一次 | 0.9 秒 | 挡住 0.2 秒 | [长剑](../../../game/weapons/longsword)、[圆盾](../../../game/weapons/round-shield) |
-| `ShieldBash` | 盾击 | 一次 | 0.8 秒 | 命中 0.36 秒 | [长剑](../../../game/weapons/longsword)、[圆盾](../../../game/weapons/round-shield) |
+| `ShieldBash` | 盾击 | 一次 | 1.0 秒 | 命中 0.42 秒 | [长剑](../../../game/weapons/longsword)、[圆盾](../../../game/weapons/round-shield) |
 | `KatanaIdle` | 双手持刀（中段） | 循环 | 2.4 秒 |  | [武士刀](../../../game/weapons/katana) |
-| `KatanaSlash` | 袈裟斩 | 一次 | 0.9 秒 | 命中 0.46 秒 | [武士刀](../../../game/weapons/katana) |
+| `KatanaSlash` | 袈裟斩 | 一次 | 1.1 秒 | 命中 0.5 秒 | [武士刀](../../../game/weapons/katana) |
 | `IaiSlash` | 居合斩 | 一次 | 1.3 秒 | 出鞘 0.47 秒，命中 0.6 秒 | [武士刀](../../../game/weapons/katana) |
 | `GreatswordIdle` | 持大剑戒备 | 循环 | 2.8 秒 |  | [巨剑](../../../game/weapons/greatsword) |
 | `GreatswordSlam` | 大剑下砸 | 一次 | 1.5 秒 | 命中 0.8 秒 | [巨剑](../../../game/weapons/greatsword) |
@@ -32,11 +32,11 @@
 | `HammerSlam` | 战锤下砸 | 一次 | 1.5 秒 | 命中 0.8 秒 | [战锤](../../../game/weapons/warhammer) |
 | `HammerSwing` | 战锤横扫 | 一次 | 1.4 秒 | 命中 0.64 秒 | [战锤](../../../game/weapons/warhammer) |
 | `SpearIdle` | 持枪戒备 | 循环 | 2.4 秒 |  | [长枪](../../../game/weapons/spear) |
-| `SpearThrust` | 长枪突刺 | 一次 | 0.9 秒 | 命中 0.42 秒 | [长枪](../../../game/weapons/spear) |
-| `SpearSweep` | 长枪横扫 | 一次 | 1.2 秒 | 命中 0.58 秒 | [长枪](../../../game/weapons/spear) |
+| `SpearThrust` | 长枪突刺 | 一次 | 1.1 秒 | 命中 0.48 秒 | [长枪](../../../game/weapons/spear) |
+| `SpearSweep` | 长枪横扫 | 一次 | 1.4 秒 | 命中 0.64 秒 | [长枪](../../../game/weapons/spear) |
 | `StaffIdle` | 持棍戒备 | 循环 | 2.4 秒 |  | [镶金铁棍](../../../game/weapons/iron-staff) |
-| `StaffStrike` | 棍劈 | 一次 | 1.0 秒 | 命中 0.46 秒 | [镶金铁棍](../../../game/weapons/iron-staff) |
-| `StaffSpin` | 舞花棍 | 循环 | 1.0 秒 |  | [镶金铁棍](../../../game/weapons/iron-staff) |
+| `StaffStrike` | 棍劈 | 一次 | 1.2 秒 | 命中 0.55 秒 | [镶金铁棍](../../../game/weapons/iron-staff) |
+| `StaffSpin` | 舞花棍 | 循环 | 1.1 秒 | 换左手 0.55 秒，换右手 1.1 秒 | [镶金铁棍](../../../game/weapons/iron-staff) |
 | `DaggerIdle` | 双匕首戒备 | 循环 | 2.0 秒 |  | [匕首](../../../game/weapons/dagger) |
 | `DaggerCombo` | 双匕首连刺 | 一次 | 1.1 秒 | 命中 1 0.3 秒，命中 2 0.46 秒，命中 3 0.74 秒 | [匕首](../../../game/weapons/dagger) |
 | `BowIdle` | 持弓站立 | 循环 | 3.0 秒 |  | [长弓](../../../game/weapons/bow) |
@@ -62,8 +62,8 @@
 | `CastBlast` | 双手推出法球 | 一次 | 1.7 秒 | 出手 0.95 秒 |  |
 | `CastBuff` | 高举双手施法 | 一次 | 2.0 秒 | 生效 0.8 秒 |  |
 | `FistIdle` | 格斗架势 | 循环 | 1.2 秒 |  |  |
-| `Punch` | 直拳连击（左、右） | 一次 | 0.9 秒 | 左拳 0.12 秒，右拳 0.42 秒 |  |
-| `Uppercut` | 上勾拳 | 一次 | 0.9 秒 | 命中 0.42 秒 |  |
+| `Punch` | 直拳连击（左、右） | 一次 | 1.1 秒 | 左拳 0.18 秒，右拳 0.54 秒 |  |
+| `Uppercut` | 上勾拳 | 一次 | 1.1 秒 | 命中 0.48 秒 |  |
 | `Kick` | 前踢 | 一次 | 1.0 秒 | 命中 0.38 秒 |  |
 | `BlockArms` | 双臂格挡 | 一次 | 0.8 秒 | 挡住 0.12 秒 |  |
 | `DodgeBack` | 后跳闪避 | 一次 | 0.8 秒 |  |  |
@@ -79,7 +79,7 @@
 都是原地动作。带走跑的（`RifleWalk`、`RifleRun`）移动速度和人体动作库的 `Walk`、`Run` 相同。
 
 - `SwordDraw`：剑鞘挂在左胯。
-- `StaffSpin`：棍子的旋转在 props.json 里给出逐帧轨迹。
+- `StaffSpin`：右手转半圈、左手转半圈，水平时交接；棍子的轨迹在 props.json 里逐帧给出。
 - `BowShoot`：弓弦不会跟着变形。
 - `DodgeBack`：向后移动 0.34 米，结束时停在后面。
 - `FallBack`：最后一帧可以一直停住当作倒地。
