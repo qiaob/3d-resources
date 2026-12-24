@@ -1,6 +1,6 @@
 # 家具
 
-共 340 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 341 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -81,6 +81,7 @@
 | <a href="../../game/furniture/coffin-upright"><img src="../../game/furniture/coffin-upright/preview/thumbs/coffin-upright.jpg" width="120" alt="立式吸血鬼棺"></a> | [立式吸血鬼棺](../../game/furniture/coffin-upright) | 卡通渲染 | 968 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/console-table"><img src="../../game/furniture/console-table/preview/thumbs/console-table.jpg" width="120" alt="玄关桌"></a> | [玄关桌](../../game/furniture/console-table) | 卡通渲染 | 1,824 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/control-console"><img src="../../game/furniture/control-console/preview/thumbs/control-console.jpg" width="120" alt="控制台"></a> | [控制台](../../game/furniture/control-console) | 卡通渲染 | 4,952 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/furniture/coral-throne"><img src="../../game/furniture/coral-throne/preview/thumbs/coral-throne.jpg" width="120" alt="珊瑚王座"></a> | [珊瑚王座](../../game/furniture/coral-throne) | 卡通渲染 | 5,928 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/crutches"><img src="../../game/furniture/crutches/preview/thumbs/crutches.jpg" width="120" alt="拐杖"></a> | [拐杖](../../game/furniture/crutches) | 卡通渲染 | 4,608 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/cryo-pod"><img src="../../game/furniture/cryo-pod/preview/thumbs/cryo-pod.jpg" width="120" alt="休眠舱"></a> | [休眠舱](../../game/furniture/cryo-pod) | 卡通渲染 | 4,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/cupcake-table"><img src="../../game/furniture/cupcake-table/preview/thumbs/cupcake-table.jpg" width="120" alt="纸杯蛋糕桌"></a> | [纸杯蛋糕桌](../../game/furniture/cupcake-table) | 卡通渲染 | 2,004 | FBX / GLB | 可用，未在引擎实测 |

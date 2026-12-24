@@ -1,0 +1,33 @@
+{
+  "name": "龙虾笼堆 Lobster Pot Stack",
+  "summary": "半圆网笼和浮标",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "渔村"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lobster-pot-stack.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 147.4 × 高 64.2 × 深 68.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "lobster-pot-stack",
+      "name": "龙虾笼堆",
+      "file": "model/LobsterPotStack.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

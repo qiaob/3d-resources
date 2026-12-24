@@ -1,11 +1,14 @@
 # 道具（第 3 页，共 3 页）
 
-共 1177 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1181 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 1 页](props.md) · [第 2 页](props-2.md)
 
 | 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|--:|---|---|
+| <a href="../../game/props/spring-rolls"><img src="../../game/props/spring-rolls/preview/thumbs/spring-rolls.jpg" width="120" alt="春卷"></a> | [春卷](../../game/props/spring-rolls) | 卡通渲染 | 3,904 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/spring-toy"><img src="../../game/props/spring-toy/preview/thumbs/spring-toy.jpg" width="120" alt="彩虹弹簧"></a> | [彩虹弹簧](../../game/props/spring-toy) | 卡通渲染 | 12,000 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/sprinkler"><img src="../../game/props/sprinkler/preview/thumbs/sprinkler.jpg" width="120" alt="洒水器"></a> | [洒水器](../../game/props/sprinkler) | 卡通渲染 | 2,192 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/spyglass"><img src="../../game/props/spyglass/preview/thumbs/spyglass.jpg" width="120" alt="单筒望远镜"></a> | [单筒望远镜](../../game/props/spyglass) | 卡通渲染 | 3,124 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/stacking-rings"><img src="../../game/props/stacking-rings/preview/thumbs/stacking-rings.jpg" width="120" alt="叠叠乐圆环"></a> | [叠叠乐圆环](../../game/props/stacking-rings) | 卡通渲染 | 5,544 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/stamp-pad"><img src="../../game/props/stamp-pad/preview/thumbs/stamp-pad.jpg" width="120" alt="印章印泥"></a> | [印章印泥](../../game/props/stamp-pad) | 卡通渲染 | 764 | FBX / GLB | 可用，未在引擎实测 |
@@ -40,6 +43,7 @@
 | <a href="../../game/props/studio-microphone"><img src="../../game/props/studio-microphone/preview/thumbs/studio-microphone.jpg" width="120" alt="录音麦克风"></a> | [录音麦克风](../../game/props/studio-microphone) | 卡通渲染 | 2,708 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/sunglasses"><img src="../../game/props/sunglasses/preview/thumbs/sunglasses.jpg" width="120" alt="墨镜"></a> | [墨镜](../../game/props/sunglasses) | 卡通渲染 | 1,480 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/sunken-anchor-coral"><img src="../../game/props/sunken-anchor-coral/preview/thumbs/sunken-anchor-coral.jpg" width="120" alt="珊瑚沉锚"></a> | [珊瑚沉锚](../../game/props/sunken-anchor-coral) | 卡通渲染 | 3,128 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/sunken-cannon-chest"><img src="../../game/props/sunken-cannon-chest/preview/thumbs/sunken-cannon-chest.jpg" width="120" alt="沉船遗物"></a> | [沉船遗物](../../game/props/sunken-cannon-chest) | 卡通渲染 | 4,064 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/suona"><img src="../../game/props/suona/preview/thumbs/suona.jpg" width="120" alt="唢呐"></a> | [唢呐](../../game/props/suona) | 卡通渲染 | 1,304 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/supply-crate-military"><img src="../../game/props/supply-crate-military/preview/thumbs/supply-crate-military.jpg" width="120" alt="补给箱"></a> | [补给箱](../../game/props/supply-crate-military) | 卡通渲染 | 1,064 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/surfboard"><img src="../../game/props/surfboard/preview/thumbs/surfboard.jpg" width="120" alt="冲浪板"></a> | [冲浪板](../../game/props/surfboard) | 卡通渲染 | 2,512 | FBX / GLB | 可用，未在引擎实测 |

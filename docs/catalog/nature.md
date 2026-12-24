@@ -1,6 +1,6 @@
 # 自然
 
-共 333 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 336 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -180,6 +180,7 @@
 | <a href="../../game/nature/iron-ore"><img src="../../game/nature/iron-ore/preview/thumbs/iron-ore.jpg" width="120" alt="铁矿石"></a> | [铁矿石](../../game/nature/iron-ore) | 卡通渲染 | 2,108 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/ivy-wall"><img src="../../game/nature/ivy-wall/preview/thumbs/ivy-wall.jpg" width="120" alt="常春藤"></a> | [常春藤](../../game/nature/ivy-wall) | 卡通渲染 | 12,520 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/jacaranda-tree"><img src="../../game/nature/jacaranda-tree/preview/thumbs/jacaranda-tree.jpg" width="120" alt="蓝花楹"></a> | [蓝花楹](../../game/nature/jacaranda-tree) | 卡通渲染 | 8,480 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/kelp-forest-patch"><img src="../../game/nature/kelp-forest-patch/preview/thumbs/kelp-forest-patch.jpg" width="120" alt="海带林"></a> | [海带林](../../game/nature/kelp-forest-patch) | 卡通渲染 | 8,840 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/lava-pool"><img src="../../game/nature/lava-pool/preview/thumbs/lava-pool.jpg" width="120" alt="岩浆池"></a> | [岩浆池](../../game/nature/lava-pool) | 卡通渲染 | 2,568 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/lava-rock"><img src="../../game/nature/lava-rock/preview/thumbs/lava-rock.jpg" width="120" alt="熔岩石"></a> | [熔岩石](../../game/nature/lava-rock) | 卡通渲染 | 2,568 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/lavender"><img src="../../game/nature/lavender/preview/thumbs/lavender.jpg" width="120" alt="薰衣草"></a> | [薰衣草](../../game/nature/lavender) | 卡通渲染 | 16,640 | FBX / GLB | 可用，未在引擎实测 |
@@ -265,7 +266,9 @@
 | <a href="../../game/nature/round-tree"><img src="../../game/nature/round-tree/preview/thumbs/round-tree.jpg" width="120" alt="圆冠树"></a> | [圆冠树](../../game/nature/round-tree) | 卡通渲染 | 4,512 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/saguaro-cactus"><img src="../../game/nature/saguaro-cactus/preview/thumbs/saguaro-cactus.jpg" width="120" alt="巨人柱仙人掌"></a> | [巨人柱仙人掌](../../game/nature/saguaro-cactus) | 卡通渲染 | 6,464 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/sand-dune"><img src="../../game/nature/sand-dune/preview/thumbs/sand-dune.jpg" width="120" alt="沙丘"></a> | [沙丘](../../game/nature/sand-dune) | 卡通渲染 | 3,208 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/sand-sculpture-turtle"><img src="../../game/nature/sand-sculpture-turtle/preview/thumbs/sand-sculpture-turtle.jpg" width="120" alt="沙雕海龟"></a> | [沙雕海龟](../../game/nature/sand-sculpture-turtle) | 卡通渲染 | 5,404 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/sapling"><img src="../../game/nature/sapling/preview/thumbs/sapling.jpg" width="120" alt="树苗"></a> | [树苗](../../game/nature/sapling) | 卡通渲染 | 1,504 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/sea-anemone-garden"><img src="../../game/nature/sea-anemone-garden/preview/thumbs/sea-anemone-garden.jpg" width="120" alt="海葵花园"></a> | [海葵花园](../../game/nature/sea-anemone-garden) | 卡通渲染 | 11,808 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/seashell"><img src="../../game/nature/seashell/preview/thumbs/seashell.jpg" width="120" alt="贝壳和海星"></a> | [贝壳和海星](../../game/nature/seashell) | 卡通渲染 | 1,768 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/seaweed"><img src="../../game/nature/seaweed/preview/thumbs/seaweed.jpg" width="120" alt="海草"></a> | [海草](../../game/nature/seaweed) | 卡通渲染 | 6,120 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/snake-plant"><img src="../../game/nature/snake-plant/preview/thumbs/snake-plant.jpg" width="120" alt="虎皮兰"></a> | [虎皮兰](../../game/nature/snake-plant) | 卡通渲染 | 2,980 | FBX / GLB | 可用，未在引擎实测 |

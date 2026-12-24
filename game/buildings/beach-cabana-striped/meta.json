@@ -1,0 +1,33 @@
+{
+  "name": "沙滩更衣亭 Beach Cabana",
+  "summary": "蓝白条纹更衣亭",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "沙滩"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beach-cabana-striped.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 136.0 × 高 250.0 × 深 150.5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "beach-cabana-striped",
+      "name": "沙滩更衣亭",
+      "file": "model/BeachCabanaStriped.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

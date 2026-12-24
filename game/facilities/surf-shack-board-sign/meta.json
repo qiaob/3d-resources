@@ -1,0 +1,33 @@
+{
+  "name": "冲浪小店牌 Surf Shack Sign",
+  "summary": "冲浪板做的小店招牌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "沙滩"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/surf-shack-board-sign.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 64.0 × 高 240.7 × 深 21.5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "surf-shack-board-sign",
+      "name": "冲浪小店牌",
+      "file": "model/SurfShackBoardSign.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
