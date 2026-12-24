@@ -1,0 +1,33 @@
+{
+  "name": "渔屋 Fisherman Hut",
+  "summary": "立在木桩上的彩色渔屋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "渔村"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/fisherman-hut-stilts.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.75 × 高 3.11 × 深 2.77 m",
+    "碰撞体": "9 个凸包"
+  },
+  "models": [
+    {
+      "id": "fisherman-hut-stilts",
+      "name": "渔屋",
+      "file": "model/FishermanHutStilts.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

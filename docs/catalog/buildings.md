@@ -1,6 +1,6 @@
 # 建筑
 
-共 351 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 357 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -28,6 +28,8 @@
 | <a href="../../game/buildings/base-wall-pipes"><img src="../../game/buildings/base-wall-pipes/preview/thumbs/base-wall-pipes.jpg" width="120" alt="管线墙"></a> | [管线墙](../../game/buildings/base-wall-pipes) | 卡通渲染 | 3,736 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/base-wall-screen"><img src="../../game/buildings/base-wall-screen/preview/thumbs/base-wall-screen.jpg" width="120" alt="显示墙"></a> | [显示墙](../../game/buildings/base-wall-screen) | 卡通渲染 | 2,432 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/base-wall-window"><img src="../../game/buildings/base-wall-window/preview/thumbs/base-wall-window.jpg" width="120" alt="基地观景窗"></a> | [基地观景窗](../../game/buildings/base-wall-window) | 卡通渲染 | 852 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/beach-bar-tiki"><img src="../../game/buildings/beach-bar-tiki/preview/thumbs/beach-bar-tiki.jpg" width="120" alt="提基酒吧"></a> | [提基酒吧](../../game/buildings/beach-bar-tiki) | 卡通渲染 | 4,650 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/beach-cabana-striped"><img src="../../game/buildings/beach-cabana-striped/preview/thumbs/beach-cabana-striped.jpg" width="120" alt="沙滩更衣亭"></a> | [沙滩更衣亭](../../game/buildings/beach-cabana-striped) | 卡通渲染 | 2,344 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/blacksmith-hut"><img src="../../game/buildings/blacksmith-hut/preview/thumbs/blacksmith-hut.jpg" width="120" alt="铁匠铺"></a> | [铁匠铺](../../game/buildings/blacksmith-hut) | 卡通渲染 | 10,060 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/bridge-chinese-red"><img src="../../game/buildings/bridge-chinese-red/preview/thumbs/bridge-chinese-red.jpg" width="120" alt="朱栏拱桥"></a> | [朱栏拱桥](../../game/buildings/bridge-chinese-red) | 卡通渲染 | 6,632 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/bridge-log-simple"><img src="../../game/buildings/bridge-log-simple/preview/thumbs/bridge-log-simple.jpg" width="120" alt="独木桥"></a> | [独木桥](../../game/buildings/bridge-log-simple) | 卡通渲染 | 1,832 | FBX / GLB | 可用，未在引擎实测 |
@@ -121,6 +123,7 @@
 | <a href="../../game/buildings/fair-entrance-gate"><img src="../../game/buildings/fair-entrance-gate/preview/thumbs/fair-entrance-gate.jpg" width="120" alt="乐园大门"></a> | [乐园大门](../../game/buildings/fair-entrance-gate) | 卡通渲染 | 7,900 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/fair-tent-striped-small"><img src="../../game/buildings/fair-tent-striped-small/preview/thumbs/fair-tent-striped-small.jpg" width="120" alt="条纹摊位帐篷"></a> | [条纹摊位帐篷](../../game/buildings/fair-tent-striped-small) | 卡通渲染 | 1,536 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/farmhouse-porch"><img src="../../game/buildings/farmhouse-porch/preview/thumbs/farmhouse-porch.jpg" width="120" alt="农舍"></a> | [农舍](../../game/buildings/farmhouse-porch) | 卡通渲染 | 1,912 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/fisherman-hut-stilts"><img src="../../game/buildings/fisherman-hut-stilts/preview/thumbs/fisherman-hut-stilts.jpg" width="120" alt="渔屋"></a> | [渔屋](../../game/buildings/fisherman-hut-stilts) | 卡通渲染 | 3,832 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/floor-bath-mosaic"><img src="../../game/buildings/floor-bath-mosaic/preview/thumbs/floor-bath-mosaic.jpg" width="120" alt="马赛克地砖"></a> | [马赛克地砖](../../game/buildings/floor-bath-mosaic) | 卡通渲染 | 600 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/floor-carpet"><img src="../../game/buildings/floor-carpet/preview/thumbs/floor-carpet.jpg" width="120" alt="地毯地面"></a> | [地毯地面](../../game/buildings/floor-carpet) | 卡通渲染 | 1,008 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/floor-checker"><img src="../../game/buildings/floor-checker/preview/thumbs/floor-checker.jpg" width="120" alt="棋盘格地砖"></a> | [棋盘格地砖](../../game/buildings/floor-checker) | 卡通渲染 | 1,432 | FBX / GLB | 可用，未在引擎实测 |
@@ -144,6 +147,7 @@
 | <a href="../../game/buildings/greenhouse-tunnel"><img src="../../game/buildings/greenhouse-tunnel/preview/thumbs/greenhouse-tunnel.jpg" width="120" alt="大棚"></a> | [大棚](../../game/buildings/greenhouse-tunnel) | 卡通渲染 | 16,504 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/habitat-dome"><img src="../../game/buildings/habitat-dome/preview/thumbs/habitat-dome.jpg" width="120" alt="居住舱"></a> | [居住舱](../../game/buildings/habitat-dome) | 卡通渲染 | 8,408 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/hangar-airplane"><img src="../../game/buildings/hangar-airplane/preview/thumbs/hangar-airplane.jpg" width="120" alt="机库"></a> | [机库](../../game/buildings/hangar-airplane) | 卡通渲染 | 3,856 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/harbor-control-tower"><img src="../../game/buildings/harbor-control-tower/preview/thumbs/harbor-control-tower.jpg" width="120" alt="港务塔"></a> | [港务塔](../../game/buildings/harbor-control-tower) | 卡通渲染 | 3,184 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/hex-bridge"><img src="../../game/buildings/hex-bridge/preview/thumbs/hex-bridge.jpg" width="120" alt="六角桥"></a> | [六角桥](../../game/buildings/hex-bridge) | 卡通渲染 | 1,972 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/hex-castle"><img src="../../game/buildings/hex-castle/preview/thumbs/hex-castle.jpg" width="120" alt="六角城堡"></a> | [六角城堡](../../game/buildings/hex-castle) | 卡通渲染 | 1,980 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/hex-coast"><img src="../../game/buildings/hex-coast/preview/thumbs/hex-coast.jpg" width="120" alt="六角海岸"></a> | [六角海岸](../../game/buildings/hex-coast) | 卡通渲染 | 1,312 | FBX / GLB | 可用，未在引擎实测 |
@@ -200,6 +204,7 @@
 | <a href="../../game/buildings/pagoda-pavilion"><img src="../../game/buildings/pagoda-pavilion/preview/thumbs/pagoda-pavilion.jpg" width="120" alt="中式亭子"></a> | [中式亭子](../../game/buildings/pagoda-pavilion) | 卡通渲染 | 9,700 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/paifang-gate"><img src="../../game/buildings/paifang-gate/preview/thumbs/paifang-gate.jpg" width="120" alt="牌坊"></a> | [牌坊](../../game/buildings/paifang-gate) | 卡通渲染 | 7,056 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/parking-garage"><img src="../../game/buildings/parking-garage/preview/thumbs/parking-garage.jpg" width="120" alt="立体停车楼"></a> | [立体停车楼](../../game/buildings/parking-garage) | 卡通渲染 | 4,128 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/pier-t-section"><img src="../../game/buildings/pier-t-section/preview/thumbs/pier-t-section.jpg" width="120" alt="木栈桥丁字段"></a> | [木栈桥丁字段](../../game/buildings/pier-t-section) | 卡通渲染 | 4,368 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/pipe-corner"><img src="../../game/buildings/pipe-corner/preview/thumbs/pipe-corner.jpg" width="120" alt="管道（弯头）"></a> | [管道（弯头）](../../game/buildings/pipe-corner) | 卡通渲染 | 3,720 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/pipe-straight"><img src="../../game/buildings/pipe-straight/preview/thumbs/pipe-straight.jpg" width="120" alt="管道（直）"></a> | [管道（直）](../../game/buildings/pipe-straight) | 卡通渲染 | 1,480 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/pipe-tee"><img src="../../game/buildings/pipe-tee/preview/thumbs/pipe-tee.jpg" width="120" alt="管道（三通）"></a> | [管道（三通）](../../game/buildings/pipe-tee) | 卡通渲染 | 3,016 | FBX / GLB | 可用，未在引擎实测 |
@@ -331,6 +336,7 @@
 | <a href="../../game/buildings/train-station"><img src="../../game/buildings/train-station/preview/thumbs/train-station.jpg" width="120" alt="火车站"></a> | [火车站](../../game/buildings/train-station) | 卡通渲染 | 20,076 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/trapdoor"><img src="../../game/buildings/trapdoor/preview/thumbs/trapdoor.jpg" width="120" alt="活板门"></a> | [活板门](../../game/buildings/trapdoor) | 卡通渲染 | 1,400 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/treehouse-village"><img src="../../game/buildings/treehouse-village/preview/thumbs/treehouse-village.jpg" width="120" alt="树屋"></a> | [树屋](../../game/buildings/treehouse-village) | 卡通渲染 | 5,960 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/underwater-ruin-arch"><img src="../../game/buildings/underwater-ruin-arch/preview/thumbs/underwater-ruin-arch.jpg" width="120" alt="海底遗迹拱门"></a> | [海底遗迹拱门](../../game/buildings/underwater-ruin-arch) | 卡通渲染 | 3,352 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/viking-longhouse"><img src="../../game/buildings/viking-longhouse/preview/thumbs/viking-longhouse.jpg" width="120" alt="维京长屋"></a> | [维京长屋](../../game/buildings/viking-longhouse) | 卡通渲染 | 14,224 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/villa-modern"><img src="../../game/buildings/villa-modern/preview/thumbs/villa-modern.jpg" width="120" alt="现代别墅"></a> | [现代别墅](../../game/buildings/villa-modern) | 卡通渲染 | 3,776 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/wall-bath-tile"><img src="../../game/buildings/wall-bath-tile/preview/thumbs/wall-bath-tile.jpg" width="120" alt="浴室瓷砖墙"></a> | [浴室瓷砖墙](../../game/buildings/wall-bath-tile) | 卡通渲染 | 1,016 | FBX / GLB | 可用，未在引擎实测 |

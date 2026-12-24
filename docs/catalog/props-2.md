@@ -1,11 +1,13 @@
 # 道具（第 2 页，共 3 页）
 
-共 1177 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1181 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 1 页](props.md) · [第 3 页](props-3.md)
 
 | 预览 | 模型 | 风格 | 三角面 | 格式 | 状态 |
 |---|---|---|--:|---|---|
+| <a href="../../game/props/icon-coin-bag"><img src="../../game/props/icon-coin-bag/preview/thumbs/icon-coin-bag.jpg" width="120" alt="钱袋图标"></a> | [钱袋图标](../../game/props/icon-coin-bag) | 卡通渲染 | 1,500 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/icon-crown"><img src="../../game/props/icon-crown/preview/thumbs/icon-crown.jpg" width="120" alt="皇冠图标"></a> | [皇冠图标](../../game/props/icon-crown) | 卡通渲染 | 1,392 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-cursor-hand"><img src="../../game/props/icon-cursor-hand/preview/thumbs/icon-cursor-hand.jpg" width="120" alt="手指光标"></a> | [手指光标](../../game/props/icon-cursor-hand) | 卡通渲染 | 3,032 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-diamond"><img src="../../game/props/icon-diamond/preview/thumbs/icon-diamond.jpg" width="120" alt="钻石图标"></a> | [钻石图标](../../game/props/icon-diamond) | 卡通渲染 | 92 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-friends"><img src="../../game/props/icon-friends/preview/thumbs/icon-friends.jpg" width="120" alt="好友"></a> | [好友](../../game/props/icon-friends) | 卡通渲染 | 1,704 | FBX / GLB | 可用，未在引擎实测 |
@@ -105,6 +107,7 @@
 | <a href="../../game/props/lion-dance-head"><img src="../../game/props/lion-dance-head/preview/thumbs/lion-dance-head.jpg" width="120" alt="舞狮头"></a> | [舞狮头](../../game/props/lion-dance-head) | 卡通渲染 | 11,992 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/lipstick"><img src="../../game/props/lipstick/preview/thumbs/lipstick.jpg" width="120" alt="口红"></a> | [口红](../../game/props/lipstick) | 卡通渲染 | 848 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/lobster"><img src="../../game/props/lobster/preview/thumbs/lobster.jpg" width="120" alt="龙虾"></a> | [龙虾](../../game/props/lobster) | 卡通渲染 | 8,352 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/lobster-pot-stack"><img src="../../game/props/lobster-pot-stack/preview/thumbs/lobster-pot-stack.jpg" width="120" alt="龙虾笼堆"></a> | [龙虾笼堆](../../game/props/lobster-pot-stack) | 卡通渲染 | 8,936 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/lobster-trap"><img src="../../game/props/lobster-trap/preview/thumbs/lobster-trap.jpg" width="120" alt="龙虾笼"></a> | [龙虾笼](../../game/props/lobster-trap) | 卡通渲染 | 2,872 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/lockpick-set"><img src="../../game/props/lockpick-set/preview/thumbs/lockpick-set.jpg" width="120" alt="开锁工具"></a> | [开锁工具](../../game/props/lockpick-set) | 卡通渲染 | 1,808 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/log-pile"><img src="../../game/props/log-pile/preview/thumbs/log-pile.jpg" width="120" alt="原木堆"></a> | [原木堆](../../game/props/log-pile) | 卡通渲染 | 3,936 | FBX / GLB | 可用，未在引擎实测 |
@@ -503,6 +506,3 @@
 | <a href="../../game/props/spring-mushroom-red"><img src="../../game/props/spring-mushroom-red/preview/thumbs/spring-mushroom-red.jpg" width="120" alt="弹跳菌台"></a> | [弹跳菌台](../../game/props/spring-mushroom-red) | 卡通渲染 | 2,276 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/spring-pad"><img src="../../game/props/spring-pad/preview/thumbs/spring-pad.jpg" width="120" alt="弹簧垫"></a> | [弹簧垫](../../game/props/spring-pad) | 卡通渲染 | 4,400 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/spring-potato"><img src="../../game/props/spring-potato/preview/thumbs/spring-potato.jpg" width="120" alt="旋风土豆"></a> | [旋风土豆](../../game/props/spring-potato) | 卡通渲染 | 4,480 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/spring-rolls"><img src="../../game/props/spring-rolls/preview/thumbs/spring-rolls.jpg" width="120" alt="春卷"></a> | [春卷](../../game/props/spring-rolls) | 卡通渲染 | 3,904 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/spring-toy"><img src="../../game/props/spring-toy/preview/thumbs/spring-toy.jpg" width="120" alt="彩虹弹簧"></a> | [彩虹弹簧](../../game/props/spring-toy) | 卡通渲染 | 12,000 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/sprinkler"><img src="../../game/props/sprinkler/preview/thumbs/sprinkler.jpg" width="120" alt="洒水器"></a> | [洒水器](../../game/props/sprinkler) | 卡通渲染 | 2,192 | FBX / GLB | 可用，未在引擎实测 |

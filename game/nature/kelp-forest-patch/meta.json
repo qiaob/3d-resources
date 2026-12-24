@@ -1,0 +1,33 @@
+{
+  "name": "海带林 Kelp Forest Patch",
+  "summary": "高高的海带丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "海底"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kelp-forest-patch.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 139.2 × 高 248.3 × 深 119.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "kelp-forest-patch",
+      "name": "海带林",
+      "file": "model/KelpForestPatch.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

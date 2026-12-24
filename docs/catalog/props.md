@@ -1,6 +1,6 @@
 # 道具（第 1 页，共 3 页）
 
-共 1177 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1181 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 2 页](props-2.md) · [第 3 页](props-3.md)
 
@@ -73,6 +73,7 @@
 | <a href="../../game/props/battery-cell"><img src="../../game/props/battery-cell/preview/thumbs/battery-cell.jpg" width="120" alt="能量电池"></a> | [能量电池](../../game/props/battery-cell) | 卡通渲染 | 1,224 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/bbq-skewers"><img src="../../game/props/bbq-skewers/preview/thumbs/bbq-skewers.jpg" width="120" alt="烤串"></a> | [烤串](../../game/props/bbq-skewers) | 卡通渲染 | 5,156 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/beach-ball"><img src="../../game/props/beach-ball/preview/thumbs/beach-ball.jpg" width="120" alt="沙滩球"></a> | [沙滩球](../../game/props/beach-ball) | 卡通渲染 | 1,656 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/beach-towel-set"><img src="../../game/props/beach-towel-set/preview/thumbs/beach-towel-set.jpg" width="120" alt="沙滩巾套装"></a> | [沙滩巾套装](../../game/props/beach-towel-set) | 卡通渲染 | 2,400 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/beanie"><img src="../../game/props/beanie/preview/thumbs/beanie.jpg" width="120" alt="毛线帽"></a> | [毛线帽](../../game/props/beanie) | 卡通渲染 | 6,480 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/bedroll"><img src="../../game/props/bedroll/preview/thumbs/bedroll.jpg" width="120" alt="铺盖卷"></a> | [铺盖卷](../../game/props/bedroll) | 卡通渲染 | 3,824 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/beef-noodle-soup"><img src="../../game/props/beef-noodle-soup/preview/thumbs/beef-noodle-soup.jpg" width="120" alt="红烧牛肉面"></a> | [红烧牛肉面](../../game/props/beef-noodle-soup) | 卡通渲染 | 4,324 | FBX / GLB | 可用，未在引擎实测 |
@@ -351,6 +352,7 @@
 | <a href="../../game/props/first-aid-kit"><img src="../../game/props/first-aid-kit/preview/thumbs/first-aid-kit.jpg" width="120" alt="急救箱"></a> | [急救箱](../../game/props/first-aid-kit) | 卡通渲染 | 968 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/fish-and-chips"><img src="../../game/props/fish-and-chips/preview/thumbs/fish-and-chips.jpg" width="120" alt="炸鱼薯条"></a> | [炸鱼薯条](../../game/props/fish-and-chips) | 卡通渲染 | 3,056 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/fish-catch"><img src="../../game/props/fish-catch/preview/thumbs/fish-catch.jpg" width="120" alt="渔获"></a> | [渔获](../../game/props/fish-catch) | 卡通渲染 | 2,544 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/fish-crate-ice"><img src="../../game/props/fish-crate-ice/preview/thumbs/fish-crate-ice.jpg" width="120" alt="冰鲜鱼箱"></a> | [冰鲜鱼箱](../../game/props/fish-crate-ice) | 卡通渲染 | 6,608 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/fish-food-shaker"><img src="../../game/props/fish-food-shaker/preview/thumbs/fish-food-shaker.jpg" width="120" alt="鱼食罐"></a> | [鱼食罐](../../game/props/fish-food-shaker) | 卡通渲染 | 1,496 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/fish-raw"><img src="../../game/props/fish-raw/preview/thumbs/fish-raw.jpg" width="120" alt="鲜鱼"></a> | [鲜鱼](../../game/props/fish-raw) | 卡通渲染 | 2,480 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/fishing-boat-seat-gear"><img src="../../game/props/fishing-boat-seat-gear/preview/thumbs/fishing-boat-seat-gear.jpg" width="120" alt="钓鱼箱套装"></a> | [钓鱼箱套装](../../game/props/fishing-boat-seat-gear) | 卡通渲染 | 1,818 | FBX / GLB | 可用，未在引擎实测 |
@@ -504,5 +506,3 @@
 | <a href="../../game/props/icon-chat"><img src="../../game/props/icon-chat/preview/thumbs/icon-chat.jpg" width="120" alt="聊天"></a> | [聊天](../../game/props/icon-chat) | 卡通渲染 | 1,488 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-chest-closed"><img src="../../game/props/icon-chest-closed/preview/thumbs/icon-chest-closed.jpg" width="120" alt="宝箱图标"></a> | [宝箱图标](../../game/props/icon-chest-closed) | 卡通渲染 | 904 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/icon-cloudy"><img src="../../game/props/icon-cloudy/preview/thumbs/icon-cloudy.jpg" width="120" alt="多云"></a> | [多云](../../game/props/icon-cloudy) | 卡通渲染 | 6,072 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/icon-coin-bag"><img src="../../game/props/icon-coin-bag/preview/thumbs/icon-coin-bag.jpg" width="120" alt="钱袋图标"></a> | [钱袋图标](../../game/props/icon-coin-bag) | 卡通渲染 | 1,500 | FBX / GLB | 可用，未在引擎实测 |
-| <a href="../../game/props/icon-crown"><img src="../../game/props/icon-crown/preview/thumbs/icon-crown.jpg" width="120" alt="皇冠图标"></a> | [皇冠图标](../../game/props/icon-crown) | 卡通渲染 | 1,392 | FBX / GLB | 可用，未在引擎实测 |

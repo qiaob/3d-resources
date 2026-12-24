@@ -1,0 +1,33 @@
+{
+  "name": "海葵花园 Anemone Garden",
+  "summary": "彩色海葵丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "海底"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sea-anemone-garden.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 109.8 × 高 35.7 × 深 85.8 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "sea-anemone-garden",
+      "name": "海葵花园",
+      "file": "model/SeaAnemoneGarden.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

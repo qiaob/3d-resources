@@ -1,0 +1,33 @@
+{
+  "name": "沙滩巾套装 Beach Towel Set",
+  "summary": "铺开的沙滩巾、凉鞋和防晒霜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "沙滩"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beach-towel-set.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 126.0 × 高 17.0 × 深 180.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "beach-towel-set",
+      "name": "沙滩巾套装",
+      "file": "model/BeachTowelSet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

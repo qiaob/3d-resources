@@ -1,0 +1,33 @@
+{
+  "name": "提基酒吧 Tiki Bar",
+  "summary": "茅草顶提基吧台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "海洋",
+    "沙滩"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/beach-bar-tiki.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 248.2 × 高 295.0 × 深 211.2 cm",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "beach-bar-tiki",
+      "name": "提基酒吧",
+      "file": "model/BeachBarTiki.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
