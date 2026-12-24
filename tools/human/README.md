@@ -47,4 +47,25 @@ npm install --prefix out three
 THREE_DIR=out/node_modules/three python pack_characters.py out chars.jsonl
 ```
 
+## 带道具的动作
+
+`game/animations/` 里的生活、战斗、劳动三组动作由这里生成：
+
+| 文件 | 作用 |
+|---|---|
+| `pose.py` | 摆关键姿势，由反向运动学求出手臂和腿；坐标和手型说明在文件开头 |
+| `acts_daily.py`、`acts_combat.py`、`acts_work.py` | 动作本身，加新动作写一条 `clip(...)` |
+| `actions.py` | 生成 GLB 和道具握点 |
+| `actshot.py` | 带道具渲染检查图 |
+| `pack_actions.py` | 整理进 `game/`，写说明 |
+
+```sh
+python actions.py -o out                 # 只试一个：python actions.py -o out --pack work ChopWood
+THREE_DIR=out/node_modules/three python actshot.py check.png out/HumanWork.glb ChopWood
+python tofbx.py out/Human*.glb
+THREE_DIR=out/node_modules/three python pack_actions.py out
+```
+
+生成时会提示手够不到目标的距离和手腕扭转过大的动作。道具用素材库里的 `id`，缺的先在 `tools/items/` 里建。
+
 裙子必须带封口衬里（`skirt()` 已自动加），任何角度都看不进去。

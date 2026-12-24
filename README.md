@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3525-d9822b" alt="资源 3525"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3552-d9822b" alt="模型 3552"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3546-d9822b" alt="资源 3546"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3576-d9822b" alt="模型 3576"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -36,12 +36,6 @@
 点图片进入资源目录。面数、格式和状态见[完整清单](docs/catalog.md)。
 
 <!-- catalog:start -->
-
-### 动作、可动模型
-
-<table>
-<tr><td align="center" width="20%"><a href="game/animations/human-motion"><img src="game/animations/human-motion/preview/thumbs/human-motion.jpg" width="100%" alt="人体动作库"><br>人体动作库</a></td><td align="center" width="20%"><a href="print/articulated/mech-cat"><img src="print/articulated/mech-cat/preview/thumbs/mech-cat.jpg" width="100%" alt="机械猫"><br>机械猫</a></td></tr>
-</table>
 
 ### 角色（13）
 
@@ -79,14 +73,14 @@
 
 [查看全部 97 个](docs/catalog/scenes.md)
 
-### 道具（1202）
+### 道具（1220）
 
 <table>
 <tr><td align="center" width="20%"><a href="game/props/abacus"><img src="game/props/abacus/preview/thumbs/abacus.jpg" width="100%" alt="算盘"><br>算盘</a></td><td align="center" width="20%"><a href="game/props/accordion"><img src="game/props/accordion/preview/thumbs/accordion.jpg" width="100%" alt="手风琴"><br>手风琴</a></td><td align="center" width="20%"><a href="game/props/acorn"><img src="game/props/acorn/preview/thumbs/acorn.jpg" width="100%" alt="橡果"><br>橡果</a></td><td align="center" width="20%"><a href="game/props/acoustic-guitar"><img src="game/props/acoustic-guitar/preview/thumbs/acoustic-guitar.jpg" width="100%" alt="木吉他"><br>木吉他</a></td><td align="center" width="20%"><a href="game/props/air-fryer"><img src="game/props/air-fryer/preview/thumbs/air-fryer.jpg" width="100%" alt="空气炸锅"><br>空气炸锅</a></td></tr>
 <tr><td align="center" width="20%"><a href="game/props/alarm-clock"><img src="game/props/alarm-clock/preview/thumbs/alarm-clock.jpg" width="100%" alt="闹钟"><br>闹钟</a></td><td align="center" width="20%"><a href="game/props/altar-stone"><img src="game/props/altar-stone/preview/thumbs/altar-stone.jpg" width="100%" alt="石祭坛"><br>石祭坛</a></td><td align="center" width="20%"><a href="game/props/american-football"><img src="game/props/american-football/preview/thumbs/american-football.jpg" width="100%" alt="橄榄球"><br>橄榄球</a></td><td align="center" width="20%"><a href="game/props/ammo-box"><img src="game/props/ammo-box/preview/thumbs/ammo-box.jpg" width="100%" alt="弹药箱"><br>弹药箱</a></td><td align="center" width="20%"><a href="game/props/amulet"><img src="game/props/amulet/preview/thumbs/amulet.jpg" width="100%" alt="护身符"><br>护身符</a></td></tr>
 </table>
 
-[查看全部 1202 个](docs/catalog/props.md)
+[查看全部 1220 个](docs/catalog/props.md)
 
 ### 武器（249）
 
@@ -150,6 +144,18 @@
 </table>
 
 [查看全部 50 个](docs/catalog/vegetables.md)
+
+### 动作
+
+<table>
+<tr><td align="center" width="20%"><a href="game/animations/human-combat"><img src="game/animations/human-combat/preview/thumbs/human-combat.jpg" width="100%" alt="战斗动作"><br>战斗动作</a></td><td align="center" width="20%"><a href="game/animations/human-daily"><img src="game/animations/human-daily/preview/thumbs/human-daily.jpg" width="100%" alt="生活动作"><br>生活动作</a></td><td align="center" width="20%"><a href="game/animations/human-motion"><img src="game/animations/human-motion/preview/thumbs/human-motion.jpg" width="100%" alt="人体动作库"><br>人体动作库</a></td><td align="center" width="20%"><a href="game/animations/human-work"><img src="game/animations/human-work/preview/thumbs/human-work.jpg" width="100%" alt="劳动和道具动作"><br>劳动和道具动作</a></td></tr>
+</table>
+
+### 可动模型
+
+<table>
+<tr><td align="center" width="20%"><a href="print/articulated/mech-cat"><img src="print/articulated/mech-cat/preview/thumbs/mech-cat.jpg" width="100%" alt="机械猫"><br>机械猫</a></td></tr>
+</table>
 
 <!-- catalog:end -->
 

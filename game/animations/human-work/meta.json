@@ -1,0 +1,44 @@
+{
+  "name": "劳动和道具动作 Human Work Actions",
+  "summary": "38 个动作：劈柴、挖矿、种地、打扫、做饭、钓鱼、乐器、开车和球类，附道具握点",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "人物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/preview.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "动作": "38 个，35 个循环",
+    "适用": "动漫和 Q 版人体白模、全部完整角色",
+    "骨骼": "54 根，VRM 人形命名",
+    "道具": "握点和出手时刻见 .props.json"
+  },
+  "models": [
+    {
+      "id": "human-work",
+      "name": "劳动和道具动作",
+      "file": "model/HumanWork.glb",
+      "note": "动漫比例，道具请在角色页看",
+      "animation": "PlayGuitar",
+      "orbit": "30deg 80deg auto"
+    },
+    {
+      "id": "human-work-chibi",
+      "name": "劳动和道具动作 Q版",
+      "file": "model/HumanWork_Chibi.glb",
+      "note": "Q 版比例，道具请在角色页看",
+      "animation": "PlayGuitar",
+      "orbit": "30deg 80deg auto"
+    }
+  ]
+}

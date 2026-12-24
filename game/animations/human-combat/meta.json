@@ -1,0 +1,44 @@
+{
+  "name": "战斗动作 Human Combat Actions",
+  "summary": "65 个动作：刀剑、盾、大剑、枪棍、弓弩、枪械、法术、拳脚和受击倒地，附道具握点",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页",
+    "桌面宠物"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "人物"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/preview.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "动作": "65 个，23 个循环",
+    "适用": "动漫和 Q 版人体白模、全部完整角色",
+    "骨骼": "54 根，VRM 人形命名",
+    "道具": "握点和出手时刻见 .props.json"
+  },
+  "models": [
+    {
+      "id": "human-combat",
+      "name": "战斗动作",
+      "file": "model/HumanCombat.glb",
+      "note": "动漫比例，道具请在角色页看",
+      "animation": "SwordIdle",
+      "orbit": "30deg 80deg auto"
+    },
+    {
+      "id": "human-combat-chibi",
+      "name": "战斗动作 Q版",
+      "file": "model/HumanCombat_Chibi.glb",
+      "note": "Q 版比例，道具请在角色页看",
+      "animation": "SwordIdle",
+      "orbit": "30deg 80deg auto"
+    }
+  ]
+}

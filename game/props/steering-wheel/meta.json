@@ -1,0 +1,33 @@
+{
+  "name": "方向盘 Steering Wheel",
+  "summary": "三辐真皮方向盘，原点在圆心，正面朝 +Z",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "现代",
+    "载具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/steering-wheel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 39.1 × 高 39.1 × 深 13.5 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "steering-wheel",
+      "name": "方向盘",
+      "file": "model/SteeringWheel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
