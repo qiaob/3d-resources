@@ -1,0 +1,33 @@
+{
+  "name": "酿酒桶 Brewing Keg",
+  "summary": "横放在木架上的酿酒桶，带龙头和气阀",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "加工"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/keg-juice.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 72.0 × 高 92.0 × 深 87.8 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "keg-juice",
+      "name": "酿酒桶",
+      "file": "model/KegJuice.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

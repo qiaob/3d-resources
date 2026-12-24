@@ -1,0 +1,33 @@
+{
+  "name": "木制山墙 Wood Gable",
+  "summary": "封屋顶侧面的木制三角墙，转 180 度是另一半",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建造",
+    "求生"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/base-wood-gable.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 202.2 × 高 141.3 × 深 16.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "base-wood-gable",
+      "name": "木制山墙",
+      "file": "model/BaseWoodGable.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

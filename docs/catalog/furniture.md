@@ -1,6 +1,6 @@
 # 家具
 
-共 349 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 350 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -32,6 +32,7 @@
 | <a href="../../game/furniture/beanbag"><img src="../../game/furniture/beanbag/preview/thumbs/beanbag.jpg" width="120" alt="懒人沙发"></a> | [懒人沙发](../../game/furniture/beanbag) | 卡通渲染 | 912 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/beanbag-star"><img src="../../game/furniture/beanbag-star/preview/thumbs/beanbag-star.jpg" width="120" alt="星星懒人沙发"></a> | [星星懒人沙发](../../game/furniture/beanbag-star) | 卡通渲染 | 880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/bed-capsule"><img src="../../game/furniture/bed-capsule/preview/thumbs/bed-capsule.jpg" width="120" alt="胶囊床"></a> | [胶囊床](../../game/furniture/bed-capsule) | 卡通渲染 | 1,856 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/furniture/bed-leaves"><img src="../../game/furniture/bed-leaves/preview/thumbs/bed-leaves.jpg" width="120" alt="树叶床"></a> | [树叶床](../../game/furniture/bed-leaves) | 卡通渲染 | 6,936 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/bed-wooden-rustic"><img src="../../game/furniture/bed-wooden-rustic/preview/thumbs/bed-wooden-rustic.jpg" width="120" alt="原木床"></a> | [原木床](../../game/furniture/bed-wooden-rustic) | 卡通渲染 | 2,544 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/bench-tavern"><img src="../../game/furniture/bench-tavern/preview/thumbs/bench-tavern.jpg" width="120" alt="酒馆长凳"></a> | [酒馆长凳](../../game/furniture/bench-tavern) | 卡通渲染 | 312 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/furniture/birthday-table"><img src="../../game/furniture/birthday-table/preview/thumbs/birthday-table.jpg" width="120" alt="生日派对桌"></a> | [生日派对桌](../../game/furniture/birthday-table) | 卡通渲染 | 5,324 | FBX / GLB | 可用，未在引擎实测 |

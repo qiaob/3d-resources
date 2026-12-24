@@ -1,0 +1,33 @@
+{
+  "name": "饲料袋 Animal Feed Bag",
+  "summary": "印着母鸡脚印的饲料袋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "加工"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bag-feed.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 39.6 × 高 56.1 × 深 24.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "bag-feed",
+      "name": "饲料袋",
+      "file": "model/BagFeed.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

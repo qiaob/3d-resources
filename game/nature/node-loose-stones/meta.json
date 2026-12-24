@@ -1,0 +1,33 @@
+{
+  "name": "地上的石块 Loose Stones",
+  "summary": "散落在地上可以捡的石块和燧石",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/node-loose-stones.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 47.2 × 高 10.6 × 深 46.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "node-loose-stones",
+      "name": "地上的石块",
+      "file": "model/NodeLooseStones.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

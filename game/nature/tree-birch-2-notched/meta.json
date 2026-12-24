@@ -1,0 +1,33 @@
+{
+  "name": "桦树（砍了一半） Birch Tree Notched",
+  "summary": "树干上有斧头砍口的桦树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-birch-2-notched.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.79 × 高 4.41 × 深 1.73 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-birch-2-notched",
+      "name": "桦树（砍了一半）",
+      "file": "model/TreeBirch2Notched.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

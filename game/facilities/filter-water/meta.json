@@ -1,0 +1,33 @@
+{
+  "name": "净水架 Water Filter",
+  "summary": "三层布斗过滤，滴进陶碗",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "求生",
+    "营地"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/filter-water.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 73.8 × 高 163.2 × 深 75.2 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "filter-water",
+      "name": "净水架",
+      "file": "model/FilterWater.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

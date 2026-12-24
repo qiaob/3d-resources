@@ -1,0 +1,33 @@
+{
+  "name": "硫磺 Sulfur",
+  "summary": "做火药的黄色硫磺",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mat-sulfur.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.6 × 高 6.8 × 深 14.6 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mat-sulfur",
+      "name": "硫磺",
+      "file": "model/MatSulfur.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

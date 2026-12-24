@@ -1,0 +1,33 @@
+{
+  "name": "树脂 Resin",
+  "summary": "半透明的琥珀色树脂",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mat-resin.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 16.3 × 高 10.1 × 深 11.1 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mat-resin",
+      "name": "树脂",
+      "file": "model/MatResin.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

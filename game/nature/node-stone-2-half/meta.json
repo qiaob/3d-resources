@@ -1,0 +1,33 @@
+{
+  "name": "石头（挖了一半） Stone Node Half",
+  "summary": "挖了一半、有裂痕的石头",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "采集",
+    "矿石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/node-stone-2-half.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 156.3 × 高 46.9 × 深 148.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "node-stone-2-half",
+      "name": "石头（挖了一半）",
+      "file": "model/NodeStone2Half.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

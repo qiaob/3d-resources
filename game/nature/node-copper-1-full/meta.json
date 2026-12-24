@@ -1,0 +1,33 @@
+{
+  "name": "铜矿（完整） Copper Node Full",
+  "summary": "没挖过的铜矿，资源点",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "采集",
+    "矿石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/node-copper-1-full.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 175.5 × 高 89.3 × 深 163.9 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "node-copper-1-full",
+      "name": "铜矿（完整）",
+      "file": "model/NodeCopper1Full.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

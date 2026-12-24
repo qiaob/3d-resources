@@ -1,0 +1,33 @@
+{
+  "name": "长杂草的地（1 米） Weedy Soil 1m",
+  "summary": "长满杂草、要重新翻的耕地",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "地形"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/soil-weeds-1m.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 109.7 × 高 33.9 × 深 107.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "soil-weeds-1m",
+      "name": "长杂草的地（1 米）",
+      "file": "model/SoilWeeds1m.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

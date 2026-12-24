@@ -1,0 +1,33 @@
+{
+  "name": "沙子 Sand Pile",
+  "summary": "一小堆沙子，烧玻璃用",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mat-sand.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 26.4 × 高 8.2 × 深 26.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mat-sand",
+      "name": "沙子",
+      "file": "model/MatSand.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

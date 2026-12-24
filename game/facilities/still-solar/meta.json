@@ -1,0 +1,33 @@
+{
+  "name": "太阳能蒸馏器 Solar Still",
+  "summary": "塑料膜收集淡水的土坑",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "求生",
+    "营地"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/still-solar.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 152.0 × 高 15.5 × 深 144.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "still-solar",
+      "name": "太阳能蒸馏器",
+      "file": "model/StillSolar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

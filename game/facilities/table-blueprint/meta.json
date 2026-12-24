@@ -1,0 +1,33 @@
+{
+  "name": "蓝图桌 Blueprint Table",
+  "summary": "铺着房屋图纸的设计桌",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建造",
+    "工作台"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/table-blueprint.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 130.0 × 高 104.1 × 深 81.4 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "table-blueprint",
+      "name": "蓝图桌",
+      "file": "model/TableBlueprint.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

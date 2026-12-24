@@ -1,0 +1,33 @@
+{
+  "name": "信号棒 Flare Stick",
+  "summary": "燃烧的红色信号棒，原点在握点",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "求生",
+    "工具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flare-stick.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 10.8 × 高 34.0 × 深 10.3 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "flare-stick",
+      "name": "信号棒",
+      "file": "model/FlareStick.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

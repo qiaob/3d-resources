@@ -1,0 +1,33 @@
+{
+  "name": "浆果（一把） Berries",
+  "summary": "采来的红蓝浆果",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mat-berries.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 12.6 × 高 4.8 × 深 15.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mat-berries",
+      "name": "浆果（一把）",
+      "file": "model/MatBerries.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

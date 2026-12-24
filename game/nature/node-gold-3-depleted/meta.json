@@ -1,0 +1,33 @@
+{
+  "name": "金矿（采空） Gold Node Depleted",
+  "summary": "金矿采空后的碎石",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "采集",
+    "矿石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/node-gold-3-depleted.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 121.2 × 高 20.6 × 深 111.6 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "node-gold-3-depleted",
+      "name": "金矿（采空）",
+      "file": "model/NodeGold3Depleted.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

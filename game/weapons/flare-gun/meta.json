@@ -1,0 +1,33 @@
+{
+  "name": "信号枪 Flare Gun",
+  "summary": "橙色信号枪，原点在握把",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "求生",
+    "工具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/flare-gun.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 5.4 × 高 17.5 × 深 22.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "flare-gun",
+      "name": "信号枪",
+      "file": "model/FlareGun.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

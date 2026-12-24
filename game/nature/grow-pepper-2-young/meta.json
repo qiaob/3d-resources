@@ -1,0 +1,33 @@
+{
+  "name": "辣椒（生长期） Chili Young",
+  "summary": "还没结果的辣椒植株",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-pepper-2-young.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 17.5 × 高 30.9 × 深 17.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-pepper-2-young",
+      "name": "辣椒（生长期）",
+      "file": "model/GrowPepper2Young.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

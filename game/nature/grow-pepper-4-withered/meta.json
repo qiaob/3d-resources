@@ -1,0 +1,33 @@
+{
+  "name": "辣椒（枯萎） Chili Withered",
+  "summary": "缺水枯死的辣椒",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-pepper-4-withered.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 40.8 × 高 50.3 × 深 33.9 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-pepper-4-withered",
+      "name": "辣椒（枯萎）",
+      "file": "model/GrowPepper4Withered.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "草莓（枯萎） Strawberry Withered",
+  "summary": "缺水枯死的草莓",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-strawberry-4-withered.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 39.7 × 高 13.0 × 深 39.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-strawberry-4-withered",
+      "name": "草莓（枯萎）",
+      "file": "model/GrowStrawberry4Withered.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "炭窑 Charcoal Kiln",
+  "summary": "泥土盖住木头闷烧木炭的窑",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建造",
+    "工作台"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kiln-charcoal.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 181.0 × 高 150.9 × 深 147.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "kiln-charcoal",
+      "name": "炭窑",
+      "file": "model/KilnCharcoal.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

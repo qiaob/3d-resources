@@ -1,0 +1,33 @@
+{
+  "name": "枫树树桩 Maple Stump",
+  "summary": "砍倒后留下的枫树树桩",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-maple-3-stump.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 71.4 × 高 56.1 × 深 84.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-maple-3-stump",
+      "name": "枫树树桩",
+      "file": "model/TreeMaple3Stump.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

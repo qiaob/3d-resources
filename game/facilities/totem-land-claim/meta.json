@@ -1,0 +1,33 @@
+{
+  "name": "领地旗桩 Land Claim Marker",
+  "summary": "插下就占住一块地的旗桩",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "求生",
+    "建造"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/totem-land-claim.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 98.5 × 高 216.5 × 深 44.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "totem-land-claim",
+      "name": "领地旗桩",
+      "file": "model/TotemLandClaim.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

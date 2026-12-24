@@ -1,0 +1,33 @@
+{
+  "name": "水晶矿（完整） Crystal Node Full",
+  "summary": "没挖过的水晶矿，资源点",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "采集",
+    "矿石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/node-crystal-1-full.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 190.6 × 高 104.3 × 深 175.7 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "node-crystal-1-full",
+      "name": "水晶矿（完整）",
+      "file": "model/NodeCrystal1Full.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

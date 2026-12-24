@@ -1,0 +1,34 @@
+{
+  "name": "出货箱 Shipping Bin",
+  "summary": "收农产品卖钱的大木箱，盖子能掀开",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "加工"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bin-shipping.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 116.0 × 高 74.8 × 深 82.4 cm",
+    "碰撞体": "1 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "bin-shipping",
+      "name": "出货箱",
+      "file": "model/BinShipping.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

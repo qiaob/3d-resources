@@ -1,0 +1,33 @@
+{
+  "name": "洋葱（枯萎） Onion Withered",
+  "summary": "缺水枯死的洋葱",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-onion-4-withered.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 50.2 × 高 18.3 × 深 46.9 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-onion-4-withered",
+      "name": "洋葱（枯萎）",
+      "file": "model/GrowOnion4Withered.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

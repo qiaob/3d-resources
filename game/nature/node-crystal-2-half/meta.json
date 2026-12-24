@@ -1,0 +1,33 @@
+{
+  "name": "水晶矿（挖了一半） Crystal Node Half",
+  "summary": "挖了一半、有裂痕的水晶矿",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "采集",
+    "矿石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/node-crystal-2-half.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 161.5 × 高 71.8 × 深 152.6 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "node-crystal-2-half",
+      "name": "水晶矿（挖了一半）",
+      "file": "model/NodeCrystal2Half.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "南瓜（成熟） Pumpkin Ripe",
+  "summary": "可以收获的南瓜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-pumpkin-3-ripe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 67.1 × 高 30.9 × 深 66.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-pumpkin-3-ripe",
+      "name": "南瓜（成熟）",
+      "file": "model/GrowPumpkin3Ripe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

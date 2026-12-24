@@ -1,0 +1,33 @@
+{
+  "name": "熔炼炉 Smelting Furnace",
+  "summary": "高石炉，铁水流进模具",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建造",
+    "工作台"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/furnace-smelter.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 114.5 × 高 216.7 × 深 159.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "furnace-smelter",
+      "name": "熔炼炉",
+      "file": "model/FurnaceSmelter.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

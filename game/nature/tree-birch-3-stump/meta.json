@@ -1,0 +1,33 @@
+{
+  "name": "桦树树桩 Birch Stump",
+  "summary": "砍倒后留下的桦树树桩",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-birch-3-stump.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 61.4 × 高 55.8 × 深 74.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-birch-3-stump",
+      "name": "桦树树桩",
+      "file": "model/TreeBirch3Stump.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

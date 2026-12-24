@@ -1,0 +1,33 @@
+{
+  "name": "硫磺矿（挖了一半） Sulfur Node Half",
+  "summary": "挖了一半、有裂痕的硫磺矿",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "采集",
+    "矿石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/node-sulfur-2-half.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 156.3 × 高 49.8 × 深 148.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "node-sulfur-2-half",
+      "name": "硫磺矿（挖了一半）",
+      "file": "model/NodeSulfur2Half.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

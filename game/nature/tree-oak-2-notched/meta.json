@@ -1,0 +1,33 @@
+{
+  "name": "橡树（砍了一半） Oak Tree Notched",
+  "summary": "树干上有斧头砍口的橡树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-oak-2-notched.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.49 × 高 3.97 × 深 2.41 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-oak-2-notched",
+      "name": "橡树（砍了一半）",
+      "file": "model/TreeOak2Notched.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

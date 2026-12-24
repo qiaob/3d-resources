@@ -1,0 +1,33 @@
+{
+  "name": "金斧 Gold Axe",
+  "summary": "镶宝石的金头砍树斧头",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工具",
+    "求生"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/axe-tier-gold.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.7 × 高 79.8 × 深 5.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "axe-tier-gold",
+      "name": "金斧",
+      "file": "model/AxeTierGold.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

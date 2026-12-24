@@ -1,0 +1,33 @@
+{
+  "name": "羊毛剪 Wool Shears",
+  "summary": "剪羊毛的铁剪，原点在握点",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工具",
+    "农场"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/shears-wool.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 7.8 × 高 30.6 × 深 2.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "shears-wool",
+      "name": "羊毛剪",
+      "file": "model/ShearsWool.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
