@@ -1,4 +1,4 @@
-"""10 个完整角色：5 个年龄段 × 男女。用法：python characters.py --style anime|chibi [--vrm] -o out [id ...]"""
+"""18 个完整角色：5 个年龄段 × 男女，外加 8 个农场、求生、采集、建造职业。用法：python characters.py --style anime|chibi [--vrm] -o out [id ...]"""
 import argparse,json
 from pathlib import Path
 import numpy as np
@@ -29,12 +29,33 @@ def laozhou(w):  # 老年男
 def qiupopo(w):  # 老年女
     w.skirt('#5c4a5e',.40,flare=.075,off=.006,v0=.27); w.top('#f5ece2',sleeve=.985,v1=.875,ease=0,flare=0,v0=.2); w.top('#a14d63',sleeve=.90,off=.023,open=.035,v0=.095,flare=.026,v1=.885,hemc='#7f3a4d',cuff='#7f3a4d',ease=.010); w.neckring('#e3b85c',[.020,.024,.028,.024,.020],.010,y=.90,drop=.030,flat=.8); w.socks('#cdb8a8',v0=.25,off=.0035); w.shoes('#3f2d2b',sole='#26201c',top=.68,chunk=.6); w.glasses('#8a5a44',.95)
     for p in hair.make.ties: w.ball(lambda P,N,p=p:p,.012,'#a14d63',head=1)
+# ---------- 农场、求生、采集、建造
+def tiansheng(w):  # 农夫
+    w.top('#c8503f',sleeve=.62,cuff='#a83c30',v1=.875,ease=0,flare=0,v0=.2,stripes=('#c8503f','#d86a54')); w.collar('#a83c30'); w.pants('#4a6a94',off=(.022,.018,.022),waist=.42); w.bib('#4a6a94',.024,v0=.33,v1=.64,buckle='#e8c050'); w.shoes('#6e4a30',sole='#3a2a20',top=.50,off=.017,chunk=1.); w.hat('straw','#ecc968','#a83c30')
+def maisui(w):  # 农妇
+    w.top('#f6e2a8',sleeve=.55,cuff='#fff6dc',v1=.875,ease=0,flare=.0,v0=.2); w.collar('#fff6dc'); w.skirt('#5f8f5a',.50,flare=.070,off=.020,v0=.33,band='#4a7446',trim='#fff6dc'); w.bib('#5f8f5a',.020,v0=.28,v1=.62,buckle='#e8c050'); w.socks('#fff6dc',v0=.40); w.shoes('#b0563c',sole='#4a2c20',top=.52,off=.015); w.hat('straw','#f0d484','#5f8f5a')
+def xiaohe(w):  # 农家女孩
+    w.top('#ffffff',sleeve=.50,cuff='#f0a0a8',v1=.875,ease=0,flare=0,stripes=('#ffffff','#fbd8dc')); w.pants('#d98a4a',v1=.40,off=(.020,.020,.024),waist=.38,cuff='#f0b070'); w.bib('#d98a4a',.022,v0=.32,v1=.62,buckle='#fff0c0'); w.socks('#ffffff',v0=.46,band='#f0a0a8'); w.shoes('#4f9a6a',sole='#2f6a48',top=.52,off=.014); w.hat('straw','#ecc968','#f0a0a8')
+def luye(w):  # 求生者
+    w.pants('#6a6248',off=(.012,.016,.021)); w.shell(w.leg&(w.v>.40)&(w.v<.475)&(abs((w.u-.107+.5)%1-.5)<.17),.026,'#544c38',smooth=1,cover=False,hem=.006); w.top('#d8cdb8',sleeve=0,off=.013,v1=.875); w.top('#5a6b4a',sleeve=.93,off=.023,open=.050,v0=.12,v1=.895,hemc='#455438',cuff='#455438',cuffw=.06,ease=.010); w.collar('#455438',v0=.87,v1=.95,gap=.05,off=(.024,.034)); w.belt('#4a3426',off=.020,v=.24); w.neckring('#b8483c',[.020,.026,.030,.026,.020],.010,y=.90,drop=.034,flat=.8); w.shoes('#4a3a2c',sole='#26201c',top=.50,off=.015,lace='#c8b088'); w.pack('#8a6a42','#5e4428',roll='#a84a3a',off=.032); w.gloves('#4a3c30'); w.hat('beanie','#8a4a3a','#a85a46')
+def xunan(w):  # 女求生者
+    w.pants('#4a5058',off=(.010,.013,.017)); w.top('#e6ddcc',sleeve=.30,off=.012,v1=.875); w.top('#b8703c',sleeve=0,off=.022,open=.045,v0=.17,v1=.885,hemc='#94562c',ease=.008); w.belt('#5a3c28',off=.022,v=.26,pouch='#7a5436'); w.shoes('#6a4a34',sole='#2c241e',top=.46,off=.014,lace='#d8c090'); w.pack('#5a7a6a','#3f5a4c',roll='#d8b060',off=.030,size=(.24,.29,.12)); w.gloves('#5a4030'); w.hat('bandana','#c8483c')
+def shilei(w):  # 矿工
+    w.pants('#4a5670',off=(.014,.017,.022)); w.top('#a8a294',sleeve=.60,cuff='#8a8478',v1=.875,off=.013); w.top('#e8802c',sleeve=0,off=.024,open=.045,v0=.12,v1=.885,hemc='#f4e070',ease=.010); w.shell(w.tor&(w.v>.50)&(w.v<.56)&(w.fc>.048),.0275,'#f4e070',smooth=2,cover=False,hem=.003); w.belt('#3a2e26',off=.030,v=.27,pouch='#5a4634'); w.shoes('#5a4430',sole='#241e1a',top=.52,off=.017); w.gloves('#c89a5a'); w.hat('hard','#f0b830'); h=w.C.hh; c=w.hatc
+    w.block(lambda P,N:c(P,N)+h*np.array([0,.21,.555]),(h*.22,h*.19,h*.12),'#3a4048',head=1); w.lathe([(0,.03),(.075,.02),(.085,-.03)],'#fff4c0',lambda P,N:c(P,N)+h*np.array([0,.21,.625]),(h,h,h),rot=1.571,head=1)
+def mujin(w):  # 建筑工匠
+    w.top('#f0ece2',sleeve=.58,cuff='#d8d2c4',v1=.875,ease=0,flare=0,v0=.2,stripes=('#f0ece2','#a8c4d8')); w.pants('#3f7a8c',off=(.022,.017,.021),waist=.42,cuff='#5a96a8'); w.bib('#3f7a8c',.023,v0=.33,v1=.63,buckle='#e8c050'); w.belt('#7a4e2c',off=.030,v=.27,pouch='#a8703e'); w.shoes('#c88a3c',sole='#3a2c20',top=.52,off=.015,lace='#fff0d0'); w.gloves('#e8b850'); w.hat('hard','#f4f2ec')
+def chiyu(w):  # 渔夫少年
+    w.pants('#8a9a6a',v1=.52,off=(.013,.018,.024),cuff='#74845a'); w.top('#5a9ac0',sleeve=.45,cuff='#ffffff',v1=.875,off=.012,stripes=('#5a9ac0','#e8f2f8')); w.top('#d8c49a',sleeve=0,off=.023,open=.055,v0=.17,v1=.885,hemc='#b8a47a',ease=.010); [w.block(lambda P,N,x=x:w.front(P,w.ybody(P,.40),x=0)+np.array([x*.075,0,.020]),(.060,.055,.022),'#b8a47a',chest=.6,spine=.4) for x in(-1,1)]; w.shoes('#e8b030',sole='#a87418',top=.40,off=.018); w.hat('bucket','#d8c49a','#5a9ac0')
 # id: 体型, 中文名, 英文文件名, 身份, 发型, 发色, 胡子, 穿着函数, 介绍
 CAST={'doudou':('toddler-boy','豆豆','DouDou','幼儿男','tuft','#7a4f33',0,doudou,'3 岁，条纹上衣配背带裤'),'nuonuo':('toddler-girl','糯糯','NuoNuo','幼儿女','puffs','#5b3b30',0,nuonuo,'3 岁，粉色背心裙，扎两个小揪揪'),
  'xiaoman':('child-boy','小满','XiaoMan','儿童男','spiky','#3b2f2c',0,xiaoman,'7 岁，T 恤短裤，运动鞋'),'duoduo':('child-girl','朵朵','DuoDuo','儿童女','twin','#8a5533',0,duoduo,'7 岁，白衬衫配背带裙，双马尾'),
  'ache':('teen-male','阿澈','ACheng','少年男','short','#4a4e5e',0,ache,'14 岁，西装校服，打领带'),'xiaoyu':('teen-female','小雨','XiaoYu','少年女','ponytail','#4a3444',0,xiaoyu,'14 岁，针织背心配百褶裙，高马尾'),
  'chenyu':('adult-male','陈屿','ChenYu','成年男','sidepart','#3d3330',0,chenyu,'棕色夹克配牛仔裤，短靴'),'linwan':('adult-female','林晚','LinWan','成年女','lowtail','#7b4a35',0,linwan,'高领毛衣配长裙，低马尾'),
  'laozhou':('elder-male','老周','LaoZhou','老年男','receding','#d2cec8',1,laozhou,'V 领开衫配衬衫，戴眼镜，留胡子'),'qiupopo':('elder-female','秋婆婆','QiuPoPo','老年女','oldbun','#c6c1be',0,qiupopo,'玫红外套配长裙，围巾和圆眼镜')}
+CAST.update({'tiansheng':('adult-male','田生','TianSheng','农夫','short','#4a3428',0,tiansheng,'草帽、红格衬衫、背带工装裤和长靴'),'maisui':('adult-female','麦穗','MaiSui','农妇','lowtail','#a8683a',0,maisui,'草帽、黄衬衫配绿色背带裙'),'xiaohe':('child-girl','小禾','XiaoHe','农家女孩','bob','#5a3828',0,xiaohe,'7 岁，小草帽、背带短裤和绿雨靴'),
+ 'luye':('adult-male','陆野','LuYe','男求生者','short','#33302e',1,luye,'毛线帽、军绿外套、背包和铺盖卷'),'xunan':('adult-female','许南','XuNan','女求生者','ponytail','#3a2c2a',0,xunan,'红头巾、皮马甲、腰包和背包'),'shilei':('adult-male','石磊','ShiLei','矿工','short','#5a4030',1,shilei,'带头灯的安全帽、反光马甲、工具腰带'),
+ 'mujin':('adult-female','木槿','MuJin','建筑工匠','lowtail','#6a3f30',0,mujin,'白色安全帽、蓝色工装、工具腰带'),'chiyu':('teen-male','池鱼','ChiYu','渔家少年','short','#4a3c34',0,chiyu,'渔夫帽、条纹衫、多袋马甲和黄雨靴')})
 CAST['ache']=CAST['ache'][:2]+('AChe',)+CAST['ache'][3:]
 def build(i,style):
     b,zh,en,who,hs,hc,beard,fn,_=CAST[i]; B=bodies.get(b,style=style); m=make.assemble(B); h=hair.make(m['C'],B,hs,hc,bool(beard)); w=Wear(m,make); fn(w); fit=w.finish(); sc=m['sc']; up=np.array([0,LIFT,0.]); m['fit']=fit

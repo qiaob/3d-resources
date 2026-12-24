@@ -1,6 +1,6 @@
 # 生物
 
-共 273 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 282 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -25,6 +25,8 @@
 | <a href="../../game/creatures/bull"><img src="../../game/creatures/bull/preview/thumbs/bull.jpg" width="120" alt="公牛"></a> | [公牛](../../game/creatures/bull) | 卡通渲染、Q 版 | 12,200 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/butterfly"><img src="../../game/creatures/butterfly/preview/thumbs/butterfly.jpg" width="120" alt="蝴蝶"></a> | [蝴蝶](../../game/creatures/butterfly) | 卡通渲染、Q 版 | 1,256 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/cactus-walker"><img src="../../game/creatures/cactus-walker/preview/thumbs/cactus-walker.jpg" width="120" alt="仙人掌怪"></a> | [仙人掌怪](../../game/creatures/cactus-walker) | 卡通渲染、Q 版 | 11,724 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/creatures/calf"><img src="../../game/creatures/calf/preview/thumbs/calf.jpg" width="120" alt="小牛"></a> | [小牛](../../game/creatures/calf) | 卡通渲染、Q 版 | 11,824 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/creatures/calf-highland"><img src="../../game/creatures/calf-highland/preview/thumbs/calf-highland.jpg" width="120" alt="棕毛小牛"></a> | [棕毛小牛](../../game/creatures/calf-highland) | 卡通渲染、Q 版 | 14,024 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/camel"><img src="../../game/creatures/camel/preview/thumbs/camel.jpg" width="120" alt="骆驼"></a> | [骆驼](../../game/creatures/camel) | 卡通渲染、Q 版 | 16,968 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/capybara"><img src="../../game/creatures/capybara/preview/thumbs/capybara.jpg" width="120" alt="水豚"></a> | [水豚](../../game/creatures/capybara) | 卡通渲染、Q 版 | 13,712 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/carnivorous-plant"><img src="../../game/creatures/carnivorous-plant/preview/thumbs/carnivorous-plant.jpg" width="120" alt="食人花"></a> | [食人花](../../game/creatures/carnivorous-plant) | 卡通渲染、Q 版 | 5,872 | FBX / GLB | 可用，未在引擎实测 |
@@ -73,6 +75,7 @@
 | <a href="../../game/creatures/dragon-gold"><img src="../../game/creatures/dragon-gold/preview/thumbs/dragon-gold.jpg" width="120" alt="黄金小龙"></a> | [黄金小龙](../../game/creatures/dragon-gold) | 卡通渲染、Q 版 | 13,696 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/dragon-shadow"><img src="../../game/creatures/dragon-shadow/preview/thumbs/dragon-shadow.jpg" width="120" alt="暗影小龙"></a> | [暗影小龙](../../game/creatures/dragon-shadow) | 卡通渲染、Q 版 | 13,672 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/duck"><img src="../../game/creatures/duck/preview/thumbs/duck.jpg" width="120" alt="鸭子"></a> | [鸭子](../../game/creatures/duck) | 卡通渲染、Q 版 | 8,864 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/creatures/duckling"><img src="../../game/creatures/duckling/preview/thumbs/duckling.jpg" width="120" alt="小鸭子"></a> | [小鸭子](../../game/creatures/duckling) | 卡通渲染、Q 版 | 8,752 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/eagle"><img src="../../game/creatures/eagle/preview/thumbs/eagle.jpg" width="120" alt="老鹰"></a> | [老鹰](../../game/creatures/eagle) | 卡通渲染、Q 版 | 10,584 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/elemental-earth"><img src="../../game/creatures/elemental-earth/preview/thumbs/elemental-earth.jpg" width="120" alt="土精灵"></a> | [土精灵](../../game/creatures/elemental-earth) | 卡通渲染、Q 版 | 3,488 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/elemental-fire"><img src="../../game/creatures/elemental-fire/preview/thumbs/elemental-fire.jpg" width="120" alt="火精灵"></a> | [火精灵](../../game/creatures/elemental-fire) | 卡通渲染、Q 版 | 3,488 | FBX / GLB | 可用，未在引擎实测 |
@@ -93,6 +96,7 @@
 | <a href="../../game/creatures/fish-tuna"><img src="../../game/creatures/fish-tuna/preview/thumbs/fish-tuna.jpg" width="120" alt="金枪鱼"></a> | [金枪鱼](../../game/creatures/fish-tuna) | 卡通渲染、Q 版 | 3,976 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/flamingo"><img src="../../game/creatures/flamingo/preview/thumbs/flamingo.jpg" width="120" alt="火烈鸟"></a> | [火烈鸟](../../game/creatures/flamingo) | 卡通渲染、Q 版 | 9,304 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/floating-eye"><img src="../../game/creatures/floating-eye/preview/thumbs/floating-eye.jpg" width="120" alt="飞眼怪"></a> | [飞眼怪](../../game/creatures/floating-eye) | 卡通渲染、Q 版 | 7,244 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/creatures/foal"><img src="../../game/creatures/foal/preview/thumbs/foal.jpg" width="120" alt="小马驹"></a> | [小马驹](../../game/creatures/foal) | 卡通渲染、Q 版 | 11,448 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/fox"><img src="../../game/creatures/fox/preview/thumbs/fox.jpg" width="120" alt="狐狸"></a> | [狐狸](../../game/creatures/fox) | 卡通渲染、Q 版 | 13,080 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/frog"><img src="../../game/creatures/frog/preview/thumbs/frog.jpg" width="120" alt="青蛙"></a> | [青蛙](../../game/creatures/frog) | 卡通渲染、Q 版 | 7,952 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/gargoyle"><img src="../../game/creatures/gargoyle/preview/thumbs/gargoyle.jpg" width="120" alt="石像鬼"></a> | [石像鬼](../../game/creatures/gargoyle) | 卡通渲染、Q 版 | 12,992 | FBX / GLB | 可用，未在引擎实测 |
@@ -102,6 +106,7 @@
 | <a href="../../game/creatures/ghost-pink-bow"><img src="../../game/creatures/ghost-pink-bow/preview/thumbs/ghost-pink-bow.jpg" width="120" alt="粉色幽灵"></a> | [粉色幽灵](../../game/creatures/ghost-pink-bow) | 卡通渲染、Q 版 | 4,188 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/giraffe"><img src="../../game/creatures/giraffe/preview/thumbs/giraffe.jpg" width="120" alt="长颈鹿"></a> | [长颈鹿](../../game/creatures/giraffe) | 卡通渲染、Q 版 | 12,056 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/goat"><img src="../../game/creatures/goat/preview/thumbs/goat.jpg" width="120" alt="山羊"></a> | [山羊](../../game/creatures/goat) | 卡通渲染、Q 版 | 12,080 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/creatures/goat-kid"><img src="../../game/creatures/goat-kid/preview/thumbs/goat-kid.jpg" width="120" alt="小山羊"></a> | [小山羊](../../game/creatures/goat-kid) | 卡通渲染、Q 版 | 11,832 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/goblin"><img src="../../game/creatures/goblin/preview/thumbs/goblin.jpg" width="120" alt="哥布林"></a> | [哥布林](../../game/creatures/goblin) | 卡通渲染、Q 版 | 10,492 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/goblin-archer"><img src="../../game/creatures/goblin-archer/preview/thumbs/goblin-archer.jpg" width="120" alt="哥布林弓手"></a> | [哥布林弓手](../../game/creatures/goblin-archer) | 卡通渲染、Q 版 | 11,344 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/goblin-chief"><img src="../../game/creatures/goblin-chief/preview/thumbs/goblin-chief.jpg" width="120" alt="哥布林首领"></a> | [哥布林首领](../../game/creatures/goblin-chief) | 卡通渲染、Q 版 | 10,820 | FBX / GLB | 可用，未在引擎实测 |
@@ -129,6 +134,7 @@
 | <a href="../../game/creatures/kiwi-bird"><img src="../../game/creatures/kiwi-bird/preview/thumbs/kiwi-bird.jpg" width="120" alt="几维鸟"></a> | [几维鸟](../../game/creatures/kiwi-bird) | 卡通渲染、Q 版 | 8,764 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/koala"><img src="../../game/creatures/koala/preview/thumbs/koala.jpg" width="120" alt="考拉"></a> | [考拉](../../game/creatures/koala) | 卡通渲染、Q 版 | 13,280 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/ladybug"><img src="../../game/creatures/ladybug/preview/thumbs/ladybug.jpg" width="120" alt="瓢虫"></a> | [瓢虫](../../game/creatures/ladybug) | 卡通渲染、Q 版 | 9,524 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/creatures/lamb"><img src="../../game/creatures/lamb/preview/thumbs/lamb.jpg" width="120" alt="小羊羔"></a> | [小羊羔](../../game/creatures/lamb) | 卡通渲染、Q 版 | 18,448 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/leopard"><img src="../../game/creatures/leopard/preview/thumbs/leopard.jpg" width="120" alt="豹"></a> | [豹](../../game/creatures/leopard) | 卡通渲染、Q 版 | 19,880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/lion"><img src="../../game/creatures/lion/preview/thumbs/lion.jpg" width="120" alt="狮子"></a> | [狮子](../../game/creatures/lion) | 卡通渲染、Q 版 | 23,112 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/lynx"><img src="../../game/creatures/lynx/preview/thumbs/lynx.jpg" width="120" alt="猞猁"></a> | [猞猁](../../game/creatures/lynx) | 卡通渲染、Q 版 | 12,008 | FBX / GLB | 可用，未在引擎实测 |
@@ -217,6 +223,8 @@
 | <a href="../../game/creatures/phoenix"><img src="../../game/creatures/phoenix/preview/thumbs/phoenix.jpg" width="120" alt="凤凰"></a> | [凤凰](../../game/creatures/phoenix) | 卡通渲染、Q 版 | 13,744 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/pig"><img src="../../game/creatures/pig/preview/thumbs/pig.jpg" width="120" alt="小猪"></a> | [小猪](../../game/creatures/pig) | 卡通渲染、Q 版 | 10,808 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/pigeon"><img src="../../game/creatures/pigeon/preview/thumbs/pigeon.jpg" width="120" alt="鸽子"></a> | [鸽子](../../game/creatures/pigeon) | 卡通渲染、Q 版 | 9,196 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/creatures/piglet"><img src="../../game/creatures/piglet/preview/thumbs/piglet.jpg" width="120" alt="猪崽"></a> | [猪崽](../../game/creatures/piglet) | 卡通渲染、Q 版 | 10,808 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/creatures/piglet-spotted"><img src="../../game/creatures/piglet-spotted/preview/thumbs/piglet-spotted.jpg" width="120" alt="花猪崽"></a> | [花猪崽](../../game/creatures/piglet-spotted) | 卡通渲染、Q 版 | 11,752 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/pumpkin-scarecrow"><img src="../../game/creatures/pumpkin-scarecrow/preview/thumbs/pumpkin-scarecrow.jpg" width="120" alt="南瓜稻草人"></a> | [南瓜稻草人](../../game/creatures/pumpkin-scarecrow) | 卡通渲染、Q 版 | 13,816 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/qilin"><img src="../../game/creatures/qilin/preview/thumbs/qilin.jpg" width="120" alt="麒麟"></a> | [麒麟](../../game/creatures/qilin) | 卡通渲染、Q 版 | 18,664 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/rabbit"><img src="../../game/creatures/rabbit/preview/thumbs/rabbit.jpg" width="120" alt="兔子"></a> | [兔子](../../game/creatures/rabbit) | 卡通渲染、Q 版 | 13,440 | FBX / GLB | 可用，未在引擎实测 |
@@ -235,6 +243,7 @@
 | <a href="../../game/creatures/shark"><img src="../../game/creatures/shark/preview/thumbs/shark.jpg" width="120" alt="鲨鱼"></a> | [鲨鱼](../../game/creatures/shark) | 卡通渲染、Q 版 | 4,672 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/sheep"><img src="../../game/creatures/sheep/preview/thumbs/sheep.jpg" width="120" alt="绵羊"></a> | [绵羊](../../game/creatures/sheep) | 卡通渲染、Q 版 | 20,032 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/sheep-cloud"><img src="../../game/creatures/sheep-cloud/preview/thumbs/sheep-cloud.jpg" width="120" alt="云朵羊"></a> | [云朵羊](../../game/creatures/sheep-cloud) | 卡通渲染、Q 版 | 18,652 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/creatures/sheep-sheared"><img src="../../game/creatures/sheep-sheared/preview/thumbs/sheep-sheared.jpg" width="120" alt="剪毛后的绵羊"></a> | [剪毛后的绵羊](../../game/creatures/sheep-sheared) | 卡通渲染、Q 版 | 14,712 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/skeleton-archer"><img src="../../game/creatures/skeleton-archer/preview/thumbs/skeleton-archer.jpg" width="120" alt="骷髅弓手"></a> | [骷髅弓手](../../game/creatures/skeleton-archer) | 卡通渲染、Q 版 | 15,756 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/skeleton-mage"><img src="../../game/creatures/skeleton-mage/preview/thumbs/skeleton-mage.jpg" width="120" alt="骷髅法师"></a> | [骷髅法师](../../game/creatures/skeleton-mage) | 卡通渲染、Q 版 | 15,744 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/creatures/skeleton-warrior"><img src="../../game/creatures/skeleton-warrior/preview/thumbs/skeleton-warrior.jpg" width="120" alt="骷髅兵"></a> | [骷髅兵](../../game/creatures/skeleton-warrior) | 卡通渲染、Q 版 | 15,800 | FBX / GLB | 可用，未在引擎实测 |
