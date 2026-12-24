@@ -1,0 +1,33 @@
+{
+  "name": "枫树倒木 Maple Felled Log",
+  "summary": "砍倒的一段枫树树干，2.4 米长",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-maple-4-log.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 244.4 × 高 45.5 × 深 50.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-maple-4-log",
+      "name": "枫树倒木",
+      "file": "model/TreeMaple4Log.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

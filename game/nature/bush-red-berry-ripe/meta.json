@@ -1,0 +1,33 @@
+{
+  "name": "红浆果丛（可采） Red Berry Bush Ripe",
+  "summary": "结满果子、可以采集的红浆果丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bush-red-berry-ripe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 125.2 × 高 82.4 × 深 126.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "bush-red-berry-ripe",
+      "name": "红浆果丛（可采）",
+      "file": "model/BushRedBerryRipe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "灌溉渠四通（1 米） Irrigation Canal Cross 1m",
+  "summary": "石砌灌溉水渠四通，1 米一格能连起来",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "地形"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/canal-cross-1m.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.5 × 高 22.5 × 深 100.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "canal-cross-1m",
+      "name": "灌溉渠四通（1 米）",
+      "file": "model/CanalCross1m.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

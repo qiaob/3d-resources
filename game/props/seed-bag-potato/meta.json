@@ -1,0 +1,33 @@
+{
+  "name": "土豆种子袋 Potato Seed Bag",
+  "summary": "印着土豆图案的种子袋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/seed-bag-potato.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 12.9 × 高 18.0 × 深 5.6 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "seed-bag-potato",
+      "name": "土豆种子袋",
+      "file": "model/SeedBagPotato.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

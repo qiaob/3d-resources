@@ -1,0 +1,33 @@
+{
+  "name": "石镐 Stone Pickaxe",
+  "summary": "石头磨的采矿镐",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工具",
+    "求生"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pickaxe-tier-stone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 40.8 × 高 74.2 × 深 8.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "pickaxe-tier-stone",
+      "name": "石镐",
+      "file": "model/PickaxeTierStone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

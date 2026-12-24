@@ -1,0 +1,33 @@
+{
+  "name": "草地地块（1 米） Grass Tile 1m",
+  "summary": "没开垦的草地，1 米见方",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "地形"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/soil-grass-1m.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.0 × 高 21.4 × 深 100.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "soil-grass-1m",
+      "name": "草地地块（1 米）",
+      "file": "model/SoilGrass1m.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "蓝浆果丛（采过） Blue Berry Bush Picked",
+  "summary": "采完果子、等着再长的蓝浆果丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bush-blue-berry-picked.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 125.2 × 高 81.0 × 深 126.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "bush-blue-berry-picked",
+      "name": "蓝浆果丛（采过）",
+      "file": "model/BushBlueBerryPicked.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "桦树倒木 Birch Felled Log",
+  "summary": "砍倒的一段桦树树干，2.4 米长",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-birch-4-log.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 243.7 × 高 40.2 × 深 48.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-birch-4-log",
+      "name": "桦树倒木",
+      "file": "model/TreeBirch4Log.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

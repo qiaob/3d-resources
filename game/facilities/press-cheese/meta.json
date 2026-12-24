@@ -1,0 +1,34 @@
+{
+  "name": "奶酪压机 Cheese Press",
+  "summary": "螺杆压奶酪的木架，底下压着一轮奶酪",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "加工"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/press-cheese.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 76.0 × 高 134.6 × 深 46.0 cm",
+    "碰撞体": "5 个凸包",
+    "可动部件": "1 个"
+  },
+  "models": [
+    {
+      "id": "press-cheese",
+      "name": "奶酪压机",
+      "file": "model/PressCheese.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

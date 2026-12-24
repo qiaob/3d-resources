@@ -1,6 +1,6 @@
 # 武器
 
-共 249 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 251 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -67,6 +67,7 @@
 | <a href="../../game/weapons/emei-piercers"><img src="../../game/weapons/emei-piercers/preview/thumbs/emei-piercers.jpg" width="120" alt="峨眉刺"></a> | [峨眉刺](../../game/weapons/emei-piercers) | 卡通渲染 | 2,144 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/flail"><img src="../../game/weapons/flail/preview/thumbs/flail.jpg" width="120" alt="链锤"></a> | [链锤](../../game/weapons/flail) | 卡通渲染 | 3,960 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/flamethrower"><img src="../../game/weapons/flamethrower/preview/thumbs/flamethrower.jpg" width="120" alt="喷火器"></a> | [喷火器](../../game/weapons/flamethrower) | 卡通渲染 | 1,868 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/weapons/flare-gun"><img src="../../game/weapons/flare-gun/preview/thumbs/flare-gun.jpg" width="120" alt="信号枪"></a> | [信号枪](../../game/weapons/flare-gun) | 卡通渲染 | 1,104 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/flintlock-pistol"><img src="../../game/weapons/flintlock-pistol/preview/thumbs/flintlock-pistol.jpg" width="120" alt="燧发手枪"></a> | [燧发手枪](../../game/weapons/flintlock-pistol) | 卡通渲染 | 2,480 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/freeze-ray"><img src="../../game/weapons/freeze-ray/preview/thumbs/freeze-ray.jpg" width="120" alt="冰冻枪"></a> | [冰冻枪](../../game/weapons/freeze-ray) | 卡通渲染 | 2,340 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/frost-axe"><img src="../../game/weapons/frost-axe/preview/thumbs/frost-axe.jpg" width="120" alt="寒冰战斧"></a> | [寒冰战斧](../../game/weapons/frost-axe) | 卡通渲染 | 1,840 | FBX / GLB | 可用，未在引擎实测 |
@@ -177,6 +178,7 @@
 | <a href="../../game/weapons/sniper-rifle-scifi"><img src="../../game/weapons/sniper-rifle-scifi/preview/thumbs/sniper-rifle-scifi.jpg" width="120" alt="狙击步枪"></a> | [狙击步枪](../../game/weapons/sniper-rifle-scifi) | 卡通渲染 | 1,992 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/snowball-pile"><img src="../../game/weapons/snowball-pile/preview/thumbs/snowball-pile.jpg" width="120" alt="雪球堆"></a> | [雪球堆](../../game/weapons/snowball-pile) | 卡通渲染 | 3,200 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/spear"><img src="../../game/weapons/spear/preview/thumbs/spear.jpg" width="120" alt="长枪"></a> | [长枪](../../game/weapons/spear) | 卡通渲染 | 520 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/weapons/spear-crude"><img src="../../game/weapons/spear-crude/preview/thumbs/spear-crude.jpg" width="120" alt="木矛（石尖）"></a> | [木矛（石尖）](../../game/weapons/spear-crude) | 卡通渲染 | 2,440 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/spiked-club"><img src="../../game/weapons/spiked-club/preview/thumbs/spiked-club.jpg" width="120" alt="狼牙棒"></a> | [狼牙棒](../../game/weapons/spiked-club) | 卡通渲染 | 1,812 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/staff-dark"><img src="../../game/weapons/staff-dark/preview/thumbs/staff-dark.jpg" width="120" alt="暗影法杖"></a> | [暗影法杖](../../game/weapons/staff-dark) | 卡通渲染 | 2,952 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/weapons/staff-fire"><img src="../../game/weapons/staff-fire/preview/thumbs/staff-fire.jpg" width="120" alt="烈焰法杖"></a> | [烈焰法杖](../../game/weapons/staff-fire) | 卡通渲染 | 6,924 | FBX / GLB | 可用，未在引擎实测 |

@@ -1,0 +1,33 @@
+{
+  "name": "初始农田 Starter Field",
+  "summary": "同一块地上能看到发芽、长大、成熟三个阶段",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "农场"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-homestead-field.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.80 × 高 1.92 × 深 6.40 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-homestead-field",
+      "name": "初始农田",
+      "file": "model/SceneHomesteadField.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

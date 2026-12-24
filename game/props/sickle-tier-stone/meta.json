@@ -1,0 +1,33 @@
+{
+  "name": "石镰刀 Stone Sickle",
+  "summary": "石头磨的收割镰刀",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "工具",
+    "求生"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sickle-tier-stone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 20.0 × 高 26.8 × 深 3.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "sickle-tier-stone",
+      "name": "石镰刀",
+      "file": "model/SickleTierStone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

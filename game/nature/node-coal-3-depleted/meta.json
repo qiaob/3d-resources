@@ -1,0 +1,33 @@
+{
+  "name": "煤矿（采空） Coal Node Depleted",
+  "summary": "煤矿采空后的碎石",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "采集",
+    "矿石"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/node-coal-3-depleted.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 121.2 × 高 23.1 × 深 123.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "node-coal-3-depleted",
+      "name": "煤矿（采空）",
+      "file": "model/NodeCoal3Depleted.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

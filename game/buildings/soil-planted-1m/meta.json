@@ -1,0 +1,33 @@
+{
+  "name": "播了种的地（1 米） Seeded Soil 1m",
+  "summary": "四个播种坑，一格能种四株",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "地形"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/soil-planted-1m.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 100.0 × 高 20.6 × 深 100.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "soil-planted-1m",
+      "name": "播了种的地（1 米）",
+      "file": "model/SoilPlanted1m.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

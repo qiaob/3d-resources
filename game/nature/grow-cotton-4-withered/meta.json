@@ -1,0 +1,33 @@
+{
+  "name": "棉花（枯萎） Cotton Withered",
+  "summary": "缺水枯死的棉花",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-cotton-4-withered.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 38.0 × 高 60.2 × 深 34.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-cotton-4-withered",
+      "name": "棉花（枯萎）",
+      "file": "model/GrowCotton4Withered.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

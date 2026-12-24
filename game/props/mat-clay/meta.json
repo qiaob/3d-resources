@@ -1,0 +1,33 @@
+{
+  "name": "黏土块 Clay Lump",
+  "summary": "挖来的湿黏土",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mat-clay.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 24.4 × 高 11.7 × 深 14.7 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mat-clay",
+      "name": "黏土块",
+      "file": "model/MatClay.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

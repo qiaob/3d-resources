@@ -1,0 +1,33 @@
+{
+  "name": "木棍（单根） Stick",
+  "summary": "能做工具柄的木棍",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "材料",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/mat-stick.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 45.9 × 高 4.7 × 深 4.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "mat-stick",
+      "name": "木棍（单根）",
+      "file": "model/MatStick.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

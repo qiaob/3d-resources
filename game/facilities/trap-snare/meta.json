@@ -1,0 +1,33 @@
+{
+  "name": "绳套陷阱 Snare Trap",
+  "summary": "弯树苗拉着的绳套",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "求生",
+    "营地"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/trap-snare.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 77.7 × 高 98.1 × 深 27.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "trap-snare",
+      "name": "绳套陷阱",
+      "file": "model/TrapSnare.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

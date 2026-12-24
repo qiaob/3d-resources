@@ -1,0 +1,33 @@
+{
+  "name": "辣椒种子袋 Chili Seed Bag",
+  "summary": "印着辣椒图案的种子袋",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/seed-bag-pepper.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 12.9 × 高 18.0 × 深 4.3 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "seed-bag-pepper",
+      "name": "辣椒种子袋",
+      "file": "model/SeedBagPepper.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

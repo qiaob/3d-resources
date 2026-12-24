@@ -1,0 +1,33 @@
+{
+  "name": "金浆果丛（采过） Golden Berry Bush Picked",
+  "summary": "采完果子、等着再长的金浆果丛",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bush-gold-berry-picked.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 125.2 × 高 81.0 × 深 126.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "bush-gold-berry-picked",
+      "name": "金浆果丛（采过）",
+      "file": "model/BushGoldBerryPicked.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "枫树（可砍） Maple Tree Choppable",
+  "summary": "完整的枫树，砍口、树桩、倒木配套",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "采集"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tree-maple-1-full.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.36 × 高 4.09 × 深 2.29 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "tree-maple-1-full",
+      "name": "枫树（可砍）",
+      "file": "model/TreeMaple1Full.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

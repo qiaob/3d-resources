@@ -1,0 +1,33 @@
+{
+  "name": "樱桃萝卜（成熟） Radish Ripe",
+  "summary": "可以收获的樱桃萝卜",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-radish-3-ripe.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 52.3 × 高 20.3 × 深 51.7 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-radish-3-ripe",
+      "name": "樱桃萝卜（成熟）",
+      "file": "model/GrowRadish3Ripe.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

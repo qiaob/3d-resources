@@ -1,0 +1,33 @@
+{
+  "name": "铁皮墙 Iron Wall",
+  "summary": "2 米宽、2.5 米高的铁皮墙",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建造",
+    "求生"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/base-iron-wall.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 250.0 × 深 18.8 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "base-iron-wall",
+      "name": "铁皮墙",
+      "file": "model/BaseIronWall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

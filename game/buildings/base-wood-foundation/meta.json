@@ -1,0 +1,33 @@
+{
+  "name": "木制地基 Wood Foundation",
+  "summary": "2×2 米木制地基，上表面在 y=0",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建造",
+    "求生"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/base-wood-foundation.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 203.0 × 高 62.2 × 深 200.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "base-wood-foundation",
+      "name": "木制地基",
+      "file": "model/BaseWoodFoundation.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "辣椒（发芽） Chili Sprout",
+  "summary": "刚冒头的辣椒小苗",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-pepper-1-sprout.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 15.2 × 高 10.0 × 深 17.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-pepper-1-sprout",
+      "name": "辣椒（发芽）",
+      "file": "model/GrowPepper1Sprout.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

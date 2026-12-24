@@ -1,0 +1,33 @@
+{
+  "name": "石制屋顶转角 Stone Roof Corner",
+  "summary": "石制屋顶的外转角",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "建造",
+    "求生"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/base-stone-roof-corner.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 210.1 × 高 156.5 × 深 210.1 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "base-stone-roof-corner",
+      "name": "石制屋顶转角",
+      "file": "model/BaseStoneRoofCorner.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

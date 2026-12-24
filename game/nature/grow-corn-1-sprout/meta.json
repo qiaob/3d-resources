@@ -1,0 +1,33 @@
+{
+  "name": "玉米（发芽） Corn Sprout",
+  "summary": "刚冒头的玉米小苗",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "农场",
+    "种植"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/grow-corn-1-sprout.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 15.6 × 高 12.8 × 深 17.6 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "grow-corn-1-sprout",
+      "name": "玉米（发芽）",
+      "file": "model/GrowCorn1Sprout.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
