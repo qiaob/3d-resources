@@ -56,6 +56,7 @@ THREE_DIR=out/node_modules/three python pack_characters.py out chars.jsonl
 | `pose.py` | 摆关键姿势，由反向运动学求出手臂和腿；坐标和手型说明在文件开头 |
 | `acts_daily.py`、`acts_combat.py`、`acts_work.py` | 动作本身，加新动作写一条 `clip(...)` |
 | `actions.py` | 生成 GLB 和道具握点 |
+| `clash.py` | 穿模检查：手持道具和手有没有插进身体，左右手的道具有没有互相插。生成动作时会自动往外推 |
 | `actshot.py` | 带道具渲染检查图 |
 | `pack_actions.py` | 整理进 `game/`，写说明 |
 

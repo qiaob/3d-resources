@@ -3,7 +3,7 @@ import sys,json,math,argparse,importlib
 import numpy as np
 from pathlib import Path
 from scipy.spatial.transform import Rotation as R
-import make,bodies,anims,pose
+import make,bodies,anims,pose,clash
 ROOT=Path(__file__).resolve().parents[2]
 PACKS=dict(daily=('HumanDaily','acts_daily'),combat=('HumanCombat','acts_combat'),work=('HumanWork','acts_work'))
 def files(): return {m['id']:m['file'] for m in json.loads((ROOT/'catalog.json').read_text('utf8'))}
@@ -27,10 +27,10 @@ def props(b,c,t,atr,F):
         out.append(o)
     return out
 def build(style,pack,only=None,quiet=False):
-    B=bodies.get('adult-male',None,0,style); m=make.assemble(B); b=pose.Body(m,B); M=importlib.import_module(PACKS[pack][1]); A={}; J=[]; F=files(); bad=0
+    B=bodies.get('adult-male',None,0,style); m=make.assemble(B); b=pose.Body(m,B); sk=clash.Skin(m,b); M=importlib.import_module(PACKS[pack][1]); A={}; J=[]; F=files(); bad=0
     for c in M.C:
         if only and c.name not in only: continue
-        (t,q,h),rep,atr=pose.solve(b,c); A[c.name]=(t,q,h); w=[f"{k} {rep[k]*100:.0f}cm" for k in('miss','leg') if rep[k]>.025]+([f"手腕扭 {rep['twist']:.0f}°"] if rep['twist']>150 else [])
+        (t,q,h),rep,atr,hit=clash.clean(b,sk,c); A[c.name]=(t,q,h); w=[f"{k} {rep[k]*100:.0f}cm" for k in('miss','leg') if rep[k]>.025]+([f"手腕扭 {rep['twist']:.0f}°"] if rep['twist']>150 else [])+[f'{k} 穿 {v[0]}cm' for k,v in hit.items()]
         if w and not quiet: print(f'  {style} {c.name} {c.zh}：'+'，'.join(w)); bad+=1
         e=dict(name=c.name,zh=c.zh,duration=round(float(t[-1]),3),loop=c.loop)
         if c.events: e['events']=c.events

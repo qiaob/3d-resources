@@ -45,6 +45,13 @@ for i,(b,zh,en,who,hs,hc,bd,fn,desc) in CAST.items():
 | 单位和朝向 | 米，Y 轴朝上，面朝 +Z |
 | 已测试的引擎 | 无；VRM 用 three-vrm 3 加载过 |
 
+## 动作在哪
+
+这个文件夹只有角色，单独打开会看到 T 字姿势。动作统一放在 [`game/animations/`](../../animations)，18 个角色和白模共用同一套骨骼，所以动作只存一份：
+
+- [基础](../../animations/human-motion)（待机、走、跑、坐、挥手）、[生活](../../animations/human-daily)、[战斗](../../animations/human-combat)、[劳动和道具](../../animations/human-work)
+- 动漫比例配 `*.glb`，Q 版配 `*_Chibi.glb`。Unity、Unreal、Blender 和 three.js 的用法见[动作目录说明](../../animations)。
+
 ## 导入
 
 - `model/` 里有 GLB、FBX 和 VRM 1.0，文件里没有动作，动作用[人体动作库](../../animations/human-motion)，按胯高缩放。

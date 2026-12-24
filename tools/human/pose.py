@@ -2,6 +2,7 @@
 
 坐标：x 向角色左边，y 向上，z 向前。手的朝向用两个方向表示：f 手指方向，t 拇指一侧的方向（握着刀剑时就是刀尖方向）。
 手的位置指掌心，可以相对不同的东西：
+  C 同 c，但不做伸展（两只手要在胸前精确配合时用）
   c 胸口（两肩中点，随上身转，单位是臂长）   s 自己的肩关节（同上）   w 站立时的两肩中点（不随身体动，单位是臂长）
   W 地面（米，按胯高缩放）   m 嘴（随头转，单位是头高）   h 胯（随胯转，单位是臂长）
   R/L 另一只手里的道具（米）   O 双手抱的物体（米）
@@ -33,7 +34,7 @@ class Body:
     def frame(s,G,k,side,st):
         """参照系的原点、旋转、单位长度"""
         x=s.x; u=G['upperChest']
-        if k=='c': return u[1]+u[0].apply(s.sh-x['upperChest']),u[0],s.A
+        if k in'cC': return u[1]+u[0].apply(s.sh-x['upperChest']),u[0],s.A
         if k=='s': return u[1]+u[0].apply(x[('left' if side>0 else 'right')+'UpperArm']-x['upperChest']),u[0],s.A
         if k=='w': return s.sh,I3,s.A
         if k=='W': return V(0,0,0),I3,s.k
@@ -47,7 +48,7 @@ class Body:
         q=R.from_euler('y',yw,degrees=True); r=q*R.from_euler('x',p,degrees=True); return V(X*s.L,l*s.L+an[1],z*s.L+an[2])+q.apply(pv)-r.apply(pv),r,q
 class Clip:
     """keys: [(秒, {通道: 值})]。通道没写就沿用自己前后的关键值"""
-    def __init__(s,name,zh,T,keys,loop=False,props=(),scene=(),events=None,gait=None,br=0,note='',cam=None,lim=66,move=''):s.lim,s.move=lim,move; s.name,s.zh,s.T,s.loop,s.props,s.scene,s.events,s.gait,s.br,s.note,s.cam=name,zh,T,loop,list(props),list(scene),events or {},gait,br,note,cam; s.keys=[(0,{})]+list(keys)
+    def __init__(s,name,zh,T,keys,loop=False,props=(),scene=(),events=None,gait=None,br=0,note='',cam=None,lim=66,move='',ext=None,touch=False):s.push={}; s.touch=touch;s.lim,s.move,s.ext=lim,move,ext or {}; s.name,s.zh,s.T,s.loop,s.props,s.scene,s.events,s.gait,s.br,s.note,s.cam=name,zh,T,loop,list(props),list(scene),events or {},gait,br,note,cam; s.keys=[(0,{})]+list(keys)
 SHW=.105  # 站立时脚离中线的距离（腿长的比例）
 def dflt(b):
     w=abs(b.x['leftUpperLeg'][0])/b.L
@@ -59,16 +60,55 @@ def smooth(v,loop,f=1):
     q=np.array([v[i][0].as_quat() for i in idx])
     for i in range(1,len(q)):
         if q[i]@q[i-1]<0: q[i]=-q[i]
-    q=gf(q,1.1*f,axis=0,mode='nearest'); q/=np.linalg.norm(q,axis=1,keepdims=True)
+    def lim(v,sg,step,top):
+        """越快的地方抹得越宽，直到每帧转角不超过上限"""
+        for k in range(9):
+            y=gf(v,sg*f,axis=0,mode='nearest'); y=y/np.linalg.norm(y,axis=1,keepdims=True)
+            if np.degrees(2*np.arccos(np.clip(np.abs((y[1:]*y[:-1]).sum(1)),0,1))).max()*f<=top: break
+            sg*=step
+        return y
+    q=lim(q,1.1,1.3,38)
     e=v[idx[0]][2]; E_=[];th=[]; pu=v[idx[0]][1]
     for i in idx:
         _,u,p=v[i]; x=np.cross(pu,u); e=R.from_rotvec(x/(np.linalg.norm(x)+1e-12)*math.atan2(np.linalg.norm(x),pu@u)).apply(e) if np.linalg.norm(x)>1e-9 else e; e=unit(e-u*(e@u)); pu=u; E_.append((e,np.cross(u,e))); th.append(math.atan2(p@E_[-1][1],p@e))
-    th=gf(np.unwrap(th),2.6*f,mode='nearest'); pl=[a*math.cos(x)+b*math.sin(x) for (a,b),x in zip(E_,th)]
+    th=np.unwrap(th); sg=2.6
+    for k in range(7):
+        y=gf(th,sg*f,mode='nearest')
+        if np.degrees(np.abs(np.diff(y))).max()*f<=22: break
+        sg*=1.3
+    th=y; pl=[a*math.cos(x)+b*math.sin(x) for (a,b),x in zip(E_,th)]
     return [R.from_quat(q[off+i]) for i in range(n+1)],[pl[off+i] for i in range(n+1)]
+def st01(x): x=min(1,max(0,x)); return x*x*(3-2*x)
+def reach(x):
+    """肩到手腕的距离（臂长的比例）→ 实际伸展：近处不变，写到八成半以上就基本伸直。位置写的是掌心，肩宽和手掌会吃掉一截，靠这里补回来"""
+    return min(.988,x+.135*st01((x-.55)/.31))
 def solve(b,c,fps=30):
+    """先按写好的姿势解一遍；手够不着时先让副手沿杆滑动，再收一点伸展，最后移动胯部凑过去"""
+    lam={'R':{},'L':{}}; corr=None
+    for it in range(7):
+        res,rep,atr,ms=_solve(b,c,fps,lam,corr); bad=False; n=len(res[0]); add=np.zeros((n,3))
+        for key,o in(('R','L'),('L','R')):
+            fr=ms['fr'][key]
+            for i in range(n):
+                e=ms[key][i]; q=np.linalg.norm(e)/b.k
+                if q<.006: continue
+                f=fr[i]
+                if f==o:   # 握在另一只手的道具上：让主手收回来一些
+                    for k,tt in ms['keys'][o]:
+                        if abs(tt-res[0][i])<=ms['gap'][o]+1e-6 and lam[o].get(k,1)>0: lam[o][k]=max(0,ms['lam0'][o].get(k,1)-.3); bad=True
+                    if all(lam[o].get(k,1)<=0 for k,tt in ms['keys'][o] if abs(tt-res[0][i])<=ms['gap'][o]+1e-6): add[i]+=e*.6; bad=True
+                elif f not in 'csw': low=atr[i][key][0][1]<.42; add[i]+=e*(V(1,1,1)*1.05 if low and e[1]<0 else V(1.25,.35 if e[1]<0 else 0,1.25)); bad=True
+        if not bad or it==6: break
+        if np.abs(add).max()>1e-4 and not c.gait:
+            from scipy.ndimage import gaussian_filter1d as gf,maximum_filter1d as mf
+            m=np.linalg.norm(add,axis=1); w=max(3,int(.10*fps)); mode='wrap' if c.loop else 'nearest'; u=gf(add,w,axis=0,mode=mode); u/=np.linalg.norm(u,axis=1,keepdims=True)+1e-9; m=gf(mf(m,2*w+1,mode=mode),w*.6,mode=mode); a=u*m[:,None]
+            if c.loop: a[-1]=a[0]
+            corr=a if corr is None else corr+a; m=np.linalg.norm(corr,axis=1); corr=corr*np.minimum(1,.24*b.k/np.maximum(m,1e-9))[:,None]
+    return res,rep,atr
+def _solve(b,c,fps,lam,corr):
     m=b.m; T=c.T; D=dflt(b); base=None
     if c.gait: gt,GQ,ghp,_=gait(c.gait,m,b.B); T=c.T=float(gt[-1]); t=gt; n=len(t)-1
-    else: n=max(2,int(round(T*fps))); t=np.arange(n+1)/n*T
+    else: n=max(2,int(math.ceil(T*fps-1e-6))); T=n/fps; t=np.arange(n+1)/fps
     ch={k:[] for k in D}
     for tt,d in c.keys:
         for k,v in d.items(): assert k in D,(c.name,k); ch[k]=[q for q in ch[k] if q[0]!=tt]+[(tt,v)]
@@ -76,7 +116,12 @@ def solve(b,c,fps=30):
         ch[k].sort(key=lambda q:q[0])
         if D[k] is not None and (not ch[k] or ch[k][0][0]>0): ch[k]=[(0,D[k])]+ch[k] if not ch[k] or not c.loop else ch[k]
         ch[k].sort(key=lambda q:q[0])
-        if c.loop and len(ch[k])>1 and abs(ch[k][-1][0]-T)<1e-6: ch[k].pop()
+        if c.loop and len(ch[k])>1 and abs(ch[k][-1][0]-c.T)<1e-6: ch[k].pop()
+    if c.gait:   # 走跑时空着的手跟着摆：和同侧的腿相反
+        for key,s_ in(('R',-1),('L',1)):
+            if len(ch[key])==1 and ch[key][0][1] is D[key]:
+                v=GQ[('left' if s_>0 else 'right')+'UpperLeg']; z=R.from_quat(v).apply(V(0,-1,0))[:,2]; run=c.gait=='Run'
+                ch[key]=[(0,lambda tt,z=z,s_=s_:('s',(s_*.15,-.72 if run else -.95,-.85*float(np.interp(tt,t,z))+(.10 if run else .04)),(0,-1,.25+(.7 if run else 0)),(-s_*.25,0,1)))]
     num={}
     for k in ch:
         z=[q[0] for q in ch[k]]; assert all(y-x>1e-6 for x,y in zip(z,z[1:])) and (not z or z[-1]<T+1e-6),(c.name,k,z,T)
@@ -84,24 +129,63 @@ def solve(b,c,fps=30):
     for k in('Rg','Lg'): num[k]=curve([q[0] for q in ch[k]],[GRIP[q[1]] if isinstance(q[1],str) else q[1] for q in ch[k]],T,c.loop)(t)
     rec={}; SM=None
     Q={x:[] for x in b.N}; HP=[]; st={}; rep=dict(miss=0,bend=0,twist=0,leg=0); atr=[]
+    A=b.A; ms=dict(R=[],L=[],fr=dict(R=[],L=[]),keys={k:[(j,a[0]) for j,a in enumerate(ch[k])] for k in'RL'},lam0={k:dict(lam[k]) for k in'RL'})
+    ms['gap']={k:max([y-x for x,y in zip([a[0] for a in ch[k]],[a[0] for a in ch[k]][1:])]+[.05]) if len(ch[k])>1 else 99 for k in'RL'}
+    def clav(wr,s):
+        """锁骨随手抬高、前伸；返回锁骨旋转和肩关节位置"""
+        sd='left' if s>0 else 'right'; uc=G['upperChest']; S0=uc[1]+uc[0].apply(b.x[sd+'UpperArm']-b.x['upperChest']); d=uc[0].inv().apply(wr-S0); D_=np.linalg.norm(d); e=d/D_; far=min(1,D_/A)
+        up=22*max(0,e[1])*far-4*(1-max(0,e[1])); fw=20*max(0,e[2])*far**2+10*max(0,-s*e[0])*far; q=R.from_euler('y',-s*fw,degrees=True)*R.from_euler('z',s*up,degrees=True); o=uc[1]+uc[0].apply(b.x[sd+'Shoulder']-b.x['upperChest']); return q,o+(uc[0]*q).apply(b.x[sd+'UpperArm']-b.x[sd+'Shoulder'])
     def hand(key,i,side):
-        P=[];q=[]
-        for tt,v in ch[key]:
+        P=[];q=[];FR=[]
+        for j,(tt,v) in enumerate(ch[key]):
             if callable(v): v=v(t[i])
-            fr,p,f,th=v[:4]; o,r,u=b.frame(G,fr,side,st); P.append(o+r.apply(V(*p)*u)); w=(r*(f if isinstance(f,R) else basis(side,f,th))).as_quat(); q.append(w if not q or w@q[-1]>=0 else -w)
+            fr,p,f,th=v[:4]; o,r,u=b.frame(G,fr,side,st); pp=o+r.apply(V(*p)*u); rr=r*(f if isinstance(f,R) else basis(side,f,th)); FR.append((fr,v[1]))
+            if fr in 'csw':
+                gg=rr.apply(b.g[side]); fx=any(x-1e-6<=tt<=y+1e-6 for x,y in c.ext.get(key,()))
+                w0=pp-gg; _,S0=clav(w0,side); x=np.linalg.norm(w0-S0)/A; y=.988 if fx else reach(x); y=x+(y-x)*lam[key].get(j,1); w1=w0
+                for _ in range(3): _,S0=clav(w1,side); w1=S0+unit(w0-S0)*A*y
+                pp=w1+gg
+            P.append(pp); w=rr.as_quat(); q.append(w if not q or w@q[-1]>=0 else -w)
         ts=[a[0] for a in ch[key]]
-        if len(ts)==1: return P[0],R.from_quat(q[0])
+        def seg():
+            if len(ts)==1: return 0,0
+            u=t[i]; k=int(np.searchsorted(ts,u+1e-9,side='right'))-1
+            if c.loop: return k%len(ts),(k+1)%len(ts)
+            return max(0,k),min(len(ts)-1,k+1)
+        ka,kb=seg(); fa,fb=FR[ka],FR[kb]; ms['fr'][key].append(fa[0] if fa[0]==fb[0] else fa[0] if fa[0] in 'RLO' else fb[0]); oth='L' if key=='R' else 'R'
+        def fin(p,rh):
+            if key in c.push: k_=(0 if fa[0]=='W' else 1),(0 if fb[0]=='W' else 1); tt=max(1e-6,(ts[kb]-ts[ka])%T if c.loop else ts[kb]-ts[ka]); f_=min(1,max(0,((t[i]-ts[ka])%T if c.loop else t[i]-ts[ka])/tt)); p=p+c.push[key][i]*(k_[0] if k_[0]==k_[1] else st01(3*f_) if k_[1] else st01(3*(1-f_)))
+            gg=rh.apply(b.g[side]); wr=p-gg
+            ax=int(np.argmax(np.abs(fa[1]))) if fa[0]==fb[0]==oth else 0; ot=[q for q in range(3) if q!=ax]
+            if fa[0]==fb[0]==oth and abs(fa[1][ax])>.105 and max(abs(q[1][o_]) for q in(fa,fb) for o_ in ot)<.03:   # 副手沿杆（或枪的护木）滑到够得着的地方
+                _,S0=clav(wr,side)
+                if np.linalg.norm(wr-S0)>.985*A:
+                    o,r,u=b.frame(G,oth,side,st); q0=r.inv().apply(p-o)/u; y=q0[ax]; lo=math.copysign(min(abs(y),.10),y); hi=y
+                    def at(v): q=q0.copy(); q[ax]=v; return o+r.apply(q*u)
+                    ok=lambda v:np.linalg.norm(at(v)-gg-S0)<=.985*A
+                    if ok(lo):
+                        for _ in range(18): mid=(lo+hi)/2; lo,hi=(mid,hi) if ok(mid) else (lo,mid)
+                    else: q_=np.linspace(lo,y,40); lo=q_[int(np.argmin([np.linalg.norm(at(v)-gg-S0) for v in q_]))]
+                    p=at(lo)
+            return p,rh
+        if len(ts)==1: return fin(P[0],R.from_quat(q[0]))
         u=t[i]; n_=len(q)
         if c.loop: ts2=ts+[ts[0]+T]; q=q+[q[0]]; u=(u-ts[0])%T+ts[0]
         else: ts2=ts; u=min(max(u,ts[0]),ts[-1])
         k=min(len(ts2)-2,max(0,int(np.searchsorted(ts2,u,side='right'))-1)); w=(u-ts2[k])/(ts2[k+1]-ts2[k]); w=.5*w+.5*w*w*(3-2*w); A_,B2=R.from_quat(q[k]),R.from_quat(q[k+1])
-        return curve(ts,P,T,c.loop)(t[i])[0],A_*R.from_rotvec((A_.inv()*B2).as_rotvec()*w)
+        p=curve(ts,P,T,c.loop)(t[i])[0]; rh=A_*R.from_rotvec((A_.inv()*B2).as_rotvec()*w)
+        if fa[0] in 'csw' and fb[0] in 'csw' and ka!=kb:   # 绕着肩走弧线，中途不缩手
+            _,S0=clav(p-rh.apply(b.g[side]),side); dp=[np.linalg.norm(x-S0) for x in P]; k0=curve(ts,dp,T,c.loop)(t[i])[0,0]; d=p-S0; n0=np.linalg.norm(d); a_,b_2=unit(P[ka]-S0),unit(P[kb]-S0); an_=math.acos(np.clip(a_@b_2,-1,1)); z_=st01((an_-1.15)/.6); u_=(t[i]-ts[ka])%T if c.loop else t[i]-ts[ka]; u_/=((ts[kb]-ts[ka])%T if c.loop else ts[kb]-ts[ka]); u_=min(1,max(0,u_))
+            if z_>0:   # 从身前甩到身后这类大转角：绕肩走圆弧，不从肩膀中间穿过去
+                ax=np.cross(a_,b_2); ax=unit(ax) if np.linalg.norm(ax)>1e-3 else V(0,1,0); arc=R.from_rotvec(ax*an_*(.35*u_+.65*st01(u_))).apply(a_); q1=S0+arc*k0; q0=S0+d/max(n0,1e-6)*(n0+(k0-n0)*st01((n0/A-.35)/.3)); p=q0+(q1-q0)*z_
+            else: p=S0+d/n0*(n0+(k0-n0)*st01((n0/A-.35)/.3))
+        return fin(p,rh)
     for ps in(0,1):
-        Q={x:[] for x in b.N}; HP=[]; st={}; rep=dict(miss=0,bend=0,twist=0,leg=0); atr=[]
+        Q={x:[] for x in b.N}; HP=[]; st={}; rep=dict(miss=0,bend=0,twist=0,leg=0); atr=[]; ms['R'].clear(); ms['L'].clear(); ms['fr']['R'].clear(); ms['fr']['L'].clear()
         for i in range(n+1):
             P={}; G={}; B_=math.sin(2*math.pi*t[i]/T*max(1,round(T/3.6))) if c.br else 0
             if c.gait: P['hips']=R.from_quat(GQ['hips'][i] if len(GQ['hips'])>1 else GQ['hips'][0]); hp=ghp[i]
-            else: P['hips']=E(*num['hr'][i]); hp=b.x['hips']+num['hp'][i]*b.L
+            else: P['hips']=E(*num['hr'][i]); hp=b.x['hips']+num['hp'][i]*b.L+(corr[i] if corr is not None else 0)
             sp=num['sp'][i]
             if c.gait:
                 y=R.from_quat(GQ['hips'][i]).as_euler('yxz',degrees=True); sp=sp+V(-y[1]*.7,-y[0]*1.0,-y[2]*.9)
@@ -115,19 +199,18 @@ def solve(b,c,fps=30):
                 for tt,v in ch['O']:
                     if callable(v): v=v(t[i])
                     o,r,u=b.frame(G,v[0],1,st); Po.append(o+r.apply(V(*v[1])*u)); w=(r*E(*v[2])).as_quat(); qo.append(w if not qo or w@qo[-1]>=0 else -w)
-                ts=[a[0] for a in ch['O']]; st['O']=(curve(ts,Po,T,c.loop)(t[i])[0],R.from_quat(curve(ts,qo,T,c.loop)(t[i])[0]),b.k)
+                ts=[a[0] for a in ch['O']]; st['O']=(curve(ts,Po,T,c.loop)(t[i])[0]+(c.push['O'][i] if 'O' in c.push else 0),R.from_quat(curve(ts,qo,T,c.loop)(t[i])[0]),b.k)
             dep=any((not callable(v)) and v[0]=='L' for _,v in ch['R']); order=(('L',1),('R',-1)) if dep else (('R',-1),('L',1))
             for key,s in order:
                 sd='left' if s>0 else 'right'; p,rh=hand(key,i,s); rh=SM[key][0][i] if ps else rh; st[key]=(p,rh*HAND[s],b.k)
                 for pas in range(3):
-                    wr=p-rh.apply(b.g[s]); uc=G['upperChest']; S0=uc[1]+uc[0].apply(b.x[sd+'UpperArm']-b.x['upperChest']); d=uc[0].inv().apply(wr-S0); D_=np.linalg.norm(d); e=d/D_; far=min(1,D_/b.A)
-                    up=22*max(0,e[1])**1.0*far-4*(1-max(0,e[1])); fw=16*max(0,e[2])*far**2+8*max(0,-s*e[0])*far; P[sd+'Shoulder']=R.from_euler('y',-s*fw,degrees=True)*R.from_euler('z',s*up,degrees=True); go(sd+'Shoulder'); g=G[sd+'Shoulder']; S0=g[1]+g[0].apply(b.x[sd+'UpperArm']-b.x[sd+'Shoulder'])
-                    d=wr-S0; D_=np.linalg.norm(d); mx=b.A*.992; miss=(D_-mx)/b.k
+                    wr=p-rh.apply(b.g[s]); uc=G['upperChest']; P[sd+'Shoulder'],S0=clav(wr,s); go(sd+'Shoulder'); g=G[sd+'Shoulder']
+                    d=wr-S0; D_=np.linalg.norm(d); mx=b.A*.995; miss=(D_-mx)/b.k
                     D2=min(D_,mx); lo=abs(b.a1-b.a2)+.04*b.A; D2=max(D2,lo); u=d/D_; pl=uc[0].apply(num[key+'e'][i]); pl=unit(pl-u*(pl@u)); pl=unit(SM[key][1][i]-u*(SM[key][1][i]@u)) if ps else pl; uu=u; a=(b.a1**2-b.a2**2+D2**2)/(2*D2); h=math.sqrt(max(0,b.a1**2-a*a)); el=u*a+pl*h; w=u*D2-el; nz=unit(np.cross(u,-pl)); X0=V(s,0,0); N0=V(0,-s,0); fr=lambda x,z:np.stack([x,z,np.cross(x,z)],1); inv=fr(X0,N0).T
                     ff=rh.apply(V(s,0,0)); wu=unit(w); an=math.acos(np.clip(ff@wu,-1,1)); ex=an-math.radians(c.lim)
                     if ex<=0 or pas==2 or ps: break
                     rh=R.from_rotvec(unit(np.cross(ff,wu))*ex)*rh; st[key]=(p,rh*HAND[s],b.k)
-                rec.setdefault(key,[]).append((rh,uu,pl)) if not ps else None; rep['miss']=max(rep['miss'],miss); RU=R.from_matrix(fr(unit(el),nz)@inv); RL=R.from_matrix(fr(unit(w),nz)@inv); q=(RL.inv()*rh).as_quat(); an=math.degrees(2*math.atan2(q[0],q[3])); an=(an+180)%360-180; RL=RL*R.from_euler('x',an*.55*min(1,(180-abs(an))/55),degrees=True); P[sd+'UpperArm']=g[0].inv()*RU; P[sd+'LowerArm']=RU.inv()*RL; P[sd+'Hand']=RL.inv()*rh
+                rec.setdefault(key,[]).append((rh,uu,pl)) if not ps else None; rep['miss']=max(rep['miss'],miss); ms[key].append(d/D_*max(0,D_-mx)); RU=R.from_matrix(fr(unit(el),nz)@inv); RL=R.from_matrix(fr(unit(w),nz)@inv); q=(RL.inv()*rh).as_quat(); an=math.degrees(2*math.atan2(q[0],q[3])); an=(an+180)%360-180; RL=RL*R.from_euler('x',an*.55*min(1,(180-abs(an))/55),degrees=True); P[sd+'UpperArm']=g[0].inv()*RU; P[sd+'LowerArm']=RU.inv()*RL; P[sd+'Hand']=RL.inv()*rh
                 rep['twist']=max(rep['twist'],abs(an)); rep['bend']=max(rep['bend'],math.degrees(math.acos(np.clip(rh.apply(X0)@unit(w),-1,1)))); F=num[key+'g'][i]
                 for j,fn in enumerate(('Index','Middle','Ring','Little')):
                     for kn,mm in(('Proximal',.9),('Intermediate',1.15),('Distal',.7)): P[sd+fn+kn]=R.from_euler('z',-s*F[j]*mm,degrees=True)
@@ -144,7 +227,7 @@ def solve(b,c,fps=30):
             for z in b.N: Q[z].append(P.get(z,I3).as_quat())
             atr.append({k:(st[k][0]/b.k,st[k][1]) for k in 'RLO' if k in st})
         if ps==0: SM={k:smooth(v,c.loop,fps/30) for k,v in rec.items()}
-    return (t,pack(Q),np.array(HP)),rep,atr
+    return (t,pack(Q),np.array(HP)),rep,atr,ms
 # 握持坐标系：道具的 Y 轴对应拇指侧，X 轴对应手指方向
 HAND={s:R.from_matrix(np.stack([V(s,0,0),V(0,0,1),np.cross(V(s,0,0),V(0,0,1))],1)) for s in(1,-1)}
 
