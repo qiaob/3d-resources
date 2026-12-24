@@ -1,0 +1,33 @@
+{
+  "name": "厨房水龙头 Kitchen Faucet",
+  "summary": "高弯管单把水龙头",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家用"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/kitchen-faucet.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 11.6 × 高 37.2 × 深 22.2 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "kitchen-faucet",
+      "name": "厨房水龙头",
+      "file": "model/KitchenFaucet.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

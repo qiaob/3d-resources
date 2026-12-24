@@ -1,0 +1,33 @@
+{
+  "name": "木纺车 Spinning Wheel",
+  "summary": "脚踏木纺车，锭子上绕着羊毛线",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "中世纪"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/spinning-wheel.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 91.1 × 高 105.1 × 深 37.4 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "spinning-wheel",
+      "name": "木纺车",
+      "file": "model/SpinningWheel.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

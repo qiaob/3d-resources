@@ -1,0 +1,33 @@
+{
+  "name": "复古打字机 Typewriter",
+  "summary": "薄荷绿老式打字机，夹着一张纸",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "文具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/typewriter-retro.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 43.2 × 高 33.4 × 深 33.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "typewriter-retro",
+      "name": "复古打字机",
+      "file": "model/TypewriterRetro.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

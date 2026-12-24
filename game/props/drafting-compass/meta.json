@@ -1,0 +1,33 @@
+{
+  "name": "圆规 Drafting Compass",
+  "summary": "金属圆规，画着一段弧线",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "文具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/drafting-compass.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 14.3 × 高 16.7 × 深 14.3 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "drafting-compass",
+      "name": "圆规",
+      "file": "model/DraftingCompass.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

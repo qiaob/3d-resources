@@ -1,0 +1,33 @@
+{
+  "name": "投币公用电话 Pay Phone",
+  "summary": "立柱式公用电话，挂机话筒和按键",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "户外"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/pay-phone.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 44.0 × 高 143.0 × 深 34.0 cm",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "pay-phone",
+      "name": "投币公用电话",
+      "file": "model/PayPhone.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
