@@ -111,3 +111,4 @@ node tools/validate_glb.cjs         # 用 Khronos 校验器检查 GLB
 | `tools/human/` | 人体白模、角色和动作的生成脚本 |
 | `tools/produce/` | 蔬果模型的生成脚本，加新品种可以接着用 |
 | `index.html` | 素材库网页 |
+| `_config.yml` | 网页发布范围：只发布 GLB、缩略图和页面，其他格式从「下载」按钮跳到 GitHub |
