@@ -1,0 +1,33 @@
+{
+  "name": "茶叶柜 Tea Cabinet",
+  "summary": "摆满茶罐茶饼的柜架",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "茶道"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tea-cabinet-shelf.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 125.0 × 高 177.0 × 深 36.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tea-cabinet-shelf",
+      "name": "茶叶柜",
+      "file": "model/TeaCabinetShelf.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

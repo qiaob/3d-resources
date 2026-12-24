@@ -1,0 +1,33 @@
+{
+  "name": "玉阙云门 Jade Cloud Gate",
+  "summary": "云纹白玉仙门",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "仙侠"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/xianxia-jade-gate-cloud.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.08 × 高 3.96 × 深 1.39 m",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "xianxia-jade-gate-cloud",
+      "name": "玉阙云门",
+      "file": "model/XianxiaJadeGateCloud.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

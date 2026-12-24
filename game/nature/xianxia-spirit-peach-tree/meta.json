@@ -1,0 +1,33 @@
+{
+  "name": "蟠桃树 Spirit Peach Tree",
+  "summary": "结着发光仙桃的古树",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "仙侠"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/xianxia-spirit-peach-tree.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 245.9 × 高 293.2 × 深 213.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "xianxia-spirit-peach-tree",
+      "name": "蟠桃树",
+      "file": "model/XianxiaSpiritPeachTree.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

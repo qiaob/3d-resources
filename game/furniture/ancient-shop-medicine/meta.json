@@ -1,0 +1,33 @@
+{
+  "name": "药铺 Herbal Medicine Shop",
+  "summary": "药柜和药碾的老药铺柜台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "古镇"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ancient-shop-medicine.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 219.0 × 深 137.5 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "ancient-shop-medicine",
+      "name": "药铺",
+      "file": "model/AncientShopMedicine.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

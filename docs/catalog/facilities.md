@@ -1,6 +1,6 @@
 # 设施
 
-共 365 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 372 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -11,6 +11,7 @@
 | <a href="../../game/facilities/ammo-shelf"><img src="../../game/facilities/ammo-shelf/preview/thumbs/ammo-shelf.jpg" width="120" alt="弹药架"></a> | [弹药架](../../game/facilities/ammo-shelf) | 卡通渲染 | 6,952 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/anchor-monument"><img src="../../game/facilities/anchor-monument/preview/thumbs/anchor-monument.jpg" width="120" alt="船锚装饰柱"></a> | [船锚装饰柱](../../game/facilities/anchor-monument) | 卡通渲染 | 2,552 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/ancient-statue-head"><img src="../../game/facilities/ancient-statue-head/preview/thumbs/ancient-statue-head.jpg" width="120" alt="巨型石像头"></a> | [巨型石像头](../../game/facilities/ancient-statue-head) | 卡通渲染 | 6,024 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/ancient-street-stall-lantern"><img src="../../game/facilities/ancient-street-stall-lantern/preview/thumbs/ancient-street-stall-lantern.jpg" width="120" alt="灯笼摊"></a> | [灯笼摊](../../game/facilities/ancient-street-stall-lantern) | 卡通渲染 | 15,608 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/antenna-tower"><img src="../../game/facilities/antenna-tower/preview/thumbs/antenna-tower.jpg" width="120" alt="通信塔"></a> | [通信塔](../../game/facilities/antenna-tower) | 卡通渲染 | 3,280 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/anti-tank-hedgehog"><img src="../../game/facilities/anti-tank-hedgehog/preview/thumbs/anti-tank-hedgehog.jpg" width="120" alt="拒马"></a> | [拒马](../../game/facilities/anti-tank-hedgehog) | 卡通渲染 | 232 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/archery-butt-straw"><img src="../../game/facilities/archery-butt-straw/preview/thumbs/archery-butt-straw.jpg" width="120" alt="草靶"></a> | [草靶](../../game/facilities/archery-butt-straw) | 卡通渲染 | 2,848 | FBX / GLB | 可用，未在引擎实测 |
@@ -104,6 +105,7 @@
 | <a href="../../game/facilities/egypt-obelisk-small"><img src="../../game/facilities/egypt-obelisk-small/preview/thumbs/egypt-obelisk-small.jpg" width="120" alt="方尖碑灯"></a> | [方尖碑灯](../../game/facilities/egypt-obelisk-small) | 卡通渲染 | 880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/electrical-box"><img src="../../game/facilities/electrical-box/preview/thumbs/electrical-box.jpg" width="120" alt="配电箱"></a> | [配电箱](../../game/facilities/electrical-box) | 卡通渲染 | 1,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/elevator"><img src="../../game/facilities/elevator/preview/thumbs/elevator.jpg" width="120" alt="电梯"></a> | [电梯](../../game/facilities/elevator) | 卡通渲染 | 1,060 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/ema-prayer-rack"><img src="../../game/facilities/ema-prayer-rack/preview/thumbs/ema-prayer-rack.jpg" width="120" alt="绘马架"></a> | [绘马架](../../game/facilities/ema-prayer-rack) | 卡通渲染 | 4,784 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/energy-shield-generator"><img src="../../game/facilities/energy-shield-generator/preview/thumbs/energy-shield-generator.jpg" width="120" alt="护盾发生器"></a> | [护盾发生器](../../game/facilities/energy-shield-generator) | 卡通渲染 | 2,802 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/escalator"><img src="../../game/facilities/escalator/preview/thumbs/escalator.jpg" width="120" alt="自动扶梯"></a> | [自动扶梯](../../game/facilities/escalator) | 卡通渲染 | 5,864 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/ev-charger"><img src="../../game/facilities/ev-charger/preview/thumbs/ev-charger.jpg" width="120" alt="充电桩"></a> | [充电桩](../../game/facilities/ev-charger) | 卡通渲染 | 1,624 | FBX / GLB | 可用，未在引擎实测 |
@@ -149,6 +151,7 @@
 | <a href="../../game/facilities/game-ring-toss"><img src="../../game/facilities/game-ring-toss/preview/thumbs/game-ring-toss.jpg" width="120" alt="套圈摊"></a> | [套圈摊](../../game/facilities/game-ring-toss) | 卡通渲染 | 4,940 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/garden-gnome"><img src="../../game/facilities/garden-gnome/preview/thumbs/garden-gnome.jpg" width="120" alt="花园小矮人"></a> | [花园小矮人](../../game/facilities/garden-gnome) | 卡通渲染 | 4,816 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/garden-light-path"><img src="../../game/facilities/garden-light-path/preview/thumbs/garden-light-path.jpg" width="120" alt="草坪灯"></a> | [草坪灯](../../game/facilities/garden-light-path) | 卡通渲染 | 852 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/garden-lotus-jar"><img src="../../game/facilities/garden-lotus-jar/preview/thumbs/garden-lotus-jar.jpg" width="120" alt="荷花缸"></a> | [荷花缸](../../game/facilities/garden-lotus-jar) | 卡通渲染 | 7,872 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/generator"><img src="../../game/facilities/generator/preview/thumbs/generator.jpg" width="120" alt="发电机"></a> | [发电机](../../game/facilities/generator) | 卡通渲染 | 4,192 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/ghost-lantern-post"><img src="../../game/facilities/ghost-lantern-post/preview/thumbs/ghost-lantern-post.jpg" width="120" alt="幽灵提灯柱"></a> | [幽灵提灯柱](../../game/facilities/ghost-lantern-post) | 卡通渲染 | 1,792 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/globe-large"><img src="../../game/facilities/globe-large/preview/thumbs/globe-large.jpg" width="120" alt="大地球仪"></a> | [大地球仪](../../game/facilities/globe-large) | 卡通渲染 | 3,640 | FBX / GLB | 可用，未在引擎实测 |
@@ -300,6 +303,9 @@
 | <a href="../../game/facilities/signpost-fantasy-four"><img src="../../game/facilities/signpost-fantasy-four/preview/thumbs/signpost-fantasy-four.jpg" width="120" alt="四向路标"></a> | [四向路标](../../game/facilities/signpost-fantasy-four) | 卡通渲染 | 1,500 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/skate-ramp"><img src="../../game/facilities/skate-ramp/preview/thumbs/skate-ramp.jpg" width="120" alt="滑板坡道"></a> | [滑板坡道](../../game/facilities/skate-ramp) | 卡通渲染 | 432 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/ski-rack"><img src="../../game/facilities/ski-rack/preview/thumbs/ski-rack.jpg" width="120" alt="滑雪板架"></a> | [滑雪板架](../../game/facilities/ski-rack) | 卡通渲染 | 4,512 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/snack-cart-candy-figure"><img src="../../game/facilities/snack-cart-candy-figure/preview/thumbs/snack-cart-candy-figure.jpg" width="120" alt="糖画摊"></a> | [糖画摊](../../game/facilities/snack-cart-candy-figure) | 卡通渲染 | 3,408 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/snack-cart-tanghulu"><img src="../../game/facilities/snack-cart-tanghulu/preview/thumbs/snack-cart-tanghulu.jpg" width="120" alt="糖葫芦草靶"></a> | [糖葫芦草靶](../../game/facilities/snack-cart-tanghulu) | 卡通渲染 | 17,868 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/snack-wonton-shoulder-pole"><img src="../../game/facilities/snack-wonton-shoulder-pole/preview/thumbs/snack-wonton-shoulder-pole.jpg" width="120" alt="馄饨担子"></a> | [馄饨担子](../../game/facilities/snack-wonton-shoulder-pole) | 卡通渲染 | 3,984 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/soccer-goal"><img src="../../game/facilities/soccer-goal/preview/thumbs/soccer-goal.jpg" width="120" alt="足球门"></a> | [足球门](../../game/facilities/soccer-goal) | 卡通渲染 | 5,792 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/solar-panel"><img src="../../game/facilities/solar-panel/preview/thumbs/solar-panel.jpg" width="120" alt="太阳能板"></a> | [太阳能板](../../game/facilities/solar-panel) | 卡通渲染 | 712 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/spring-rider-duck"><img src="../../game/facilities/spring-rider-duck/preview/thumbs/spring-rider-duck.jpg" width="120" alt="弹簧摇摇鸭"></a> | [弹簧摇摇鸭](../../game/facilities/spring-rider-duck) | 卡通渲染 | 5,904 | FBX / GLB | 可用，未在引擎实测 |
@@ -370,4 +376,5 @@
 | <a href="../../game/facilities/wooden-dock"><img src="../../game/facilities/wooden-dock/preview/thumbs/wooden-dock.jpg" width="120" alt="木码头"></a> | [木码头](../../game/facilities/wooden-dock) | 卡通渲染 | 3,000 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/wooden-fence"><img src="../../game/facilities/wooden-fence/preview/thumbs/wooden-fence.jpg" width="120" alt="木栅栏"></a> | [木栅栏](../../game/facilities/wooden-fence) | 卡通渲染 | 808 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/wooden-signpost"><img src="../../game/facilities/wooden-signpost/preview/thumbs/wooden-signpost.jpg" width="120" alt="木路标"></a> | [木路标](../../game/facilities/wooden-signpost) | 卡通渲染 | 1,768 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/facilities/xianxia-alchemy-furnace"><img src="../../game/facilities/xianxia-alchemy-furnace/preview/thumbs/xianxia-alchemy-furnace.jpg" width="120" alt="炼丹炉"></a> | [炼丹炉](../../game/facilities/xianxia-alchemy-furnace) | 卡通渲染 | 7,052 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/facilities/xray-viewer"><img src="../../game/facilities/xray-viewer/preview/thumbs/xray-viewer.jpg" width="120" alt="X 光灯箱"></a> | [X 光灯箱](../../game/facilities/xray-viewer) | 卡通渲染 | 3,096 | FBX / GLB | 可用，未在引擎实测 |

@@ -1,0 +1,33 @@
+{
+  "name": "枯山水角 Raked Zen Corner",
+  "summary": "耙出波纹的砂庭一角",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "和风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/zen-rock-raked-corner.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 200.0 × 高 62.2 × 深 200.0 cm",
+    "碰撞体": "4 个凸包"
+  },
+  "models": [
+    {
+      "id": "zen-rock-raked-corner",
+      "name": "枯山水角",
+      "file": "model/ZenRockRakedCorner.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

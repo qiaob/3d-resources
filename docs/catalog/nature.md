@@ -1,6 +1,6 @@
 # 自然
 
-共 336 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 339 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -135,6 +135,7 @@
 | <a href="../../game/nature/flowers-foxglove"><img src="../../game/nature/flowers-foxglove/preview/thumbs/flowers-foxglove.jpg" width="120" alt="毛地黄"></a> | [毛地黄](../../game/nature/flowers-foxglove) | 卡通渲染 | 10,308 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/flowers-snowdrop"><img src="../../game/nature/flowers-snowdrop/preview/thumbs/flowers-snowdrop.jpg" width="120" alt="雪滴花"></a> | [雪滴花](../../game/nature/flowers-snowdrop) | 卡通渲染 | 8,264 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/flowers-thistle"><img src="../../game/nature/flowers-thistle/preview/thumbs/flowers-thistle.jpg" width="120" alt="蓟花"></a> | [蓟花](../../game/nature/flowers-thistle) | 卡通渲染 | 4,832 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/garden-taihu-rock"><img src="../../game/nature/garden-taihu-rock/preview/thumbs/garden-taihu-rock.jpg" width="120" alt="太湖石"></a> | [太湖石](../../game/nature/garden-taihu-rock) | 卡通渲染 | 3,768 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/geyser"><img src="../../game/nature/geyser/preview/thumbs/geyser.jpg" width="120" alt="间歇泉"></a> | [间歇泉](../../game/nature/geyser) | 卡通渲染 | 1,766 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/giant-clam"><img src="../../game/nature/giant-clam/preview/thumbs/giant-clam.jpg" width="120" alt="大砗磲"></a> | [大砗磲](../../game/nature/giant-clam) | 卡通渲染 | 2,304 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/giant-mushroom"><img src="../../game/nature/giant-mushroom/preview/thumbs/giant-mushroom.jpg" width="120" alt="巨型蘑菇"></a> | [巨型蘑菇](../../game/nature/giant-mushroom) | 卡通渲染 | 4,048 | FBX / GLB | 可用，未在引擎实测 |
@@ -342,3 +343,5 @@
 | <a href="../../game/nature/willow-tree"><img src="../../game/nature/willow-tree/preview/thumbs/willow-tree.jpg" width="120" alt="柳树"></a> | [柳树](../../game/nature/willow-tree) | 卡通渲染 | 11,520 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/window-box"><img src="../../game/nature/window-box/preview/thumbs/window-box.jpg" width="120" alt="窗台花箱"></a> | [窗台花箱](../../game/nature/window-box) | 卡通渲染 | 14,792 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/nature/wisteria-tree"><img src="../../game/nature/wisteria-tree/preview/thumbs/wisteria-tree.jpg" width="120" alt="紫藤树"></a> | [紫藤树](../../game/nature/wisteria-tree) | 卡通渲染 | 8,752 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/xianxia-spirit-peach-tree"><img src="../../game/nature/xianxia-spirit-peach-tree/preview/thumbs/xianxia-spirit-peach-tree.jpg" width="120" alt="蟠桃树"></a> | [蟠桃树](../../game/nature/xianxia-spirit-peach-tree) | 卡通渲染 | 8,352 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/nature/zen-rock-raked-corner"><img src="../../game/nature/zen-rock-raked-corner/preview/thumbs/zen-rock-raked-corner.jpg" width="120" alt="枯山水角"></a> | [枯山水角](../../game/nature/zen-rock-raked-corner) | 卡通渲染 | 2,728 | FBX / GLB | 可用，未在引擎实测 |

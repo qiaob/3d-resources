@@ -1,0 +1,33 @@
+{
+  "name": "拉面屋台 Yatai Ramen Stall",
+  "summary": "挂暖帘的木屋台",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "和风"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/noren-ramen-stall.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 250.0 × 高 267.0 × 深 188.5 cm",
+    "碰撞体": "10 个凸包"
+  },
+  "models": [
+    {
+      "id": "noren-ramen-stall",
+      "name": "拉面屋台",
+      "file": "model/NorenRamenStall.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

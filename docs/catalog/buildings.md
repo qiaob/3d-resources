@@ -1,6 +1,6 @@
 # 建筑
 
-共 357 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 363 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -8,6 +8,7 @@
 |---|---|---|--:|---|---|
 | <a href="../../game/buildings/airlock-door"><img src="../../game/buildings/airlock-door/preview/thumbs/airlock-door.jpg" width="120" alt="气闸门"></a> | [气闸门](../../game/buildings/airlock-door) | 卡通渲染 | 704 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/airport-terminal"><img src="../../game/buildings/airport-terminal/preview/thumbs/airport-terminal.jpg" width="120" alt="航站楼"></a> | [航站楼](../../game/buildings/airport-terminal) | 卡通渲染 | 1,868 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/ancient-shopfront-inn"><img src="../../game/buildings/ancient-shopfront-inn/preview/thumbs/ancient-shopfront-inn.jpg" width="120" alt="客栈门面"></a> | [客栈门面](../../game/buildings/ancient-shopfront-inn) | 卡通渲染 | 5,732 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/arcade-center"><img src="../../game/buildings/arcade-center/preview/thumbs/arcade-center.jpg" width="120" alt="电玩城"></a> | [电玩城](../../game/buildings/arcade-center) | 卡通渲染 | 6,328 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/arch-monument"><img src="../../game/buildings/arch-monument/preview/thumbs/arch-monument.jpg" width="120" alt="凯旋门"></a> | [凯旋门](../../game/buildings/arch-monument) | 卡通渲染 | 2,872 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/atlantis-gate"><img src="../../game/buildings/atlantis-gate/preview/thumbs/atlantis-gate.jpg" width="120" alt="海底城门"></a> | [海底城门](../../game/buildings/atlantis-gate) | 卡通渲染 | 3,000 | FBX / GLB | 可用，未在引擎实测 |
@@ -139,6 +140,8 @@
 | <a href="../../game/buildings/floor-terracotta"><img src="../../game/buildings/floor-terracotta/preview/thumbs/floor-terracotta.jpg" width="120" alt="陶砖地面"></a> | [陶砖地面](../../game/buildings/floor-terracotta) | 卡通渲染 | 360 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/floor-water"><img src="../../game/buildings/floor-water/preview/thumbs/floor-water.jpg" width="120" alt="水面地块"></a> | [水面地块](../../game/buildings/floor-water) | 卡通渲染 | 872 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/floor-wood"><img src="../../game/buildings/floor-wood/preview/thumbs/floor-wood.jpg" width="120" alt="木地板"></a> | [木地板](../../game/buildings/floor-wood) | 卡通渲染 | 1,760 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/garden-moon-window-wall"><img src="../../game/buildings/garden-moon-window-wall/preview/thumbs/garden-moon-window-wall.jpg" width="120" alt="漏窗花墙"></a> | [漏窗花墙](../../game/buildings/garden-moon-window-wall) | 卡通渲染 | 3,120 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/garden-zigzag-bridge"><img src="../../game/buildings/garden-zigzag-bridge/preview/thumbs/garden-zigzag-bridge.jpg" width="120" alt="九曲桥段"></a> | [九曲桥段](../../game/buildings/garden-zigzag-bridge) | 卡通渲染 | 6,336 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/gazebo"><img src="../../game/buildings/gazebo/preview/thumbs/gazebo.jpg" width="120" alt="凉亭"></a> | [凉亭](../../game/buildings/gazebo) | 卡通渲染 | 5,404 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/greek-column-ionic"><img src="../../game/buildings/greek-column-ionic/preview/thumbs/greek-column-ionic.jpg" width="120" alt="爱奥尼柱"></a> | [爱奥尼柱](../../game/buildings/greek-column-ionic) | 卡通渲染 | 2,056 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/greek-pavilion-round"><img src="../../game/buildings/greek-pavilion-round/preview/thumbs/greek-pavilion-round.jpg" width="120" alt="圆形小神庙"></a> | [圆形小神庙](../../game/buildings/greek-pavilion-round) | 卡通渲染 | 19,436 | FBX / GLB | 可用，未在引擎实测 |
@@ -197,6 +200,7 @@
 | <a href="../../game/buildings/moon-gate"><img src="../../game/buildings/moon-gate/preview/thumbs/moon-gate.jpg" width="120" alt="月亮门"></a> | [月亮门](../../game/buildings/moon-gate) | 卡通渲染 | 6,740 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/museum"><img src="../../game/buildings/museum/preview/thumbs/museum.jpg" width="120" alt="博物馆"></a> | [博物馆](../../game/buildings/museum) | 卡通渲染 | 3,968 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/mushroom-house"><img src="../../game/buildings/mushroom-house/preview/thumbs/mushroom-house.jpg" width="120" alt="蘑菇屋"></a> | [蘑菇屋](../../game/buildings/mushroom-house) | 卡通渲染 | 7,400 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/noren-ramen-stall"><img src="../../game/buildings/noren-ramen-stall/preview/thumbs/noren-ramen-stall.jpg" width="120" alt="拉面屋台"></a> | [拉面屋台](../../game/buildings/noren-ramen-stall) | 卡通渲染 | 6,140 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/observation-tower"><img src="../../game/buildings/observation-tower/preview/thumbs/observation-tower.jpg" width="120" alt="观景塔"></a> | [观景塔](../../game/buildings/observation-tower) | 卡通渲染 | 6,296 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/observatory-dome"><img src="../../game/buildings/observatory-dome/preview/thumbs/observatory-dome.jpg" width="120" alt="天文台"></a> | [天文台](../../game/buildings/observatory-dome) | 卡通渲染 | 3,496 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/onion-dome-palace"><img src="../../game/buildings/onion-dome-palace/preview/thumbs/onion-dome-palace.jpg" width="120" alt="洋葱顶宫殿"></a> | [洋葱顶宫殿](../../game/buildings/onion-dome-palace) | 卡通渲染 | 6,444 | FBX / GLB | 可用，未在引擎实测 |
@@ -296,6 +300,7 @@
 | <a href="../../game/buildings/td-path-straight"><img src="../../game/buildings/td-path-straight/preview/thumbs/td-path-straight.jpg" width="120" alt="塔防直路"></a> | [塔防直路](../../game/buildings/td-path-straight) | 卡通渲染 | 1,736 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/td-spawn-portal"><img src="../../game/buildings/td-spawn-portal/preview/thumbs/td-spawn-portal.jpg" width="120" alt="怪物出生门"></a> | [怪物出生门](../../game/buildings/td-spawn-portal) | 卡通渲染 | 2,488 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/td-wall-barricade"><img src="../../game/buildings/td-wall-barricade/preview/thumbs/td-wall-barricade.jpg" width="120" alt="塔防路障"></a> | [塔防路障](../../game/buildings/td-wall-barricade) | 卡通渲染 | 1,264 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/tea-pavilion-thatched"><img src="../../game/buildings/tea-pavilion-thatched/preview/thumbs/tea-pavilion-thatched.jpg" width="120" alt="茅草茶亭"></a> | [茅草茶亭](../../game/buildings/tea-pavilion-thatched) | 卡通渲染 | 7,432 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/teapot-house"><img src="../../game/buildings/teapot-house/preview/thumbs/teapot-house.jpg" width="120" alt="茶壶屋"></a> | [茶壶屋](../../game/buildings/teapot-house) | 卡通渲染 | 8,844 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/temple-chinese"><img src="../../game/buildings/temple-chinese/preview/thumbs/temple-chinese.jpg" width="120" alt="中式殿堂"></a> | [中式殿堂](../../game/buildings/temple-chinese) | 卡通渲染 | 16,424 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/tile-farm-soil"><img src="../../game/buildings/tile-farm-soil/preview/thumbs/tile-farm-soil.jpg" width="120" alt="耕地地块"></a> | [耕地地块](../../game/buildings/tile-farm-soil) | 卡通渲染 | 368 | FBX / GLB | 可用，未在引擎实测 |
@@ -363,3 +368,4 @@
 | <a href="../../game/buildings/window-round"><img src="../../game/buildings/window-round/preview/thumbs/window-round.jpg" width="120" alt="圆窗"></a> | [圆窗](../../game/buildings/window-round) | 卡通渲染 | 1,252 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/window-shutter"><img src="../../game/buildings/window-shutter/preview/thumbs/window-shutter.jpg" width="120" alt="百叶窗"></a> | [百叶窗](../../game/buildings/window-shutter) | 卡通渲染 | 3,092 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/buildings/witch-hut"><img src="../../game/buildings/witch-hut/preview/thumbs/witch-hut.jpg" width="120" alt="女巫小屋"></a> | [女巫小屋](../../game/buildings/witch-hut) | 卡通渲染 | 5,548 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/buildings/xianxia-jade-gate-cloud"><img src="../../game/buildings/xianxia-jade-gate-cloud/preview/thumbs/xianxia-jade-gate-cloud.jpg" width="120" alt="玉阙云门"></a> | [玉阙云门](../../game/buildings/xianxia-jade-gate-cloud) | 卡通渲染 | 9,768 | FBX / GLB | 可用，未在引擎实测 |

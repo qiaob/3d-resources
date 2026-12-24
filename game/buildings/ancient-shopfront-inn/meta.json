@@ -1,0 +1,33 @@
+{
+  "name": "客栈门面 Ancient Inn Front",
+  "summary": "挂灯笼的两层客栈",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "古镇"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ancient-shopfront-inn.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 3.70 × 高 4.13 × 深 2.80 m",
+    "碰撞体": "5 个凸包"
+  },
+  "models": [
+    {
+      "id": "ancient-shopfront-inn",
+      "name": "客栈门面",
+      "file": "model/AncientShopfrontInn.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
