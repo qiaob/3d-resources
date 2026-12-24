@@ -1,0 +1,33 @@
+{
+  "name": "电视遥控器 TV Remote",
+  "summary": "黑色长条遥控器，彩色按键",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家用"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tv-remote.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 4.8 × 高 2.0 × 深 18.5 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "tv-remote",
+      "name": "电视遥控器",
+      "file": "model/TvRemote.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

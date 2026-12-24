@@ -1,0 +1,33 @@
+{
+  "name": "打气筒 Bike Pump",
+  "summary": "立式打气筒，带气压表和气管",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "工具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/bike-pump.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 25.9 × 高 70.6 × 深 11.8 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "bike-pump",
+      "name": "打气筒",
+      "file": "model/BikePump.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "哨子 Whistle",
+  "summary": "红色塑料哨子和挂绳",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "工具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/sports-whistle.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 17.2 × 高 3.5 × 深 10.4 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "sports-whistle",
+      "name": "哨子",
+      "file": "model/SportsWhistle.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

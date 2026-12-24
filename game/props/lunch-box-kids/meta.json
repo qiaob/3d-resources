@@ -1,0 +1,33 @@
+{
+  "name": "儿童饭盒 Lunch Box",
+  "summary": "带提手的黄色饭盒，盖上有星星",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家用"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/lunch-box-kids.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 23.5 × 高 17.6 × 深 17.2 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "lunch-box-kids",
+      "name": "儿童饭盒",
+      "file": "model/LunchBoxKids.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

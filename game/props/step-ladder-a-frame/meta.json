@@ -1,0 +1,33 @@
+{
+  "name": "铝合金人字梯 Step Ladder",
+  "summary": "五级人字梯，前后两片分开",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "工具"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/step-ladder-a-frame.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 54.0 × 高 149.0 × 深 87.0 cm",
+    "碰撞体": "2 个凸包"
+  },
+  "models": [
+    {
+      "id": "step-ladder-a-frame",
+      "name": "铝合金人字梯",
+      "file": "model/StepLadderAFrame.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

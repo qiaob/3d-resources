@@ -1,0 +1,33 @@
+{
+  "name": "挂墙温度计 Wall Thermometer",
+  "summary": "木底红液柱温度计",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "家用"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/wall-thermometer.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 8.5 × 高 36.1 × 深 3.0 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "wall-thermometer",
+      "name": "挂墙温度计",
+      "file": "model/WallThermometer.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
