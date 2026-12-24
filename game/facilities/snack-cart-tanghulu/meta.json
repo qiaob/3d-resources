@@ -1,0 +1,33 @@
+{
+  "name": "糖葫芦草靶 Tanghulu Stand",
+  "summary": "插满糖葫芦的草靶",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "小吃"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/snack-cart-tanghulu.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 75.2 × 高 182.0 × 深 75.2 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "snack-cart-tanghulu",
+      "name": "糖葫芦草靶",
+      "file": "model/SnackCartTanghulu.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # 载具
 
-共 160 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 161 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/)
 
@@ -10,6 +10,7 @@
 | <a href="../../game/vehicles/airship"><img src="../../game/vehicles/airship/preview/thumbs/airship.jpg" width="120" alt="飞艇"></a> | [飞艇](../../game/vehicles/airship) | 卡通渲染 | 8,748 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/airship-steampunk"><img src="../../game/vehicles/airship-steampunk/preview/thumbs/airship-steampunk.jpg" width="120" alt="蒸汽飞艇"></a> | [蒸汽飞艇](../../game/vehicles/airship-steampunk) | 卡通渲染 | 8,880 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/ambulance"><img src="../../game/vehicles/ambulance/preview/thumbs/ambulance.jpg" width="120" alt="救护车"></a> | [救护车](../../game/vehicles/ambulance) | 卡通渲染 | 7,624 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/vehicles/ancient-boat-wupeng"><img src="../../game/vehicles/ancient-boat-wupeng/preview/thumbs/ancient-boat-wupeng.jpg" width="120" alt="乌篷船"></a> | [乌篷船](../../game/vehicles/ancient-boat-wupeng) | 卡通渲染 | 3,392 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/apc-wheeled"><img src="../../game/vehicles/apc-wheeled/preview/thumbs/apc-wheeled.jpg" width="120" alt="轮式装甲车"></a> | [轮式装甲车](../../game/vehicles/apc-wheeled) | 卡通渲染 | 6,024 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/atv-quad"><img src="../../game/vehicles/atv-quad/preview/thumbs/atv-quad.jpg" width="120" alt="四轮摩托"></a> | [四轮摩托](../../game/vehicles/atv-quad) | 卡通渲染 | 4,632 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/vehicles/baby-stroller"><img src="../../game/vehicles/baby-stroller/preview/thumbs/baby-stroller.jpg" width="120" alt="婴儿车"></a> | [婴儿车](../../game/vehicles/baby-stroller) | 卡通渲染 | 7,716 | FBX / GLB | 可用，未在引擎实测 |

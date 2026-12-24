@@ -1,0 +1,33 @@
+{
+  "name": "茅草茶亭 Thatched Tea Pavilion",
+  "summary": "竹柱茅顶小茶亭",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "茶道"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/tea-pavilion-thatched.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 2.76 × 高 3.40 × 深 2.76 m",
+    "碰撞体": "7 个凸包"
+  },
+  "models": [
+    {
+      "id": "tea-pavilion-thatched",
+      "name": "茅草茶亭",
+      "file": "model/TeaPavilionThatched.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

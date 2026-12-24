@@ -1,0 +1,33 @@
+{
+  "name": "太湖石 Taihu Scholar Rock",
+  "summary": "瘦皱漏透的太湖石",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "古风",
+    "园林"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/garden-taihu-rock.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 134.8 × 高 231.9 × 深 92.6 cm",
+    "碰撞体": "6 个凸包"
+  },
+  "models": [
+    {
+      "id": "garden-taihu-rock",
+      "name": "太湖石",
+      "file": "model/GardenTaihuRock.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

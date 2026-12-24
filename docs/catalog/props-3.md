@@ -1,6 +1,6 @@
 # 道具（第 3 页，共 3 页）
 
-共 1181 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1182 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 1 页](props.md) · [第 2 页](props-2.md)
 
@@ -178,6 +178,7 @@
 | <a href="../../game/props/wrench"><img src="../../game/props/wrench/preview/thumbs/wrench.jpg" width="120" alt="扳手"></a> | [扳手](../../game/props/wrench) | 卡通渲染 | 760 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/wrist-watch"><img src="../../game/props/wrist-watch/preview/thumbs/wrist-watch.jpg" width="120" alt="手表"></a> | [手表](../../game/props/wrist-watch) | 卡通渲染 | 1,512 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/xiangqi-board"><img src="../../game/props/xiangqi-board/preview/thumbs/xiangqi-board.jpg" width="120" alt="中国象棋"></a> | [中国象棋](../../game/props/xiangqi-board) | 卡通渲染 | 10,988 | FBX / GLB | 可用，未在引擎实测 |
+| <a href="../../game/props/xianxia-flying-sword-stand"><img src="../../game/props/xianxia-flying-sword-stand/preview/thumbs/xianxia-flying-sword-stand.jpg" width="120" alt="悬剑台"></a> | [悬剑台](../../game/props/xianxia-flying-sword-stand) | 卡通渲染 | 2,156 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/xiaolongbao-steamer"><img src="../../game/props/xiaolongbao-steamer/preview/thumbs/xiaolongbao-steamer.jpg" width="120" alt="小笼包"></a> | [小笼包](../../game/props/xiaolongbao-steamer) | 卡通渲染 | 5,480 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/xylophone"><img src="../../game/props/xylophone/preview/thumbs/xylophone.jpg" width="120" alt="木琴"></a> | [木琴](../../game/props/xylophone) | 卡通渲染 | 2,504 | FBX / GLB | 可用，未在引擎实测 |
 | <a href="../../game/props/yarn-balls-basket"><img src="../../game/props/yarn-balls-basket/preview/thumbs/yarn-balls-basket.jpg" width="120" alt="毛线篮"></a> | [毛线篮](../../game/props/yarn-balls-basket) | 卡通渲染 | 11,816 | FBX / GLB | 可用，未在引擎实测 |

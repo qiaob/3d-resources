@@ -1,6 +1,6 @@
 # 道具（第 1 页，共 3 页）
 
-共 1181 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
+共 1182 个模型。本页由 `tools/build_catalog.py` 自动生成，请不要手改。
 
 [全部类型](../catalog.md) · [在线预览](https://qiaob.github.io/3d-resources/) · [第 2 页](props-2.md) · [第 3 页](props-3.md)
 
