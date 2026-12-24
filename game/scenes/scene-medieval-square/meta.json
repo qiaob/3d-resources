@@ -1,0 +1,33 @@
+{
+  "name": "中世纪集市 Medieval Square",
+  "summary": "水井、布匹摊和行商篷车",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "户外",
+    "中世纪"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/scene-medieval-square.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 6.40 × 高 2.75 × 深 4.80 m",
+    "碰撞体": "16 个凸包"
+  },
+  "models": [
+    {
+      "id": "scene-medieval-square",
+      "name": "中世纪集市",
+      "file": "model/SceneMedievalSquare.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
