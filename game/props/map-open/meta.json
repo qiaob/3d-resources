@@ -1,0 +1,33 @@
+{
+  "name": "展开的地图 Open Map",
+  "summary": "双手拿着看的羊皮纸地图，原点在中心，图案朝 +Z",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "奇幻",
+    "冒险"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/map-open.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 46.4 × 高 31.0 × 深 2.0 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "map-open",
+      "name": "展开的地图",
+      "file": "model/MapOpen.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

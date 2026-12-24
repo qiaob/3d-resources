@@ -1,0 +1,33 @@
+{
+  "name": "待劈的木柴 Firewood Log",
+  "summary": "竖放的一段圆木，放在树桩上劈",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "自然",
+    "生存"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/firewood-upright.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 16.7 × 高 32.6 × 深 17.2 cm",
+    "碰撞体": "1 个凸包"
+  },
+  "models": [
+    {
+      "id": "firewood-upright",
+      "name": "待劈的木柴",
+      "file": "model/FirewoodUpright.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

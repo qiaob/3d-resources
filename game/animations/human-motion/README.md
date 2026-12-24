@@ -2,6 +2,8 @@
 
 [动漫](../../characters/human-base-anime)和 [Q 版](../../characters/human-base-chibi)人体白模共用的动作。新动作加在这里，角色文件不用改。
 
+更多动作（带道具）：[生活](../human-daily)、[战斗](../human-combat)、[劳动和道具](../human-work)。
+
 ![预览](preview/preview.jpg)
 
 ## 动作

@@ -1,0 +1,33 @@
+{
+  "name": "船桨 Boat Oar",
+  "summary": "木船桨，原点在握把，桨叶在另一端",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "水上"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/boat-oar.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 15.0 × 高 182.0 × 深 5.2 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "boat-oar",
+      "name": "船桨",
+      "file": "model/BoatOar.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}

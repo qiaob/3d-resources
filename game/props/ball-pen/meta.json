@@ -1,0 +1,33 @@
+{
+  "name": "圆珠笔 Ball Pen",
+  "summary": "蓝色按动圆珠笔，原点在握点，笔尖朝下",
+  "platforms": [
+    "手机",
+    "电脑",
+    "网页"
+  ],
+  "styles": [
+    "卡通渲染"
+  ],
+  "themes": [
+    "日常",
+    "手持"
+  ],
+  "status": "可用，未在引擎实测",
+  "license": "MIT",
+  "cover": "preview/thumbs/ball-pen.jpg",
+  "backdrop": "#e9e4dc",
+  "specs": {
+    "尺寸": "宽 1.1 × 高 14.9 × 深 1.4 cm",
+    "碰撞体": "3 个凸包"
+  },
+  "models": [
+    {
+      "id": "ball-pen",
+      "name": "圆珠笔",
+      "file": "model/BallPen.glb",
+      "note": "",
+      "orbit": "-30deg 72deg auto"
+    }
+  ]
+}
