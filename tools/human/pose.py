@@ -152,7 +152,7 @@ def _solve(b,c,fps,lam,corr):
             u=t[i]; k=int(np.searchsorted(ts,u+1e-9,side='right'))-1
             if c.loop: return k%len(ts),(k+1)%len(ts)
             return max(0,k),min(len(ts)-1,k+1)
-        ka,kb=seg(); fa,fb=FR[ka],FR[kb]; ms['fr'][key].append(fa[0] if fa[0]==fb[0] else fa[0] if fa[0] in 'RLO' else fb[0]); oth='L' if key=='R' else 'R'
+        ka,kb=seg(); fa,fb=FR[ka],FR[kb]; ms.setdefault('free',dict(R=[],L=[]))[key].append(fa[0] in 'csw' and fb[0] in 'csw'); ms['fr'][key].append(fa[0] if fa[0]==fb[0] else fa[0] if fa[0] in 'RLO' else fb[0]); oth='L' if key=='R' else 'R'
         def fin(p,rh):
             if key in c.push: k_=(0 if fa[0]=='W' else 1),(0 if fb[0]=='W' else 1); tt=max(1e-6,(ts[kb]-ts[ka])%T if c.loop else ts[kb]-ts[ka]); f_=min(1,max(0,((t[i]-ts[ka])%T if c.loop else t[i]-ts[ka])/tt)); p=p+c.push[key][i]*(k_[0] if k_[0]==k_[1] else st01(3*f_) if k_[1] else st01(3*(1-f_)))
             gg=rh.apply(b.g[side]); wr=p-gg
@@ -202,7 +202,11 @@ def _solve(b,c,fps,lam,corr):
                 ts=[a[0] for a in ch['O']]; st['O']=(curve(ts,Po,T,c.loop)(t[i])[0]+(c.push['O'][i] if 'O' in c.push else 0),R.from_quat(curve(ts,qo,T,c.loop)(t[i])[0]),b.k)
             dep=any((not callable(v)) and v[0]=='L' for _,v in ch['R']); order=(('L',1),('R',-1)) if dep else (('R',-1),('L',1))
             for key,s in order:
-                sd='left' if s>0 else 'right'; p,rh=hand(key,i,s); rh=SM[key][0][i] if ps else rh; st[key]=(p,rh*HAND[s],b.k)
+                sd='left' if s>0 else 'right'; p,rh=hand(key,i,s)
+                if ps:
+                    if ms['free'][key][-1]: p=p+(SM[key][0][i].apply(b.g[s])-rh.apply(b.g[s]))   # 转腕抹平后保持手腕的位置，手臂才伸得直
+                    rh=SM[key][0][i]
+                st[key]=(p,rh*HAND[s],b.k)
                 for pas in range(3):
                     wr=p-rh.apply(b.g[s]); uc=G['upperChest']; P[sd+'Shoulder'],S0=clav(wr,s); go(sd+'Shoulder'); g=G[sd+'Shoulder']
                     d=wr-S0; D_=np.linalg.norm(d); mx=b.A*.995; miss=(D_-mx)/b.k
