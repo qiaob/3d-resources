@@ -1,0 +1,815 @@
+[
+ {
+  "file": "xiake-bot-plate-00-gauge-petg.3mf",
+  "color": "任意",
+  "material": "PETG",
+  "parts": {
+   "gauge": 1
+  },
+  "size": [
+   92,
+   42,
+   8
+  ],
+  "grams": 19,
+  "support": [],
+  "items": [
+   [
+    "gauge",
+    110.0,
+    110.0
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-01-light-petg.3mf",
+  "color": "米白",
+  "material": "PETG",
+  "parts": {
+   "R_link_a": 1,
+   "L_link_a": 1,
+   "face": 1,
+   "L_shin": 1,
+   "R_shin": 1,
+   "L_thigh": 1,
+   "R_thigh": 1,
+   "R_link_d": 1,
+   "L_link_d": 1,
+   "chest_back": 1,
+   "R_link_c": 1,
+   "L_link_c": 1,
+   "R_palm_cover": 1,
+   "L_palm_cover": 1,
+   "R_middle_2": 1,
+   "L_middle_2": 1
+  },
+  "size": [
+   206,
+   201,
+   87
+  ],
+  "grams": 390,
+  "support": [
+   "R_link_a",
+   "L_link_a",
+   "face",
+   "L_shin",
+   "R_shin",
+   "L_thigh",
+   "R_thigh",
+   "R_link_d",
+   "L_link_d",
+   "chest_back",
+   "R_link_c",
+   "L_link_c"
+  ],
+  "items": [
+   [
+    "R_link_a",
+    33.6,
+    34.73
+   ],
+   [
+    "L_link_a",
+    93.4,
+    34.73
+   ],
+   [
+    "face",
+    169.8,
+    34.05
+   ],
+   [
+    "L_shin",
+    33.7,
+    91.67
+   ],
+   [
+    "R_shin",
+    93.7,
+    91.67
+   ],
+   [
+    "L_thigh",
+    152.2,
+    88.63
+   ],
+   [
+    "R_thigh",
+    32.2,
+    144.72
+   ],
+   [
+    "R_link_d",
+    86.3,
+    142.62
+   ],
+   [
+    "L_link_d",
+    137.5,
+    142.62
+   ],
+   [
+    "chest_back",
+    54.0,
+    191.95
+   ],
+   [
+    "R_link_c",
+    187.56,
+    141.22
+   ],
+   [
+    "L_link_c",
+    128.76,
+    191.22
+   ],
+   [
+    "R_palm_cover",
+    194.74,
+    84.12
+   ],
+   [
+    "L_palm_cover",
+    167.26,
+    190.21
+   ],
+   [
+    "R_middle_2",
+    188.4,
+    183.52
+   ],
+   [
+    "L_middle_2",
+    202.6,
+    183.52
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-02-light-petg.3mf",
+  "color": "米白",
+  "material": "PETG",
+  "parts": {
+   "chest_front": 1,
+   "R_index_2": 1,
+   "L_index_2": 1,
+   "R_ring_2": 1,
+   "L_ring_2": 1,
+   "R_little_2": 1,
+   "L_little_2": 1
+  },
+  "size": [
+   179,
+   32,
+   78
+  ],
+  "grams": 34,
+  "support": [
+   "chest_front"
+  ],
+  "items": [
+   [
+    "chest_front",
+    67.4,
+    110.0
+   ],
+   [
+    "R_index_2",
+    124.8,
+    103.67
+   ],
+   [
+    "L_index_2",
+    139.0,
+    103.67
+   ],
+   [
+    "R_ring_2",
+    153.2,
+    103.67
+   ],
+   [
+    "L_ring_2",
+    167.4,
+    103.67
+   ],
+   [
+    "R_little_2",
+    181.6,
+    102.87
+   ],
+   [
+    "L_little_2",
+    195.8,
+    102.87
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-03-dark-petg.3mf",
+  "color": "深灰",
+  "material": "PETG",
+  "parts": {
+   "L_foot": 1,
+   "R_foot": 1,
+   "hair": 1,
+   "L_ankle": 1,
+   "R_ankle": 1,
+   "L_hip_a": 1,
+   "R_index_1": 1,
+   "L_index_1": 1
+  },
+  "size": [
+   199,
+   191,
+   61
+  ],
+  "grams": 253,
+  "support": [
+   "L_foot",
+   "R_foot",
+   "hair",
+   "L_ankle",
+   "R_ankle",
+   "L_hip_a"
+  ],
+  "items": [
+   [
+    "L_foot",
+    42.12,
+    66.86
+   ],
+   [
+    "R_foot",
+    112.0,
+    66.86
+   ],
+   [
+    "hair",
+    58.25,
+    166.0
+   ],
+   [
+    "L_ankle",
+    172.14,
+    47.36
+   ],
+   [
+    "R_ankle",
+    134.52,
+    159.36
+   ],
+   [
+    "L_hip_a",
+    178.87,
+    145.16
+   ],
+   [
+    "R_index_1",
+    204.74,
+    26.66
+   ],
+   [
+    "L_index_1",
+    205.42,
+    138.66
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-04-dark-petg.3mf",
+  "color": "深灰",
+  "material": "PETG",
+  "parts": {
+   "R_link_b": 1,
+   "L_link_b": 1,
+   "head_mount": 1,
+   "chest": 1,
+   "L_hip_b": 1,
+   "R_hip_b": 1,
+   "R_hip_a": 1,
+   "R_palm": 1,
+   "L_palm": 1,
+   "R_link_e": 1,
+   "R_middle_1": 1,
+   "L_middle_1": 1,
+   "R_ring_1": 1,
+   "L_ring_1": 1,
+   "R_little_1": 1,
+   "L_little_1": 1,
+   "neck": 1,
+   "L_scabbard": 1,
+   "R_scabbard": 1
+  },
+  "size": [
+   206,
+   203,
+   160
+  ],
+  "grams": 296,
+  "support": [
+   "R_link_b",
+   "L_link_b",
+   "head_mount",
+   "chest",
+   "L_hip_b",
+   "R_hip_b",
+   "R_hip_a",
+   "R_palm",
+   "L_palm",
+   "R_link_e"
+  ],
+  "items": [
+   [
+    "R_link_b",
+    42.93,
+    38.85
+   ],
+   [
+    "L_link_b",
+    121.38,
+    38.85
+   ],
+   [
+    "head_mount",
+    45.03,
+    102.82
+   ],
+   [
+    "chest",
+    136.82,
+    101.17
+   ],
+   [
+    "L_hip_b",
+    38.2,
+    158.18
+   ],
+   [
+    "R_hip_b",
+    107.2,
+    158.18
+   ],
+   [
+    "R_hip_a",
+    179.75,
+    27.32
+   ],
+   [
+    "R_palm",
+    160.35,
+    154.18
+   ],
+   [
+    "L_palm",
+    197.65,
+    154.18
+   ],
+   [
+    "R_link_e",
+    199.82,
+    92.82
+   ],
+   [
+    "R_middle_1",
+    206.3,
+    20.82
+   ],
+   [
+    "L_middle_1",
+    11.1,
+    199.18
+   ],
+   [
+    "R_ring_1",
+    25.9,
+    199.18
+   ],
+   [
+    "L_ring_1",
+    40.7,
+    199.18
+   ],
+   [
+    "R_little_1",
+    55.5,
+    199.18
+   ],
+   [
+    "L_little_1",
+    70.3,
+    199.18
+   ],
+   [
+    "neck",
+    102.75,
+    198.88
+   ],
+   [
+    "L_scabbard",
+    136.2,
+    197.08
+   ],
+   [
+    "R_scabbard",
+    153.0,
+    197.08
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-05-dark-petg.3mf",
+  "color": "深灰",
+  "material": "PETG",
+  "parts": {
+   "pelvis": 1,
+   "L_link_e": 1,
+   "L_foot_cap": 1,
+   "R_foot_cap": 1,
+   "collar": 1
+  },
+  "size": [
+   179,
+   75,
+   69
+  ],
+  "grams": 83,
+  "support": [
+   "pelvis",
+   "L_link_e"
+  ],
+  "items": [
+   [
+    "pelvis",
+    78.6,
+    91.5
+   ],
+   [
+    "L_link_e",
+    152.65,
+    89.0
+   ],
+   [
+    "L_foot_cap",
+    184.05,
+    87.35
+   ],
+   [
+    "R_foot_cap",
+    35.95,
+    132.65
+   ],
+   [
+    "collar",
+    90.92,
+    124.32
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-06-red-petg.3mf",
+  "color": "红",
+  "material": "PETG",
+  "parts": {
+   "L_skirt": 1,
+   "R_skirt": 1,
+   "R_thumb": 1,
+   "L_thumb": 1,
+   "emblem": 1,
+   "R_hand_yoke": 1,
+   "L_hand_yoke": 1,
+   "belt_cover": 1,
+   "hat_knob": 1
+  },
+  "size": [
+   190,
+   99,
+   35
+  ],
+  "grams": 57,
+  "support": [
+   "L_skirt",
+   "R_skirt",
+   "R_thumb",
+   "L_thumb",
+   "R_hand_yoke",
+   "L_hand_yoke",
+   "belt_cover",
+   "hat_knob"
+  ],
+  "items": [
+   [
+    "L_skirt",
+    40.1,
+    82.4
+   ],
+   [
+    "R_skirt",
+    97.1,
+    82.4
+   ],
+   [
+    "R_thumb",
+    134.3,
+    74.7
+   ],
+   [
+    "L_thumb",
+    151.7,
+    74.7
+   ],
+   [
+    "emblem",
+    175.9,
+    74.4
+   ],
+   [
+    "R_hand_yoke",
+    36.65,
+    123.4
+   ],
+   [
+    "L_hand_yoke",
+    86.75,
+    123.4
+   ],
+   [
+    "belt_cover",
+    72.44,
+    151.0
+   ],
+   [
+    "hat_knob",
+    199.9,
+    65.4
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-07-brown-petg.3mf",
+  "color": "棕",
+  "material": "PETG",
+  "parts": {
+   "hat_rim": 1,
+   "pack_lid": 1
+  },
+  "size": [
+   207,
+   134,
+   9
+  ],
+  "grams": 25,
+  "support": [
+   "hat_rim",
+   "pack_lid"
+  ],
+  "items": [
+   [
+    "hat_rim",
+    73.26,
+    110.0
+   ],
+   [
+    "pack_lid",
+    180.4,
+    89.6
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-08-brown-petg.3mf",
+  "color": "棕",
+  "material": "PETG",
+  "parts": {
+   "backpack": 1
+  },
+  "size": [
+   68,
+   93,
+   41
+  ],
+  "grams": 59,
+  "support": [
+   "backpack"
+  ],
+  "items": [
+   [
+    "backpack",
+    110.0,
+    110.0
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-09-bamboo-petg.3mf",
+  "color": "竹黄",
+  "material": "PETG",
+  "parts": {
+   "hat": 1
+  },
+  "size": [
+   132,
+   132,
+   42
+  ],
+  "grams": 71,
+  "support": [
+   "hat"
+  ],
+  "items": [
+   [
+    "hat",
+    110.0,
+    110.0
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-10-gold-petg.3mf",
+  "color": "金",
+  "material": "PETG",
+  "parts": {
+   "buckle": 1
+  },
+  "size": [
+   20,
+   20,
+   4
+  ],
+  "grams": 1,
+  "support": [],
+  "items": [
+   [
+    "buckle",
+    110.0,
+    110.0
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-11-visor-petg.3mf",
+  "color": "烟灰透明",
+  "material": "PETG",
+  "parts": {
+   "visor": 1
+  },
+  "size": [
+   61,
+   8,
+   35
+  ],
+  "grams": 5,
+  "support": [
+   "visor"
+  ],
+  "items": [
+   [
+    "visor",
+    110.0,
+    110.0
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-12-black-tpu.3mf",
+  "color": "黑",
+  "material": "TPU 95A",
+  "parts": {
+   "L_sole": 1,
+   "R_sole": 1
+  },
+  "size": [
+   129,
+   103,
+   2
+  ],
+  "grams": 26,
+  "support": [],
+  "items": [
+   [
+    "L_sole",
+    76.1,
+    110.0
+   ],
+   [
+    "R_sole",
+    143.9,
+    110.0
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-13-red-tpu.3mf",
+  "color": "红",
+  "material": "TPU 95A",
+  "parts": {
+   "scarf": 1
+  },
+  "size": [
+   75,
+   72,
+   48
+  ],
+  "grams": 16,
+  "support": [],
+  "items": [
+   [
+    "scarf",
+    110.0,
+    110.0
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-14-weapon-petg.3mf",
+  "color": "银灰",
+  "material": "PETG",
+  "parts": {
+   "sword_a": 2,
+   "sword_b": 2,
+   "dao_a": 1,
+   "dao_b": 1,
+   "spear_head": 1
+  },
+  "size": [
+   200,
+   200,
+   68
+  ],
+  "grams": 27,
+  "support": [
+   "spear_head"
+  ],
+  "items": [
+   [
+    "sword_a",
+    19.15,
+    110.0
+   ],
+   [
+    "sword_a",
+    44.85,
+    110.0
+   ],
+   [
+    "sword_b",
+    70.55,
+    110.0
+   ],
+   [
+    "sword_b",
+    96.25,
+    110.0
+   ],
+   [
+    "dao_a",
+    128.0,
+    109.02
+   ],
+   [
+    "dao_b",
+    165.8,
+    109.02
+   ],
+   [
+    "spear_head",
+    199.2,
+    20.73
+   ]
+  ]
+ },
+ {
+  "file": "xiake-bot-plate-15-weapon-petg.3mf",
+  "color": "银灰",
+  "material": "PETG",
+  "parts": {
+   "spear_end": 1,
+   "staff_cap": 2
+  },
+  "size": [
+   48,
+   11,
+   38
+  ],
+  "grams": 7,
+  "support": [],
+  "items": [
+   [
+    "spear_end",
+    91.8,
+    110.0
+   ],
+   [
+    "staff_cap",
+    110.0,
+    110.0
+   ],
+   [
+    "staff_cap",
+    128.2,
+    110.0
+   ]
+  ]
+ }
+]

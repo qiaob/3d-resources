@@ -1,0 +1,22 @@
+{
+  "name": "小侠客机器人 Xiake Bot",
+  "summary": "可 3D 打印的桌面人形机器人，33 个舵机，能慢走、挥剑、舞棍，附零件清单和装配步骤",
+  "platforms": ["FDM 打印"],
+  "styles": ["硬表面"],
+  "themes": ["机械", "科幻", "古风"],
+  "status": "未实物打印",
+  "license": "MIT",
+  "cover": "preview/xiake-bot.jpg",
+  "backdrop": "#e4dccb",
+  "specs": {
+    "尺寸": "高约 53.5 厘米，重约 3 公斤",
+    "打印件": "84 个，16 盘",
+    "材料": "PETG 约 1.33 千克 + TPU 约 42 克（不含支撑）",
+    "舵机": "ST3215 × 21、STS3032 × 6、FS0307 × 6",
+    "五金": "螺丝 315 颗，另有钢销、碳管和拉绳"
+  },
+  "models": [
+    { "id": "xiake-bot", "name": "小侠客机器人", "file": "preview/xiake-bot.glb", "note": "整机预览，带动作；打印请用 3MF", "orbit": "-30deg 78deg 115%" },
+    { "id": "xiake-bot-arm", "name": "小侠客右臂测试台", "file": "preview/arm/arm.glb", "note": "右臂和灵巧手，装在桌面底座上", "orbit": "-40deg 72deg 95%" }
+  ]
+}

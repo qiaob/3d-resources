@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>小侠客右臂装配</title>
+<meta name="claude:search" content="桌面人形机器人“小侠客”右臂和灵巧手的打印、装配说明。可以旋转 3D 模型，一步一步看 16 步装配，拖动滑杆拆开零件，也能看手臂挥剑。下方有分盘打印表、采购清单、接线电压、仿真结果和没验证的地方。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--sea:#1f5a6e;--deep:#133d4c;--ink:#f7f1e3;--soft:#c3d6d8;--red:#d8402f;--gold:#e6b85c;--line:#2f6a7f}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.65 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+h1{font:400 clamp(40px,6vw,64px)/1 "Ma Shan Zheng","Kaiti SC",KaiTi,serif;margin:0}h2{font-size:26px;line-height:1.25;margin:0 0 18px}p{margin:0;max-width:62ch}
+header{display:grid;grid-template-columns:minmax(0,1fr) 380px;height:min(860px,100vh);min-height:620px}
+#stage{position:relative;overflow:hidden;background:linear-gradient(#1b5165,#2b7084)}#stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+#t{position:absolute;left:max(24px,3vw);top:26px;pointer-events:none}#t p{color:var(--soft);margin-top:10px}
+#load{position:absolute;left:0;right:0;bottom:46%;text-align:center}
+#ex{position:absolute;left:max(24px,3vw);right:24px;bottom:18px;display:flex;gap:14px;align-items:center;max-width:420px}#ex input{flex:1;height:44px;accent-color:var(--gold)}
+nav{background:var(--deep);padding:22px;overflow:auto;display:flex;flex-direction:column;gap:16px}
+button{font:500 16px/1.2 inherit;font-family:inherit;min-height:44px;padding:0 14px;border:0;border-radius:6px;background:#1f5366;color:var(--ink);cursor:pointer}button:hover{background:#286880}button[aria-pressed=true]{background:var(--red);color:#fff}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.g{display:flex;flex-wrap:wrap;gap:8px}#now{min-height:13.5em}#now b{display:block;font-size:22px;line-height:1.3;margin-bottom:8px}#now em{display:block;font-style:normal;color:var(--gold);margin-top:10px}
+#pn{display:grid;grid-template-columns:1fr 1fr;gap:8px}#dots{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}#dots button{padding:0}nav h3{font-size:14px;margin:0 0 8px;color:var(--soft);font-weight:500}
+section{padding:clamp(32px,5vw,64px) max(24px,5vw)}section>div{max-width:1240px;margin:auto}.d{background:var(--deep)}
+.l{margin:0}.l div{display:grid;grid-template-columns:minmax(0,15em) 6em minmax(0,1fr);gap:4px 18px;padding:12px 0;border-top:1px solid var(--line);align-items:baseline}.l dt{font-weight:700}.l dd{margin:0}.l dd:nth-of-type(1){color:var(--gold);font-weight:700}.l dd+dd{color:var(--soft)}
+ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px 36px}li b{display:block;font-size:18px;margin-bottom:4px}.k{color:var(--soft);margin-top:20px}
+@media(max-width:860px){header{grid-template-columns:minmax(0,1fr);height:auto}#stage{height:66vh;min-height:440px}nav{overflow:visible}}
+@media(max-width:620px){.l div{grid-template-columns:minmax(0,1fr) auto}.l dd+dd{grid-column:1/-1}}
+</style></head><body>
+<header><div id="stage"><div id="t"><h1>小侠客右臂</h1><p>16 步装配，拖动可以转着看</p></div><div id="load" role="status">正在载入模型…</div><div id="ex"><label for="sl">拆开</label><input id="sl" type="range" min="0" max="100" value="0"></div></div>
+<nav aria-label="装配步骤"><div id="now" aria-live="polite"></div><div id="pn"><button id="prev">上一步</button><button id="next">下一步</button></div><div id="dots"></div><div><h3>装好后的动作（仿真里握得住剑）</h3><div class="g" id="acts"></div></div></nav></header>
+<section><div><h2>先打试配规，再打别的</h2><dl class="l" id="pl"></dl><p class="k">材料用 PETG，0.2 mm 层高，4 圈壁，30% 填充。舵机会发热，PLA 容易变软。各盘都放得进 220 × 220 mm 的热床，立柱高 225 mm，打印机高度不够时要先切短。重量按 3 圈壁、20% 填充估算，实际会略重。</p></div></section>
+<section class="d"><div><h2>要买的东西</h2><dl class="l" id="bom"></dl><p class="k">螺丝长度按舵机模型和图纸算出。拧之前先比一下孔深，尤其是固定机身的 M2×3，太长会顶坏舵机。</p></div></section>
+<section><div><h2>三种电压，不能接错</h2><dl class="l">
+<div><dt>ST3215 × 4</dt><dd>12 V</dd><dd>肩、上臂和肘。每只堵转电流约 2.7 A，电源建议 12 V 10 A。</dd></div>
+<div><dt>STS3032 × 2</dt><dd>6 V</dd><dd>手腕。上限 7.4 V，直接接 12 V 会烧。信号线和地线可以跟大舵机共用总线，电源线必须单独从降压板引。</dd></div>
+<div><dt>FS0307 × 3</dt><dd>5 V</dd><dd>手指。不走总线，用 3 路 PWM 控制。</dd></div></dl></div></section>
+<section class="d"><div><h2>电脑里验证过什么</h2><dl class="l">
+<div><dt>零件互相不撞</dt><dd>通过</dd><dd>每个关节单独转完整个行程，5 个挥剑动作各查 40 帧。只有一条限制：空手握满拳时，拇指最多转到 66°。</dd></div>
+<div><dt>装得进、拧得到</dt><dd>通过</dd><dd>9 只舵机都能推到位。查了 56 颗固定舵机和舵盘的螺丝，直径 4 mm 的螺丝刀都够得着。底座、手掌和掌心盖的 10 颗没有逐颗算。</dd></div>
+<div><dt>握剑</dt><dd>不脱手</dd><dd>5 个动作下来，剑在手里最多滑 0.9 mm。顺着剑柄 4 到 6 N 能拔动，从掌心往外要 7.5 N 左右。</dd></div>
+<div><dt>舵机余量</dt><dd>够用</dd><dd>持续扭矩最高约为上限的 19%。劈剑时肩部会短暂顶到上限，手臂平均误差约 1°。</dd></div></dl></div></section>
+<section><div><h2>还没验证的地方</h2><ul>
+<li><b>没有打印过</b>所有配合都来自图纸和模型。舵机口单边留 0.25 mm，紧了或松了，要按试配规改参数重新导出。</li>
+<li><b>手指舵机的尺寸最没把握</b>FS0307 官方图只标了长、宽、高，轴的位置是从图上量的。买到后先用卡尺量，再打手掌。</li>
+<li><b>拉绳要手工调</b>松紧、打结和孔里的摩擦都会影响握力。仿真按摩擦损失 20% 算，实物可能更差。</li>
+<li><b>底座一定要固定</b>用 4 颗螺丝或夹子压在桌上，不然快速挥剑会把它带倒。第一次通电先限速、限扭矩，手和脸离远一点。</li></ul></div></section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';import{GLTFLoader}from'three/addons/loaders/GLTFLoader.js';import{OrbitControls}from'three/addons/controls/OrbitControls.js';import{RoomEnvironment}from'three/addons/environments/RoomEnvironment.js';
+const D=/*DATA*/;
+const U=[0,1,0],N=[0,-1,0],O=[1,0,0],V=[-1,0,0],F=[0,0,1],FI=['index','middle','ring','little'];
+const ST=[
+['立起底座',{stand_post:N,stand_head:U},'把舵机座放到立柱顶上，螺母从侧面的槽塞进去，螺丝从上往下拧。然后把底板固定在桌上。','M4×16 × 4，M4 螺母 × 4'],
+['装肩舵机',{S1:U},'所有舵机先设好编号、转到中位，再往里装。这只从上面放进去，舵盘朝外。','M2×3 自攻 × 4'],
+['装肩座',{link_a:V},'贴到肩舵盘上，螺丝从肩座里面往舵盘方向拧。这时里面还没装舵机，螺丝刀才伸得进去。','M3×6 × 4'],
+['装侧抬舵机',{S2:N},'从下面推进肩座，舵盘朝前。','M2×3 自攻 × 4'],
+['装上臂上段',{link_b:N},'叉臂从下往上套住前后两个舵盘，手臂要保持自然下垂的角度。','M3×5 × 8'],
+['装上臂旋转舵机',{S3:F},'从前面推进去，舵盘朝下。','M2×3 自攻 × 4'],
+['装上臂下段',{link_c:N},'贴到朝下的舵盘上，螺丝从里面往上拧。','M3×6 × 4'],
+['装肘舵机',{S4:N},'从下面推进去，插头朝身体内侧。','M2×3 自攻 × 4'],
+['装护腕',{link_d:N,S5:N},'先在桌上把转腕小舵机从下面装进护腕，再把护腕整个套到肘舵机上。','M2×6 自攻 × 4，M3×5 × 8'],
+['装腕座',{link_e:N},'贴到转腕舵盘上，螺丝从下面穿过腕座往上拧。','M2×6 沉头 × 4'],
+['装摆腕舵机',{S6:V},'从手背一侧推进腕座。','M2×6 自攻 × 4'],
+['手掌放进三只小舵机',{palm:N,FA:O,FB:O,FT:O},'从这步起，先在桌上单独装手。舵臂剪成单臂，绳子系在离轴 6.7 mm 左右的孔上。舵机不打螺丝，靠掌心盖压住。','舵臂用舵机自带螺丝'],
+['穿手指',Object.fromEntries(FI.flatMap(f=>[[f+'_1',N],[f+'_2',N]])),'一根 35 mm 长的销穿过四个指根，每个指节再穿一根 7 mm 的。拉绳走掌心侧的孔，弹力绳走背面。伸直时拉绳刚好不松。','直径 2 mm 钢销 × 5'],
+['盖掌心盖',{palm_cover:O},'确认绳子没有压住，再盖上。','M2×8 自攻 × 2'],
+['装拇指',{thumb:U},'扣在舵臂上，用舵机自带的中心螺丝压紧。','舵机自带螺丝'],
+['把手装上手腕',{hand_yoke:U},'先把红色叉架拧在手掌上，再从下往上套住摆腕舵机。一侧接舵盘，另一侧用一颗螺丝当轴，别拧死。','M3×6 沉头 × 4，M2×4 × 4，M3×6 × 1']];
+const PL=[['0 试配规','19 g','先打它。左边三个方口试三种舵机，右边的孔从大到小是 M3 过孔、M3 自攻、活动销孔和紧配销孔。'],['1 立柱','258 g','不用支撑，135 × 140 × 225 mm。'],['2 浅色件','89 g','肩座、护腕、上臂下段、掌心盖、4 个指尖。前三件要支撑。'],['3 深色件','81 g','舵机座、上臂上段、手掌、腕座、4 个指根。上臂上段、手掌和腕座要支撑。'],['4 红色件','8 g','手叉架和拇指，都要支撑。'],['5 短剑','7 g','两半平放，用 1.75 mm 耗材当定位销，对齐后粘起来。']];
+const BO=[['ST3215 舵机，12 V 版','× 4','肩 2、上臂旋转 1、肘 1'],['STS3032 舵机，单轴版','× 2','转腕、摆腕'],['FS0307 微型舵机','× 3','手指。Pololu 编号 3420，约 10 美元一只，上次查时那里缺货'],['总线舵机驱动板 + ESP32','各 1','驱动板接 6 只总线舵机，ESP32 出 3 路 PWM'],['12 V 10 A 电源，6 V 和 5 V 降压板','各 1','降压板选 3 A 以上'],['M4×16 和螺母','各 4','底座'],['M3×5、M3×6','16、9','圆柱头或圆头'],['M3×6 沉头','× 4','手叉架接手掌'],['M2×3 自攻','× 16','固定大舵机机身，舵机盒里通常会带，先用自带的'],['M2×6、M2×8 自攻','8、2','小舵机耳朵、掌心盖'],['M2×6 沉头、M2×4','各 4','小舵机舵盘'],['直径 2 mm 钢销','5 根','35 mm 1 根，7 mm 4 根'],['PE 编织线、0.8 mm 弹力绳','各 1 m','手指拉绳和回弹']];
+const $=i=>document.getElementById(i),row=r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd><dd>${r[2]}</dd></div>`;$('pl').innerHTML=PL.map(row).join('');$('bom').innerHTML=BO.map(row).join('');
+const ZH={SwordIdle:'持剑',SwordSlash1:'劈剑',SwordSlash2:'反手斩',SwordStab:'刺剑',AxeSwing:'抡刀'};
+$('dots').innerHTML=ST.map((s,i)=>`<button data-i="${i}" aria-label="第 ${i+1} 步 ${s[0]}">${i+1}</button>`).join('');$('acts').innerHTML=Object.keys(ZH).map(n=>`<button data-n="${n}">${ZH[n]}</button>`).join('');
+const st=$('stage'),r=new T.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.toneMapping=T.NeutralToneMapping;st.prepend(r.domElement);
+const s=new T.Scene();s.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;s.environmentIntensity=.7;const d=new T.DirectionalLight('#fff1dc',2.3);d.position.set(-.5,1.1,.9);d.castShadow=true;d.shadow.mapSize.set(2048,2048);Object.assign(d.shadow.camera,{left:-.35,right:.35,top:.35,bottom:-.35,near:.1,far:3});d.shadow.normalBias=.0012;d.target.position.set(0,.28,0);s.add(d,d.target);
+const fl=new T.Mesh(new T.CircleGeometry(.26,96),new T.MeshStandardMaterial({color:'#2f7f95',roughness:.95}));fl.rotation.x=-Math.PI/2;fl.position.y=D.floor/1000-.0006;fl.receiveShadow=true;s.add(fl);
+const c=new T.PerspectiveCamera(24,1,.02,10),o=new OrbitControls(c,r.domElement);c.position.set(-.62,.42,.86);o.target.set(.01,.255,.01);Object.assign(o,{enableDamping:true,enablePan:false,minDistance:.25,maxDistance:2});
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,P={},Q={};let big=false,step=ST.length-1,anim=1,act=null,tm=0;
+const own={};ST.forEach((x,i)=>Object.entries(x[1]).forEach(([k,v])=>own[k]=[i,v]));own.FTa=[11,O];
+const FC={th:85};FI.forEach(f=>{FC[f+'_1']=80;FC[f+'_2']=90});
+function pose(q){for(const k in D.joints){const j=D.joints[k];if(j.axis&&Q[k])Q[k].rotation[j.axis]=(q[k]||0)*Math.PI/180}}
+const X={stand_post:[0,0,0],stand_head:[0,28,0],S1:[0,75,0],link_a:[-75,215,30],S2:[-145,195,30],link_b:[-75,178,30],S3:[-75,178,105],link_c:[-75,140,30],S4:[-145,120,30],link_d:[-75,105,30],S5:[-145,85,30],link_e:[-75,75,30],S6:[-135,75,30],hand_yoke:[-75,52,30],palm:[-75,28,30],FA:[-140,28,30],FB:[-140,28,30],FT:[-140,28,30],FTa:[-140,28,30],palm_cover:[-50,28,30],thumb:[-75,38,75]};FI.forEach(f=>{X[f+'_1']=[-75,12,30];X[f+'_2']=[-75,0,30]});
+function lay(){const e=$('sl').value/100;for(const k in P){const w=own[k],n=P[k];if(!w){n.visible=!!act;continue}n.visible=act||w[0]<=step&&!(step>10&&step<15&&w[0]<11&&e<.2);const a=act?0:w[0]===step?(1-anim)**3*.07:0;[0,1,2].forEach(i=>n.position.setComponent(i,w[1][i]*a+(act?0:X[k][i]*e/1000)));n.traverse(m=>{if(m.isMesh){m.material.emissive.set(!act&&w[0]===step&&step<15?'#8a5a10':'#000');}})}}
+function show(){const x=ST[step];$('now').innerHTML=act?`<b>${ZH[act]}</b><p>按真机能跑的速度播放，一遍 ${D.clips[act].t.toFixed(1)} 秒。</p>`:`<b>${step+1}. ${x[0]}</b><p>${x[2]}</p><em>${x[3]}</em>`;document.querySelectorAll('#dots button').forEach((b,i)=>b.setAttribute('aria-pressed',!act&&i===step));document.querySelectorAll('#acts button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===act));$('prev').disabled=!act&&step===0;$('next').disabled=!act&&step===ST.length-1}
+const dir=new T.Vector3();function cam(){const h=!act&&step>10&&step<15,e=!act&&$('sl').value>20;if(h&&!e){o.target.set(0,.185,.01);dir.set(.8,.3,.75).normalize().multiplyScalar(.42)}else{o.target.set(e?-.03:.01,e?.33:.255,.01);dir.set(-.55,.16,.8).normalize().multiplyScalar(e?1.62:1.15)}c.position.copy(o.target).add(dir)}
+function go(i){act=null;step=Math.max(0,Math.min(ST.length-1,i));anim=calm?1:0;pose({});show();lay();cam()}
+function play(n){act=n;tm=0;$('sl').value=0;show();lay();cam()}
+$('prev').onclick=()=>go(act?step:step-1);$('next').onclick=()=>go(act?step:step+1);$('dots').onclick=e=>{if(e.target.dataset.i)go(+e.target.dataset.i)};$('acts').onclick=e=>{if(e.target.dataset.n)play(e.target.dataset.n)};$('sl').oninput=()=>{if(act){const v=$('sl').value;go(ST.length-1);$('sl').value=v;anim=1}lay();if(($('sl').value>20)!==big){big=!big;cam()}};
+function size(){const w=st.clientWidth,h=st.clientHeight;r.setSize(w,h,false);c.aspect=w/h;c.fov=2*Math.atan(Math.tan(12*Math.PI/180)*Math.max(1,h*.62/w))*180/Math.PI;c.updateProjectionMatrix()}const ro=new ResizeObserver(size);ro.observe(st);
+const ck=new T.Clock();function tick(){const dt=Math.min(ck.getDelta(),.1);if(act){const C=D.clips[act];tm=(tm+(calm&&tm?0:dt))%C.t;const u=tm/C.t*(C.q.length-1),i=Math.floor(u),f=u-i,a=C.q[i],b=C.q[Math.min(i+1,C.q.length-1)],q={...FC};D.order.forEach((k,n)=>q[k]=a[n]+(b[n]-a[n])*f);pose(q)}else if(anim<1){anim=Math.min(1,anim+dt/1.1);lay()}o.update();r.render(s,c);requestAnimationFrame(tick)}
+size();show();tick();
+new GLTFLoader().load('arm.glb',g=>{g.scene.traverse(n=>{if(n.isMesh){n.material=n.material.clone();n.castShadow=n.receiveShadow=true}});g.scene.traverse(n=>{const k=n.name;if(k.startsWith('j_'))Q[k.slice(2)]=n;else if(own[k]||k==='sword')P[k]=n});s.add(g.scene);$('load').remove();play('SwordSlash1');window.app={go,play}},undefined,()=>{$('load').textContent='模型没有载入，刷新页面再试'});
+</script></body></html>
