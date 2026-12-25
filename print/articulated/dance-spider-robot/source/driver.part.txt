@@ -1,0 +1,23 @@
+partdown 3
+part "16 路舵机驱动板" {
+  material "FR4" (density: 1850 kg/m3)
+  mass 10 g
+  color "#2456a8"
+  bought
+  designation "PCA9685 16 路舵机驱动板,62.5 x 25.4 mm"
+
+  // 电路板
+  sketch board_plan on xy { outline = rect(25.4 mm, 62.5 mm, corner: 2 mm) }
+  board = extrude(board_plan, 1.6 mm)
+  // 舵机插针和接线端子
+  sketch header_plan on board.top { outline = repeat(rect(8 mm, 10.4 mm), at: [[-7 mm, -19 mm], [-7 mm, -6.5 mm], [-7 mm, 6 mm], [-7 mm, 18.5 mm]]) }
+  headers = extrude(header_plan, 9 mm)
+  sketch terminal_plan on board.top { outline = rect(8 mm, 8 mm, center: [7 mm, 0]) }
+  terminal = extrude(terminal_plan, 9 mm)
+  sketch chip_plan on board.top { outline = rect(4.4 mm, 9.7 mm, center: [6 mm, 14 mm]) }
+  chip = extrude(chip_plan, 1.2 mm)
+  color headers "#20242c"
+  color terminal "#3a9a5c"
+  color chip "#20242c"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

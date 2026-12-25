@@ -1,0 +1,24 @@
+partdown 3
+part "脖子" {
+  material "PETG"
+  color "#2f3a78"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // 头的后半部分,原点在头的中心
+  sketch half on xy { shape = ellipse(72 mm, 50 mm) & rect(90 mm, 40 mm, center: [0, 20 mm]) }
+  skull = revolve(half, axis: x)
+  // 前面切平,和头对接
+  sketch front_plan on xz(-8 mm) { outline = rect(90 mm, 90 mm) }
+  front_cut = cut(front_plan, depth: 80 mm, from: -80 mm)
+  // 连到胸部的法兰
+  sketch flange_plan on xz(-22.7 mm) { outline = rect(37 mm, 18 mm, corner: 4 mm) }
+  flange = extrude(flange_plan, 3 mm, down: true)
+  screws = hole(flange.back, at: grid(center: [0, 0], count: [2, 2], step: [28 mm, 11 mm]), d: 3.2 mm, depth: 8 mm)
+  // 穿线孔
+  wire_way = hole(flange.back, at: [0, 0], d: 12 mm)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame mount = place(origin: [0, 25.7 mm, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

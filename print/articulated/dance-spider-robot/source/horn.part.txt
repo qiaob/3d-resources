@@ -1,0 +1,21 @@
+partdown 3
+part "单臂舵盘" {
+  material "ABS"
+  color "#f4f1e6"
+  bought
+  designation ""
+
+  // rough: 随舵机附送的单臂舵盘,长度和厚度按常见尺寸估计
+  // 摇臂,上表面贴住被带动的零件
+  sketch arm_plan on xy(-2 mm) { outline = slot(from: [0, 0], to: [14 mm, 0], width: 7.4 mm, end_width: 4.6 mm) }
+  arm = extrude(arm_plan, 2 mm)
+  // 套在花键上的轮毂
+  sketch hub_plan on xy(-4.8 mm) { outline = circle(d: 7.2 mm) }
+  hub = extrude(hub_plan, 3 mm)
+  // 花键孔
+  bore = hole(hub.start, at: [0, 0], d: 4.9 mm, depth: 3.5 mm)
+  // 固定螺丝孔
+  screws = hole(arm.end, at: [[0, 0], [8 mm, 0], [12 mm, 0]], d: 1.6 mm)
+
+  frame face = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

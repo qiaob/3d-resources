@@ -1,0 +1,47 @@
+partdown 3
+part "大腿连杆" {
+  material "PETG"
+  color "#4454ab"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  param side: count = 1 in -1..1 "左右方向"
+  param length = 54 mm in 50..75 mm "大腿长度"
+  param rise = 10 mm in 4..14 mm "拱起高度"
+  let s = side
+
+  // 拱形连杆,两端各接一个舵盘
+  sketch link_plan on xz(-19.9 mm * s) {
+    arch = stroke([0, 0], arc([length, 0], through: [length / 2, rise]), width: 15 mm)
+    ends = repeat(circle(d: 25 mm), at: [[0, 0], [length, 0]])
+    outline = round(arch + ends, 6 mm)
+  }
+  link = extrude(link_plan, 7 mm, both: true)
+  // 边缘倒角,不硌手
+  soft_edges = chamfer(edges(link.start + link.end, link.sides), 1.5 mm)
+  // 横梁,跨过舵机支架,接另一侧的支撑片
+  sketch beam_plan on xz(1 mm * s) { outline = rect(7.5 mm, 13.5 mm, center: [length / 2 + 3.25 mm, rise + 0.75 mm], corner: 1.5 mm) }
+  beam = extrude(beam_plan, 35.8 mm, both: true)
+  color beam.sides "#f2a01e"
+  frame plate_seat = place(origin: [0, -18.9 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
+  beam_screws = hole(plate_seat, at: [[length / 2 + 3.25 mm, (rise + 4 mm) * s], [length / 2 + 3.25 mm, (rise - 2.5 mm) * s]], d: 2.5 mm, depth: 8 mm)
+  // 舵盘沉槽,让舵盘自动对准
+  sketch seat_plan on xz(-17.4 mm * s) {
+    hip_seat = circle(d: 16.6 mm)
+    knee_seat = slot(from: [length, 0], to: [length - 14 mm, 0], width: 7.8 mm, end_width: 5 mm)
+  }
+  horn_seats = cut(seat_plan, depth: 2.2 mm, both: true)
+  // 舵盘螺丝孔和中心工具孔
+  frame outer = place(origin: [0, 23.4 mm * s, 0], z: [0, s, 0], x: [1, 0, 0])
+  horn_screws = hole(outer, at: [[5.5 mm, 0], [-5.5 mm, 0], [0, 5.5 mm], [0, -5.5 mm], [length - 8 mm, 0], [length - 12 mm, 0]], d: 2.1 mm, depth: 8 mm)
+  // 螺丝头沉孔
+  screw_heads = hole(outer, at: [[5.5 mm, 0], [-5.5 mm, 0], [0, 5.5 mm], [0, -5.5 mm], [length - 8 mm, 0], [length - 12 mm, 0]], d: 4.2 mm, depth: 2 mm)
+  tool_holes = hole(outer, at: [[0, 0], [length, 0]], d: 6 mm, depth: 8 mm)
+
+  frame print_bed = place(origin: [length / 2, 23.4 mm * s, 14 mm], z: [0, s, 0], x: [1, 0, 0])
+  frame hip = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame knee = place(origin: [length, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame hip_horn = place(origin: [0, 18.5 mm * s, 0], z: [0, s, 0], x: [1, 0, 0])
+  frame knee_horn = place(origin: [length, 18.5 mm * s, 0], z: [0, s, 0], x: [-1, 0, 0])
+}

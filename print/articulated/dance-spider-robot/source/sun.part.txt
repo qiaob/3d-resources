@@ -1,0 +1,18 @@
+partdown 3
+part "机械手中心齿轮" {
+  material "PETG"
+  color "#28316b"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // 固定在抓取舵盘上,同时带动三根爪;抓取舵机的扭矩上限设为 20%
+  sketch disc_plan on xy { outline = circle(d: 14.4 mm) }
+  disc = extrude(disc_plan, 4.1 mm)
+  sketch gear_plan on xy(4 mm) { outline = gear(12, module: 0.8 mm, backlash: 0.15 mm) }
+  teeth = extrude(gear_plan, 5.1 mm)
+  // 舵盘螺丝从背面拧入
+  screws = hole(disc.start, at: [[5.5 mm, 0], [-5.5 mm, 0], [0, 5.5 mm], [0, -5.5 mm]], d: 1.6 mm, depth: 3.6 mm)
+  center_hole = hole(disc.start, at: [0, 0], d: 5 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

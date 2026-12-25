@@ -1,0 +1,25 @@
+partdown 3
+part "摄像头 Camera Module 3" {
+  material "FR4" (density: 1850 kg/m3)
+  mass 4 g
+  color "#1f7a4c"
+  bought
+  designation "Raspberry Pi Camera Module 3,配树莓派 5 用 500 mm 排线"
+
+  // rough: 孔位和镜头位置按 Camera Module 2 的图纸,买到后核对
+  // 原点在镜头轴线上,z 朝前
+  sketch board_plan on xy { outline = rect(25 mm, 23.9 mm, center: [0, -2.45 mm], corner: 2 mm) }
+  board = extrude(board_plan, 1 mm, down: true)
+  mounting = hole(board.start, at: [[10.5 mm, 0], [-10.5 mm, 0], [10.5 mm, -12.5 mm], [-10.5 mm, -12.5 mm]], d: 2.2 mm)
+  // 镜头座和镜头
+  sketch block_plan on xy { outline = rect(8.6 mm, 8.6 mm, corner: 1 mm) }
+  block = extrude(block_plan, 5 mm)
+  sketch lens_plan on xy(5 mm) { outline = circle(d: 7 mm) }
+  lens = extrude(lens_plan, 3.5 mm)
+  sketch glass_plan on lens.end { outline = circle(d: 4 mm) }
+  glass = cut(glass_plan, depth: 0.8 mm)
+  color block "#20242c"
+  color lens "#20242c"
+  color glass "#5a7fd0"
+  frame lens_axis = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

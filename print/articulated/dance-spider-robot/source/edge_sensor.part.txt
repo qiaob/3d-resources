@@ -1,0 +1,16 @@
+partdown 3
+part "边缘传感器" {
+  material "FR4" (density: 1850 kg/m3)
+  mass 0.7 g
+  color "#1f2a4d"
+  bought
+  designation "Pololu 数字距离传感器 15 cm(#4054 或 v2 #5554),3-5.5 V,21.6 x 8.9 x 3.1 mm"
+
+  // 原点在板子背面中心,z 是探测方向
+  sketch board_plan on xy { outline = rect(21.6 mm, 8.9 mm, corner: 0.8 mm) }
+  board = extrude(board_plan, 1 mm)
+  sketch chip_plan on board.top { outline = rect(5 mm, 3 mm, center: [2 mm, 0]) }
+  chip = extrude(chip_plan, 2.1 mm)
+  color chip "#20242c"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

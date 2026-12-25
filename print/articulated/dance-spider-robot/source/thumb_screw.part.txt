@@ -1,0 +1,12 @@
+partdown 3
+part "手拧螺丝 M3x10" {
+  material "304 stainless"
+  color "#c9ccd2"
+  bought
+  designation "DIN 653 M3 x 10 滚花手拧螺丝"
+
+  // rough: 头部直径和厚度按常见尺寸,买到后核对
+  sketch half on xz { shape = polygon([[0, 3 mm], [6 mm, 3 mm], [6 mm, 0], [1.45 mm, 0], [1.45 mm, -3.7 mm], [1.2 mm, -3.9 mm], [1.2 mm, -10 mm], [0, -10 mm]]) }
+  screw = revolve(half, axis: y)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

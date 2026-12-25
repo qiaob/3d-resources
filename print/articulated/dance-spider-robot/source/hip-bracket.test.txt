@@ -1,0 +1,54 @@
+{
+ "title": "髋部支架强度",
+ "format": "4.156",
+ "target": 3,
+ "maxDeflection": "1.5 mm",
+ "body": "leg_l2.coxa",
+ "inputs": [
+  "leg_l2.coxa.reach",
+  "leg_l2.femur.length",
+  "leg_l2.tibia.length"
+ ],
+ "partMaterial": "PETG",
+ "madeFor": {
+  "loads": "source=d5jduzf2166136261;axis=z;parts=067zc,8,1 1t0rn,1,0 1v298,2,0 1y3aj,16,1 4h9r5,16,1 56l8h,1,0 5dnfs,6,0 7myi2,1,0 7umlw,6,1 7w25x,1,0 afa9j,7,0 az4ne,1,0 bb17z,1,0 blbdd,8,0 c4g88,2,0 cie9w,8,0 crd24,1,0 cx4t2,2,0 ew7kc,1,1 fqvky,1,0 gxpwa,6,0 gyx3f,1,0 h1tgr,4,0 hkjli,6,1 kw52e,1,1 l3g3e,8,1 lb1tb,6,0 mne79,1,0 mpvj2,2,0 ne4x3,18,0 npji3,1,0 pajb7,2,0 pl2ht,2,1 q1b6r,3,0 qb1be,1,0 qchl7,2,0 r0wcs,6,0 rd40m,18,1 rddzn,8,1 rrmd8,1,0 rvfg0,1,0 ry7qf,8,1 ssfip,1,0 stak5,1,0 t4x8r,2,0 tzn1d,1,0 vxbn6,1,0 wm4bf,1,0 xl76m,1,0 ygc5j,34,1 zidtq,1,1;067zc:contact=-11.5,45.2,-5,5 -18.4,11.5,-5,5 -22.5,24,-21.5,-17.5;1y3aj:contact=-11.5,45.2,-3.7,16.3 -18.4,11.5,-3.7,3.7 -22.5,24,16.8,21.6;4h9r5:contact=-11.5,45.2,-11.1,8.5 -18.4,11.5,-18.4,11.5 -22.5,24,-12,18;7umlw:contact=-11.5,45.2,-1.7,14 -18.4,11.5,-18.4,-12.9 -22.5,24,-14,0;ew7kc:contact=-11.5,45.2,-11.5,-11.5 -18.4,11.5,-18.4,11.5 -22.5,24,-20,-16;hkjli:contact=-11.5,45.2,2.2,14.9 -18.4,11.5,-18.4,-18.4 -22.5,24,-15.3,-6.3;kw52e:contact=-11.5,45.2,-11.5,-4.5 -18.4,11.5,-18.4,11.5 -22.5,24,2,22;l3g3e:contact=-11.5,45.2,18.4,45.2 -18.4,11.5,-18.4,-18.4 -22.5,24,-12,24;pl2ht:contact=-11.5,45.2,-11.5,-5.1 -18.4,11.5,-18.4,11.5 -22.5,24,24,24;rd40m:contact=-11.5,45.2,29.9,42.1 -18.4,11.5,-10.5,11.5 -22.5,24,-10.6,21.4;rddzn:contact=-11.5,45.2,14.8,45.2 -18.4,11.5,-18.4,11.5 -22.5,24,-17.7,24;ry7qf:contact=-11.5,45.2,-3.8,3.8 -18.4,11.5,-3.6,3.6 -22.5,24,-22.5,-13.4;ygc5j:contact=-11.5,45.2,31.9,40.1 -18.4,11.5,-18.4,-14.9 -22.5,24,-4.1,4.1;zidtq:contact=-11.5,45.2,-11.5,24.3 -18.4,11.5,-18.4,11.5 -22.5,24,-17.5,24;zidtq:material=PETG;1y3aj:material=ABS;leg_l2.coxa.reach @ leg_l2.coxa.reach:mm1:36 @ leg_l2.coxa.reach=36;leg_l2.femur.length @ leg_l2.femur.length:mm1:54 @ leg_l2.femur.length=54;leg_l2.tibia.length @ leg_l2.tibia.length:mm1:88 @ leg_l2.tibia.length=88;rd40m:layout=16400,89.9,-75.4,-4.8,17.7,56.7,29.9,46.5;067zc:layout=800,87.7,-76.4,-8.8,-19.5,56.7,29.9,46.5;rddzn:layout=26700,141,-75.9,-6.7,20.7,56.7,29.9,46.5;blbdd:layout=18400,161,-77.8,-14.5,-2.7,56.7,29.9,46.5;#=h10ohq",
+  "touches": "0=1;0:zidtq=0.7;0:1y3aj=1;1=0.72;1:rd40m=0.33;1:rddzn=0.71;2=1;2:067zc=1",
+  "strength": "formed=",
+  "answer": "source=d5jduzf2166136261;axis=z;solid=3567458578;strength=1974023096;up=[0,0,1];asked=3547465641;seconds=54",
+  "edges": "bpre11=x 74~74 26.8~45.2 near max:45.2 max:45.2,y -3~-3 5.5~5.5 near min:5.5 min:5.5,z -62~-62 -22.5~24 near min:-22.5 min:-22.5"
+ },
+ "partBox": [
+  [-11.5,-18.4,-22.5],
+  [45.2,11.5,24]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "duration": 0,
+ "clamps": [
+  {
+   "name": "转向舵盘",
+   "faces": [
+    "horn_seat flat [0,0,-1] from [-3.9,-3.88,21.6] to [16.5,3.88,21.6] 0t7z-lpm3-56-@p48y"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "脚底支撑力",
+   "faces": [
+    "post flat [0,1,0] from [26.8,5.5,-22.5] to [45.2,5.5,24] 0t7z-lpm3-62-@xk89"
+   ],
+   "through": ["74 mm","-3 mm","-62 mm"],
+   "force": [0,0,"10 N"],
+   "supports": false
+  },
+  {
+   "name": "轴承",
+   "faces": [
+    "bearing_seat hole [0,0,-1] from [-5.05,-5.05,-21.5] to [5.05,5.05,-17.5] 0t7z-lpm3-124-@irsn"
+   ],
+   "force": ["-16.2915122 N",0,0],
+   "supports": true
+  }
+ ]
+}

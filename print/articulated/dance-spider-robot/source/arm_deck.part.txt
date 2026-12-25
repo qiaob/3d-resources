@@ -1,0 +1,52 @@
+partdown 3
+part "机械臂底板" {
+  material "PETG"
+  color "#2f3a78"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // z = 0 是底板下表面
+  // 底板,中间开窗给电脑散热
+  sketch plan on xy {
+    sheet = rect(98 mm, 157 mm, corner: 8 mm)
+    windows = repeat(rect(38 mm, 46 mm, corner: 5 mm), at: [[-22 mm, -5 mm], [22 mm, -5 mm], [-22 mm, 48 mm], [22 mm, 48 mm]])
+    outline = sheet - windows
+  }
+  deck = extrude(plan, 2.5 mm)
+  // 两侧挡板,遮住里面的电路
+  sketch wall_plan on xy(2 mm) { outline = repeat(rect(1.6 mm, 106 mm), at: [[48.2 mm, 6 mm], [-48.2 mm, 6 mm]]) }
+  walls = extrude(wall_plan, 14 mm)
+  // 两个转台座:下面吊装转台舵机,上面放 6806 轴承
+  sketch base_plan on xy { outline = repeat(circle(d: 47 mm), at: [[28 mm, -66 mm], [-28 mm, -66 mm]]) + repeat(rect(17 mm, 38.8 mm, corner: 2 mm), at: [[28 mm, -71.4 mm], [-28 mm, -71.4 mm]]) }
+  bases = extrude(base_plan, 16 mm)
+  sketch pad_plan on xy(1 mm) { outline = repeat(rect(17 mm, 36 mm, corner: 2 mm), at: [[28 mm, -70 mm], [-28 mm, -70 mm]]) }
+  pads = extrude(pad_plan, 5 mm, down: true)
+  sketch bearing_plan on xy(17 mm) { outline = repeat(circle(d: 42.1 mm), at: [[28 mm, -66 mm], [-28 mm, -66 mm]]) }
+  bearing_seats = cut(bearing_plan, depth: 7.5 mm)
+  sketch bore_plan on xy(12 mm) { outline = repeat(circle(d: 33 mm), at: [[28 mm, -66 mm], [-28 mm, -66 mm]]) }
+  bores = cut(bore_plan, depth: 5 mm)
+  sketch ear_plan on xy(17 mm) { outline = repeat(rect(12.8 mm, 34.4 mm), at: [[28 mm, -71.4 mm], [-28 mm, -71.4 mm]]) }
+  ear_ways = cut(ear_plan, depth: 14.5 mm)
+  sketch case_plan on xy(10 mm) { outline = repeat(rect(12.6 mm, 23.6 mm), at: [[28 mm, -71.4 mm], [-28 mm, -71.4 mm]]) }
+  case_ways = cut(case_plan, depth: 20 mm)
+  // 给前腿支架让位
+  sketch leg_plan on xy(20 mm) { outline = repeat(circle(d: 24.6 mm), at: [[60 mm, -78 mm], [-60 mm, -78 mm]]) }
+  leg_ways = cut(leg_plan, depth: 12 mm)
+  frame ears = place(origin: [0, 0, 2.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  servo_screws = hole(ears, at: [[28 mm, -57.5 mm], [28 mm, -85.3 mm], [-28 mm, -57.5 mm], [-28 mm, -85.3 mm]], d: 1.7 mm, depth: 9 mm)
+  screw_heads = hole(ears, at: [[44 mm, -72 mm], [-44 mm, -72 mm]], d: 3.2 mm, depth: 2.5 mm)
+  sketch head_plan on xy(20 mm) { outline = repeat(circle(d: 6.4 mm), at: [[44 mm, -72 mm], [-44 mm, -72 mm]]) }
+  head_ways = cut(head_plan, depth: 17.5 mm)
+  // 固定螺丝孔
+  mounting = hole(deck.top, at: [[44 mm, 72 mm], [-44 mm, 72 mm]], d: 3.2 mm)
+
+  frame print_bed = place(origin: [0, 0, 16 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame servo_r = place(origin: [28 mm, -66 mm, 2.5 mm], z: [0, 0, 1], x: [0, -1, 0])
+  frame servo_l = place(origin: [-28 mm, -66 mm, 2.5 mm], z: [0, 0, 1], x: [0, -1, 0])
+  frame bearing_r = place(origin: [28 mm, -66 mm, 9.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame bearing_l = place(origin: [-28 mm, -66 mm, 9.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame turn_r = place(origin: [28 mm, -66 mm, 15.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame turn_l = place(origin: [-28 mm, -66 mm, 15.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,21 @@
+partdown 3
+part "电池护板" {
+  material "PETG"
+  color "#4454ab"
+  made by print(walls: 4, infill: 60)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // 4 mm 厚的护板,托住并挡住电池底面;电芯下面不开孔
+  sketch plan on xy { outline = rect(43 mm, 122 mm, center: [0, -3 mm], corner: 5 mm) + rect(33 mm, 40 mm, center: [4.5 mm, 65 mm], corner: 5 mm) }
+  plate = extrude(plan, 4 mm, down: true)
+  soft_edge = chamfer(edges(plate.end, plate.sides), 1.5 mm)
+  // 手拧螺丝孔
+  screws = hole(plate.end, at: [[4.5 mm, -79 mm], [0, 58 mm]], d: 3.2 mm)
+  // 透气孔,只开在插头下面
+  sketch vent_plan on xy { outline = repeat(slot(from: [-3 mm, 0], to: [12 mm, 0], width: 2.5 mm), at: [[0, 57 mm], [0, 62 mm], [0, 67 mm]]) }
+  vents = cut(vent_plan, depth: 6 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_a = place(origin: [4.5 mm, 79 mm, -4 mm], z: [0, 0, -1], x: [1, 0, 0])
+  frame screw_b = place(origin: [0, -58 mm, -4 mm], z: [0, 0, -1], x: [1, 0, 0])
+}

@@ -1,0 +1,16 @@
+partdown 3
+part "圆形舵盘" {
+  material "ABS"
+  color "#f4f1e6"
+  bought
+  designation ""
+
+  // rough: 随 STS3032 附送的舵盘,直径、厚度和孔位是估计,买到后要量
+  sketch disc_plan on xy(-2 mm) { outline = circle(d: 16 mm) }
+  disc = extrude(disc_plan, 2 mm)
+  sketch hub_plan on xy(-3 mm) { outline = circle(d: 7.2 mm) }
+  hub = extrude(hub_plan, 1.2 mm)
+  bore = hole(hub.start, at: [0, 0], d: 4.9 mm, depth: 2.6 mm)
+  screws = hole(disc.end, at: [[0, 0], [5.5 mm, 0], [-5.5 mm, 0], [0, 5.5 mm], [0, -5.5 mm]], d: 1.8 mm)
+  frame face = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

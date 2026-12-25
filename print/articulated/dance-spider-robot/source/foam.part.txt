@@ -1,0 +1,11 @@
+partdown 3
+part "电池缓冲垫" {
+  material "EVA foam" (density: 100 kg/m3)
+  color "#5b6070"
+  bought
+  designation "2 mm 厚 EVA 泡棉双面胶片,剪成 35 x 104 mm"
+
+  sketch plan on xy { outline = rect(35 mm, 104 mm, corner: 3 mm) }
+  pad = extrude(plan, 2 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

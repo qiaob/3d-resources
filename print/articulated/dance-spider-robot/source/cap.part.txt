@@ -1,0 +1,35 @@
+partdown 3
+part "背甲" {
+  material "PETG"
+  color "#28316b"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // z = 0 是背甲下沿
+  // 盖住八个转向关节的外形
+  sketch plan on xy { outline = polygon([[-56 mm, -93 mm], [56 mm, -93 mm], [71.5 mm, -88 mm], [82.5 mm, -44 mm], [82.5 mm, 44 mm], [71.5 mm, 88 mm], [56 mm, 93 mm], [-56 mm, 93 mm], [-71.5 mm, 88 mm], [-82.5 mm, 44 mm], [-82.5 mm, -44 mm], [-71.5 mm, -88 mm]], corner: 16 mm) }
+  block = extrude(plan, 44 mm)
+  // 背部的弧面
+  let crown = plot(v, from: -1, to: 1, count: 7, at: plot(u, from: -1, to: 1, count: 7, at: [100 mm * u, 115 mm * v, 41 mm - 24 mm * u * u - 11.11 mm * v * v]))
+  dome = cut(surface: crown, toward: [0, 0, 1])
+  soft_edge = fillet(edges(dome), 4 mm)
+  // 掏空成薄壳
+  hollow = shell(open: block.bottom, wall: 2 mm)
+  // 固定背甲的螺丝柱
+  sketch boss_plan on xy { outline = repeat(circle(d: 9 mm), at: [[60 mm, 47 mm], [-60 mm, 47 mm], [60 mm, 0], [-60 mm, 0], [60 mm, -47 mm], [-60 mm, -47 mm]]) }
+  bosses = extrude(boss_plan, 34 mm)
+  boss_trim = cut(surface: crown, toward: [0, 0, 1])
+  frame above = place(origin: [0, 0, 5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  screws = hole(above, at: [[60 mm, 47 mm], [-60 mm, 47 mm], [60 mm, 0], [-60 mm, 0], [60 mm, -47 mm], [-60 mm, -47 mm]], d: 3.2 mm)
+  sketch head_plan on xy(5 mm) { outline = repeat(circle(d: 6.2 mm), at: [[60 mm, 47 mm], [-60 mm, 47 mm], [60 mm, 0], [-60 mm, 0], [60 mm, -47 mm], [-60 mm, -47 mm]]) }
+  screw_heads = cut(head_plan, depth: 45 mm, from: -45 mm)
+  // 背部开口:两片翅盖和两个转台从这里露出,前面敞开,让机械臂能放低
+  sketch opening_plan on xy(40 mm) { outline = rect(110 mm, 200.5 mm, center: [0, -10 mm]) }
+  opening = cut(opening_plan, depth: 60 mm, from: -15 mm)
+  // 开口边缘磨圆,减少夹手
+  opening_edge = fillet(edges(dome, opening.walls), 1 mm)
+
+  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

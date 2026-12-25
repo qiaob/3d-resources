@@ -1,0 +1,1124 @@
+{
+ "title": "Try it",
+ "show": "world",
+ "format": "4.156",
+ "physics": 8,
+ "result": "simulated",
+ "about": "走路、跳舞，用三爪机械手自己抓起杠铃",
+ "place": "desk",
+ "let": {
+  "shin": "tibia.length + 12 mm"
+ },
+ "joints": {
+  "yaw_r1": {
+   "sound": "motor"
+  },
+  "leg_r1.hip": {
+   "sound": "motor"
+  },
+  "leg_r1.knee": {
+   "sound": "motor"
+  },
+  "yaw_l1": {
+   "sound": "motor"
+  },
+  "leg_l1.hip": {
+   "sound": "motor"
+  },
+  "leg_l1.knee": {
+   "sound": "motor"
+  },
+  "yaw_r2": {
+   "sound": "motor"
+  },
+  "leg_r2.hip": {
+   "sound": "motor"
+  },
+  "leg_r2.knee": {
+   "sound": "motor"
+  },
+  "yaw_l2": {
+   "sound": "motor"
+  },
+  "leg_l2.hip": {
+   "sound": "motor"
+  },
+  "leg_l2.knee": {
+   "sound": "motor"
+  },
+  "yaw_r3": {
+   "sound": "motor"
+  },
+  "leg_r3.hip": {
+   "sound": "motor"
+  },
+  "leg_r3.knee": {
+   "sound": "motor"
+  },
+  "yaw_l3": {
+   "sound": "motor"
+  },
+  "leg_l3.hip": {
+   "sound": "motor"
+  },
+  "leg_l3.knee": {
+   "sound": "motor"
+  },
+  "yaw_r4": {
+   "sound": "motor"
+  },
+  "leg_r4.hip": {
+   "sound": "motor"
+  },
+  "leg_r4.knee": {
+   "sound": "motor"
+  },
+  "yaw_l4": {
+   "sound": "motor"
+  },
+  "leg_l4.hip": {
+   "sound": "motor"
+  },
+  "leg_l4.knee": {
+   "sound": "motor"
+  },
+  "arm_r.elbow": {
+   "sound": "motor"
+  },
+  "arm_r.grip": {
+   "sound": "motor"
+  },
+  "arm_l.elbow": {
+   "sound": "motor"
+  },
+  "arm_l.grip": {
+   "sound": "motor"
+  },
+  "turn_r": {
+   "sound": "motor"
+  },
+  "arm_r.shoulder": {
+   "sound": "motor"
+  },
+  "arm_r.wrist": {
+   "sound": "motor"
+  },
+  "turn_l": {
+   "sound": "motor"
+  },
+  "arm_l.shoulder": {
+   "sound": "motor"
+  },
+  "arm_l.wrist": {
+   "sound": "motor"
+  }
+ },
+ "sounds": {
+  "beat": [
+   {
+    "wave": "sine",
+    "t": [
+     "0 s",
+     "0.4 s",
+     "0.8 s",
+     "1.2 s",
+     "1.6 s",
+     "2 s",
+     "2.4 s",
+     "2.8 s",
+     "3.2 s",
+     "3.6 s",
+     "4 s",
+     "4.4 s",
+     "4.8 s",
+     "5.2 s"
+    ],
+    "for": "0.14 s",
+    "frequency": [
+     "140 Hz",
+     "55 Hz"
+    ],
+    "level": [
+     0.3,
+     0
+    ]
+   },
+   {
+    "wave": "noise",
+    "t": [
+     "0.2 s",
+     "0.6 s",
+     "1.0 s",
+     "1.4 s",
+     "1.8 s",
+     "2.2 s",
+     "2.6 s",
+     "3.0 s",
+     "3.4 s",
+     "3.8 s",
+     "4.2 s",
+     "4.6 s",
+     "5.0 s",
+     "5.4 s"
+    ],
+    "for": "0.05 s",
+    "frequency": "7 kHz",
+    "level": [
+     0.1,
+     0
+    ]
+   }
+  ]
+ },
+ "props": {
+  "remote": {
+   "at": [
+    "330 mm",
+    "-110 mm",
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    "-12 deg"
+   ],
+   "mass": "150 g",
+   "shapes": [
+    {
+     "box": [
+      "128 mm",
+      "48 mm",
+      "12 mm"
+     ],
+     "at": [
+      0,
+      0,
+      "6 mm"
+     ],
+     "round": "5 mm",
+     "color": "#2b2f45"
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "title": "走路和跳舞",
+   "duration": "30 s",
+   "expect": [
+    "design stays upright",
+    "travel of design over 15 cm"
+   ],
+   "inputs": [
+    "34 mm <= coxa.reach <= 38 mm",
+    "52 mm <= femur.length <= 56 mm",
+    "85 mm <= tibia.length <= 91 mm"
+   ],
+   "design": {
+    "at": [
+     0,
+     "190 mm",
+     0
+    ],
+    "flexible": [
+     "cap"
+    ]
+   },
+   "props": {
+    "k1": {
+     "on": "remote",
+     "at": [
+      "-40 mm",
+      0,
+      "16 mm"
+     ],
+     "shapes": [
+      {
+       "box": [
+        "34 mm",
+        "34 mm",
+        "8 mm"
+       ],
+       "round": "3 mm",
+       "text": "走",
+       "ink": "#ffffff",
+       "color": "#f59e2a"
+      }
+     ]
+    },
+    "k2": {
+     "on": "remote",
+     "at": [
+      "0 mm",
+      0,
+      "16 mm"
+     ],
+     "shapes": [
+      {
+       "box": [
+        "34 mm",
+        "34 mm",
+        "8 mm"
+       ],
+       "round": "3 mm",
+       "text": "舞",
+       "ink": "#ffffff",
+       "color": "#d9587a"
+      }
+     ]
+    },
+    "k3": {
+     "on": "remote",
+     "at": [
+      "40 mm",
+      0,
+      "16 mm"
+     ],
+     "shapes": [
+      {
+       "box": [
+        "34 mm",
+        "34 mm",
+        "8 mm"
+       ],
+       "round": "3 mm",
+       "text": "臂",
+       "ink": "#ffffff",
+       "color": "#3aa0a8"
+      }
+     ]
+    }
+   },
+   "electronics": {
+    "sensors": {
+     "k1": {
+      "touch": "k1"
+     },
+     "k2": {
+      "touch": "k2"
+     },
+     "k3": {
+      "touch": "k3"
+     }
+    },
+    "loop": {
+     "mode": "if(rose(k1), 1, if(rose(k2), 2, if(rose(k3), 3, mode)))",
+     "tm": "if(rose(k1) + rose(k2) + rose(k3), 0 s, tm + dt)",
+     "walk": "is(mode, 1) * (tm < 5.6 s)",
+     "dance": "is(mode, 2) * (tm < 9.6 s)",
+     "arm": "is(mode, 3) * (tm < 12.1 s)",
+     "amp": "smooth(walk, 0.25 s)",
+     "da": "smooth(dance, 0.3 s)",
+     "u": "clamp(u + if(arm, dt, -dt) / 8 s, 0, 1)",
+     "vr": "clamp((u - 0) / 0.54, 0, 1)",
+     "s1r": "clamp(vr / 0.22, 0, 1)",
+     "s2r": "(1 - cos(180 deg * clamp((vr - 0.22) / 0.48, 0, 1))) / 2",
+     "s3r": "(1 - cos(180 deg * clamp((vr - 0.7) / 0.3, 0, 1))) / 2",
+     "vl": "clamp((u - 0.46) / 0.54, 0, 1)",
+     "s1l": "clamp(vl / 0.22, 0, 1)",
+     "s2l": "(1 - cos(180 deg * clamp((vl - 0.22) / 0.48, 0, 1))) / 2",
+     "s3l": "(1 - cos(180 deg * clamp((vl - 0.7) / 0.3, 0, 1))) / 2",
+     "w": "smooth(arm * (u > 0.99), 0.3 s)",
+     "tw": "if(u > 0.99, tw + dt, 0 s)",
+     "ph": "mod(tm / 0.9 s, 1)",
+     "fa": "if(mod(ph + 0, 1) < 0.84, mod(ph + 0, 1) / 0.42 - 1, 1 - (mod(ph + 0, 1) - 0.84) / 0.08)",
+     "fb": "if(mod(ph + 0.25, 1) < 0.84, mod(ph + 0.25, 1) / 0.42 - 1, 1 - (mod(ph + 0.25, 1) - 0.84) / 0.08)",
+     "fc": "if(mod(ph + 0.5, 1) < 0.84, mod(ph + 0.5, 1) / 0.42 - 1, 1 - (mod(ph + 0.5, 1) - 0.84) / 0.08)",
+     "fd": "if(mod(ph + 0.75, 1) < 0.84, mod(ph + 0.75, 1) / 0.42 - 1, 1 - (mod(ph + 0.75, 1) - 0.84) / 0.08)",
+     "p1": "smooth(da * (tm < 3.2 s), 0.2 s)",
+     "p2": "smooth(da * (tm >= 3.2 s) * (tm < 6.4 s), 0.2 s)",
+     "p3": "smooth(da * (tm >= 6.4 s), 0.2 s)",
+     "bz": "p1 * -4 mm * (1 - cos(360 deg * tm / 0.8 s)) - p3 * 2 mm * (1 - cos(360 deg * tm / 0.8 s))",
+     "bw": "p1 * 0.085 * sin(360 deg * tm / 1.6 s)",
+     "bx": "p2 * 11 mm * sin(360 deg * tm / 1.6 s)",
+     "by": "p2 * 11 mm * cos(360 deg * tm / 1.6 s)",
+     "br": "p2 * 0.05 * sin(360 deg * tm / 1.6 s)",
+     "zr1": "-62 mm + max(0, sin(180 deg * (mod(ph + 0, 1) - 0.84) / 0.16)) * (mod(ph + 0, 1) > 0.84) * 12 mm * amp - bz - br * 109.5157 mm + p3 * 24 mm * max(0, sin(360 deg * (tm / 1.6 s + 0)))",
+     "tr1": "0.7431 * (bw * -132.9927 mm - bx) + 0.6691 * (fa * 13 mm * amp - by - bw * 109.5157 mm)",
+     "rr1": "sqrt((74 mm + 0.6691 * (bw * -132.9927 mm - bx) + -0.7431 * (fa * 13 mm * amp - by - bw * 109.5157 mm)) * (74 mm + 0.6691 * (bw * -132.9927 mm - bx) + -0.7431 * (fa * 13 mm * amp - by - bw * 109.5157 mm)) + tr1 * tr1) - coxa.reach + p3 * 24 mm * max(0, sin(360 deg * (tm / 1.6 s + 0)))",
+     "er1": "min(rr1 * rr1 + zr1 * zr1, 20000 mm2)",
+     "zl1": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.5, 1) - 0.84) / 0.16)) * (mod(ph + 0.5, 1) > 0.84) * 12 mm * amp - bz - br * -109.5157 mm + p3 * 24 mm * max(0, sin(360 deg * (tm / 1.6 s + 0.5)))",
+     "tl1": "0.7431 * (bw * -132.9927 mm - bx) + -0.6691 * (fc * 13 mm * amp - by - bw * -109.5157 mm)",
+     "rl1": "sqrt((74 mm + -0.6691 * (bw * -132.9927 mm - bx) + -0.7431 * (fc * 13 mm * amp - by - bw * -109.5157 mm)) * (74 mm + -0.6691 * (bw * -132.9927 mm - bx) + -0.7431 * (fc * 13 mm * amp - by - bw * -109.5157 mm)) + tl1 * tl1) - coxa.reach + p3 * 24 mm * max(0, sin(360 deg * (tm / 1.6 s + 0.5)))",
+     "el1": "min(rl1 * rl1 + zl1 * zl1, 20000 mm2)",
+     "zr2": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.75, 1) - 0.84) / 0.16)) * (mod(ph + 0.75, 1) > 0.84) * 12 mm * amp - bz - br * 139.9207 mm",
+     "tr2": "0.2419 * (bw * -43.9345 mm - bx) + 0.9703 * (fd * 13 mm * amp - by - bw * 139.9207 mm)",
+     "rr2": "sqrt((70 mm + 0.9703 * (bw * -43.9345 mm - bx) + -0.2419 * (fd * 13 mm * amp - by - bw * 139.9207 mm)) * (70 mm + 0.9703 * (bw * -43.9345 mm - bx) + -0.2419 * (fd * 13 mm * amp - by - bw * 139.9207 mm)) + tr2 * tr2) - coxa.reach",
+     "er2": "min(rr2 * rr2 + zr2 * zr2, 20000 mm2)",
+     "zl2": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.25, 1) - 0.84) / 0.16)) * (mod(ph + 0.25, 1) > 0.84) * 12 mm * amp - bz - br * -139.9207 mm",
+     "tl2": "0.2419 * (bw * -43.9345 mm - bx) + -0.9703 * (fb * 13 mm * amp - by - bw * -139.9207 mm)",
+     "rl2": "sqrt((70 mm + -0.9703 * (bw * -43.9345 mm - bx) + -0.2419 * (fb * 13 mm * amp - by - bw * -139.9207 mm)) * (70 mm + -0.9703 * (bw * -43.9345 mm - bx) + -0.2419 * (fb * 13 mm * amp - by - bw * -139.9207 mm)) + tl2 * tl2) - coxa.reach",
+     "el2": "min(rl2 * rl2 + zl2 * zl2, 20000 mm2)",
+     "zr3": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.25, 1) - 0.84) / 0.16)) * (mod(ph + 0.25, 1) > 0.84) * 12 mm * amp - bz - br * 136.0395 mm",
+     "tr3": "-0.2419 * (bw * 42.9668 mm - bx) + 0.9703 * (fb * 13 mm * amp - by - bw * 136.0395 mm)",
+     "rr3": "sqrt((66 mm + 0.9703 * (bw * 42.9668 mm - bx) + 0.2419 * (fb * 13 mm * amp - by - bw * 136.0395 mm)) * (66 mm + 0.9703 * (bw * 42.9668 mm - bx) + 0.2419 * (fb * 13 mm * amp - by - bw * 136.0395 mm)) + tr3 * tr3) - coxa.reach",
+     "er3": "min(rr3 * rr3 + zr3 * zr3, 20000 mm2)",
+     "zl3": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.75, 1) - 0.84) / 0.16)) * (mod(ph + 0.75, 1) > 0.84) * 12 mm * amp - bz - br * -136.0395 mm",
+     "tl3": "-0.2419 * (bw * 42.9668 mm - bx) + -0.9703 * (fd * 13 mm * amp - by - bw * -136.0395 mm)",
+     "rl3": "sqrt((66 mm + -0.9703 * (bw * 42.9668 mm - bx) + 0.2419 * (fd * 13 mm * amp - by - bw * -136.0395 mm)) * (66 mm + -0.9703 * (bw * 42.9668 mm - bx) + 0.2419 * (fd * 13 mm * amp - by - bw * -136.0395 mm)) + tl3 * tl3) - coxa.reach",
+     "el3": "min(rl3 * rl3 + zl3 * zl3, 20000 mm2)",
+     "zr4": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.5, 1) - 0.84) / 0.16)) * (mod(ph + 0.5, 1) > 0.84) * 11 mm * amp - bz - br * 107.2362 mm",
+     "tr4": "-0.7193 * (bw * 122.5991 mm - bx) + 0.6947 * (fc * 13 mm * amp - by - bw * 107.2362 mm)",
+     "rr4": "sqrt((62 mm + 0.6947 * (bw * 122.5991 mm - bx) + 0.7193 * (fc * 13 mm * amp - by - bw * 107.2362 mm)) * (62 mm + 0.6947 * (bw * 122.5991 mm - bx) + 0.7193 * (fc * 13 mm * amp - by - bw * 107.2362 mm)) + tr4 * tr4) - coxa.reach",
+     "er4": "min(rr4 * rr4 + zr4 * zr4, 20000 mm2)",
+     "zl4": "-62 mm + max(0, sin(180 deg * (mod(ph + 0, 1) - 0.84) / 0.16)) * (mod(ph + 0, 1) > 0.84) * 11 mm * amp - bz - br * -107.2362 mm",
+     "tl4": "-0.7193 * (bw * 122.5991 mm - bx) + -0.6947 * (fa * 13 mm * amp - by - bw * -107.2362 mm)",
+     "rl4": "sqrt((62 mm + -0.6947 * (bw * 122.5991 mm - bx) + 0.7193 * (fa * 13 mm * amp - by - bw * -107.2362 mm)) * (62 mm + -0.6947 * (bw * 122.5991 mm - bx) + 0.7193 * (fa * 13 mm * amp - by - bw * -107.2362 mm)) + tl4 * tl4) - coxa.reach",
+     "el4": "min(rl4 * rl4 + zl4 * zl4, 20000 mm2)"
+    },
+    "outputs": [
+     {
+      "motor": "yaw_r1",
+      "to": "atan2(tr1, (74 mm + 0.6691 * (bw * -132.9927 mm - bx) + -0.7431 * (fa * 13 mm * amp - by - bw * 109.5157 mm)))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_r1.hip",
+      "to": "atan2(zr1, rr1) + acos((femur.length * femur.length + er1 - shin * shin) / (2 * femur.length * sqrt(er1)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_r1.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - er1) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_l1",
+      "to": "atan2(tl1, (74 mm + -0.6691 * (bw * -132.9927 mm - bx) + -0.7431 * (fc * 13 mm * amp - by - bw * -109.5157 mm)))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_l1.hip",
+      "to": "atan2(zl1, rl1) + acos((femur.length * femur.length + el1 - shin * shin) / (2 * femur.length * sqrt(el1)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_l1.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - el1) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_r2",
+      "to": "atan2(tr2, (70 mm + 0.9703 * (bw * -43.9345 mm - bx) + -0.2419 * (fd * 13 mm * amp - by - bw * 139.9207 mm)))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_r2.hip",
+      "to": "atan2(zr2, rr2) + acos((femur.length * femur.length + er2 - shin * shin) / (2 * femur.length * sqrt(er2)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_r2.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - er2) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_l2",
+      "to": "atan2(tl2, (70 mm + -0.9703 * (bw * -43.9345 mm - bx) + -0.2419 * (fb * 13 mm * amp - by - bw * -139.9207 mm)))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_l2.hip",
+      "to": "atan2(zl2, rl2) + acos((femur.length * femur.length + el2 - shin * shin) / (2 * femur.length * sqrt(el2)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_l2.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - el2) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_r3",
+      "to": "atan2(tr3, (66 mm + 0.9703 * (bw * 42.9668 mm - bx) + 0.2419 * (fb * 13 mm * amp - by - bw * 136.0395 mm)))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_r3.hip",
+      "to": "atan2(zr3, rr3) + acos((femur.length * femur.length + er3 - shin * shin) / (2 * femur.length * sqrt(er3)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_r3.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - er3) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_l3",
+      "to": "atan2(tl3, (66 mm + -0.9703 * (bw * 42.9668 mm - bx) + 0.2419 * (fd * 13 mm * amp - by - bw * -136.0395 mm)))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_l3.hip",
+      "to": "atan2(zl3, rl3) + acos((femur.length * femur.length + el3 - shin * shin) / (2 * femur.length * sqrt(el3)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_l3.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - el3) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_r4",
+      "to": "atan2(tr4, (62 mm + 0.6947 * (bw * 122.5991 mm - bx) + 0.7193 * (fc * 13 mm * amp - by - bw * 107.2362 mm)))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_r4.hip",
+      "to": "atan2(zr4, rr4) + acos((femur.length * femur.length + er4 - shin * shin) / (2 * femur.length * sqrt(er4)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_r4.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - er4) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_l4",
+      "to": "atan2(tl4, (62 mm + -0.6947 * (bw * 122.5991 mm - bx) + 0.7193 * (fa * 13 mm * amp - by - bw * -107.2362 mm)))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_l4.hip",
+      "to": "atan2(zl4, rl4) + acos((femur.length * femur.length + el4 - shin * shin) / (2 * femur.length * sqrt(el4)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_l4.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - el4) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "turn_r",
+      "to": "-1 * (s2r * 180 deg - w * 45 deg * (1 - cos(360 deg * tw / 4 s)))",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_r.shoulder",
+      "to": "s1r * 78 deg - s3r * 66 deg + w * 38 deg",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_r.elbow",
+      "to": "-180 deg + s3r * 148 deg - w * 38 deg",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_r.wrist",
+      "to": "-1 * w * 180 deg * sin(360 deg * tw / 4 s)",
+      "speed": "300 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_r.grip",
+      "to": "w * 47 deg * (1 - cos(360 deg * tw / 2 s))",
+      "speed": "200 deg/s",
+      "most": "0.09 N·m"
+     },
+     {
+      "motor": "turn_l",
+      "to": "1 * (s2l * 180 deg - w * 45 deg * (1 - cos(360 deg * tw / 4 s)))",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_l.shoulder",
+      "to": "s1l * 78 deg - s3l * 66 deg + w * 38 deg",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_l.elbow",
+      "to": "-180 deg + s3l * 148 deg - w * 38 deg",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_l.wrist",
+      "to": "1 * w * 180 deg * sin(360 deg * tw / 4 s)",
+      "speed": "300 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_l.grip",
+      "to": "w * 47 deg * (1 - cos(360 deg * tw / 2 s))",
+      "speed": "200 deg/s",
+      "most": "0.09 N·m"
+     },
+     {
+      "sound": "beat",
+      "when": "dance"
+     }
+    ]
+   },
+   "camera": {
+    "from": [
+     "28 deg",
+     "16 deg"
+    ],
+    "at": [
+     "20 mm",
+     0,
+     "80 mm"
+    ],
+    "span": "860 mm"
+   },
+   "steps": [
+    {
+     "t": "0.6 s",
+     "for": "0.25 s",
+     "push": [
+      "k1",
+      0,
+      0,
+      "4 mm"
+     ],
+     "force": [
+      0,
+      0,
+      "-4 N"
+     ],
+     "button": "向前走"
+    },
+    {
+     "t": "6.5 s",
+     "for": "0.25 s",
+     "push": [
+      "k2",
+      0,
+      0,
+      "4 mm"
+     ],
+     "force": [
+      0,
+      0,
+      "-4 N"
+     ],
+     "button": "跳舞"
+    },
+    {
+     "t": "17 s",
+     "for": "0.25 s",
+     "push": [
+      "k3",
+      0,
+      0,
+      "4 mm"
+     ],
+     "force": [
+      0,
+      0,
+      "-4 N"
+     ],
+     "button": "展开机械臂"
+    }
+   ]
+  },
+  {
+   "title": "自己举杠铃",
+   "duration": "30 s",
+   "expect": [
+    "design stays upright",
+    "rise of barbell over 6 cm",
+    "barbell on arm_r.claw_cap_1",
+    "barbell on arm_l.claw_cap_1"
+   ],
+   "inputs": [
+    "34 mm <= coxa.reach <= 38 mm",
+    "52 mm <= femur.length <= 56 mm",
+    "85 mm <= tibia.length <= 91 mm"
+   ],
+   "design": {
+    "at": [
+     0,
+     "230 mm",
+     0
+    ],
+    "flexible": [
+     "cap"
+    ],
+    "hollow": [
+     "arm_r.hand",
+     "arm_r.claw_cap_1",
+     "arm_r.claw_cap_2",
+     "arm_r.claw_cap_3",
+     "arm_l.hand",
+     "arm_l.claw_cap_1",
+     "arm_l.claw_cap_2",
+     "arm_l.claw_cap_3"
+    ]
+   },
+   "props": {
+    "ai": {
+     "on": "remote",
+     "at": [
+      "0 mm",
+      0,
+      "16 mm"
+     ],
+     "shapes": [
+      {
+       "box": [
+        "34 mm",
+        "34 mm",
+        "8 mm"
+       ],
+       "round": "3 mm",
+       "text": "AI",
+       "ink": "#ffffff",
+       "color": "#3aa0a8"
+      }
+     ]
+    },
+    "barbell": {
+     "at": [
+      "35 mm",
+      "-180 mm",
+      0
+     ],
+     "mass": "45 g",
+     "material": "wood",
+     "shapes": [
+      {
+       "cylinder": [
+        "12 mm",
+        "130 mm"
+       ],
+       "at": [
+        0,
+        0,
+        "18 mm"
+       ],
+       "turn": [
+        0,
+        "90 deg",
+        0
+       ],
+       "color": "#d9c7a3"
+      },
+      {
+       "prism": [
+        [
+         "20.8 mm",
+         "0 mm"
+        ],
+        [
+         "10.4 mm",
+         "18.0133 mm"
+        ],
+        [
+         "-10.4 mm",
+         "18.0133 mm"
+        ],
+        [
+         "-20.8 mm",
+         "0 mm"
+        ],
+        [
+         "-10.4 mm",
+         "-18.0133 mm"
+        ],
+        [
+         "10.4 mm",
+         "-18.0133 mm"
+        ]
+       ],
+       "width": "16 mm",
+       "at": [
+        "-62 mm",
+        0,
+        "18 mm"
+       ],
+       "turn": [
+        0,
+        0,
+        "90 deg"
+       ],
+       "color": "#e8871e",
+       "finish": "matte"
+      },
+      {
+       "prism": [
+        [
+         "20.8 mm",
+         "0 mm"
+        ],
+        [
+         "10.4 mm",
+         "18.0133 mm"
+        ],
+        [
+         "-10.4 mm",
+         "18.0133 mm"
+        ],
+        [
+         "-20.8 mm",
+         "0 mm"
+        ],
+        [
+         "-10.4 mm",
+         "-18.0133 mm"
+        ],
+        [
+         "10.4 mm",
+         "-18.0133 mm"
+        ]
+       ],
+       "width": "16 mm",
+       "at": [
+        "62 mm",
+        0,
+        "18 mm"
+       ],
+       "turn": [
+        0,
+        0,
+        "90 deg"
+       ],
+       "color": "#e8871e",
+       "finish": "matte"
+      }
+     ]
+    }
+   },
+   "electronics": {
+    "sensors": {
+     "ai": {
+      "touch": "ai"
+     },
+     "eye": {
+      "track": "barbell",
+      "from": [
+       "chassis",
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "loop": {
+     "ey": "eye.y + 200 mm",
+     "ex": "eye.x",
+     "nx": "if(rose(ai), 1, if(is(st, 1) * (held(((abs(ex) < 5 mm) * (abs(ey) < 2.5 mm))) > 0.5 s), 2, if(is(st, 2) * (ts > 8.6 s), 3, if(is(st, 3) * (ts > 2.8 s), 4, if(is(st, 4) * (ts > 1.2 s), 5, st)))))",
+     "ts": "if(is(nx, st), ts + dt, 0 s)",
+     "st": "nx",
+     "vy": "smooth(is(st, 1) * clamp(-ey / 30 mm, -1, 1), 0.2 s)",
+     "vx": "smooth(is(st, 1) * clamp(ex / 40 mm, -1, 1), 0.2 s)",
+     "go": "min(1, 5 * sqrt(vx * vx + vy * vy))",
+     "ph": "mod(time / 0.9 s, 1)",
+     "fa": "if(mod(ph + 0, 1) < 0.84, mod(ph + 0, 1) / 0.42 - 1, 1 - (mod(ph + 0, 1) - 0.84) / 0.08)",
+     "fb": "if(mod(ph + 0.25, 1) < 0.84, mod(ph + 0.25, 1) / 0.42 - 1, 1 - (mod(ph + 0.25, 1) - 0.84) / 0.08)",
+     "fc": "if(mod(ph + 0.5, 1) < 0.84, mod(ph + 0.5, 1) / 0.42 - 1, 1 - (mod(ph + 0.5, 1) - 0.84) / 0.08)",
+     "fd": "if(mod(ph + 0.75, 1) < 0.84, mod(ph + 0.75, 1) / 0.42 - 1, 1 - (mod(ph + 0.75, 1) - 0.84) / 0.08)",
+     "u": "clamp(u + if(st > 1.5, dt, -dt) / 8 s, 0, 1)",
+     "s2r": "(1 - cos(180 deg * clamp(((clamp((u - 0) / 0.54, 0, 1)) - 0.22) / 0.48, 0, 1))) / 2",
+     "s3r": "(1 - cos(180 deg * clamp(((clamp((u - 0) / 0.54, 0, 1)) - 0.7) / 0.3, 0, 1))) / 2",
+     "s2l": "(1 - cos(180 deg * clamp(((clamp((u - 0.46) / 0.54, 0, 1)) - 0.22) / 0.48, 0, 1))) / 2",
+     "s3l": "(1 - cos(180 deg * clamp(((clamp((u - 0.46) / 0.54, 0, 1)) - 0.7) / 0.3, 0, 1))) / 2",
+     "g": "clamp(g + if(is(st, 3), dt, 0 s) / 2.4 s, 0, 1)",
+     "k": "smooth(is(st, 5) * (1 - cos(360 deg * ts / 3 s)) / 2, 0.1 s)",
+     "h": "smooth(is(st, 5), 0.8 s)",
+     "zr1": "-62 mm + max(0, sin(180 deg * (mod(ph + 0, 1) - 0.84) / 0.16)) * (mod(ph + 0, 1) > 0.84) * 12 mm * go",
+     "tr1": "0.7431 * (fa * -12 mm * vx ) + 0.6691 * (fa * 13 mm * vy )",
+     "rr1": "sqrt((74 mm + 0.6691 * (fa * -12 mm * vx ) + -0.7431 * (fa * 13 mm * vy )) * (74 mm + 0.6691 * (fa * -12 mm * vx ) + -0.7431 * (fa * 13 mm * vy )) + tr1 * tr1) - coxa.reach",
+     "er1": "min(rr1 * rr1 + zr1 * zr1, 20000 mm2)",
+     "zl1": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.5, 1) - 0.84) / 0.16)) * (mod(ph + 0.5, 1) > 0.84) * 12 mm * go",
+     "tl1": "0.7431 * (fc * -12 mm * vx ) + -0.6691 * (fc * 13 mm * vy )",
+     "rl1": "sqrt((74 mm + -0.6691 * (fc * -12 mm * vx ) + -0.7431 * (fc * 13 mm * vy )) * (74 mm + -0.6691 * (fc * -12 mm * vx ) + -0.7431 * (fc * 13 mm * vy )) + tl1 * tl1) - coxa.reach",
+     "el1": "min(rl1 * rl1 + zl1 * zl1, 20000 mm2)",
+     "zr2": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.75, 1) - 0.84) / 0.16)) * (mod(ph + 0.75, 1) > 0.84) * 12 mm * go",
+     "tr2": "0.2419 * (fd * -12 mm * vx ) + 0.9703 * (fd * 13 mm * vy )",
+     "rr2": "sqrt((70 mm + 0.9703 * (fd * -12 mm * vx ) + -0.2419 * (fd * 13 mm * vy )) * (70 mm + 0.9703 * (fd * -12 mm * vx ) + -0.2419 * (fd * 13 mm * vy )) + tr2 * tr2) - coxa.reach",
+     "er2": "min(rr2 * rr2 + zr2 * zr2, 20000 mm2)",
+     "zl2": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.25, 1) - 0.84) / 0.16)) * (mod(ph + 0.25, 1) > 0.84) * 12 mm * go",
+     "tl2": "0.2419 * (fb * -12 mm * vx ) + -0.9703 * (fb * 13 mm * vy )",
+     "rl2": "sqrt((70 mm + -0.9703 * (fb * -12 mm * vx ) + -0.2419 * (fb * 13 mm * vy )) * (70 mm + -0.9703 * (fb * -12 mm * vx ) + -0.2419 * (fb * 13 mm * vy )) + tl2 * tl2) - coxa.reach",
+     "el2": "min(rl2 * rl2 + zl2 * zl2, 20000 mm2)",
+     "zr3": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.25, 1) - 0.84) / 0.16)) * (mod(ph + 0.25, 1) > 0.84) * 12 mm * go",
+     "tr3": "-0.2419 * (fb * -12 mm * vx ) + 0.9703 * (fb * 13 mm * vy )",
+     "rr3": "sqrt((66 mm + 0.9703 * (fb * -12 mm * vx ) + 0.2419 * (fb * 13 mm * vy )) * (66 mm + 0.9703 * (fb * -12 mm * vx ) + 0.2419 * (fb * 13 mm * vy )) + tr3 * tr3) - coxa.reach",
+     "er3": "min(rr3 * rr3 + zr3 * zr3, 20000 mm2)",
+     "zl3": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.75, 1) - 0.84) / 0.16)) * (mod(ph + 0.75, 1) > 0.84) * 12 mm * go",
+     "tl3": "-0.2419 * (fd * -12 mm * vx ) + -0.9703 * (fd * 13 mm * vy )",
+     "rl3": "sqrt((66 mm + -0.9703 * (fd * -12 mm * vx ) + 0.2419 * (fd * 13 mm * vy )) * (66 mm + -0.9703 * (fd * -12 mm * vx ) + 0.2419 * (fd * 13 mm * vy )) + tl3 * tl3) - coxa.reach",
+     "el3": "min(rl3 * rl3 + zl3 * zl3, 20000 mm2)",
+     "zr4": "-62 mm + max(0, sin(180 deg * (mod(ph + 0.5, 1) - 0.84) / 0.16)) * (mod(ph + 0.5, 1) > 0.84) * 11 mm * go",
+     "tr4": "-0.7193 * (fc * -12 mm * vx ) + 0.6947 * (fc * 13 mm * vy )",
+     "rr4": "sqrt((62 mm + 0.6947 * (fc * -12 mm * vx ) + 0.7193 * (fc * 13 mm * vy )) * (62 mm + 0.6947 * (fc * -12 mm * vx ) + 0.7193 * (fc * 13 mm * vy )) + tr4 * tr4) - coxa.reach",
+     "er4": "min(rr4 * rr4 + zr4 * zr4, 20000 mm2)",
+     "zl4": "-62 mm + max(0, sin(180 deg * (mod(ph + 0, 1) - 0.84) / 0.16)) * (mod(ph + 0, 1) > 0.84) * 11 mm * go",
+     "tl4": "-0.7193 * (fa * -12 mm * vx ) + -0.6947 * (fa * 13 mm * vy )",
+     "rl4": "sqrt((62 mm + -0.6947 * (fa * -12 mm * vx ) + 0.7193 * (fa * 13 mm * vy )) * (62 mm + -0.6947 * (fa * -12 mm * vx ) + 0.7193 * (fa * 13 mm * vy )) + tl4 * tl4) - coxa.reach",
+     "el4": "min(rl4 * rl4 + zl4 * zl4, 20000 mm2)",
+     "g1": "(1 - cos(180 deg * clamp(2 * g, 0, 1))) / 2",
+     "g2": "(1 - cos(180 deg * clamp(2 * g - 1, 0, 1))) / 2",
+     "shr": "(clamp((clamp((u - 0) / 0.54, 0, 1)) / 0.22, 0, 1)) * 78 deg - s3r * 66 deg + g1 * 12 deg - g2 * 16.2 deg + (0.75 * h + 0.25 * k) * 46 deg",
+     "shl": "(clamp((clamp((u - 0.46) / 0.54, 0, 1)) / 0.22, 0, 1)) * 78 deg - s3l * 66 deg + g1 * 12 deg - g2 * 16.2 deg + (0.75 * h + 0.25 * k) * 46 deg",
+     "q": "clamp(q + if(st > 3.5, dt, -dt) / 0.6 s, 0, 1)"
+    },
+    "outputs": [
+     {
+      "motor": "yaw_r1",
+      "to": "atan2(tr1, (74 mm + 0.6691 * (fa * -12 mm * vx ) + -0.7431 * (fa * 13 mm * vy )))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_r1.hip",
+      "to": "atan2(zr1, rr1) + acos((femur.length * femur.length + er1 - shin * shin) / (2 * femur.length * sqrt(er1)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_r1.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - er1) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_l1",
+      "to": "atan2(tl1, (74 mm + -0.6691 * (fc * -12 mm * vx ) + -0.7431 * (fc * 13 mm * vy )))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_l1.hip",
+      "to": "atan2(zl1, rl1) + acos((femur.length * femur.length + el1 - shin * shin) / (2 * femur.length * sqrt(el1)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_l1.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - el1) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_r2",
+      "to": "atan2(tr2, (70 mm + 0.9703 * (fd * -12 mm * vx ) + -0.2419 * (fd * 13 mm * vy )))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_r2.hip",
+      "to": "atan2(zr2, rr2) + acos((femur.length * femur.length + er2 - shin * shin) / (2 * femur.length * sqrt(er2)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_r2.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - er2) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_l2",
+      "to": "atan2(tl2, (70 mm + -0.9703 * (fb * -12 mm * vx ) + -0.2419 * (fb * 13 mm * vy )))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_l2.hip",
+      "to": "atan2(zl2, rl2) + acos((femur.length * femur.length + el2 - shin * shin) / (2 * femur.length * sqrt(el2)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_l2.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - el2) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_r3",
+      "to": "atan2(tr3, (66 mm + 0.9703 * (fb * -12 mm * vx ) + 0.2419 * (fb * 13 mm * vy )))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_r3.hip",
+      "to": "atan2(zr3, rr3) + acos((femur.length * femur.length + er3 - shin * shin) / (2 * femur.length * sqrt(er3)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_r3.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - er3) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_l3",
+      "to": "atan2(tl3, (66 mm + -0.9703 * (fd * -12 mm * vx ) + 0.2419 * (fd * 13 mm * vy )))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_l3.hip",
+      "to": "atan2(zl3, rl3) + acos((femur.length * femur.length + el3 - shin * shin) / (2 * femur.length * sqrt(el3)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_l3.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - el3) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_r4",
+      "to": "atan2(tr4, (62 mm + 0.6947 * (fc * -12 mm * vx ) + 0.7193 * (fc * 13 mm * vy )))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_r4.hip",
+      "to": "atan2(zr4, rr4) + acos((femur.length * femur.length + er4 - shin * shin) / (2 * femur.length * sqrt(er4)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_r4.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - er4) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "yaw_l4",
+      "to": "atan2(tl4, (62 mm + -0.6947 * (fa * -12 mm * vx ) + 0.7193 * (fa * 13 mm * vy )))",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "leg_l4.hip",
+      "to": "atan2(zl4, rl4) + acos((femur.length * femur.length + el4 - shin * shin) / (2 * femur.length * sqrt(el4)))",
+      "speed": "500 deg/s",
+      "most": "0.44 N·m"
+     },
+     {
+      "motor": "leg_l4.knee",
+      "to": "acos((femur.length * femur.length + shin * shin - el4) / (2 * femur.length * shin)) - 180 deg",
+      "speed": "500 deg/s",
+      "most": "0.3 N·m"
+     },
+     {
+      "motor": "turn_r",
+      "to": "-1 * s2r * 180 deg",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_r.shoulder",
+      "to": "shr",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_r.elbow",
+      "to": "(1 - g1) * (-180 deg + s3r * 113 deg) + g1 * (-90 deg - shr)",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_r.wrist",
+      "to": "s3r * -84 deg",
+      "speed": "300 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_r.grip",
+      "to": "s3r * 95 deg - q * (95 deg - 48 deg)",
+      "speed": "200 deg/s",
+      "most": "0.09 N·m"
+     },
+     {
+      "motor": "turn_l",
+      "to": "1 * s2l * 180 deg",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_l.shoulder",
+      "to": "shl",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_l.elbow",
+      "to": "(1 - g1) * (-180 deg + s3l * 113 deg) + g1 * (-90 deg - shl)",
+      "speed": "200 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_l.wrist",
+      "to": "s3l * -84 deg",
+      "speed": "300 deg/s",
+      "most": "0.4 N·m"
+     },
+     {
+      "motor": "arm_l.grip",
+      "to": "s3l * 95 deg - q * (95 deg - 48 deg)",
+      "speed": "200 deg/s",
+      "most": "0.09 N·m"
+     }
+    ]
+   },
+   "camera": {
+    "from": [
+     "38 deg",
+     "14 deg"
+    ],
+    "at": [
+     "20 mm",
+     "-20 mm",
+     "90 mm"
+    ],
+    "span": "800 mm"
+   },
+   "steps": [
+    {
+     "t": "0.6 s",
+     "for": "0.25 s",
+     "push": [
+      "ai",
+      0,
+      0,
+      "4 mm"
+     ],
+     "force": [
+      0,
+      0,
+      "-4 N"
+     ],
+     "button": "让它自己去举"
+    }
+   ]
+  }
+ ]
+}

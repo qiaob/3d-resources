@@ -1,0 +1,24 @@
+partdown 3
+part "总开关 20A" {
+  material "ABS"
+  mass 10 g
+  color "#20242c"
+  bought
+  designation "圆形船形开关,两脚单刀单掷,直流 12 V 20 A,开孔 20 mm(车船用,如 E-Switch RRS20 系列)"
+
+  // rough: 开孔 20 mm 有出处,面框直径和背后深度按同类开关估计,买到后要量
+  // 面框
+  sketch bezel_plan on xy { outline = circle(d: 23 mm) }
+  bezel = extrude(bezel_plan, 2 mm)
+  // 开关体和两个插片
+  sketch body_plan on xy { outline = circle(d: 19.8 mm) }
+  body = extrude(body_plan, 20 mm, down: true)
+  sketch pin_plan on xy(-20 mm) { outline = repeat(rect(6.3 mm, 0.8 mm), at: [[0, 4 mm], [0, -4 mm]]) }
+  pins = extrude(pin_plan, 9 mm, down: true)
+  // 翘板
+  sketch rocker_plan on yz { outline = polygon([[-7 mm, 1 mm], [7 mm, 1 mm], [7 mm, 5 mm], [0, 3 mm], [-7 mm, 3 mm]]) }
+  rocker = extrude(rocker_plan, 11 mm, both: true)
+  color rocker.sides "#e2483d"
+  color pins "#d9dbe2"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

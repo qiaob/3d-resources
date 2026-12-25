@@ -1,0 +1,25 @@
+partdown 3
+part "树莓派 5" {
+  material "FR4" (density: 1850 kg/m3)
+  mass 70 g
+  color "#1f7a4c"
+  bought
+  designation "Raspberry Pi 5(8GB)加官方 Active Cooler 散热器"
+
+  // 电路板,85 x 56 mm,安装孔距 58 x 49 mm
+  sketch board_plan on xy { outline = rect(56 mm, 85 mm, corner: 3 mm) }
+  board = extrude(board_plan, 1.4 mm)
+  mounting = hole(board.top, at: [[24.5 mm, -39 mm], [-24.5 mm, -39 mm], [24.5 mm, 19 mm], [-24.5 mm, 19 mm]], d: 2.7 mm)
+  // 网口和 USB 口
+  sketch port_plan on xy(1.4 mm) { outline = rect(16 mm, 21 mm, center: [-17.8 mm, 34 mm]) + rect(13.4 mm, 17.4 mm, center: [1 mm, 35.8 mm]) + rect(13.4 mm, 17.4 mm, center: [18.9 mm, 35.8 mm]) }
+  ports = extrude(port_plan, 14 mm)
+  // 散热器
+  sketch cooler_plan on xy(1.4 mm) { outline = rect(40 mm, 50 mm, center: [-3 mm, -5 mm], corner: 2 mm) }
+  cooler = extrude(cooler_plan, 10 mm)
+  sketch fan_plan on cooler.top { outline = circle(d: 28 mm, center: [-3 mm, 2 mm]) }
+  fan = cut(fan_plan, depth: 3 mm)
+  color ports "#c9ccd2"
+  color cooler "#b8bcc6"
+  color fan "#2a2d36"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

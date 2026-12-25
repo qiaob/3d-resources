@@ -1,0 +1,15 @@
+partdown 3
+part "稳压模块 UBEC 10A" {
+  material "UBEC" (density: 2000 kg/m3)
+  mass 36 g
+  color "#23262e"
+  bought
+  designation "Hobbywing UBEC 10A 2-6S(30603000),输出 5/6 V 可选,43 x 32.3 x 12.5 mm;两个调到 6 V 只给舵机,一个调到 5 V 只给树莓派"
+
+  // 外壳带散热片
+  sketch plan on xy { outline = rect(32.3 mm, 43 mm, corner: 2 mm) }
+  case = extrude(plan, 12.5 mm)
+  sketch fin_plan on case.top { outline = repeat(rect(1.6 mm, 36 mm), at: row(from: [-12 mm, 0], to: [12 mm, 0], count: 7)) }
+  fins = cut(fin_plan, depth: 3 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
