@@ -1,0 +1,44 @@
+partdown 3
+part "腕叉" {
+  // 夹在小臂管前端，里面是弯腕舵机，前面两只耳朵夹住手腕。
+  material "PA12"
+  color "#f4efe4"
+  made by print(process: "SLS")
+  or made by print(walls: 4, infill: 30), material "PETG"
+  // 弯腕轴在原点，前方是 -Y，舵机轴在它后面 36 mm。
+  sketch box_plan on xz(-24.5 mm) { box = rect(62 mm, 31 mm, center: [11.5 mm, 0], corner: 5 mm) }
+  box = extrude(box_plan, 57.5 mm, down: true)
+  sketch socket_plan on xz(-76 mm) { socket = circle(d: 36 mm) }
+  socket = extrude(socket_plan, 24 mm, down: true)
+  blend = fillet(edges(box.end, socket.sides, concave), 3 mm)
+  sketch ear_plan on yz(-19.5 mm) { ear = slot(from: [0, 0], to: [40 mm, 0], width: 28 mm) }
+  ears = extrude(ear_plan, 62 mm)
+  sketch gap_plan on xy { gap = rect(52.2 mm, 42 mm, center: [11.5 mm, 3.5 mm]) }
+  gap = cut(gap_plan, both: true, depth: 60 mm)
+  // 舵机从下面的口放进去。
+  sketch servo_plan on xy { room = rect(35.4 mm, 45.6 mm, center: [0.5 mm, 47.3 mm]) }
+  servo_room = cut(servo_plan, both: true, depth: 25 mm)
+  servo_door = cut(servo_plan, depth: 30 mm)
+  sketch side_plan on xy { side = rect(19 mm, 50 mm, center: [30.6 mm, 52 mm]) }
+  side_room = cut(side_plan, both: true, depth: 26 mm)
+  side_door = cut(side_plan, depth: 30 mm)
+  // 齿轮罩的底板，从后面也封住齿轮。
+  sketch guard_plan on yz(-19.5 mm) { guard = slot(from: [0, 0], to: [36 mm, 0], width: 55 mm, end_width: 31 mm) }
+  guard = extrude(guard_plan, 2 mm)
+  frame back = place(origin: [0, 100 mm, 0], z: [0, 1, 0], x: [1, 0, 0])
+  tube_bore = hole(back, at: [0, 0], d: 30.1 mm, depth: 18 mm)
+  cable_way = hole(back, at: [0, 0], d: 12 mm, depth: 32 mm)
+  sketch shaft_plan on yz(-19.5 mm) { shaft = circle(d: 22 mm, center: [36 mm, 0]) }
+  shaft_way = cut(shaft_plan, both: true, depth: 8 mm)
+  sketch pivot_plan on yz(-19.5 mm) { pivot = circle(d: 16 mm) }
+  bearing_a = cut(pivot_plan, both: true, depth: 12 mm)
+  sketch pivot_far_plan on yz(42.5 mm) { pivot = circle(d: 16 mm) }
+  bearing_b = cut(pivot_far_plan, both: true, depth: 12 mm)
+  frame pitch = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame tube = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame servo = place(origin: [-17 mm, 36 mm, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame pinion = place(origin: [-22.6 mm, 36 mm, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame ear_a = place(origin: [-14.5 mm, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame ear_b = place(origin: [37.5 mm, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame gears = place(origin: [-19.5 mm, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+}

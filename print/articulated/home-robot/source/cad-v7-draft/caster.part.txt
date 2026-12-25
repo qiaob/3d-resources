@@ -1,0 +1,16 @@
+partdown 3
+part "万向球轮" {
+  // why: 球底比车轮高 1 mm，地面不平时两个车轮仍然压得住地。
+  bought
+  designation "1 英寸塑料球万向轮"
+  color "#4a4e54"
+  mass 30 g
+  sketch flange_plan on xy { flange = circle(d: 36 mm) }
+  flange = extrude(flange_plan, 2 mm)
+  sketch cup_plan on xy(-9 mm) { cup = circle(d: 30 mm) }
+  cup = extrude(cup_plan, 21 mm)
+  sketch ball_plan on xz { half = path([0, -19 mm], arc([0, 6 mm], center: [0, -6.5 mm], way: ccw)) }
+  ball = revolve(ball_plan, axis: y)
+  color ball "#c3c7ca"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

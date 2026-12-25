@@ -1,0 +1,29 @@
+partdown 3
+part "Elbow" {
+  material "6061-T6"
+  color "#f5f0e6"
+  made by machine then coat
+  or made by cast then machine
+  // Two cheeks hold the elbow drive between them, in line with the arm.
+  sketch cheek_plan on yz { cheek = slot(from: [-9 mm, -7 mm], to: [-29 mm, 22 mm], width: 18 mm) + rect(12.5 mm, 21 mm, center: [-8.75 mm, -9 mm], corner: 2 mm) }
+  cheeks = extrude(cheek_plan, 54 mm, both: true)
+  sketch gap_plan on xy { inside = rect(48.4 mm, 80 mm, center: [0, -20 mm]) }
+  gap = cut(gap_plan, both: true, depth: 100 mm)
+  // Closes the end of the upper arm.
+  sketch cap_plan on xz(2.5 mm) { cap = rect(36 mm, 40 mm, corner: 6 mm) + rect(54 mm, 20 mm, center: [0, -9 mm], corner: 2 mm) }
+  cap = extrude(cap_plan, 13 mm)
+  // Room for the drive to turn.
+  sketch turn_plan on yz { turn = circle(d: 35 mm, center: [-29 mm, 22 mm]) }
+  turn_room = cut(turn_plan, both: true, depth: 48.4 mm)
+  sketch gear_plan on yz(24.2 mm) { gear_turn = circle(d: 45.4 mm, center: [-29 mm, 22 mm]) }
+  gear_room = cut(gear_plan, depth: 13.2 mm)
+  sketch axle_plan on yz { axle = circle(d: 8.4 mm, center: [-29 mm, 22 mm]) }
+  axle_holes = cut(axle_plan, both: true, depth: 60 mm)
+  trip_pins = hole(cap.back, at: [[-15 mm, 0], [15 mm, 0]], d: 3.4 mm, depth: 11 mm)
+  // Plugs into the last tube.
+  sketch plug_plan on xz(3 mm) { plug = rect(19.8 mm, 23.8 mm, corner: 1 mm) }
+  plug = extrude(plug_plan, 25 mm, down: true)
+  frame mount = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame trip = place(origin: [0, -2.4 mm, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame elbow = place(origin: [0, -29 mm, 22 mm], z: [-1, 0, 0], x: [0, -1, 0])
+}

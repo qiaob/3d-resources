@@ -1,0 +1,13 @@
+partdown 3
+part "关节支撑轴" {
+  // 电机对面的一侧，和电机一起从两边托住手臂。
+  material "6061-T6"
+  color "#c3c7ca"
+  made by turn then drill
+  sketch journal_plan on xy { journal = circle(d: 25 mm) - circle(d: 12 mm) }
+  journal = extrude(journal_plan, 7 mm)
+  sketch lip_plan on xy(7 mm) { lip = circle(d: 29 mm) - circle(d: 12 mm) }
+  lip = extrude(lip_plan, 1.4 mm)
+  screws = hole(lip.top, at: ring(center: [0, 0], d: 18 mm, count: 4, start: 45 deg), d: 2.7 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 3
+part "雷达" {
+  // 半埋在外壳里，只露出会转的上半截，钻床底不容易磕。
+  bought
+  designation "思岚 RPLIDAR C1，55.6 x 55.6 x 41.3 mm"
+  color "#3a3d41"
+  mass 110 g
+  sketch base_plan on xy { base = rect(55.6 mm, 55.6 mm, corner: 8 mm) }
+  base = extrude(base_plan, 18 mm)
+  sketch head_plan on xy(18 mm) { head = circle(d: 54 mm) }
+  head = extrude(head_plan, 23.3 mm)
+  soft = fillet(edges(head.end, head.sides), 2 mm)
+  frame base_seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

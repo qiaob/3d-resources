@@ -1,0 +1,12 @@
+partdown 3
+part "Fender" {
+  material "Flame-retardant ABS, UL 94 V-0" (density: 1170 kg/m3, modulus: 2.3 GPa, yield: 40 MPa)
+  color "#f5f0e6"
+  made by injection_mold
+  or made by print, material "PETG"
+  // Covers the tops of both tracks, to help keep fingers and cloth out.
+  sketch plan on xy(94 mm) { ring = rect(232 mm, 290 mm, corner: 30 mm) - rect(124.4 mm, 272.4 mm, corner: 14 mm) }
+  fender = extrude(plan, 6 mm)
+  soft = fillet(edges(fender.top, fender.side(ring.left) + fender.side(ring.right)), 2.5 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

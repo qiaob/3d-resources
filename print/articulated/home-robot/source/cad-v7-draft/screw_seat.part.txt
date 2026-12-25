@@ -1,0 +1,10 @@
+partdown 3
+part "螺杆轴承座" {
+  // 架在两根横梁中间，里面一个 688 轴承，承受两条手臂的重量。
+  material "6061-T6"
+  color "#aeb4b8"
+  made by machine
+  sketch plan on xy(34.5 mm) { block = rect(19.6 mm, 30 mm, center: [0, -58 mm], corner: 1 mm) - circle(d: 8.6 mm, center: [0, -58 mm]) }
+  block = extrude(plan, 5.5 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 3
+part "松手拨片" {
+  // 断电后，用手按红色拨片就能松开手指。
+  material "4140 steel, quenched and tempered" (density: 7850 kg/m3)
+  color "#c9372c"
+  made by laser then bend
+  or made by machine
+  sketch arm_plan on yz(31.6 mm) { arm = slot(from: [0, 0], to: [-23 mm, -13 mm], width: 7 mm) + circle(d: 18 mm) - circle(d: 6.6 mm) }
+  arm = extrude(arm_plan, 2 mm)
+  sketch tab_plan on yz(27.6 mm) { tab = rect(7 mm, 5.2 mm, center: [-23 mm, -14.9 mm], corner: 1 mm) }
+  tab = extrude(tab_plan, 6 mm)
+  frame pivot = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

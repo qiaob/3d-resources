@@ -1,0 +1,14 @@
+partdown 3
+part "Palm cover" {
+  // Closes the side of the palm and holds the outer ends of the gear shafts.
+  color "#f5f0e6"
+  material "PA12"
+  made by print(process: "SLS")
+  or made by injection_mold, material "Polypropylene"
+  sketch plan on xz { palm = rect(56 mm, 50 mm, corner: 5 mm) }
+  body = extrude(plan, 50 mm)
+  soft = fillet(edges(body.back, body.sides), 3 mm)
+  sketch side_plan on yz(26 mm) { side = rect(60 mm, 60 mm, center: [-24 mm, 0]) }
+  inner = cut(side_plan, depth: 60 mm)
+  frame roll = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

@@ -1,0 +1,44 @@
+partdown 3
+part "肩横梁" {
+  // 固定在升降管顶上，两头各吊一个转肩电机。一整块铝加工。
+  // why: 中间只有 17 mm 厚，降到最低时和下面的护套还有 30 mm 空隙，不会夹手指。
+  material "6061-T6"
+  color "#e88a6c"
+  made by machine then coat
+  or made by cast as "Sand casting", material "A356-T6" (density: 2680 kg/m3)
+  param reach = 99 mm in 85..120 mm "肩轴到中线的距离"
+  param deck = 4 mm in 3..6 mm "面板厚"
+  param rim = 3 mm in 2.5..5 mm "边框厚"
+  let pods = [[reach, -60 mm], [-reach, -60 mm]]
+  let shape = formula(w, is: slot(from: [-reach, -60 mm], to: [reach, -60 mm], width: w))
+  sketch plan on xy(375 mm) { outline = shape(66 mm) + repeat(circle(d: 72 mm), at: pods) }
+  body = extrude(plan, 17 mm)
+  // 下面挖空，只留边框和中间抱住升降管的一块。
+  sketch hollow_plan on body.bottom {
+    room = shape(66 mm - 2 * rim) + repeat(circle(d: 72 mm - 2 * rim), at: [[reach, 60 mm], [-reach, 60 mm]])
+    room_flipped = turn(shape(66 mm - 2 * rim), 180 deg)
+    middle = rect(50 mm, 80 mm, center: [0, 60 mm], corner: 4 mm)
+    outline = (room_flipped + repeat(circle(d: 72 mm - 2 * rim), at: [[reach, 60 mm], [-reach, 60 mm]])) - middle
+  }
+  hollow = cut(hollow_plan, depth: 17 mm - deck)
+  // 后面中间让开立柱护套。
+  sketch notch_plan on xy(392 mm) { notch = rect(62 mm, 20 mm, center: [0, -27.6 mm]) }
+  notch = cut(notch_plan, depth: 30 mm)
+  // 升降管穿进中间。
+  sketch tube_plan on body.bottom { tube = rect(40.2 mm, 40.2 mm, center: [0, 58 mm], corner: 3 mm) }
+  tube_socket = cut(tube_plan, depth: 13 mm)
+  // 轴承座，托住转肩的力，不让电机自己的小轴承受弯。
+  sketch seat_plan on body.top { seats = repeat(circle(d: 72 mm), at: pods) }
+  seats = extrude(seat_plan, 7 mm)
+  sketch bore_plan on seats.end { bores = repeat(circle(d: 65 mm), at: pods) }
+  bearing_bores = cut(bore_plan, depth: 7 mm)
+  sketch way_plan on xy(392 mm) { ways = repeat(circle(d: 46 mm), at: pods) }
+  shaft_ways = cut(way_plan, depth: 10 mm)
+  motor_screws = hole(body.top, at: [[reach + 26 mm, -60 mm], [reach - 26 mm, -60 mm], [reach, -34 mm], [reach, -86 mm], [-reach + 26 mm, -60 mm], [-reach - 26 mm, -60 mm], [-reach, -34 mm], [-reach, -86 mm]], d: 3.4 mm)
+  tube_screws = hole(body.top, at: [[12 mm, -46 mm], [-12 mm, -46 mm], [12 mm, -70 mm], [-12 mm, -70 mm]], d: 5.3 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_r = place(origin: [reach, -60 mm, 392 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame pod_r = place(origin: [reach, -60 mm, 375 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame pod_l = place(origin: [-reach, -60 mm, 375 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_l = place(origin: [-reach, -60 mm, 392 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

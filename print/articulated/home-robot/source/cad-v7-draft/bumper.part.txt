@@ -1,0 +1,12 @@
+partdown 3
+part "防撞条" {
+  // 软泡棉，后面贴一圈触碰开关，碰到就停。
+  material "EVA foam" (density: 120 kg/m3)
+  color "#3a3d41"
+  made by cut then glue
+  param base_d = 440 mm in 400..460 mm "底盘直径（含防撞条）"
+  sketch plan on xy(38 mm) { ring = circle(d: base_d) - circle(d: base_d - 12 mm) }
+  ring = extrude(plan, 26 mm)
+  soft = fillet(edges(ring.side(ring.rim)), 4 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

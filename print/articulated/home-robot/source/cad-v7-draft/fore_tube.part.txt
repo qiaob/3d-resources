@@ -1,0 +1,13 @@
+partdown 3
+part "小臂管" {
+  // 铝管，跟着转小臂的舵机转。线从管里走，转角留在正负 170 度，线不会缠住。
+  material "6061-T6"
+  color "#d7dbdd"
+  made by saw then drill
+  param length = 315 mm in 290..340 mm "肘轴到腕轴"
+  sketch section on xy { outline = circle(d: 30 mm) - circle(d: 28 mm) }
+  tube = extrude(section, length - 162 mm)
+  // 彩色圈挡住轴承口，也看得出小臂转了多少。
+  frame roll = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame wrist = place(origin: [0, 0, length - 78 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

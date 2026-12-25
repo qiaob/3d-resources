@@ -1,0 +1,15 @@
+partdown 3
+part "齿轮罩" {
+  // why: 把两个齿轮全包住，手指伸不进去。
+  material "PA12"
+  color "#e88a6c"
+  made by print(process: "SLS")
+  or made by print(walls: 3, infill: 20), material "PETG"
+  let outline_at = formula(grow, is: slot(from: [0, 0], to: [36 mm, 0], width: 51 mm + grow, end_width: 27 mm + grow))
+  sketch plan on xy { outline = outline_at(4 mm) }
+  cover = extrude(plan, 10.6 mm)
+  soft = fillet(edges(cover.end, cover.sides), 1.5 mm)
+  sketch room_plan on cover.start { room = slot(from: [0, 0], to: [36 mm, 0], width: 51 mm, end_width: 27 mm) }
+  room = cut(room_plan, depth: 9 mm)
+  frame gears = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

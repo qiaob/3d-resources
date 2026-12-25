@@ -1,0 +1,76 @@
+{
+ "title": "Forearm tube, 1 kg",
+ "format": "4.156",
+ "target": 2,
+ "maxDeflection": "3 mm",
+ "body": "fr2",
+ "inputs": [
+  "2 * (fork_r.mass + wrist_drive_r.mass + wrist_cover_r.mass + wrist_r.mass + palm_r.mass + palm_cover_r.mass + grip_drive_r.mass + release_r.mass + finger_crank_r.mass + finger_slide_r.mass + thumb_slide_r.mass + 2 * pad_cores_r[0].mass + thumb_core_r.mass + thumb_crank_r.mass + 2 * fingers_r.mass + thumb_r.mass + 2 * pads_r.mass + thumb_pad_r.mass + 1 kg) * gravity",
+  "fr2.length"
+ ],
+ "partMaterial": "Carbon fiber tube",
+ "partBox": [
+  [
+   -8.4,
+   0,
+   -10.4
+  ],
+  [
+   8.4,
+   132,
+   10.4
+  ]
+ ],
+ "partUp": [
+  0,
+  0.105,
+  0.995
+ ],
+ "down": [
+  0,
+  0,
+  -1
+ ],
+ "material": {
+  "name": "6061-T6",
+  "modulus": "68900 MPa",
+  "poisson": 0.33,
+  "yield": "276 MPa",
+  "density": "part"
+ },
+ "clamps": [
+  {
+   "name": "Tube before it",
+   "faces": [
+    "tube_wall flat [1,0,0] from [8,0,-7] to [8,122,7] 0t7z-s0yb-100-y9lx-@zkak",
+    "tube_wall flat [-1,0,0] from [-8,0,-7] to [-8,122,7] 0t7z-m3x4-100-l9z4-@z0yb",
+    "tube_wall flat [0,0,1] from [-5,0,10] to [5,122,10] 0t7z-bt4j-100-pq7l-@5mbb",
+    "tube_wall flat [0,0,-1] from [-5,0,-10] to [5,122,-10] 0t7z-m3x4-97-02gy-@bbe9"
+   ],
+   "between": {
+    "y": [
+     "84 mm",
+     "112 mm"
+    ]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Hand and 1 kg, doubled",
+   "faces": [
+    "tube_wall flat [0,-1,0] from [-8,0,-10] to [8,0,10] 0t7z-lpm3-36-@amda"
+   ],
+   "through": [
+    0,
+    "-159 mm",
+    0
+   ],
+   "force": [
+    0,
+    0,
+    "-29.2 N"
+   ]
+  }
+ ]
+}

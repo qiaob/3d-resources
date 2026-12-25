@@ -1,0 +1,11 @@
+partdown 3
+part "防跌落传感器" {
+  // 朝下看地面，前方悬空就停。
+  bought
+  designation "红外测距传感器，朝下"
+  color "#2f3236"
+  mass 5 g
+  sketch plan on xy { body = circle(d: 13 mm) }
+  body = extrude(plan, 7 mm, both: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

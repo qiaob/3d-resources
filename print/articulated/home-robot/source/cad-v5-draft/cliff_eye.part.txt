@@ -1,0 +1,22 @@
+partdown 3
+part "Corner cliff sensor" {
+  // why: it is bolted under the fender, just outside the guard, so it keeps looking at the floor when the guard goes up. In K4 these sensors sat on the guard and turned away with it.
+  // why: its output goes straight to the brake input of the track drives, not through the computer. No floor within about 100 mm, or a cut wire, stops the tracks.
+  // why: it sees the floor 42 mm ahead of where the track touches. From 0.3 m/s the robot stops in about 32 mm, with 30 ms of delay and 0.2 g of braking, so 0.3 m/s is the top speed, set in the track drive. Measure the stop on carpet and on a wet floor.
+  // why: 82 mm above the floor, so that a leg that points straight ahead or back passes under it. A drop of about 20 to 30 mm or more is then seen as an edge.
+  bought
+  designation "Digital distance sensor, 100 mm, about 3 ms (GP2Y0D810Z0F class; that type is being discontinued, so check the replacement's size)"
+  color "#26282b"
+  mass 6 g
+  param side: count = 1 in -1..1
+  param end: count = 1 in -1..1
+  // Plate that bolts under the fender, clear of the belt, the leg and the bumper.
+  sketch arm_plan on xy(12.9 mm) { arm = polygon([[side * -20 mm, end * -24 mm], [side * -4 mm, end * -24 mm], [side * 4 mm, end * -12 mm], [side * 4 mm, end * 4 mm], [side * -3.5 mm, end * 4 mm], [side * -3.5 mm, end * -2 mm], [side * -20 mm, end * -10 mm]]) }
+  arm = extrude(arm_plan, 3 mm)
+  sketch post_plan on xy(11 mm) { post = rect(7 mm, 7.6 mm) }
+  post = extrude(post_plan, 2.2 mm)
+  color arm + post "#9aa0a4"
+  sketch eye_plan on yz { eye = rect(13.6 mm, 8 mm, center: [-end * 1 mm, 8 mm], corner: 1 mm) }
+  eye = extrude(eye_plan, 7 mm, both: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

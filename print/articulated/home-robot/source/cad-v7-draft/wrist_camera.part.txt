@@ -1,0 +1,18 @@
+partdown 3
+part "手腕摄像头" {
+  // 装在手掌顶上，跟着手转，一直对着手指前面。两只手臂各一个，没有头。
+  // rough: 外壳按 1 块 25 mm 见方的 USB 摄像头模组画，水平视角约 78 度，重量是估计。
+  bought
+  designation "USB 摄像头模组，1080p，水平视角约 78 度，带外壳"
+  color "#2b73c9"
+  mass 28 g
+  sketch foot_plan on xy { foot = rect(18 mm, 34 mm, corner: 3 mm) }
+  foot = extrude(foot_plan, 6 mm)
+  sketch body_plan on xz(-18 mm) { body = circle(d: 27 mm, center: [0, 15.5 mm]) }
+  body = extrude(body_plan, 36 mm)
+  soft = fillet(edges(body.start, body.sides), 3 mm)
+  sketch lens_plan on body.end { glass = circle(d: 18 mm, center: [0, 15.5 mm]) }
+  lens = cut(lens_plan, depth: 1.5 mm)
+  color lens.floor "#1f2226"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

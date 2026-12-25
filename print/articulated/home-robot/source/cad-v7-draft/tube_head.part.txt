@@ -1,0 +1,11 @@
+partdown 3
+part "升降管顶塞" {
+  // 塞在升降管顶部，四颗 M5 螺丝从肩横梁上面拧进来。
+  material "6061-T6"
+  color "#aeb4b8"
+  made by machine
+  sketch plan on xy(355 mm) { plug = rect(35.8 mm, 35.8 mm, center: [0, -58 mm], corner: 1 mm) - circle(d: 21 mm, center: [0, -58 mm]) }
+  plug = extrude(plan, 20 mm)
+  threads = hole(plug.top, at: [[12 mm, -46 mm], [-12 mm, -46 mm], [12 mm, -70 mm], [-12 mm, -70 mm]], thread: "M5", depth: 15 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

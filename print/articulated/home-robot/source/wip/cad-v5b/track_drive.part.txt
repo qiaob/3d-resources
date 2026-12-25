@@ -1,0 +1,25 @@
+partdown 3
+part "Track drive" {
+  // Motor, spring brake and first gear of one track. It lies along the middle of the core, between the two leg presses.
+  // why: the speed limit is in the gears. At a full pack this motor turns about 210 times a minute, and 44 to 15 teeth make that 0.3 m/s at the belt. No program can make it go faster.
+  // why: the brake closes by spring when power goes, so the robot does not roll away, and stops at an edge even with a dead battery. Through both gear stages its 0.113 N m holds far more than the belt can grip.
+  // why: the core and the hub under the fender close it in, so no finger reaches the gears.
+  // rough: turning on the spot needs about 1.6 N m a track by hand sum with 0.6 friction. This motor gives 6 stalled and about 2.6 for long. The brake's length, 24 mm, is a guess, since the shops found do not state it, and the motor must be ordered with a shaft at its back.
+  bought
+  designation "24 V gearmotor 37 mm x 54 mm, 50:1, 200 rpm, 2.2 N·m stalled (Pololu 37D class), 0.113 N·m spring brake 35 mm (Warner FSB class), module 1 bevel pinion with 15 teeth"
+  color "#26282b"
+  mass 320 g
+  sketch motor_plan on xy(19 mm) { motor = circle(d: 37 mm) }
+  motor = extrude(motor_plan, 54 mm)
+  sketch brake_plan on xy(-6 mm) { brake = circle(d: 35 mm) }
+  brake = extrude(brake_plan, 24 mm)
+  color brake "#d8b46a"
+  sketch link_plan on xy(18 mm) { shaft = circle(d: 5 mm) }
+  link = extrude(link_plan, 1 mm)
+  sketch shaft_plan on xy(73 mm) { shaft = circle(d: 6 mm) }
+  shaft = extrude(shaft_plan, 7 mm)
+  sketch pinion_plan on xy(80 mm) { pinion = circle(d: 15 mm) }
+  pinion = extrude(pinion_plan, 8 mm)
+  color shaft + pinion "#c3c7ca"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

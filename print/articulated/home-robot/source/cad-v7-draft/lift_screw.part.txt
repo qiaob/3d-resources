@@ -1,0 +1,15 @@
+partdown 3
+part "升降螺杆 Tr8x2" {
+  // rough: 画成光杆，没有画螺纹。重量约 0.32 kg/m 是估计值。
+  bought
+  designation "Tr8x2 梯形螺杆 345 mm，下端车到 8 mm 装轴承和带轮"
+  color "#aeb4b8"
+  mass 110 g
+  sketch plan on xy(23 mm) { rod = circle(d: 8 mm, center: [0, -58 mm]) }
+  rod = extrude(plan, 345 mm)
+  sketch pulley_plan on xy(24 mm) { pulley = circle(d: 12.7 mm, center: [0, -58 mm]) }
+  pulley = extrude(pulley_plan, 9 mm)
+  sketch rim_plan on xy(23 mm) { rim = circle(d: 16 mm, center: [0, -58 mm]) }
+  rim = extrude(rim_plan, 1 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

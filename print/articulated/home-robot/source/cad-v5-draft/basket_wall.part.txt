@@ -1,0 +1,32 @@
+partdown 3
+part "Basket wall" {
+  // Pulls up to make the basket deeper. Two buttons click into windows and carry the basket when it is lifted by the wall.
+  // why: a hand slot 25 mm high under a 20 mm rim lets two fingers go through with the thumb on top. In simulation that held 1.5 kg a hand at the low force, where a plain wall slipped.
+  // why: things roll off under others, so tipping out on the floor finds far more than reaching in. Both hands hold the slots and turn over.
+  material "Polypropylene" (density: 905 kg/m3, modulus: 1.4 GPa, yield: 30 MPa)
+  color "#e7f0ec"
+  made by injection_mold
+  or made by print(walls: 3, infill: 20), material "PETG"
+  param width = 127.8 mm in 127..133 mm "Outside width"
+  param back = 0 mm in 0..12 mm "Extra length of the rear wall"
+  sketch plan on xy { sides = rect(width, 88 mm + back, center: [0, -0.8 mm - back / 2]) - rect(width - 3.2 mm, 100 mm + back, center: [0, 6.8 mm - back / 2]) }
+  wall = extrude(plan, 77 mm)
+  param slotted: count = 1 in 0..1 "1 for the rear wall, with hand slots; 0 for the front wall, cut back to leave them free"
+  param button_y = 5 mm in -25..5 mm "Where the buttons sit"
+  sketch slot_plan on yz { slots = rect(34 mm * slotted + 60 mm * (1 - slotted), 25 mm * slotted + 60 mm * (1 - slotted), center: [21 mm * slotted + 63 mm * (1 - slotted), 44.5 mm * slotted + 58 mm * (1 - slotted)]) }
+  hand_slots = cut(slot_plan, both: true, depth: 200 mm)
+  // Way for the front wall's buttons, in the rear wall.
+  sketch way_plan on yz { way = rect(40 mm, 20 mm, center: [40 mm + 22 mm * (1 - slotted), 1 mm]) }
+  button_way = cut(way_plan, both: true, depth: 200 mm)
+  // Buttons, 4.2 mm long, on springy walls.
+  sketch button_plan on yz { button = rect(8 mm, 5 mm, center: [button_y, 6.5 mm]) }
+  button_bar = extrude(button_plan, width + 8.4 mm, both: true)
+  sketch bar_plan on xy(-1 mm) { inside = rect(width - 3.2 mm, 12 mm, center: [0, button_y]) }
+  button_gap = cut(bar_plan, both: true, depth: 200 mm)
+  // Ramp at the end wall, where the floor meets it.
+  // why: things no longer wedge in the corner, and slide out when the basket is tipped. It is moulded hollow, open below.
+  // why: to empty it, set its rear edge down on a free flat place and turn both hands over; the floor then carries half the weight. The hand reaches in beside the walls in only 45 of 60 tries, so that is not the usual way.
+  sketch ramp_plan on yz { ramp = polygon([[-43 mm - back, 0], [-29 mm - back, 0], [-29 mm - back, 1 mm], [-43 mm - back, 15 mm]]) }
+  ramp = extrude(ramp_plan, 122 mm, both: true)
+  frame ring = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

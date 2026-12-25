@@ -1,0 +1,23 @@
+partdown 3
+part "Thumb pad" {
+  // why: the pads stay parallel, and the lip at the tip hooks round a mug, so that round things can't slip out.
+  // why: the way up to the lip is 9 mm long, not 3. In simulation a 13 mm soft rod took up to 47 N to pull out over the steep lip with the power off. The tip itself has not changed.
+  material "TPU 95A"
+  color "#ef8a6f"
+  made by print(walls: 3, infill: 60)
+  or made by injection_mold
+  param width = 26 mm in 12..26 mm "Pad width"
+  param nail_width = 22 mm in 9..24 mm "Nail width"
+  sketch side_view on yz { pad = polygon([[4.5 mm, -7 mm], [4.5 mm, -12 mm], [0 mm, -12 mm], [-3 mm, -9.5 mm], [-17 mm, -9.5 mm], [-26 mm, -12 mm], [-28.5 mm, -12 mm], [-30 mm, -11.2 mm], [-30 mm, -10.8 mm], [-33 mm, -10.1 mm], [-33 mm, -8.4 mm], [-24 mm, -7 mm]]) }
+  pad = extrude(side_view, width, both: true)
+  // The link swings through here when the hand is wide open.
+  sketch slot_plan on xy { gap = rect(14.4 mm, 20 mm, center: [0, 4.6 mm]) }
+  gap = cut(slot_plan, both: true, depth: 40 mm)
+  // Pocket for the nail, 1.5 mm under the gripping face. The same two screws go through it, so that it can not slide out. A three-way sensor of 0 to 15 N lies behind it.
+  // why: motor current alone hides 1 to 2 N of gear rubbing, and a paper cup gives way at a few newtons.
+  // rough: nut plate with its closed magnet cup, board, cable and screws are left out.
+  sketch pocket_plan on yz { pocket = polygon([[-14 mm, -7.4 mm], [-23.8 mm, -7.4 mm], [-27.3 mm, -9.2 mm], [-36 mm, -10.1 mm], [-36 mm, -11.3 mm], [-27.2 mm, -10.8 mm], [-23.7 mm, -8.6 mm], [-14 mm, -8.6 mm]]) }
+  // why: the rubber behind the nail now reaches 3 mm further. It backs the nail when the hand pushes a phone or a card along the table.
+  pocket = cut(pocket_plan, both: true, depth: nail_width + 0.2 mm)
+  frame joint = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

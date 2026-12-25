@@ -1,0 +1,17 @@
+partdown 3
+part "Wrist gear cover" {
+  // why: covers the gears, so that no finger can reach them.
+  color "#ef8a6f"
+  material "PA12"
+  made by print(process: "SLS")
+  or made by injection_mold, material "Polypropylene"
+  param side: count = 1 in -1..1
+  sketch outer_plan on yz(side * 22.4 mm) { outline = slot(from: [-38.4 mm, -2 mm], to: [-63.8 mm, 0], width: 37.4 mm) }
+  shell = extrude(outer_plan, 6.4 mm, both: true)
+  sketch inner_plan on yz(side * 21.9 mm) { room = slot(from: [-38.4 mm, -2 mm], to: [-63.8 mm, 0], width: 35 mm) }
+  room = cut(inner_plan, both: true, depth: 5.4 mm)
+  // Open toward the holding pin.
+  sketch pin_plan on yz(side * 19 mm) { way = rect(26 mm, 24 mm, center: [-20 mm, 12 mm]) }
+  pin_way = cut(pin_plan, both: true, depth: 5 mm)
+  frame mount = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

@@ -1,0 +1,22 @@
+partdown 3
+part "上臂内侧板" {
+  // 盖住支撑轴承的外圈，轴承不会跑出来。
+  material "6061-T6"
+  color "#f4efe4"
+  made by laser then coat
+  param length = 290 mm in 250..330 mm "肩轴到肘轴"
+  param thick = 2 mm in 1.5..3 mm "板厚"
+  let y1 = -length
+  sketch plan on yz(-44.9 mm) {
+    ends = repeat(circle(d: 62 mm), at: [[0, 0], [y1, 0]])
+    beam = polygon([[0, -31 mm], [0, 31 mm], [-60 mm, 24 mm], [y1 + 60 mm, 24 mm], [y1, 31 mm], [y1, -31 mm], [y1 + 50 mm, -10 mm], [y1 + 118 mm, -24 mm], [-60 mm, -24 mm]])
+    // 减重窗，里面是打印芯。
+    window_a = polygon([[-70 mm, 12 mm], [-140 mm, 12 mm], [-140 mm, -12 mm], [-70 mm, -12 mm]], corner: 6 mm)
+    window_b = polygon([[-161 mm, 12 mm], [-196 mm, 12 mm], [-172 mm, -11 mm], [-161 mm, -11 mm]], corner: 4 mm)
+    bolts = repeat(circle(d: 3.4 mm), at: [[-60 mm, 15 mm], [-60 mm, -15 mm], [-150 mm, 15 mm], [-150 mm, -15 mm], [y1 + 74 mm, 17.5 mm]])
+    joints = repeat(circle(d: 31 mm), at: [[0, 0], [y1, 0]])
+    outline = ends + beam - window_a - window_b - bolts - joints
+  }
+  plate = extrude(plan, thick, down: true)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

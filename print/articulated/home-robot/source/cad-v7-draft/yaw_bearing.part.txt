@@ -1,0 +1,10 @@
+partdown 3
+part "转肩轴承 6810" {
+  bought
+  designation "6810-2RS，50 x 65 x 7 mm"
+  color "#aeb4b8"
+  mass 52 g
+  sketch plan on xy { ring = circle(d: 65 mm) - circle(d: 50 mm) }
+  ring = extrude(plan, 7 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

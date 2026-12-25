@@ -1,0 +1,13 @@
+partdown 3
+part "弯腕小齿轮" {
+  // 24 齿，装在舵机输出盘上，带动 48 齿的大齿轮，力气翻一倍。
+  // rough: 齿形按插补画，订做时按模数 1、压力角 20 度下单。
+  material "1045 steel" (density: 7850 kg/m3)
+  color "#aeb4b8"
+  made by machine
+  sketch plan on xy { wheel = gear(24, module: 1 mm, backlash: 0.1 mm) - circle(d: 6 mm) }
+  wheel = extrude(plan, 5 mm)
+  sketch hub_plan on wheel.bottom { hub = circle(d: 18 mm) - circle(d: 6 mm) }
+  hub = extrude(hub_plan, 0.6 mm)
+  frame shaft = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

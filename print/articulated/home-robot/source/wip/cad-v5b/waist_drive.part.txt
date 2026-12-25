@@ -1,0 +1,15 @@
+partdown 3
+part "Waist drive" {
+  // why: a worm turns the waist, and a push on the arms can't turn a worm back, so the waist holds with no power. A single-start worm of 50 to 1 is needed for that: test it, as shaking can make a worm creep.
+  // rough: stand-in for a bought worm gearmotor and its wheel. The wheel is drawn with the drive, though it stands still on the mast. Sizes and mass are guesses.
+  bought
+  designation "24 V gearmotor, 24 mm, with single-start worm and 50-tooth wheel, about 5 N·m"
+  color "#5d6468"
+  mass 230 g
+  sketch wheel_plan on xy(9 mm) { wheel = circle(d: 54 mm) - circle(d: 34.6 mm) }
+  wheel = extrude(wheel_plan, 8 mm)
+  color wheel "#d8b46a"
+  sketch motor_plan on xz(-50 mm) { motor = circle(d: 24.4 mm, center: [-34 mm, 21 mm]) }
+  motor = extrude(motor_plan, 44 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

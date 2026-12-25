@@ -1,0 +1,20 @@
+partdown 3
+part "急停按钮" {
+  // 一按就切断所有电机的电，靠接线实现，不靠软件。
+  // rough: 重量是估计值。
+  bought
+  designation "22 mm 开孔自锁急停按钮，两组常闭触点"
+  color "#c8281e"
+  mass 40 g
+  sketch collar_plan on xy { collar = circle(d: 36 mm) }
+  collar = extrude(collar_plan, 3 mm)
+  color collar "#f2c230"
+  sketch neck_plan on xy(3 mm) { neck = circle(d: 22 mm) }
+  neck = extrude(neck_plan, 6 mm)
+  sketch head_plan on xy(9 mm) { head = circle(d: 32 mm) }
+  head = extrude(head_plan, 10 mm)
+  soft = fillet(edges(head.end, head.sides), 3 mm)
+  sketch body_plan on xy { body = circle(d: 22 mm) }
+  body = extrude(body_plan, 36 mm, down: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

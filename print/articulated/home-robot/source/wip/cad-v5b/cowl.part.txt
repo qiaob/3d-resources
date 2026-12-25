@@ -1,0 +1,83 @@
+partdown 3
+part "Upper cover" {
+  material "Flame-retardant ABS, UL 94 V-0" (density: 1170 kg/m3, modulus: 2.3 GPa, yield: 40 MPa)
+  color "#f5f0e6"
+  // rough: mass is a guess that includes wiring.
+  mass 1.6 kg
+  made by injection_mold
+  or made by print(process: "SLS"), material "PA12"
+  param width = 156 mm in 140..156 mm "Cover width"
+  param length = 288 mm in 270..288 mm "Cover length"
+  param top_z = 214 mm in 200..214 mm "Height of the cover's top"
+
+  // The main friendly shell.
+  sketch plan on xy(100.3 mm) { outline = rect(width, length, corner: 44 mm) }
+  shell_body = extrude(plan, top_z - 100.3 mm)
+  // Big soft top edge, smaller lower edge.
+  top_round = fillet(edges(shell_body.top, shell_body.sides), 20 mm)
+  low_round = fillet(edges(shell_body.bottom, shell_body.sides), 8 mm)
+  // Room for the mast drive, track motors and computer.
+  sketch room_plan on shell_body.bottom { room = rect(116 mm, 250 mm, corner: 30 mm) }
+  room = cut(room_plan, depth: 92 mm)
+  // Rooms for the two scanners' bodies.
+  sketch scan_plan on xy(108 mm) { bodies = repeat(rect(41 mm, 41 mm, corner: 6 mm), at: [[0, -112 mm], [28.5 mm, 112 mm]]) }
+  scanner_rooms = cut(scan_plan, depth: 20 mm)
+  // Slot in the roof for the top of the chain case.
+  sketch case_plan on xy(209.6 mm) { case = rect(18.4 mm, 82 mm, center: [0, 80 mm]) }
+  case_room = cut(case_plan, depth: 40 mm)
+  // The mast rises through this opening.
+  sketch mast_plan on shell_body.top { opening = rect(76 mm, 76 mm, corner: 7 mm) }
+  mast_opening = cut(mast_plan)
+  // Shallow rests where the folded hands park, 5 mm deep.
+  sketch rest_plan on xy(230 mm) { rests = rect(8 mm, 120 mm, center: [76.5 mm, -100 mm]) + rect(8 mm, 120 mm, center: [-76.5 mm, -100 mm]) }
+  hand_rests = cut(rest_plan, depth: 135 mm)
+  // Sockets for the basket's pegs, which grip by rubber rings.
+  basket_sockets = hole(shell_body.top, at: [[-38 mm, 100 mm], [38 mm, 100 mm]], d: 12.6 mm, depth: 9 mm)
+  // Dark window for the front depth sensor.
+  sketch face_plan on shell_body.front { window = slot(from: [-20 mm, 163 mm], to: [20 mm, 163 mm], width: 26 mm) }
+  face_window = cut(face_plan, depth: 2 mm)
+  color face_window.floor "#26282b"
+  // Two lenses read as eyes.
+  sketch eye_plan on face_window.floor { eyes = repeat(circle(d: 13 mm), at: [[-18 mm, 163 mm], [18 mm, 163 mm]]) }
+  eyes = extrude(eye_plan, 1.6 mm)
+  color eyes.end "#bfe6e0"
+  // Accent status light under the window.
+  sketch light_plan on shell_body.front { bar = slot(from: [-22 mm, 134 mm], to: [22 mm, 134 mm], width: 5 mm) }
+  status_light = cut(light_plan, depth: 1.2 mm)
+  color status_light.floor "#ef8a6f"
+
+  // Range sensors look sideways and back, so that it can map a room and not back into things.
+  sketch right_plan on shell_body.right { window = slot(from: [-18 mm, 126 mm], to: [18 mm, 126 mm], width: 13 mm) }
+  right_sensor = cut(right_plan, depth: 1.5 mm)
+  color right_sensor.floor "#26282b"
+  sketch left_plan on shell_body.left { window = slot(from: [-18 mm, 126 mm], to: [18 mm, 126 mm], width: 13 mm) }
+  left_sensor = cut(left_plan, depth: 1.5 mm)
+  color left_sensor.floor "#26282b"
+  sketch rear_plan on shell_body.back { window = slot(from: [-24 mm, 168 mm], to: [10 mm, 168 mm], width: 18 mm) }
+  rear_sensor = cut(rear_plan, depth: 1.5 mm)
+  color rear_sensor.floor "#26282b"
+
+  // Hole for the lift's hand crank, under a rubber plug.
+  sketch crank_plan on xz(-150 mm) { crank_way = circle(d: 10 mm, center: [28 mm, 163 mm]) }
+  crank_way = cut(crank_plan, both: true, depth: 60 mm)
+  // Slot that the front and rear scanners look out of. The two side walls between them carry the cover.
+  sketch slot_plan on xy(120.5 mm) { slot_front = rect(170 mm, 90 mm, center: [0, -105 mm]) + rect(170 mm, 90 mm, center: [0, 105 mm]) }
+  scanner_slot = cut(slot_plan, depth: 13 mm)
+  // Dark squares that the head and hand cameras can both see, to line up cameras and arms.
+  sketch target_plan on shell_body.top { squares = repeat(rect(9.6 mm, 9.6 mm), at: [[-15 mm, -78 mm], [5 mm, -78 mm], [-5 mm, -88 mm], [15 mm, -88 mm], [-15 mm, -98 mm], [5 mm, -98 mm]]) }
+  camera_target = cut(target_plan, depth: 0.4 mm)
+  color camera_target.floor "#26282b"
+  // Seat of the second stop button, sunk 5 mm so that a wall can't press it.
+  // why: with the arms up or out, nobody should have to reach past them to stop the robot. This one is low, at the back.
+  sketch low_stop_plan on shell_body.back { seat = circle(d: 36 mm, center: [0, 140 mm]) }
+  low_stop_seat = cut(low_stop_plan, depth: 5 mm)
+  // Spare sockets: one USB and one fused 24 V outlet.
+  sketch port_plan on shell_body.back { ports = repeat(rect(14 mm, 7 mm, corner: 1 mm), at: [[-27 mm, 134 mm], [27 mm, 134 mm]]) }
+  spare_ports = cut(port_plan, depth: 6 mm)
+  color spare_ports.floor "#26282b"
+  frame computer = place(origin: [0, -64 mm, 192.3 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame low_stop = place(origin: [0, length / 2 - 5 mm, 140 mm], z: [0, 1, 0], x: [1, 0, 0])
+  frame seal = place(origin: [0, 0, top_z], z: [0, 0, 1], x: [1, 0, 0])
+  frame basket = place(origin: [0, 111 mm, top_z + 0.4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

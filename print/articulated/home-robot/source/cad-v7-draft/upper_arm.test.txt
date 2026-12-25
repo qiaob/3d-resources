@@ -1,0 +1,53 @@
+{
+ "title": "上臂侧板 伸平提 0.5 kg",
+ "format": "5.159",
+ "target": 2,
+ "maxDeflection": "2 mm",
+ "body": "plate_out_r",
+ "inputs": [
+  "(fore_r.mass + roll_servo_r.mass + 2 * roll_bearings_r[0].mass + tube_r.mass + tube_plug_r.mass + roll_ring_r.mass + fork_r.mass + wrist_servo_r.mass + pinion_r.mass + wrist_wheel_r.mass + gear_cover_r.mass + cradle_r.mass + turn_servo_r.mass + hand_flange_r.mass + palm_r.mass + grip_drive_r.mass + thumb_r.mass + 2 * fingers_r[0].mass + camera_r.mass + 0.5 kg) * gravity",
+  "plate_out_r.length"
+ ],
+ "partMaterial": "6061-T6",
+ "madeFor": {
+  "loads": "source=dgkn1b52166136261;axis=z;parts=14zrz,2,0 16ipt,1,0 1t0rn,1,0 20m8c,4,2 29sjb,2,0 2q5rn,4,0 2znop,2,0 4v8hu,2,0 63a54,1,0 65xwp,2,0 68wia,1,0 6gcxo,1,0 7n5jg,4,0 7w3wf,2,0 8fj32,4,0 8hbzn,2,0 agca4,1,0 b126v,2,0 bzx5b,1,0 c7i6f,6,0 ctlwl,2,0 cx4t2,2,1 da2rq,6,0 datzm,1,0 ddow4,2,0 eo9lx,1,0 fh292,1,0 fhec9,2,0 fmy1b,2,0 gib4f,2,0 jui1l,2,0 kp6z4,1,0 l6385,2,0 lb1tb,6,0 mc2u2,4,0 mqyj3,2,0 nzq8p,2,0 pcy9p,2,0 pd22g,2,0 pl2ht,2,1 q6rm1,2,0 qdov8,4,0 qp5eq,3,0 qpf90,2,0 qzto7,2,0 rfz6d,1,0 rnun5,2,0 stak5,2,0 svprk,2,0 swrvf,1,0 t1fwi,1,1 t3b50,1,0 t515c,1,0 tcm8w,2,0 te93p,4,0 tsfbr,1,0 uc9xs,4,0 uzcx9,1,0 vkyew,2,1 xhoy0,2,0 xibrx,4,0 xn93j,1,0 y2u18,1,0 yck89,2,0 z5oas,2,0 zaeei,1,0 zzkg4,2,0;20m8c:contact=26.3,28.3,26.3,26.3,26.3,26.3 -321,31,-320.9,-34.9,-259.1,31 -31,31,-31,-30.9,30.8,31;cx4t2:contact=26.3,28.3,26.3,28.3 -321,31,-38.5,31 -31,31,-31,31;pl2ht:contact=26.3,28.3,26.3,26.3 -321,31,-321,31 -31,31,-31,31;t1fwi:contact=26.3,28.3,26.3,28.3 -321,31,19.3,31 -31,31,-31,-12.6;vkyew:contact=26.3,28.3,26.3,28.3 -321,31,23.4,31 -31,31,-31,-26.1;cx4t2:material=6061-T6;pl2ht:material=PA12;(fore_r.mass + roll_servo_r.mass + 2 * roll_bearings_r[0].mass + tube_r.mass + tube_plug_r.mass + roll_ring_r.mass + fork_r.mass + wrist_servo_r.mass + pinion_r.mass + wrist_wheel_r.mass + gear_cover_r.mass + cradle_r.mass + turn_servo_r.mass + hand_flange_r.mass + palm_r.mass + grip_drive_r.mass + thumb_r.mass + 2 * fingers_r[0].mass + camera_r.mass + 0.5 kg) * gravity @ fore_r.mass:g1:73.61861 roll_servo_r.mass:g1:55 roll_bearings_r[0].mass:g1:26 tube_r.mass:g1:37.81718 tube_plug_r.mass:g1:11.18722 roll_ring_r.mass:g1:13.99789 fork_r.mass:g1:52.32163 wrist_servo_r.mass:g1:75 pinion_r.mass:g1:17.12861 wrist_wheel_r.mass:g1:20.86019 gear_cover_r.mass:g1:8.793519 cradle_r.mass:g1:15.80771 turn_servo_r.mass:g1:55 hand_flange_r.mass:g1:10.67489 palm_r.mass:g1:41.74176 grip_drive_r.mass:g1:116 thumb_r.mass:g1:26.17707 fingers_r[0].mass:g1:11.87805 camera_r.mass:g1:28 @ (((fore_r.mass+roll_servo_r.mass+2*roll_bearings_r[0].mass+tube_r.mass+tube_plug_r.mass+roll_ring_r.mass+fork_r.mass+wrist_servo_r.mass+pinion_r.mass+wrist_wheel_r.mass+gear_cover_r.mass+cradle_r.mass+turn_servo_r.mass+hand_flange_r.mass+palm_r.mass+grip_drive_r.mass+thumb_r.mass+2*fingers_r[0].mass+camera_r.mass+500)*9806.65)/1000000)=12.11006;plate_out_r.length @ plate_out_r.length:mm1:290 @ plate_out_r.length=290;20m8c:layout=13000,204.9,-119.8,-85.3,67.1,2,352,62;pl2ht:layout=50100,150.1,-128.2,-83.2,67.7,2,352,62;14zrz:layout=18100,215.1,-146.6,-213.9,102.3,2,352,62;da2rq:layout=10800,291.2,-181.8,-295.9,-8.3,2,352,62;8fj32:layout=7050,230.7,-153.4,-240.8,67.5,2,352,62;nzq8p:layout=9180,251.1,-167.3,-268.5,30,2,352,62;gib4f:layout=1540,226.8,-150.7,-235.4,74.7,2,352,62;xhoy0:layout=4420,238.6,-159.1,-252.2,52,2,352,62;zzkg4:layout=15800,302.4,-185.6,-328.9,-48.8,2,352,62;yck89:layout=1350,302.5,-219.9,-320.8,-46.8,2,352,62;29sjb:layout=4990,318.7,-224.5,-338.4,-69.7,2,352,62;q6rm1:layout=8690,313.2,-225.5,-331.9,-61.9,2,352,62;jui1l:layout=3790,319,-194.4,-346.3,-74.8,2,352,62;qzto7:layout=2310,319.3,-206.9,-348,-97.2,2,352,62;svprk:layout=6200,319.8,-206.1,-353.7,-124.2,2,352,62;2znop:layout=5370,319.6,-204.6,-352.3,-116.4,2,352,62;lb1tb:layout=4820,322,-213.9,-368.3,-162.3,2,352,62;pcy9p:layout=2090,321.7,-217.5,-388.5,-111.8,2,352,62;making=iyvxux;weighed=mf4ueh,m9rfv 1t821vm,fswj53 nf0u7i,1o5yncp sijzeh,3xya6z 1q36ccr,3xya6z qiaz6c,m9rfv amgxsa,m9rfv vqemab,3xya6z pdzdun,3xya6z dvbw8f,m9rfv tzpnen,m9rfv 311gmb,3xya6z b2l7xm,m9rfv h203fz,3xya6z 6ke4rp,fswj53 1saztmv,3xya6z;#=dedbbc",
+  "touches": "0=1;0:cx4t2=1;0:20m8c=0.9;0:pl2ht=0.9;1=0.91;1:20m8c=0.91;1:pl2ht=0.91",
+  "strength": "formed=;settings=1o5yncp;layers=",
+  "answer": "source=dgkn1b52166136261;axis=z;solid=870269387;strength=3673184331;up=[0,-0.259,0.966];asked=2977013179;seconds=5",
+  "edges": "jgy1oj=x 27.3~27.3 26.3~28.3 middle min:26.3 max:28.3,y -625~-625 -308.2~-271.8 near min:-308.2 min:-308.2,z 0~0 -16.06~16.06 middle min0:-2.2 max0:2.2|plate hole [1,0,0] from [26.3,-308.2,-2.2] to [28.3,-303.8,2.2] 0t7z-7muu-143-6wov-jf63-@0vj2"
+ },
+ "partBox": [
+  [26.3,-320.99,-31],
+  [28.3,31,31]
+ ],
+ "partUp": [0,-0.259,0.966],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "抬肩电机螺丝",
+   "faces": [
+    "plate hole [1,0,0] from [26.3,-18.2,-2.2] to [28.3,-13.8,2.2] 0t7z-taut-143-j0bz-wk5s-@fwa3",
+    "plate hole [1,0,0] from [26.3,-10.2,-16.06] to [28.3,-5.8,-11.66] 0t7z-04ow-143-ysnp-yih5-@hoxi",
+    "plate hole [1,0,0] from [26.3,5.8,-16.06] to [28.3,10.2,-11.66] 0t7z-zgl1-143-6i7s-wk5s-@4cr9",
+    "plate hole [1,0,0] from [26.3,13.8,-2.2] to [28.3,18.2,2.2] 0t7z-sljj-143-j0bz-ysnp-@yygr",
+    "plate hole [1,0,0] from [26.3,5.8,11.66] to [28.3,10.2,16.06] 0t7z-dpfy-143-6i7s-hred-@18lw",
+    "plate hole [1,0,0] from [26.3,-10.2,11.66] to [28.3,-5.8,16.06] 0t7z-1czp-143-pdk2-j0bz-@5g7o"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "小臂、手和 0.5 kg，乘 1.5",
+   "faces": [
+    "plate hole [1,0,0] from [26.3,-308.2,-2.2] to [28.3,-303.8,2.2] 0t7z-7muu-143-6wov-jf63-@0vj2",
+    "plate hole [1,0,0] from [26.3,-300.2,-16.06] to [28.3,-295.8,-11.66] 0t7z-rx3n-143-t53d-6wov-@89xj",
+    "plate hole [1,0,0] from [26.3,-284.2,-16.06] to [28.3,-279.8,-11.66] 0t7z-o2ie-143-xq0b-6wov-@qu4w",
+    "plate hole [1,0,0] from [26.3,-276.2,-2.2] to [28.3,-271.8,2.2] 0t7z-iuv4-143-22br-9dr2-@zcrs",
+    "plate hole [1,0,0] from [26.3,-284.2,11.66] to [28.3,-279.8,16.06] 0t7z-5cdb-143-xq0b-un7w-@0uav",
+    "plate hole [1,0,0] from [26.3,-300.2,11.66] to [28.3,-295.8,16.06] 0t7z-h1cg-143-6wov-t53d-@i2at"
+   ],
+   "through": ["27.3 mm","-625 mm",0],
+   "force": [0,0,"-19.3 N"]
+  }
+ ]
+}

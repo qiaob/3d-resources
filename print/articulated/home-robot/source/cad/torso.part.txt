@@ -1,0 +1,37 @@
+partdown 3
+part "Torso" {
+  // rough: mass is a guess that includes the waist motor and the arm drives.
+  color "#f5f0e6"
+  mass 1.1 kg
+  made by injection_mold
+  or made by print(process: "SLS")
+  // Compact chest with one shoulder at each side.
+  sketch plan on xy(4 mm) { outline = rect(156 mm, 152 mm, center: [0, -16 mm], corner: 34 mm) }
+  chest = extrude(plan, 42 mm)
+  soft_top = fillet(edges(chest.top, chest.sides), 9 mm)
+  soft_low = fillet(edges(chest.bottom, chest.sides), 6 mm)
+  // Shoulder stubs carry the arm drums.
+  sketch stub_plan on yz { stub = circle(d: 40 mm, center: [-60 mm, 27 mm]) }
+  stubs = extrude(stub_plan, 163.2 mm, both: true)
+  // Waist shaft turns in the top of the mast.
+  sketch shaft_plan on xy(-25 mm) { shaft = circle(d: 34 mm) }
+  shaft = extrude(shaft_plan, 32 mm)
+  trip_pins = hole(chest.bottom, at: [[-40 mm, 0], [40 mm, 0], [0, 76 mm]], d: 4.4 mm, depth: 12 mm)
+  // Depth cameras look ahead and behind, over whatever the arms are doing.
+  sketch front_plan on chest.front { window = slot(from: [-20 mm, 25 mm], to: [20 mm, 25 mm], width: 16 mm) }
+  chest_camera = cut(front_plan, depth: 1.5 mm)
+  color chest_camera.floor "#26282b"
+  sketch rear_plan on chest.back { window = slot(from: [-20 mm, 25 mm], to: [20 mm, 25 mm], width: 16 mm) }
+  back_camera = cut(rear_plan, depth: 1.5 mm)
+  color back_camera.floor "#26282b"
+  // Small camera that looks down into the basket.
+  sketch basket_view_plan on chest.back { lens = circle(d: 7 mm, center: [0, 11.5 mm]) }
+  basket_camera = cut(basket_view_plan, depth: 1 mm)
+  color basket_camera.floor "#4a6a78"
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame trip = place(origin: [0, 0, 2.6 mm], z: [0, 0, -1], x: [1, 0, 0])
+  frame stop_button = place(origin: [46 mm, 24 mm, 46 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame neck = place(origin: [0, 42 mm, 2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame shoulder_right = place(origin: [99 mm, -60 mm, 27 mm], z: [-1, 0, 0], x: [0, -1, 0])
+  frame shoulder_left = place(origin: [-99 mm, -60 mm, 27 mm], z: [-1, 0, 0], x: [0, -1, 0])
+}

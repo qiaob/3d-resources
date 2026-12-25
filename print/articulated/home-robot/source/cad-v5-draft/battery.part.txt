@@ -1,0 +1,15 @@
+partdown 3
+part "Battery pack" {
+  // why: one pack in place of two. Two packs side by side can feed a fault in each other, and there is no room for two that come out by hand.
+  // why: it is charged outside the robot, on its own charger. It slides out at the front with the bumper, and the robot is dead without it.
+  // why: the pack's own board cuts off at too much current, too low voltage, below 0 C when charging, and at 60 C. A separate 70 C thermal cut-out sits in the coil circuit of the main relay, so that heat stops the robot even if that board fails.
+  // rough: stand-in block; size from six 21.6 x 70.2 mm cells in two rows of three, plus board and walls. Mass is a sum of 70 g cells and a guess for the box.
+  color "#5b8f8a"
+  bought
+  designation "6S1P 21700 lithium pack, 22 V, 4.5 Ah, about 97 Wh, cells rated 30 A or more, protection board, 20 A fuse, flame-retardant box 69 x 46 x 86 mm"
+  mass 0.6 kg
+  sketch plan on xy { outline = rect(69 mm, 86 mm, corner: 6 mm) }
+  pack = extrude(plan, 46 mm)
+  soft = fillet(edges(pack.top, pack.sides), 3 mm)
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,52 @@
+partdown 3
+part "Lower hull" {
+  material "Flame-retardant ABS, UL 94 V-0" (density: 1170 kg/m3, modulus: 2.3 GPa, yield: 40 MPa)
+  color "#d8d2c6"
+  made by injection_mold
+  or made by print(process: "SLS"), material "PA12"
+  // why: only the flame-retardant plastic belongs round the battery. A plain nylon print is for trying the shape.
+  param width = 124 mm in 118..124 mm "Hull width"
+  param length = 272 mm in 260..272 mm "Hull length"
+  param clearance = 30 mm in 28..30 mm "Ground clearance"
+
+  // The tub between the tracks holds the battery low down.
+  sketch tub_plan on xy(clearance) { outline = rect(width, length, corner: 14 mm) }
+  tub = extrude(tub_plan, 100 mm - clearance)
+  // A rounded keel slides over door sills.
+  keel_round = fillet(edges(tub.bottom, tub.sides), 3 mm)
+  // Open at the top, where the upper cover closes it.
+  hollow = shell(open: tub.top, wall: 3 mm)
+  // Four inner cliff sensors look down at the floor. Four more sit at the outer corners, under the fender.
+  sketch cliff_plan on xy(clearance + 1 mm) { spots = repeat(circle(d: 10 mm), at: [[-26 mm, -122 mm], [26 mm, -122 mm], [-26 mm, 122 mm], [26 mm, 122 mm]]) }
+  cliff_sensors = cut(cliff_plan, depth: 2 mm)
+  color cliff_sensors.start "#26282b"
+  // A raised seat carries the foot of the mast.
+  sketch seat_plan on xy(clearance + 1 mm) { seat = rect(78 mm, 78 mm, corner: 8 mm) }
+  mast_seat = extrude(seat_plan, 5 mm)
+  // Water that runs down inside the mast is meant to leave here, and spills in the hull through four small drains.
+  sketch drain_plan on xy(clearance + 7 mm) { drains = circle(d: 14 mm) + repeat(circle(d: 6 mm), at: [[-51 mm, -41 mm], [51 mm, -41 mm], [-51 mm, 41 mm], [51 mm, 41 mm]]) }
+  drains = cut(drain_plan, depth: 10 mm)
+  // Two rails that the battery slides on, 3 mm above any water on the floor.
+  sketch rail_plan on xy(clearance + 2.5 mm) { rails = repeat(rect(6 mm, 84 mm), at: [[-26 mm, -90 mm], [26 mm, -90 mm]]) }
+  rails = extrude(rail_plan, 4 mm)
+  // Opening for the battery door.
+  sketch door_plan on xz(140 mm) { opening = rect(84 mm, 62 mm, center: [0, 65 mm], corner: 3 mm) }
+  battery_opening = cut(door_plan, depth: 10 mm)
+  // Arms that the track guards hang from.
+  sketch arm_plan on yz(50 mm) { arm = slot(from: [-134.5 mm, 70 mm], to: [-157 mm, 70 mm], width: 6 mm) - circle(d: 3.4 mm, center: [-157 mm, 70 mm]) }
+  guard_arm = extrude(arm_plan, 8 mm, both: true)
+  guard_arm_left = mirror(guard_arm, across: yz)
+  guard_arms_rear = mirror(guard_arm + guard_arm_left, across: xz)
+
+  frame bumper_front = place(origin: [0, -137 mm, 85 mm], z: [0, -1, 0], x: [1, 0, 0])
+  frame bumper_rear = place(origin: [0, 137 mm, 85 mm], z: [0, 1, 0], x: [-1, 0, 0])
+  frame guard_front = place(origin: [0, -157 mm, 70 mm], z: [-1, 0, 0], x: [0, 0, -1])
+  frame guard_rear = place(origin: [0, 157 mm, 70 mm], z: [1, 0, 0], x: [0, 0, -1])
+  // why: the rear scanner stands beside the chain case, which hides a narrow wedge to the rear left from it. The left range sensor and the back camera look there.
+  // rough: the brackets are left out.
+  frame scanner_front = place(origin: [0, -112 mm, 86 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame scanner_rear = place(origin: [28.5 mm, 112 mm, 86 mm], z: [0, 0, 1], x: [-1, 0, 0])
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame mast_foot = place(origin: [0, 0, clearance + 6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame battery = place(origin: [0, -89 mm, clearance + 6.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

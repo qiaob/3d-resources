@@ -1,0 +1,30 @@
+partdown 3
+part "Basket, rear half" {
+  // Slides back like a drawer, 72 mm, to make room for a book or a shoe.
+  // why: a shallow basket is the usual way to use it: about 125 x 170 mm inside and 78 mm deep. In simulation a basket 70 mm deep gave back 43 of 46 things in 14 s, and one 140 mm deep 33 of 50 in 24 s. Carry three things at a time.
+  material "Polypropylene" (density: 905 kg/m3, modulus: 1.4 GPa, yield: 30 MPa)
+  color "#d9e6e1"
+  made by injection_mold
+  or made by print(walls: 3, infill: 20), material "PETG"
+  let wall = 1.6 mm
+  sketch wall_plan on xy { sides = rect(141 mm, 104 mm, center: [0, 7 mm]) - rect(137.8 mm, 112 mm, center: [0, 1.4 mm]) }
+  walls = extrude(wall_plan, 82 mm)
+  sketch floor_plan on xy { floor = rect(141 mm, 104 mm, center: [0, 7 mm]) }
+  floor = extrude(floor_plan, wall)
+  // Lips over the front half, so that both halves lift as one.
+  sketch lip_plan on xy(82.3 mm) { lips = rect(141 mm, 104 mm, center: [0, 7 mm]) - rect(134.2 mm, 130 mm) }
+  lips = extrude(lip_plan, 1.6 mm)
+  sketch lip_wall_plan on xy(81 mm) { riser = rect(141 mm, 104 mm, center: [0, 7 mm]) - rect(137.8 mm, 130 mm) }
+  riser = extrude(lip_wall_plan, 2.9 mm)
+  // Windows that the wall's buttons click into, down and up.
+  sketch window_plan on yz { windows = rect(9 mm, 6 mm, center: [-5 mm, 10.9 mm]) + rect(9 mm, 6 mm, center: [-5 mm, 72.9 mm]) }
+  windows = cut(window_plan, both: true, depth: 200 mm)
+  // Hand slot, in line with the one in the wall when the wall is down.
+  sketch hand_plan on yz { hand_slot = rect(34 mm, 25 mm, center: [-21 mm, 48.9 mm]) }
+  hand_slots = cut(hand_plan, both: true, depth: 200 mm)
+  // The front half's pegs pass through here.
+  sketch slot_plan on xy { slots = repeat(rect(13.4 mm, 44 mm), at: [[-38 mm, -26 mm], [38 mm, -26 mm]]) }
+  slots = cut(slot_plan, both: true, depth: 5 mm)
+  frame slide = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame ring = place(origin: [0, 0, 4.4 mm], z: [0, 0, 1], x: [-1, 0, 0])
+}

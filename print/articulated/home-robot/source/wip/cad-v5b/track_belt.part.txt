@@ -1,0 +1,20 @@
+partdown 3
+part "Track belt" {
+  material "Rubber" (density: 1150 kg/m3)
+  color "#2f3133"
+  made by mold
+  or made by print, material "TPU"
+  param side: count = 1 in -1..1
+  // Belt with grip lugs all the way round.
+  sketch belt_plan on yz(side * 99 mm) {
+    outside = slot(from: [-108 mm, 45 mm], to: [108 mm, 45 mm], width: 84 mm)
+    inside = slot(from: [-108 mm, 45 mm], to: [108 mm, 45 mm], width: 75.4 mm)
+    low_lugs = repeat(rect(8 mm, 5 mm, center: [0, 2.5 mm]), at: row(from: [-98 mm, 0], to: [98 mm, 0], count: 15))
+    high_lugs = repeat(rect(8 mm, 5 mm, center: [0, 87.5 mm]), at: row(from: [-98 mm, 0], to: [98 mm, 0], count: 15))
+    front_lugs = move(spin(turn(rect(5 mm, 8 mm, center: [-42.5 mm, 0]), -67.5 deg), count: 7, step: 22.5 deg), by: [-108 mm, 45 mm])
+    rear_lugs = move(spin(turn(rect(5 mm, 8 mm, center: [42.5 mm, 0]), -67.5 deg), count: 7, step: 22.5 deg), by: [108 mm, 45 mm])
+    belt = outside + low_lugs + high_lugs + front_lugs + rear_lugs - inside
+  }
+  belt = extrude(belt_plan, 32 mm, both: true)
+  frame rail = place(origin: [0, 0, 0], z: [side, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,20 @@
+partdown 3
+part "弯腕大齿轮" {
+  // 48 齿，和手腕架拧成一体。
+  material "7075-T6"
+  color "#c3c7ca"
+  made by machine
+  sketch plan on xy {
+    wheel = gear(48, module: 1 mm, backlash: 0.1 mm, turn: 3.75 deg)
+    windows = repeat(circle(d: 9 mm), at: ring(center: [0, 0], d: 30 mm, count: 6, start: 30 deg))
+    outline = wheel - windows
+  }
+  wheel = extrude(plan, 5 mm)
+  // 轴穿过耳朵上的轴承，顶住手腕架。
+  sketch boss_plan on wheel.bottom { boss = circle(d: 11 mm) }
+  boss = extrude(boss_plan, 2.9 mm)
+  sketch shaft_plan on xy(-2.9 mm) { shaft = circle(d: 8 mm) }
+  shaft = extrude(shaft_plan, 5.8 mm, down: true)
+  bolt = hole(wheel.top, at: [0, 0], d: 3.4 mm)
+  frame pivot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

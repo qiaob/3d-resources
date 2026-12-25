@@ -1,0 +1,15 @@
+partdown 3
+part "Chain case" {
+  // why: a closed steel case, so that no finger that comes in through the scanner slot can reach the chain or its wheel. It opens only with a tool.
+  material "Steel S235" (density: 7850 kg/m3, modulus: 210 GPa, yield: 235 MPa)
+  color "#9aa0a4"
+  made by laser then bend
+  or made by print(process: "SLS"), material "PA12"
+  sketch plan on yz { case = polygon([[38.5 mm, 46 mm], [76 mm, 46 mm], [82 mm, 63 mm], [120 mm, 63 mm], [120 mm, 209 mm], [41 mm, 209 mm], [41 mm, 80 mm], [38.5 mm, 80 mm]]) }
+  case = extrude(plan, 17 mm, both: true)
+  sketch room_plan on yz { room = polygon([[37 mm, 47 mm], [75 mm, 47 mm], [81 mm, 64 mm], [119 mm, 64 mm], [119 mm, 208 mm], [42 mm, 208 mm], [42 mm, 79 mm], [37 mm, 79 mm]]) }
+  room = cut(room_plan, both: true, depth: 15 mm)
+  sketch shaft_plan on yz { shaft = circle(d: 11 mm, center: [60 mm, 58 mm]) }
+  shaft_holes = cut(shaft_plan, both: true, depth: 30 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

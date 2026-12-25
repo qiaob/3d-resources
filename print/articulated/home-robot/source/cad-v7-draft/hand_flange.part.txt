@@ -1,0 +1,15 @@
+partdown 3
+part "手掌接盘" {
+  // 把转手舵机的输出盘和手掌背面拧在一起。
+  material "6061-T6"
+  color "#c3c7ca"
+  made by turn then drill
+  sketch plan on xy { disc = circle(d: 34 mm) }
+  disc = extrude(plan, 5.5 mm)
+  sketch dish_plan on disc.top { dish = circle(d: 20 mm) }
+  dish = cut(dish_plan, depth: 2.5 mm)
+  horn_screws = hole(disc.bottom, at: ring(center: [0, 0], d: 14 mm, count: 4), d: 3.2 mm)
+  palm_screws = hole(disc.top, at: ring(center: [0, 0], d: 27 mm, count: 4, start: 45 deg), d: 3.2 mm)
+  frame turn = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame palm = place(origin: [0, 0, 5.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

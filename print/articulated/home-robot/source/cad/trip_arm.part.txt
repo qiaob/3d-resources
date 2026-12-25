@@ -1,0 +1,18 @@
+partdown 3
+part "Arm trip plate" {
+  // why: a finger between closing stages is meant to meet this sprung plate first. It moves 7 mm, and should stop
+  // and reverse that drive. The control may ignore it only over the last 7 mm, once the plate is already down.
+  material "ABS"
+  color "#ef8a6f"
+  made by injection_mold
+  or made by print(walls: 3, infill: 30)
+  param wide = 36 mm in 28..36 mm "Width of the arm's outer tube"
+  param pin_z = 0 mm in 0..14 mm "Height of the guide pins"
+  // Plate at the end of the arm, with room for the last tube.
+  sketch plan on xz { outline = rect(wide, wide + 4 mm, corner: 5 mm) - rect(wide - 10.4 mm, wide - 6.4 mm, corner: 1 mm) }
+  plate = extrude(plan, 2 mm, down: true)
+  // Guide pins, with a switch and a light spring behind them.
+  sketch pin_plan on xz(-2 mm) { pins = repeat(circle(d: 3 mm), at: [[-wide / 2 + 3 mm, pin_z], [wide / 2 - 3 mm, pin_z]]) }
+  pins = extrude(pin_plan, 12 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

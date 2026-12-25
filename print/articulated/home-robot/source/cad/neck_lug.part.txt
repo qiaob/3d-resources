@@ -1,0 +1,19 @@
+partdown 3
+part "Neck hinge" {
+  material "6061-T6"
+  color "#c3c7ca"
+  made by machine
+  or made by print, material "PETG"
+  // Bolts to the back of the torso, behind the shoulders.
+  sketch base_plan on xy(44 mm) { base = rect(40 mm, 26 mm, corner: 3 mm) }
+  base = extrude(base_plan, 5 mm)
+  // Ears for the neck.
+  sketch ear_plan on yz { ear = slot(from: [0, 46 mm], to: [0, 61 mm], width: 16 mm) & rect(20 mm, 30 mm, center: [0, 59 mm]) }
+  ears = extrude(ear_plan, 37 mm, both: true)
+  sketch gap_plan on yz { gap = rect(40 mm, 40 mm, center: [0, 69 mm]) }
+  gap = cut(gap_plan, both: true, depth: 27 mm)
+  sketch pin_plan on yz { pin = circle(d: 8.4 mm, center: [0, 61 mm]) }
+  pin_hole = cut(pin_plan, both: true, depth: 60 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame hinge = place(origin: [0, 0, 61 mm], z: [-1, 0, 0], x: [0, -1, 0])
+}

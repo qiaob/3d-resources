@@ -1,0 +1,15 @@
+partdown 3
+part "导轨滑块 MGN9H" {
+  // rough: 外形简化，重量约 26 g 是估计值。
+  bought
+  designation "MGN9H 加长滑块"
+  color "#8f969b"
+  mass 26 g
+  sketch section on xy {
+    block = rect(20 mm, 8 mm, center: [0, -34 mm], corner: 1 mm)
+    groove = rect(9.4 mm, 4.7 mm, center: [0, -32.2 mm])
+    outline = block - groove
+  }
+  block = extrude(section, 39.9 mm, both: true)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

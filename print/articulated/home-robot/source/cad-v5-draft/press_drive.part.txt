@@ -1,0 +1,20 @@
+partdown 3
+part "Leg press drive" {
+  // Motor, thrust bearing and screw that press one leg down.
+  // why: a Tr8 x 1.5 screw climbs so gently that a load should not turn it back: the foot is meant to stay down with no power. Test that with shaking, too.
+  // why: 130 N at the foot of a corner leg needs 24 N m, about 860 N on the screw and 0.6 N m from the motor, worked out by hand with 0.12 friction. The gearbox's maker allows 0.78 N m for short times. Straight ahead, 130 N needs 32.5 N m and 0.82 N m, just over that.
+  bought
+  designation "24 V gearmotor 25 mm x 52 mm, 47:1, 220 rpm, 1.5 N·m stalled (Pololu 25D HP class), with 54 mm of Tr8x1.5 screw and a 16 mm thrust bearing"
+  color "#26282b"
+  mass 135 g
+  sketch motor_plan on xy(-32 mm) { motor = circle(d: 25 mm) }
+  motor = extrude(motor_plan, 52 mm)
+  sketch bearing_plan on xy(20 mm) { bearing = circle(d: 18 mm) }
+  bearing = extrude(bearing_plan, 8 mm)
+  color bearing "#9aa0a4"
+  sketch screw_plan on xy(28 mm) { screw = circle(d: 8 mm) }
+  screw = extrude(screw_plan, 54 mm)
+  color screw "#c3c7ca"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame nut = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

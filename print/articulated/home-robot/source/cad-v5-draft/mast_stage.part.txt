@@ -1,0 +1,29 @@
+partdown 3
+part "Mast stage" {
+  // why: the gap between two tubes is half a millimetre, so no rope or belt can run between them. A chain that can only bend one way pushes the innermost tube up from below, and each tube picks up the next at its stop.
+  // rough: the stops are left out, and the tubes are drawn moving together. In truth the thinnest one rises first.
+  material "6061-T6"
+  color "#c3c7ca"
+  made by form then saw as "Extruded tube"
+  or made by machine
+  param size = 72 mm in 40..72 mm "Outside width"
+  param length = 182 mm in 150..182 mm "Tube length"
+  let wall = 1.5 mm
+  // Square tube that nests in the next larger one.
+  sketch plan on xy { ring = rect(size, size, corner: 5 mm) - rect(size - 2 * wall, size - 2 * wall, corner: 3.5 mm) }
+  tube_wall = extrude(plan, length)
+  // Glide pads: small springs push slim wedges in so that no play is left, and the wedge angle keeps loads from pushing them back.
+  // rough: the wedges are left out. 0.1 mm of play here would let the hand drop by several centimetres, so build one sliding pair and test it first.
+  // why: without them each stage could lean about a degree, and eight stages add up.
+  sketch head_pad_plan on xy(length - 10 mm) { ring = rect(size - 2 mm, size - 2 mm, corner: 4 mm) - rect(size - 2 * wall - 0.8 mm, size - 2 * wall - 0.8 mm, corner: 3.1 mm) }
+  head_pads = extrude(head_pad_plan, 10 mm)
+  color head_pads "#2f3133"
+  sketch foot_pad_plan on xy { ring = rect(size + 0.8 mm, size + 0.8 mm, corner: 5.4 mm) - rect(size - 2 mm, size - 2 mm, corner: 4 mm) }
+  foot_pads = extrude(foot_pad_plan, 10 mm)
+  color foot_pads "#2f3133"
+  // The chain comes in from behind through this slot.
+  sketch slot_plan on xz(-size / 2 - 2 mm) { slot = rect(14 mm, 80 mm) }
+  chain_slot = cut(slot_plan, both: true, depth: 24 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame head = place(origin: [0, 0, length], z: [0, 0, 1], x: [1, 0, 0])
+}

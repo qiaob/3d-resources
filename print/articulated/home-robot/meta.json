@@ -1,0 +1,22 @@
+{
+  "name": "家庭小机器人 Home Robot",
+  "summary": "收纳用的双臂履带机器人设计稿，升降柱可升高约 1.1 米，附零件清单、房间整理演示代码和模拟测试结果",
+  "platforms": ["FDM 打印"],
+  "styles": ["硬表面"],
+  "themes": ["机械", "科幻", "日常"],
+  "status": "草稿，未实物打印，安全问题未解决",
+  "license": "MIT",
+  "cover": "preview/thumbs/home-robot-arms-out.jpg",
+  "backdrop": "#b9c9cc",
+  "specs": {
+    "尺寸": "收起 25.2 × 33.7 × 29.8 厘米",
+    "重量": "约 20.3 千克（其中不少是估计）",
+    "手臂": "两条，可伸 59 到 118 厘米，三指手",
+    "打印件": "22 种 STL，其中 3 种只有外形",
+    "测试": "只做过计算和模拟"
+  },
+  "models": [
+    { "id": "home-robot", "name": "家庭小机器人（收起）", "file": "preview/home-robot-stowed.glb", "note": "设计稿预览，不能直接照着做", "orbit": "-35deg 70deg 100%" },
+    { "id": "home-robot-arms-out", "name": "家庭小机器人（展开）", "file": "preview/home-robot-arms-out.glb", "note": "升降柱和手臂伸出的样子", "orbit": "-20deg 78deg 70%" }
+  ]
+}

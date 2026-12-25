@@ -1,0 +1,39 @@
+partdown 3
+part "Head" {
+  // rough: mass is a guess that includes screen and cameras.
+  // why: the Wi-Fi aerials sit in here, because plastic lets radio through and the head is clear of the metal mast and the batteries.
+  color "#f5f0e6"
+  mass 260 g
+  made by injection_mold
+  or made by print(process: "SLS")
+  // Slim tablet-like head.
+  sketch face_view on xz(-16.4 mm) { outline = rect(88 mm, 64 mm, center: [0, 42 mm], corner: 14 mm) }
+  case = extrude(face_view, 32.8 mm)
+  soft_front = fillet(edges(case.front, case.sides), 3 mm)
+  soft_back = fillet(edges(case.back, case.sides), 7 mm)
+  // Tab for the tilt pin.
+  sketch tab_plan on yz { tab = slot(from: [0, 0], to: [0, 14 mm], width: 12 mm) }
+  tab = extrude(tab_plan, 29 mm, both: true)
+  sketch pin_plan on yz { pin = circle(d: 6.4 mm) }
+  tilt_hole = cut(pin_plan, both: true, depth: 60 mm)
+  // Touch screen, 80 wide.
+  sketch screen_plan on case.front { screen = rect(80 mm, 37 mm, center: [0, 35 mm], corner: 5 mm) }
+  screen = cut(screen_plan, depth: 0.8 mm)
+  color screen.floor "#1f2a30"
+  // A simple face on the screen.
+  sketch smile_plan on screen.floor {
+    eye_a = slot(from: [-15 mm, 37 mm], to: [-15 mm, 43 mm], width: 6 mm)
+    eye_b = slot(from: [15 mm, 37 mm], to: [15 mm, 43 mm], width: 6 mm)
+    mouth = stroke([-7 mm, 28 mm], arc([7 mm, 28 mm], through: [0, 24.5 mm]), width: 2 mm)
+  }
+  screen_face = extrude(smile_plan, 0.3 mm)
+  color screen_face.end "#bfe6e0"
+  // Depth camera module, 71 x 14 x 11 mm, behind a dark strip. It sees depth from about 0.3 m; nearer than that the hand cameras take over.
+  sketch strip_plan on case.front { strip = slot(from: [-31 mm, 63.5 mm], to: [31 mm, 63.5 mm], width: 10 mm) }
+  camera_strip = cut(strip_plan, depth: 0.8 mm)
+  color camera_strip.floor "#26282b"
+  sketch lens_plan on camera_strip.floor { lenses = repeat(circle(d: 7 mm), at: [[-25 mm, 63.5 mm], [0, 63.5 mm], [25 mm, 63.5 mm]]) }
+  lenses = extrude(lens_plan, 1.4 mm)
+  color lenses.end "#4a6a78"
+  frame tilt = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+}

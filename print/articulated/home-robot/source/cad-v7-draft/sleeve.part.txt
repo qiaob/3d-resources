@@ -1,0 +1,19 @@
+partdown 3
+part "立柱护套" {
+  // 把导轨、滑块和升降管全包在里面，只留升降管从顶上出来。
+  // why: 后半截一直包到柱顶，前面的缝由跟着升降的挡板盖住，手指不容易伸到滑块旁边。
+  material "PA12"
+  color "#f4efe4"
+  made by print(process: "SLS")
+  or made by print(walls: 3, infill: 15), material "PETG"
+  param wall = 1.8 mm in 1.6..3 mm "壁厚"
+  sketch plan on xy(104 mm) { outline = rect(52 mm, 126 mm, center: [0, -21.5 mm], corner: 12 mm) - rect(52 mm - 2 * wall, 126 mm - 2 * wall, center: [0, -21.5 mm], corner: 12 mm - wall) }
+  skin = extrude(plan, 441 mm)
+  // 前半截只到 345 mm 高。
+  sketch front_plan on yz { front = rect(60 mm, 260 mm, center: [-66.2 mm, 475 mm]) }
+  front_cut = cut(front_plan, both: true, depth: 80 mm)
+  // 顶盖。
+  sketch cap_plan on xy(545 mm) { cap = rect(52 mm, 126 mm, center: [0, -21.5 mm], corner: 12 mm) & rect(60 mm, 100 mm, center: [0, 13.8 mm]) }
+  cap = extrude(cap_plan, 2 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

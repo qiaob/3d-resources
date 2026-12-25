@@ -1,0 +1,12 @@
+partdown 3
+part "升降同步带" {
+  bought
+  designation "GT2 闭口同步带，6 mm 宽，280 mm 长，中心距约 120 mm"
+  color "#2f3236"
+  mass 3 g
+  sketch plan on xy(25.5 mm) {
+    outline = slot(from: [0, -58 mm], to: [0, 62 mm], width: 15.5 mm) - slot(from: [0, -58 mm], to: [0, 62 mm], width: 12.9 mm)
+  }
+  belt = extrude(plan, 6 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

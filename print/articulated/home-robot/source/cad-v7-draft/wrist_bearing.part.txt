@@ -1,0 +1,10 @@
+partdown 3
+part "腕轴承 688" {
+  bought
+  designation "688ZZ，8 x 16 x 5 mm"
+  color "#aeb4b8"
+  mass 4 g
+  sketch plan on xy { ring = circle(d: 16 mm) - circle(d: 8 mm) }
+  ring = extrude(plan, 5 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

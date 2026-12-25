@@ -1,0 +1,29 @@
+partdown 3
+part "Leg joint" {
+  // why: one welded piece of shaft, plate and worm wheel. The shaft goes through the hollow end wheel of the track to the press inside.
+  material "1018 steel" (density: 7870 kg/m3, modulus: 205 GPa, yield: 370 MPa)
+  color "#9aa0a4"
+  made by machine then weld
+  or made by cast then machine
+  param side: count = 1 in -1..1
+  param end: count = 1 in -1..1
+  // Plate beside the belt. The hinge sits 20 mm further out and 17 mm lower or higher than the shaft, so that front and rear legs fold past each other.
+  sketch plate_plan on yz(-side * 14.7 mm) { plate = slot(from: [0, 0], to: [end * 20 mm, end * 17 mm], width: 28 mm) + circle(d: 46 mm, center: [end * 20 mm, end * 17 mm]) }
+  plate = extrude(plate_plan, 5.6 mm, both: true)
+  sketch shaft_plan on yz(-side * 40 mm) { shaft = circle(d: 18 mm, center: [end * 20 mm, end * 17 mm]) }
+  shaft = extrude(shaft_plan, 52 mm, both: true)
+  // Thicker foot of the shaft, inside the hollow wheel, with a round corner to the plate.
+  sketch collar_plan on yz(-side * 18.2 mm) { collar = circle(d: 38 mm, center: [end * 20 mm, end * 17 mm]) }
+  collar = extrude(collar_plan, 9 mm, both: true)
+  collar_round = fillet(edges(shaft, collar), 2.5 mm)
+  collar_foot = fillet(edges(collar.sides, plate, concave), 2.5 mm)
+  // Worm wheel that the leg swings round. It stays still, and the worm in the leg climbs round it.
+  // rough: teeth are left out: 18 teeth, module 1.25, 16 mm wide, cut in the steel itself.
+  sketch stem_plan on xy { stem = rect(13 mm, 17 mm, center: [-side * 6.5 mm, 0]) + circle(d: 24 mm) }
+  stem = extrude(stem_plan, 16 mm, both: true)
+  hinge_hole = hole(stem.top, at: [0, 0], d: 8.2 mm)
+  frame tilt = place(origin: [0, end * 20 mm, end * 17 mm], z: [end, 0, 0], x: [0, 0, 1])
+  frame lever = place(origin: [-side * 58.5 mm, end * 20 mm, end * 17 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame pin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame hinge = place(origin: [0, 0, 0], z: [0, 0, -side * end], x: [0, end, 0])
+}

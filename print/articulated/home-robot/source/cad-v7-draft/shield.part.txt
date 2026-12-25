@@ -1,0 +1,17 @@
+partdown 3
+part "升降挡板" {
+  // 装在肩横梁后面，跟着升降，盖住护套前面的长缝。
+  // why: 没有它，手指能伸进长缝，升降时会被夹到。
+  material "PA12"
+  color "#f4efe4"
+  made by print(process: "SLS")
+  or made by print(walls: 3, infill: 100), material "PETG"
+  sketch plan on xz(37.8 mm) { plate = rect(52 mm, 158 mm, center: [0, 471 mm], corner: [0, 0, 10 mm, 10 mm]) }
+  plate = extrude(plan, 2 mm)
+  sketch foot_plan on xy(392.2 mm) { foot = rect(44 mm, 12 mm, center: [0, -45.6 mm]) }
+  foot = extrude(foot_plan, 2.4 mm)
+  // 和升降管共用后面两颗 M5 螺丝。
+  foot_screws = hole(foot.top, at: [[12 mm, -46 mm], [-12 mm, -46 mm]], d: 5.3 mm)
+  bend = fillet(edges(foot.top, plate, concave), 4 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

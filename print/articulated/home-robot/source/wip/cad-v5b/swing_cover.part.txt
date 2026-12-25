@@ -1,0 +1,21 @@
+partdown 3
+part "Sideways drive cover" {
+  // Closes in the worm and its wheel under the arm. The release knob at the hinge comes through it.
+  // why: the worm pulls in whatever gets between it and the wheel.
+  material "PA12"
+  color "#f5f0e6"
+  made by print(process: "SLS")
+  or made by injection_mold, material "Polypropylene"
+  param side: count = 1 in -1..1
+  sketch wheel_plan on xy(-44.9 mm) { cup = circle(d: 39 mm) }
+  cup = extrude(wheel_plan, 17.4 mm)
+  sketch hood_plan on xz(-10.8 mm) { hood = circle(d: 15.6 mm, center: [side * 24.5 mm, -35 mm]) }
+  hood = extrude(hood_plan, 31.8 mm)
+  sketch wheel_room_plan on xy(-26.5 mm) { wheel_room = circle(d: 36.6 mm) }
+  wheel_room = cut(wheel_room_plan, depth: 17.2 mm)
+  sketch worm_room_plan on xz(6.6 mm) { worm_room = circle(d: 14.2 mm, center: [side * 24.5 mm, -35 mm]) }
+  worm_room = cut(worm_room_plan, both: true, depth: 32.8 mm)
+  sketch knob_plan on xy(-40 mm) { way = circle(d: 9.4 mm) }
+  knob_hole = cut(knob_plan, depth: 10 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

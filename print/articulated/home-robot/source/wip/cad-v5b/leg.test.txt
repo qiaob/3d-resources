@@ -1,0 +1,65 @@
+{
+ "title": "Test corner leg",
+ "format": "4.156",
+ "target": 2,
+ "maxDeflection": "2 mm",
+ "body": "knee_front_r",
+ "inputs": [
+  "leg_front_r.length"
+ ],
+ "partMaterial": "1018 steel",
+ "partBox": [
+  [
+   -66,
+   -14,
+   -14
+  ],
+  [
+   12,
+   43,
+   40
+  ]
+ ],
+ "partUp": [
+  0,
+  0.087,
+  0.996
+ ],
+ "down": [
+  0,
+  0,
+  -1
+ ],
+ "clamps": [
+  {
+   "name": "履带架",
+   "faces": [
+    "shaft convex [1,0,0] from [-66,12,9] to [-17.5,28,25] 0t7z-lpm3-314-@wft9"
+   ],
+   "between": {
+    "x": [
+     "-52 mm",
+     "-26 mm"
+    ]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "地面顶住支脚",
+   "faces": [
+    "hinge_hole hole [0,0,-1] from [-4.1,-4.1,-8] to [4.1,4.1,8] 0t7z-lpm3-314-@8n9f"
+   ],
+   "through": [
+    "163 mm",
+    "-163 mm",
+    0
+   ],
+   "force": [
+    0,
+    0,
+    "130 N"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+partdown 3
+part "关节支撑轴承 6805" {
+  bought
+  designation "6805-2RS，25 x 37 x 7 mm"
+  color "#8f969b"
+  mass 22 g
+  sketch plan on xy { ring = circle(d: 37 mm) - circle(d: 25 mm) }
+  ring = extrude(plan, 7 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 3
+part "Front ballast" {
+  // why: two steel bars, one on each side of the battery, low down. A steel wall also stands between the battery and everything else.
+  // why: steel sits next to a battery here, so paint it and put 1 mm of fibre sheet between them.
+  material "Steel S235" (density: 7850 kg/m3, modulus: 210 GPa, yield: 235 MPa)
+  color "#5b6166"
+  made by saw then drill
+  sketch plan on xy(36 mm) { bars = repeat(rect(20 mm, 78 mm, corner: 1 mm), at: [[-47 mm, -82 mm], [47 mm, -82 mm]]) }
+  bars = extrude(plan, 52 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

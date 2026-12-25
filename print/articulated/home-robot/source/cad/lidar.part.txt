@@ -1,0 +1,17 @@
+partdown 3
+part "Room scanner" {
+  // why: two of these, front and rear, look out through a slot all round just above the track cover. The drive is meant to slow when they see a person, on the robot itself, with no server needed.
+  // rough: stand-in for a bought 2D lidar. The height of its beam is a guess to check on the maker's drawing.
+  bought
+  designation "2D time-of-flight lidar, 38.6 x 38.6 x 33.5 mm, 12 m, 10 turns a second (LD19 class)"
+  color "#26282b"
+  mass 60 g
+  sketch base_plan on xy { base = rect(38.6 mm, 38.6 mm, corner: 6 mm) }
+  base = extrude(base_plan, 20 mm)
+  sketch turret_plan on xy(20 mm) { turret = circle(d: 34 mm) }
+  turret = extrude(turret_plan, 13.5 mm)
+  // Shelf that keeps spilt water off the boards below.
+  sketch shelf_plan on xy { shelf = rect(56 mm, 39 mm, corner: 4 mm) }
+  shelf = extrude(shelf_plan, 2 mm, down: true)
+  frame base_seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

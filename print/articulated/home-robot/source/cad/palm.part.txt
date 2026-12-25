@@ -1,0 +1,45 @@
+partdown 3
+part "Palm" {
+  // Shell of the hand. The finger drive slides in from the right side, and a cover closes it.
+  color "#f5f0e6"
+  material "PA12" 
+  made by print(process: "SLS")
+  or made by injection_mold, material "Polypropylene"
+  // why: a fixed current limiter in the motor supply sets the ceiling, whatever the software asks. Low step: 0.75 N m at the fingers, about 8 N a side on a cup. The pads ask for less, down to 0.8 N, for a paper cup.
+  // why: two more steps, 14 and 25 N a side, are for things known to be hard. A gate in the wiring opens them only when two controllers agree, the item is on a list that a person confirmed at the robot, the fingers are within 5 mm of the listed width, and going from 2 to 6 N moves them less than 0.3 mm once the pads' own squash is subtracted. A hardware timer drops it back after 10 s.
+  // why: a small controller board in here reads the pads 500 to 1000 times a second and corrects the grip itself, so only power and one data pair run down the arm.
+  sketch palm_plan on xz { palm = rect(56 mm, 50 mm, corner: 5 mm) }
+  palm = extrude(palm_plan, 50 mm)
+  soft = fillet(edges(palm.back, palm.sides), 3 mm)
+  // The cover takes the last 2 mm.
+  sketch side_plan on yz(29 mm) { side = rect(60 mm, 60 mm, center: [-24 mm, 0]) }
+  side_open = cut(side_plan, depth: 3 mm)
+  // Slot that the fingers and the thumb pivot in.
+  sketch slot_plan on palm.front { gap = rect(28 mm, 60 mm) }
+  finger_slot = cut(slot_plan, depth: 16 mm)
+  // Rooms for the motor, for the gears, and for the gears on the finger pivots.
+  sketch motor_plan on yz(26 mm) { motor_room = rect(25.4 mm, 45.8 mm, center: [-16.85 mm, 0]) }
+  motor_room = cut(motor_plan, depth: 51.8 mm)
+  sketch gear_plan on yz(26 mm) { gear_room = rect(30.8 mm, 44 mm, center: [-17.2 mm, 0]) }
+  gear_room = cut(gear_plan, depth: 16.2 mm)
+  sketch pivot_plan on yz(26 mm) { pivot_room = rect(18 mm, 40.4 mm, center: [-39.4 mm, 0]) }
+  pivot_room = cut(pivot_plan, depth: 10.4 mm)
+  sketch axle_plan on yz(16 mm) { axles = repeat(circle(d: 6 mm), at: [[-41 mm, 12 mm], [-41 mm, -12 mm]]) }
+  axle_holes = cut(axle_plan, depth: 3 mm)
+  // Window for the red release tab.
+  sketch window_plan on xy(-20 mm) { window = rect(11.4 mm, 17.6 mm, center: [15.3 mm, -28.2 mm], corner: 1.5 mm) }
+  release_window = cut(window_plan, depth: 8 mm)
+  // Hand camera looks out between the two fingers.
+  sketch lens_plan on finger_slot.floor { lens = circle(d: 6 mm, center: [0, 5 mm]) }
+  hand_camera = cut(lens_plan, depth: 0.8 mm)
+  color hand_camera.floor "#26282b"
+  // Short-range distance sensor beside it, for the last few centimetres.
+  sketch range_plan on finger_slot.floor { window = rect(8 mm, 4 mm, center: [0, -5 mm]) }
+  range_sensor = cut(range_plan, depth: 0.8 mm)
+  color range_sensor.floor "#26282b"
+  frame roll = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame finger_a = place(origin: [-9 mm, -41 mm, 12 mm], z: [-1, 0, 0], x: [0, -1, 0])
+  frame finger_b = place(origin: [9 mm, -41 mm, 12 mm], z: [-1, 0, 0], x: [0, -1, 0])
+  frame thumb = place(origin: [0, -41 mm, -12 mm], z: [1, 0, 0], x: [0, -1, 0])
+  frame release = place(origin: [0, -26.2 mm, 17 mm], z: [-1, 0, 0], x: [0, -1, 0])
+}

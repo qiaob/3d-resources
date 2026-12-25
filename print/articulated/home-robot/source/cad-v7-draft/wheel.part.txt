@@ -1,0 +1,14 @@
+partdown 3
+part "驱动轮" {
+  bought
+  designation "80 mm 胶轮，宽 26 mm，8 mm 轴孔"
+  color "#3a3d41"
+  mass 95 g
+  sketch tyre_plan on xy { tyre = circle(d: 80 mm) - circle(d: 60 mm) }
+  tyre = extrude(tyre_plan, 26 mm, both: true)
+  soft = fillet(edges(tyre.side(tyre.rim)), 3 mm)
+  sketch hub_plan on xy { hub = (circle(d: 61 mm) - circle(d: 52 mm)) + circle(d: 18 mm) + spin(rect(24 mm, 7 mm, center: [18 mm, 0]), count: 5) - circle(d: 8 mm) }
+  hub = extrude(hub_plan, 16 mm, both: true)
+  color hub "#c3c7ca"
+  frame axle = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

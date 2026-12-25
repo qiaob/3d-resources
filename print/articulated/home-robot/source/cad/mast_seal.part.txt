@@ -1,0 +1,13 @@
+partdown 3
+part "Mast seal" {
+  // Fills the gap round the fixed outer mast tube, and its rim is meant to turn spilt water away.
+  material "TPU 95A"
+  color "#2f3133"
+  made by print(walls: 3, infill: 40)
+  or made by mold, material "Silicone" (density: 1150 kg/m3)
+  sketch rim_plan on xy { rim = rect(86 mm, 86 mm, corner: 9 mm) - rect(72.3 mm, 72.3 mm, corner: 5 mm) }
+  rim = extrude(rim_plan, 3.2 mm)
+  sketch plug_plan on xy { plug = rect(75.6 mm, 75.6 mm, corner: 6.8 mm) - rect(72.3 mm, 72.3 mm, corner: 5 mm) }
+  plug = extrude(plug_plan, 10 mm, down: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

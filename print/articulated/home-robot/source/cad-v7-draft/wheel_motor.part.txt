@@ -1,0 +1,16 @@
+partdown 3
+part "行走电机" {
+  // rough: 直径 36、长约 92 mm，带编码器。重量 360 g 是估计值，网上没有查到确切数字。
+  bought
+  designation "36 mm 行星减速电机，24 V，空载约 120 转/分，带编码器，8 mm 轴"
+  color "#8f969b"
+  mass 360 g
+  sketch box_plan on xy(-19 mm) { box = circle(d: 36 mm) }
+  gearbox = extrude(box_plan, 34 mm, down: true)
+  sketch can_plan on xy(-53 mm) { can = circle(d: 35.4 mm) }
+  can = extrude(can_plan, 58 mm, down: true)
+  color can "#4a4e54"
+  sketch shaft_plan on xy(-19 mm) { shaft = circle(d: 8 mm) }
+  shaft = extrude(shaft_plan, 25 mm)
+  frame axle = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

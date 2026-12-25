@@ -1,0 +1,13 @@
+partdown 3
+part "主板" {
+  // rough: 外形按 RK3588 单板电脑加散热壳估计，约 100 x 75 mm，重量 200 g 是估计。
+  bought
+  designation "RK3588 单板电脑，带 Wi-Fi 和散热壳"
+  color "#5a7f9e"
+  mass 200 g
+  sketch plan on xy { case = rect(100 mm, 75 mm, corner: 3 mm) }
+  case = extrude(plan, 24 mm)
+  sketch fin_plan on case.top { slots = repeat(rect(88 mm, 3 mm), at: row(from: [0, -28 mm], to: [0, 28 mm], count: 9)) }
+  fins = cut(fin_plan, depth: 9 mm)
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,76 @@
+{
+ "title": "Arm tube, 1 kg far out",
+ "format": "4.156",
+ "target": 2,
+ "maxDeflection": "3 mm",
+ "body": "ur2",
+ "inputs": [
+  "2 * (elbow_r.mass + elbow_drive_r.mass + fore_r.mass + fr1.mass + fr2.mass + fore_drive_r.mass + fork_r.mass + wrist_drive_r.mass + wrist_cover_r.mass + wrist_r.mass + palm_r.mass + palm_cover_r.mass + grip_drive_r.mass + release_r.mass + finger_crank_r.mass + finger_slide_r.mass + thumb_slide_r.mass + 2 * pad_cores_r[0].mass + thumb_core_r.mass + thumb_crank_r.mass + 2 * fingers_r.mass + thumb_r.mass + 2 * pads_r.mass + thumb_pad_r.mass + 1 kg) * gravity",
+  "ur2.length"
+ ],
+ "partMaterial": "Carbon fiber tube",
+ "partBox": [
+  [
+   -12.4,
+   0,
+   -14.4
+  ],
+  [
+   12.4,
+   132,
+   14.4
+  ]
+ ],
+ "partUp": [
+  0,
+  0.242,
+  0.97
+ ],
+ "down": [
+  0,
+  0,
+  -1
+ ],
+ "material": {
+  "name": "6061-T6",
+  "modulus": "68900 MPa",
+  "poisson": 0.33,
+  "yield": "276 MPa",
+  "density": "part"
+ },
+ "clamps": [
+  {
+   "name": "Tube before it",
+   "faces": [
+    "tube_wall flat [1,0,0] from [12,0,-11] to [12,122,11] 0t7z-s0yb-100-v528-@zkak",
+    "tube_wall flat [-1,0,0] from [-12,0,-11] to [-12,122,11] 0t7z-m3x4-100-37s1-@z0yb",
+    "tube_wall flat [0,0,1] from [-9,0,14] to [9,122,14] 0t7z-bt4j-100-nf1c-@5mbb",
+    "tube_wall flat [0,0,-1] from [-9,0,-14] to [9,122,-14] 0t7z-m3x4-98-zww7-@bbe9"
+   ],
+   "between": {
+    "y": [
+     "92 mm",
+     "121 mm"
+    ]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Forearm, hand and 1 kg, doubled",
+   "faces": [
+    "tube_wall flat [0,-1,0] from [-12,0,-14] to [12,0,14] 0t7z-lpm3-26-@amda"
+   ],
+   "through": [
+    0,
+    "-509 mm",
+    0
+   ],
+   "force": [
+    0,
+    0,
+    "-40.5 N"
+   ]
+  }
+ ]
+}

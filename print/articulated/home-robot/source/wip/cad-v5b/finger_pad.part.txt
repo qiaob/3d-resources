@@ -1,0 +1,27 @@
+partdown 3
+part "Finger pad" {
+  // why: the rubber now ends level with the thumb nail and presses a flat hem or a phone edge against it. In simulation the shorter tip let 6 flat hems in 20 slip under it.
+  // why: plain rubber to the tip, with no nail, so that it can press on a card or phone and slide it to the table edge.
+  // why: the pads stay parallel, and the lip at the tip hooks round a mug, so that round things can't slip out.
+  // why: the way up to the lip is 9 mm long, not 3. In simulation a 13 mm soft rod took up to 47 N to pull out over the steep lip with the power off. The tip itself has not changed.
+  material "TPU 95A"
+  color "#ef8a6f"
+  made by print(walls: 3, infill: 60)
+  or made by injection_mold
+  param width = 13 mm in 12..26 mm "Pad width"
+  sketch side_view on yz { pad = polygon([[4.5 mm, -7 mm], [4.5 mm, -12 mm], [0 mm, -12 mm], [-3 mm, -9.5 mm], [-17 mm, -9.5 mm], [-26 mm, -12 mm], [-30.6 mm, -12 mm], [-31.4 mm, -12.6 mm], [-35.2 mm, -12.6 mm], [-36 mm, -12 mm], [-36 mm, -10.2 mm], [-30 mm, -8.4 mm], [-24 mm, -7 mm]]) }
+  pad = extrude(side_view, width, both: true)
+  // The link swings through here when the hand is wide open.
+  sketch slot_plan on xy { gap = rect(5.2 mm, 20 mm, center: [0, 4.6 mm]) }
+  gap = cut(slot_plan, both: true, depth: 40 mm)
+  // Pocket for a small three-way force sensor, 0 to 10 N for each finger.
+  // why: at 14 N a side each finger pad carries 7 N, and the thumb pad 14 N.
+  // why: two hands on one cloth pulled up to 7.9 N in simulation, and motor current can't feel that. Stop the pull at 2 N.
+  sketch sensor_plan on xy(-6 mm) { sensor = rect(8 mm, 7 mm, center: [0, -2 mm], corner: 1 mm) }
+  sensor_pocket = cut(sensor_plan, depth: 2.2 mm)
+  color sensor_pocket.floor "#3f7d5c"
+  // why: pad sensing belongs in the first build. In simulation a paper cup was dented 6 times in 50 with pad force and slip sensing, and 50 in 50 with a fixed motor torque.
+  // why: a magnet that a child could swallow must not come loose. It lies in a steel cup with a window smaller than itself, and the cup is part of the nut plate under the rubber. So it can come out only backwards, once the core is unscrewed.
+  // rough: nut plate, cup, magnet, board, cable and screws are left out.
+  frame joint = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

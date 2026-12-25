@@ -1,0 +1,16 @@
+partdown 3
+part "Finger nail" {
+  // why: 0.6 mm at the edge and up to 1.4 mm at the bend. The K4 nail was 0.4 and 0.8, and went to 1.1 to 1.5 times its limit when it pushed a phone along the table. Half again as thick, it is stressed less than half as much by the same push.
+  // why: a thin springy edge slides under a cloth hem, a card or a phone that lies flat. It bends away at a few newtons, and its corners and edge are round, so that it can't cut.
+  material "Nylon 6/6 sheet" (density: 1140 kg/m3, modulus: 2.8 GPa, yield: 60 MPa)
+  color "#fbeee6"
+  made by laser
+  or made by print(walls: 3, infill: 100), material "PETG"
+  param width = 22 mm in 9..24 mm "Nail width"
+  // why: only the thumb has one. It sits 1 mm back from the lip, so that a tall flat wall rests on rubber and not on the nail.
+  sketch side_view on yz { nail = polygon([[-14 mm, -7.45 mm], [-23.8 mm, -7.45 mm], [-27.3 mm, -9.3 mm], [-36 mm, -10.6 mm], [-36 mm, -11.2 mm], [-27.2 mm, -10.7 mm], [-23.7 mm, -8.5 mm], [-14 mm, -8.5 mm]]) }
+  nail = extrude(side_view, width, both: true)
+  sketch corner_plan on xy { keep_area = rect(width, 60 mm, center: [0, -6 mm], corner: 2.5 mm) }
+  corners = cut(corner_plan, outside: true)
+  frame joint = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

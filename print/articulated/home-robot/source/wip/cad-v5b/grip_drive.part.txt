@@ -1,0 +1,26 @@
+partdown 3
+part "Finger drive" {
+  // Servo, pinion, and a shaft that holds the grip when the power is off.
+  // why: the pinion moves two toothed slides, and the slides move with the fingertips. So one motor force gives the same grip at every opening. Gears on the finger pivots gave twice the force at 60 deg.
+  // why: with the power off, a one-way clutch stops the slides from opening, but only through a friction disc that slips at about 8 N a side. Closing stays free. 14 N needs the motor, and so ends when its power ends.
+  // why: a servo with no power also resists. Set the disc so that disc and servo together slip at 7 to 8 N a side, measured at the pads. If the servo alone holds more than 3 N, use a motor with less gearing.
+  // rough: stand-in for a 45.2 x 24.7 x 35 mm serial servo and small steel parts. Gears are plain discs of their pitch size.
+  bought
+  designation "Serial servo, STS3250 class (1.6 N m steady, 4.9 N m stall), 13-tooth module 1 pinions, one-way needle clutch, 26 mm slipping disc pack"
+  color "#c3c7ca"
+  mass 116 g
+  sketch motor_plan on yz(-25.5 mm) { motor = rect(24.7 mm, 45.2 mm, center: [-16.85 mm, 0], corner: 1 mm) }
+  motor = extrude(motor_plan, 35 mm)
+  color motor "#26282b"
+  sketch shaft_plan on yz(9 mm) { shaft = circle(d: 6 mm, center: [-16.85 mm, 11.3 mm]) }
+  shaft = extrude(shaft_plan, 11 mm)
+  sketch pinion_plan on yz(15 mm) { pinions = repeat(circle(d: 13 mm), at: [[-16.85 mm, 11.3 mm], [-16.85 mm, -10 mm]]) }
+  pinions = extrude(pinion_plan, 5 mm)
+  // Holding shaft with its clutch and slipping disc.
+  sketch hold_plan on yz(12 mm) { hold = circle(d: 6 mm, center: [-16.85 mm, -10 mm]) }
+  hold_shaft = extrude(hold_plan, 21.4 mm)
+  sketch pack_plan on yz(24.9 mm) { pack = circle(d: 26 mm, center: [-16.85 mm, -10 mm]) }
+  slip_discs = extrude(pack_plan, 6.4 mm)
+  color slip_discs "#d8b46a"
+  frame roll = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

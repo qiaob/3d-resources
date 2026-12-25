@@ -1,0 +1,17 @@
+partdown 3
+part "Torso touch plate" {
+  // why: a finger between closing stages is meant to meet this sprung plate first. It moves 7 mm, and should stop
+  // and reverse that drive. The control may ignore it only over the last 7 mm, once the plate is already down.
+  material "ABS"
+  color "#ef8a6f"
+  made by injection_mold
+  or made by print(walls: 3, infill: 30)
+  // Covers the whole underside of the torso, so that no edge comes down untouched.
+  // why: lowering is meant to slow to 40 mm/s for the last 60 mm, and whenever a person is within about a metre.
+  sketch plan on xy { plate = rect(150 mm, 146 mm, center: [0, -16 mm], corner: 31 mm) - circle(d: 58 mm) }
+  plate = extrude(plan, 2 mm, down: true)
+  // Guide pins, with a switch and a light spring behind them.
+  sketch pin_plan on xy(-2 mm) { pins = repeat(circle(d: 4 mm), at: [[-40 mm, 0], [40 mm, 0], [0, -76 mm]]) }
+  pins = extrude(pin_plan, 12 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+}

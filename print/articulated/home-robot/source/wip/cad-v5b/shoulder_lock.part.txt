@@ -1,0 +1,18 @@
+partdown 3
+part "Shoulder holding pins" {
+  // why: three spring pins shoot into the ring of holes on the shoulder whenever power is off, and power pulls them out before each move. The holes are 10 deg apart and the pins are staggered, so one of them catches within about 3.4 deg.
+  // why: until it catches, an arm at full reach drops by up to 70 mm. The motor's own windings are shorted at the same moment, to slow that.
+  // why: no shop version of this joint motor with a brake turned up, and its shaft is closed in, so the pins work on the outside.
+  // rough: stand-ins for three 10 mm solenoids.
+  bought
+  designation "Three 24 V solenoids, spring-extended, 10 x 20 mm, 3 mm hardened pins, 6 mm stroke"
+  color "#26282b"
+  param side: count = 1 in -1..1
+  mass 45 g
+  sketch body_plan on yz(side * 66 mm) { bodies = repeat(circle(d: 10 mm), at: [[-28.78 mm, 13.54 mm], [-26.00 mm, 27.00 mm], [-28.78 mm, 40.46 mm]] ) }
+  bodies = extrude(body_plan, 20 mm, both: true)
+  sketch pin_plan on yz(side * 78.8 mm) { pins = repeat(circle(d: 3 mm), at: [[-28.78 mm, 13.54 mm], [-26.00 mm, 27.00 mm], [-28.78 mm, 40.46 mm]] ) }
+  pins = extrude(pin_plan, 5.6 mm, both: true)
+  color pins "#b4b8bb"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

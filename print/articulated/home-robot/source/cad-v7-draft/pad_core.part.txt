@@ -1,0 +1,19 @@
+partdown 3
+part "指垫铁芯" {
+  // 指垫的金属背板，胶垫用两颗 M2.5 螺丝从后面拧上。
+  // why: 胶垫直接挂在销子上会撕开脱落，小零件可能被孩子吞下。
+  material "6061-T6"
+  color "#aeb4b8"
+  made by machine
+  param width = 13 mm in 12..26 mm "指垫宽"
+  param slot_width = 5.2 mm in 5..15 mm "连杆让位宽"
+  sketch side_view on yz { plate = polygon([[4.5 mm, -4.5 mm], [4.5 mm, -7 mm], [-24 mm, -7 mm], [-14 mm, -4.5 mm]]) }
+  plate = extrude(side_view, width, both: true)
+  sketch ear_plan on yz { ear = slot(from: [0, 0], to: [0, -2.5 mm], width: 9 mm) }
+  ears = extrude(ear_plan, width, both: true)
+  sketch slot_plan on xy { gap = rect(slot_width, 20 mm, center: [0, 4.6 mm]) }
+  gap = cut(slot_plan, both: true, depth: 40 mm)
+  frame back = place(origin: [0, 0, -4.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  screw_holes = hole(back, at: [[-width / 2 + 3 mm, -10 mm], [width / 2 - 3 mm, -10 mm]], d: 2.7 mm)
+  frame joint = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

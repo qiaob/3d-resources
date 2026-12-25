@@ -1,0 +1,14 @@
+partdown 3
+part "Rear ballast" {
+  // why: fills the room where the second battery was. The lift sits here too, so the robot stays balanced from front to back.
+  material "Steel S235" (density: 7850 kg/m3, modulus: 210 GPa, yield: 235 MPa)
+  color "#5b6166"
+  made by "laser-cut steel plate, bolted together"
+  sketch base_plan on xy(34 mm) { base = rect(114 mm, 46 mm, center: [0, 107 mm], corner: 9 mm) }
+  base = extrude(base_plan, 10 mm)
+  sketch left_plan on xy(44 mm) { left = rect(47 mm, 46 mm, center: [-33.5 mm, 107 mm], corner: 9 mm) }
+  left_block = extrude(left_plan, 55 mm)
+  sketch right_plan on xy(44 mm) { right = rect(47 mm, 46 mm, center: [33.5 mm, 107 mm], corner: 9 mm) }
+  right_block = extrude(right_plan, 38 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
