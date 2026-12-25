@@ -1,0 +1,16 @@
+partdown 3
+part "Press lever" {
+  // Clamped on the inner end of the leg shaft. The screw pushes its pin 30 mm from the shaft.
+  material "1018 steel" (density: 7870 kg/m3, modulus: 205 GPa, yield: 370 MPa)
+  color "#5b6166"
+  made by machine
+  param end: count = 1 in -1..1
+  let pin_y = -3.92 mm
+  let pin_z = end * 29.74 mm
+  sketch plan on yz { lever = circle(d: 29 mm) + slot(from: [0, 0], to: [pin_y, pin_z], width: 10 mm) - circle(d: 18.04 mm) }
+  lever = extrude(plan, 7 mm, both: true)
+  sketch pin_plan on yz { pin = circle(d: 6 mm, center: [pin_y, pin_z]) }
+  pin_bar = extrude(pin_plan, 16 mm, both: true)
+  frame shaft = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame pin = place(origin: [0, pin_y, pin_z], z: [1, 0, 0], x: [0, 1, 0])
+}

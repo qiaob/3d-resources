@@ -1,0 +1,19 @@
+partdown 3
+part "Leg hinge pin" {
+  // why: the switch in its head is meant to close only when the leg is swung out, anywhere from 110 deg to its corner. A second switch closes only near the corner, 120 to 150 deg, and only that one lets both arms and the high mast be used. A leg
+  // that is folded or points ahead must not count as a brace, even when it presses on the floor.
+  // rough: stand-in for a pin with a bought magnetic angle switch.
+  material "1018 steel"
+  color "#26282b"
+  made by machine
+  sketch plan on xy(-12.8 mm) { pin = circle(d: 8 mm) }
+  pin = extrude(plan, 25.6 mm)
+  // Knob on a ball-lock pin.
+  // why: the leg's worm holds with no power, so a leg that has closed on somebody stays closed. Press the knob, pull the pin up, and the leg comes off sideways from its worm wheel.
+  sketch knob_plan on xy(13.1 mm) { knob = circle(d: 14 mm) }
+  knob = extrude(knob_plan, 3 mm)
+  sketch stem_plan on xy(12.8 mm) { stem = circle(d: 8 mm) }
+  stem = extrude(stem_plan, 0.4 mm)
+  color knob "#e0483a"
+  frame hinge = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+}

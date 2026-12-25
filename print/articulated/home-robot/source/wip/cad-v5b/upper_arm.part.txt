@@ -1,0 +1,50 @@
+partdown 3
+part "Upper arm" {
+  // rough: mass is a guess. The motor and screw that lengthen it are a part of their own.
+  color "#f5f0e6"
+  mass 235 g
+  made by machine then weld then coat
+  or made by cast then machine
+  param side: count = 1 in -1..1
+  // Fork that swings on the shoulder's tongue.
+  sketch fork_plan on xy { fork = slot(from: [0, 0], to: [0, -22 mm], width: 17.4 mm) + rect(40 mm, 12 mm, center: [0, -26 mm], corner: 3 mm) + rect(46.5 mm, 12 mm, center: [side * 23.25 mm, -26 mm], corner: 3 mm) }
+  fork = extrude(fork_plan, 40 mm, both: true)
+  sketch gap_plan on yz { gap = rect(42 mm, 15 mm, center: [9 mm, 0]) }
+  gap = cut(gap_plan)
+  // Room for the toothed belt from the motor at the side to the screw in the middle. It opens to the outer side, under the lip of the cover.
+  sketch belt_plan on xz(30.5 mm) { way = slot(from: [0, 0], to: [side * 60 mm, 0], width: 15 mm) }
+  belt_room = cut(belt_plan, depth: 9 mm)
+  sketch trim_plan on xz(20 mm) { ends = rect(32 mm, 20 mm, center: [side * 36.2 mm, 24 mm]) + rect(32 mm, 20 mm, center: [side * 36.2 mm, -24 mm]) }
+  trim = cut(trim_plan, both: true, depth: 30 mm)
+  sketch shaft_plan on xz(30 mm) { shafts = circle(d: 11 mm) + circle(d: 8 mm, center: [side * 33.5 mm, 0]) }
+  shaft_holes = cut(shaft_plan, both: true, depth: 6 mm)
+  frame top_side = place(origin: [0, 0, 20 mm], z: [0, 0, 1])
+  hinge_hole = hole(top_side, at: [0, 0], d: 8.2 mm)
+  // Outer tube; two more slide out of it.
+  sketch tube_plan on xz(31 mm) { ring = rect(40 mm, 40 mm, corner: 5 mm) - rect(37 mm, 37 mm, corner: 3.5 mm) }
+  tube = extrude(tube_plan, 135 mm)
+  // Glide pads: small springs push slim wedges in so that no play is left, and the wedge angle keeps loads from pushing them back.
+  // rough: the wedges are left out. 0.1 mm of play here would let the hand drop by several centimetres, so build one sliding pair and test it first.
+  sketch pad_plan on xz(156 mm) { ring = rect(38 mm, 38 mm, corner: 4 mm) - rect(32.2 mm, 34.2 mm, corner: 3.1 mm) - rect(80 mm, 13 mm) }
+  pad = extrude(pad_plan, 10 mm)
+  color pad "#2f3133"
+  // Cord anchors, two on each side of the tube's inside: the upper ones push the last tube out, the lower ones pull it in.
+  // why: each push anchor sits on a leaf spring with a contact. If a cord goes slack or breaks, the contact opens and stops this drive.
+  sketch push_anchor_plan on xz(140 mm) { push_anchors = repeat(rect(1.9 mm, 4 mm), at: [[-17.65 mm, 2.6 mm], [17.65 mm, 2.6 mm]]) }
+  push_anchors = extrude(push_anchor_plan, 7 mm)
+  sketch pull_anchor_plan on xz(148 mm) { pull_anchors = repeat(rect(1.9 mm, 4 mm), at: [[-17.65 mm, -2.6 mm], [17.65 mm, -2.6 mm]]) }
+  pull_anchors = extrude(pull_anchor_plan, 6 mm)
+  color push_anchors + pull_anchors "#d8b46a"
+  // Boss for the lock pin.
+  // why: the arm has to stay locked short until all four feet stand on the floor.
+  sketch boss_plan on xy(-25 mm) { boss = rect(20 mm, 20 mm, center: [0, -78 mm], corner: 4 mm) }
+  boss = extrude(boss_plan, 6 mm)
+  frame lock_face = place(origin: [0, -78 mm, -25 mm], z: [0, 0, -1], x: [0, 1, 0])
+  lock_bore = hole(lock_face, at: [0, 0], d: 6.6 mm, depth: 7 mm)
+  frame lock_seat = place(origin: [0, -78 mm, -25 mm], z: [0, 0, 1], x: [0, 1, 0])
+  // why: a draw-wire sensor in each half of the arm measures how far it is really out, whatever the drive says.
+  frame drive = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame swing_drive = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame hinge = place(origin: [0, 0, 0], z: [0, 0, side], x: [0, -1, 0])
+  frame tip = place(origin: [0, -166 mm, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

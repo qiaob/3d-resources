@@ -1,0 +1,40 @@
+partdown 3
+part "Arm tube" {
+  // why: the inner one of two sliding tubes. Thin cords over rollers in the middle tube push and pull it, so it moves out twice as far as the middle tube.
+  material "Carbon fiber tube" (density: 1600 kg/m3)
+  color "#c3c7ca"
+  made by layup
+  or made by form then saw as "Extruded tube", material "6061-T6"
+  param step: count = 1 in 1..3 "Stage, from the outside in"
+  param wide = 36 mm in 28..36 mm "Width of the arm's outer tube"
+  param length = 132 mm in 110..132 mm "Tube length"
+  param lock_at = 88 mm in 80..110 mm "Lock hole, from the tip"
+  param gap_x = 2.5 mm in 0.5..3 mm "Gap to the next tube, at the sides"
+  param gap_z = 1.5 mm in 0.5..3 mm "Gap to the next tube, above and below"
+  let w = wide - step * 4 mm
+  let h = wide + 4 mm - step * 4 mm
+  // Tall tube, since the load bends it downward.
+  sketch plan on xz { ring = rect(w, h, corner: 3 mm) - rect(w - 3 mm, h - 3 mm, corner: 1.5 mm) }
+  tube_wall = extrude(plan, length, down: true)
+  // The lock pin goes through all the tubes. All are drilled alike, underneath.
+  // why: wider here than in the outer tube, since the cords stretch a little.
+  // why: the pin keeps the arm short until all four feet carry load. Keep it in line with the outer tube's boss.
+  sketch lock_plan on xy(-h / 2 + 3 mm) { lock = circle(d: 8 mm, center: [0, lock_at]) }
+  lock_hole = cut(lock_plan, depth: 10 mm)
+  // Glide pads: small springs push slim wedges in so that no play is left, and the wedge angle keeps loads from pushing them back.
+  // rough: the wedges are left out. 0.1 mm of play here would let the hand drop by several centimetres, so build one sliding pair and test it first.
+  // why: without them the arm would droop by its slack before it bends at all.
+  sketch tip_pad_plan on xz { ring = rect(w - 2 mm, h - 2 mm, corner: 2 mm) - rect(w - 3.8 mm, h - 3.8 mm, corner: 1.1 mm) }
+  tip_pads = extrude(tip_pad_plan, 10 mm, down: true)
+  color tip_pads "#2f3133"
+  sketch tail_pad_plan on xz(-length + 10 mm) { ring = rect(w + 2 * gap_x - 0.2 mm, h + 2 * gap_z - 0.2 mm, corner: 1.4 mm) - rect(w - 2 mm, h - 2 mm, corner: 2 mm) - rect(80 mm, 13 mm) }
+  tail_pads = extrude(tail_pad_plan, 10 mm, down: true)
+  color tail_pads "#2f3133"
+  // Cord ends on both sides: the push-out cords at the tail, the pull-in cords a little ahead of them and lower.
+  sketch push_end_plan on xz(-length + 2 mm) { push_ends = repeat(rect(1.9 mm, 4 mm), at: [[-w / 2 - 0.75 mm, 2.6 mm], [w / 2 + 0.75 mm, 2.6 mm]]) }
+  push_ends = extrude(push_end_plan, 8 mm)
+  sketch pull_end_plan on xz(-length + 13.5 mm) { pull_ends = repeat(rect(1.9 mm, 4 mm), at: [[-w / 2 - 0.75 mm, -2.6 mm], [w / 2 + 0.75 mm, -2.6 mm]]) }
+  pull_ends = extrude(pull_end_plan, 5 mm)
+  color push_ends + pull_ends "#d8b46a"
+  frame tip = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

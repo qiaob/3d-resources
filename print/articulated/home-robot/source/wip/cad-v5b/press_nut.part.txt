@@ -1,0 +1,15 @@
+partdown 3
+part "Press nut" {
+  // Bronze nut on the press screw. Its two pins carry the link.
+  material "Bronze" (density: 8800 kg/m3, modulus: 105 GPa, yield: 150 MPa)
+  color "#d8b46a"
+  made by machine
+  sketch plan on xz { block = rect(10.4 mm, 14 mm, corner: 1 mm) }
+  block = extrude(plan, 14 mm, both: true)
+  sketch pin_plan on yz { pins = circle(d: 6 mm) }
+  pins = extrude(pin_plan, 16 mm, both: true)
+  sketch bore_plan on xz { bore = circle(d: 8.1 mm) }
+  bore = cut(bore_plan, both: true, depth: 20 mm)
+  frame pin = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame slide = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

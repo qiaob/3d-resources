@@ -1,0 +1,50 @@
+partdown 3
+part "Middle arm tube" {
+  // First of two sliding tubes. The screw drives the nut in its back plate, and cords over its rollers carry the last tube along.
+  // why: K5 at first had three thin stages with half a millimetre between them. Two stages leave 2.5 mm at the sides, which is enough for cords.
+  // why: the cords are 0.5 mm braided Dyneema, and every one is doubled, so one can break. Push-out cords run from the outer tube forward round the front rollers and back to the tail of the last tube. Pull-in cords run from the front of the outer tube back round the rear rollers and forward to the last tube.
+  // rough: the rollers are only about 10 times as thick as the cord, so test how long the cords last.
+  material "Carbon fiber tube" (density: 1600 kg/m3)
+  color "#aeb4b8"
+  made by layup
+  or made by form then saw as "Extruded tube", material "6061-T6"
+  param wide = 32 mm in 24..32 mm "Tube width"
+  param tall = 34 mm in 26..34 mm "Tube height"
+  param length = 129 mm in 110..132 mm "Tube length"
+  param nut_size = 13 mm in 9..14 mm "Nut diameter"
+  param screw = 8 mm in 6..8 mm "Screw diameter"
+  sketch plan on xz { ring = rect(wide, tall, corner: 3 mm) - rect(wide - 3 mm, tall - 3 mm, corner: 1.5 mm) }
+  tube_wall = extrude(plan, length, down: true)
+  sketch plate_plan on xz(-length + 5 mm) { plate = rect(wide - 2 mm, tall - 2 mm, corner: 2 mm) - circle(d: screw + 0.2 mm) - repeat(rect(9 mm, 2.6 mm), at: [[0, tall / 2 - 4 mm], [0, -tall / 2 + 4 mm]]) }
+  plate = extrude(plate_plan, 5 mm, down: true)
+  sketch nut_plan on xz(-length + 11 mm) { nut_ring = circle(d: nut_size) - circle(d: screw + 0.2 mm) }
+  nut = extrude(nut_plan, 7 mm, down: true)
+  color nut + plate "#d8b46a"
+  sketch lock_plan on xy(-tall / 2 + 3 mm) { lock = circle(d: 6.6 mm, center: [0, 88 mm]) }
+  lock_hole = cut(lock_plan, depth: 10 mm)
+  // Glide pads, with the same wedges as the other tubes.
+  sketch tip_pad_plan on xz { ring = rect(wide - 2 mm, tall - 2 mm, corner: 2 mm) - rect(wide - 7.8 mm, tall - 5.8 mm, corner: 2.9 mm) }
+  tip_pads = extrude(tip_pad_plan, 10 mm, down: true)
+  color tip_pads "#2f3133"
+  sketch tail_pad_plan on xz(-length + 10 mm) { ring = rect(wide + 4.8 mm, tall + 2.8 mm, corner: 3.4 mm) - rect(wide - 2 mm, tall - 2 mm, corner: 2 mm) }
+  tail_pads = extrude(tail_pad_plan, 10 mm, down: true)
+  color tail_pads "#2f3133"
+  // Rollers for the cords, two at the tip and two at the back.
+  // The front ones carry the push-out cords in the upper half, the rear ones the pull-in cords in the lower half.
+  sketch front_plan on xy(0.2 mm) { front_rollers = repeat(circle(d: 5 mm), at: [[-wide / 2 + 0.75 mm, 15 mm], [wide / 2 - 0.75 mm, 15 mm]]) }
+  front_rollers = extrude(front_plan, 4.8 mm)
+  sketch rear_plan on xy(-5 mm) { rear_rollers = repeat(circle(d: 5 mm), at: [[-wide / 2 + 0.75 mm, length - 14 mm], [wide / 2 - 0.75 mm, length - 14 mm]]) }
+  rear_rollers = extrude(rear_plan, 4.8 mm)
+  color front_rollers + rear_rollers "#d8b46a"
+  // Two cords side by side round every roller. Only the bends are drawn, since the straight runs change their length.
+  sketch push_plan_a on xy(1.1 mm) { push_a = repeat(slot(from: [0, 0], to: [0, 9 mm], width: 6 mm) - slot(from: [0, 0], to: [0, 9 mm], width: 5 mm) - rect(8 mm, 12 mm, center: [0, 9.5 mm]), at: [[-wide / 2 + 0.75 mm, 15 mm], [wide / 2 - 0.75 mm, 15 mm]]) }
+  push_cord_a = extrude(push_plan_a, 0.5 mm)
+  sketch push_plan_b on xy(3.4 mm) { push_b = repeat(slot(from: [0, 0], to: [0, 9 mm], width: 6 mm) - slot(from: [0, 0], to: [0, 9 mm], width: 5 mm) - rect(8 mm, 12 mm, center: [0, 9.5 mm]), at: [[-wide / 2 + 0.75 mm, 15 mm], [wide / 2 - 0.75 mm, 15 mm]]) }
+  push_cord_b = extrude(push_plan_b, 0.5 mm)
+  sketch pull_plan_a on xy(-1.6 mm) { pull_a = repeat(slot(from: [0, 0], to: [0, -9 mm], width: 6 mm) - slot(from: [0, 0], to: [0, -9 mm], width: 5 mm) - rect(8 mm, 12 mm, center: [0, -9.5 mm]), at: [[-wide / 2 + 0.75 mm, length - 14 mm], [wide / 2 - 0.75 mm, length - 14 mm]]) }
+  pull_cord_a = extrude(pull_plan_a, 0.5 mm)
+  sketch pull_plan_b on xy(-3.9 mm) { pull_b = repeat(slot(from: [0, 0], to: [0, -9 mm], width: 6 mm) - slot(from: [0, 0], to: [0, -9 mm], width: 5 mm) - rect(8 mm, 12 mm, center: [0, -9.5 mm]), at: [[-wide / 2 + 0.75 mm, length - 14 mm], [wide / 2 - 0.75 mm, length - 14 mm]]) }
+  pull_cord_b = extrude(pull_plan_b, 0.5 mm)
+  color push_cord_a + push_cord_b + pull_cord_a + pull_cord_b "#ef8a6f"
+  frame tip = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

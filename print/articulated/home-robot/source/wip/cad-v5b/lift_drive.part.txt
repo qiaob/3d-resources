@@ -1,0 +1,38 @@
+partdown 3
+part "Mast lift drive" {
+  // why: the brake sits on the chain wheel's own shaft and closes by spring when power is off, so the mast holds even if the gears fail. It needs 1.6 N m for 3 kg in each hand, and has 3.
+  // why: up at 160 mm/s only with both arms short, else 80. Down never faster than 40, all the way, so that the touch plate under the chest has room to stop it.
+  // why: above +160 mm it needs all four feet planted. The limit is a cam switch on the shaft, wired in the feet circuit, and not a line of software. Lowering is never blocked.
+  // why: a push of 560 N, as planned before, would press with up to 486 N on somebody above an unloaded robot. Now the board allows only what the last free moves needed plus 50 N. A separate spring switch in the gearbox mount cuts the motor at 240 N with the feet in and at 400 N with the feet out; the tubes need up to 187 and 313 N. That switch alone still leaves up to 166 and 326 N, so the touch strips on top matter.
+  // why: going down, the push is capped at about 60 N besides the weight.
+  // why: a draw-wire sensor from cover to chest measures the real height.
+  // rough: stand-in shapes for bought parts. Sizes and mass are guesses to show that they fit.
+  bought
+  designation "24 V 90 W motor with 58 x 40 mm worm gearbox, 10-tooth chain wheel, spring-applied 3 N·m brake"
+  color "#5d6468"
+  mass 1.1 kg
+  sketch box_plan on yz(10 mm) { box = rect(40 mm, 58 mm, center: [58 mm, 69 mm], corner: 3 mm) }
+  gearbox = extrude(box_plan, 36 mm)
+  sketch motor_plan on xy(98 mm) { motor = circle(d: 36 mm, center: [28 mm, 58 mm]) }
+  motor = extrude(motor_plan, 58 mm)
+  color motor "#26282b"
+  sketch shaft_plan on yz(-12 mm) { shaft = circle(d: 8 mm, center: [60 mm, 58 mm]) }
+  shaft = extrude(shaft_plan, 24 mm)
+  sketch wheel_plan on yz { wheel = circle(d: 13.4 mm, center: [60 mm, 58 mm]) }
+  wheel = extrude(wheel_plan, 5 mm, both: true)
+  sketch brake_plan on yz(-34 mm) { brake = circle(d: 42 mm, center: [60 mm, 58 mm]) }
+  brake = extrude(brake_plan, 24 mm)
+  color brake "#d8b46a"
+  // Hand crank: a small bevel pair on the motor's upper end, and a tube with a six-sided socket behind the back cover.
+  // why: with the power off the brake keeps the mast where it is, also when something is caught under the chest. Pushing the crank in pulls the brake's lever; then turning it moves the mast, about 3 mm a turn. Let go, and the brake closes again. The worm holds in between.
+  sketch bevel_plan on xy(156 mm) { bevel = circle(d: 12 mm, center: [28 mm, 58 mm]) }
+  bevel = extrude(bevel_plan, 11 mm)
+  sketch crank_plan on xz(-58 mm) { crank_tube = circle(d: 8 mm, center: [28 mm, 163 mm]) }
+  crank_tube = extrude(crank_plan, 80 mm, down: true)
+  sketch socket_plan on xz(-138 mm) { socket = circle(d: 5 mm, center: [28 mm, 163 mm]) }
+  crank_socket = cut(socket_plan, both: true, depth: 24 mm)
+  color bevel + crank_tube "#c3c7ca"
+  brake_lever = tube(along: [[-22 mm, 60 mm, 77 mm], [-22 mm, 60 mm, 140 mm], [-22 mm, 122.6 mm, 150 mm], [24 mm, 122.6 mm, 163 mm]], d: 3 mm, bend: 6 mm)
+  color brake_lever "#e0483a"
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

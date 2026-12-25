@@ -1,0 +1,51 @@
+partdown 3
+part "Palm" {
+  // Shell of the hand. The finger drive slides in from the right side, and a cover closes it.
+  color "#f5f0e6"
+  material "PA12" 
+  made by print(process: "SLS")
+  or made by injection_mold, material "Polypropylene"
+  // Two force steps, each a fixed current limit in the motor supply, whatever the software asks:
+  //   low     8 N a side = 0.60 N m at the 13-tooth motor pinion
+  //   strong 14 N a side = 1.06 N m at the 13-tooth motor pinion
+  // why: these are the same at every opening, before gear friction. As one torque on the finger pivots, as in K1 to K4, they equal 0.93 and 1.62 N m times the cosine of the finger angle. The old tests' 1.40 N m gave 12 to 17 N. Set both on a force gauge at the pads.
+  // why: no 25 N step any more. It was needed only round the body of a full 1.5 l bottle, and for more than 1.5 kg. Such a bottle hangs by its neck ring at 14 N instead.
+  // why: the strong step may stay on for a whole trip, about two thirds of the motor's steady rating. It opens only for things that a person has listed as hard, and after a first squeeze at 6 N that moves less than 0.3 mm. It asks for power all the time.
+  // why: with no power, 7 to 8 N a side is left. In simulation 8 N carried 0.5 kg round a mug's body and 0.8 kg of a smooth block. So a 0.5 kg mug held round its body is just held, with nothing to spare. Held by the handle it is meant to stay hooked, but it can tilt and spill. Not tested with the power cut. Carry hot drinks low, and never over a person.
+  // why: a small controller board in here reads the pads 500 to 1000 times a second and corrects the grip itself, so only power and one data pair run down the arm.
+  sketch palm_plan on xz { palm = rect(64 mm, 50 mm, center: [4 mm, 0], corner: 5 mm) }
+  palm = extrude(palm_plan, 50 mm)
+  soft = fillet(edges(palm.back, palm.sides), 3 mm)
+  // The cover takes the last 2 mm.
+  sketch side_plan on yz(37 mm) { side = rect(60 mm, 60 mm, center: [-24 mm, 0]) }
+  side_open = cut(side_plan, depth: 3 mm)
+  // Slot that the fingers and the thumb pivot in.
+  sketch slot_plan on palm.front { gap = rect(28 mm, 60 mm) }
+  finger_slot = cut(slot_plan, depth: 16 mm)
+  // Rooms for the motor, for the slides and holding disc, and for the cranks on the finger pivots.
+  sketch motor_plan on yz(34 mm) { motor_room = rect(25.4 mm, 45.8 mm, center: [-16.85 mm, 0]) }
+  motor_room = cut(motor_plan, depth: 59.8 mm)
+  sketch gear_plan on yz(34 mm) { gear_room = rect(30.8 mm, 47 mm, center: [-17.4 mm, 0]) }
+  gear_room = cut(gear_plan, depth: 24.2 mm)
+  sketch pivot_plan on yz(34 mm) { pivot_room = rect(18 mm, 47 mm, center: [-39.4 mm, 0]) }
+  pivot_room = cut(pivot_plan, depth: 18.4 mm)
+  sketch axle_plan on yz(16 mm) { axles = repeat(circle(d: 6 mm), at: [[-41 mm, 12 mm], [-41 mm, -12 mm]]) }
+  axle_holes = cut(axle_plan, depth: 3 mm)
+  // Window for the red release tab.
+  sketch window_plan on xy(-20 mm) { window = rect(9 mm, 15 mm, center: [30.4 mm, -41.2 mm], corner: 1.5 mm) }
+  release_window = cut(window_plan, depth: 8 mm)
+  // Hand camera looks out between the two fingers.
+  sketch lens_plan on finger_slot.floor { lens = circle(d: 6 mm, center: [0, 5 mm]) }
+  hand_camera = cut(lens_plan, depth: 0.8 mm)
+  color hand_camera.floor "#26282b"
+  // Short-range distance sensor beside it, for the last few centimetres.
+  sketch range_plan on finger_slot.floor { window = rect(8 mm, 4 mm, center: [0, -5 mm]) }
+  range_sensor = cut(range_plan, depth: 0.8 mm)
+  color range_sensor.floor "#26282b"
+  frame roll = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame slides = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame finger_a = place(origin: [-9 mm, -41 mm, 12 mm], z: [-1, 0, 0], x: [0, -1, 0])
+  frame finger_b = place(origin: [9 mm, -41 mm, 12 mm], z: [-1, 0, 0], x: [0, -1, 0])
+  frame thumb = place(origin: [0, -41 mm, -12 mm], z: [1, 0, 0], x: [0, -1, 0])
+  frame release = place(origin: [0, -16.85 mm, -10 mm], z: [-1, 0, 0], x: [0, -1, 0])
+}

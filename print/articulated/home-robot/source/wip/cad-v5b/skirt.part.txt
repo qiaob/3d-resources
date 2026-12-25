@@ -1,0 +1,24 @@
+partdown 3
+part "Track guard" {
+  // Hangs in front of both tracks, with a rubber flap 2 mm off the floor, so that a finger, a paw or a tail meets it before the tracks do.
+  // why: pushed in by about 3 mm it is meant to stop the tracks. In the first build it has no motor and is swung up only by hand, to take the battery out: no steps, and no sill over about 8 mm.
+  material "Flame-retardant PC-ABS" (density: 1190 kg/m3, modulus: 2.6 GPa, yield: 55 MPa)
+  color "#f5f0e6"
+  made by injection_mold
+  or made by print(process: "SLS"), material "PA12"
+  sketch side_view on yz { guard = polygon([[-160 mm, 10 mm], [-151 mm, 10 mm], [-151 mm, 18 mm], [-156 mm, 21 mm], [-156 mm, 70 mm], [-160 mm, 70 mm]]) + circle(d: 6 mm, center: [-157 mm, 70 mm]) }
+  guard = extrude(side_view, 232 mm, both: true)
+  // Rubber flap that closes most of the gap to the floor.
+  sketch flap_plan on yz { flap = rect(1.6 mm, 14 mm, center: [-153.4 mm, 9 mm]) }
+  flap = extrude(flap_plan, 230 mm, both: true)
+  color flap "#26282b"
+  // Notches for the hull's two hinge arms, with a pin across each.
+  sketch notch_plan on yz(50 mm) { notch = rect(20 mm, 20 mm, center: [-157 mm, 74 mm]) }
+  notch_right = cut(notch_plan, both: true, depth: 9 mm)
+  sketch notch_plan_left on yz(-50 mm) { notch = rect(20 mm, 20 mm, center: [-157 mm, 74 mm]) }
+  notch_left = cut(notch_plan_left, both: true, depth: 9 mm)
+  sketch pin_plan on yz { pin = circle(d: 3 mm, center: [-157 mm, 70 mm]) }
+  pins = extrude(pin_plan, 120 mm, both: true)
+  // why: no sensor sits on the guard, since it swings up.
+  frame hinge = place(origin: [0, -157 mm, 70 mm], z: [-1, 0, 0], x: [0, 0, -1])
+}

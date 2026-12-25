@@ -1,0 +1,52 @@
+partdown 3
+part "Corner leg" {
+  // Swings out like a crane's foot to brace the robot, or straight ahead to climb a step.
+  // why: the root is hollow for the motor. In plain 6061 it was too weak there.
+  material "7075-T6" (density: 2810 kg/m3, modulus: 71.7 GPa, yield: 503 MPa)
+  color "#ef8a6f"
+  made by machine then coat
+  or made by injection_mold, material "PA12"
+  param length = 230 mm in 180..230 mm "Hinge to foot"
+  param way: count = 1 in -1..1
+  sketch side_view on yz { leg = slot(from: [0, 0], to: [length - 6 mm, 0], width: 26 mm) }
+  leg = extrude(side_view, 16 mm, both: true)
+  // Wider root that holds the swing motor and its worm.
+  sketch root_view on yz { root = slot(from: [0, 0], to: [72 mm, 0], width: 26 mm) }
+  root = extrude(root_view, 23 mm, both: true)
+  // Rounds the hinge end, seen from above.
+  sketch end_plan on xy { keep_area = slot(from: [0, 0], to: [0, length + 40 mm], width: 23 mm) }
+  end_round = cut(end_plan, outside: true)
+  // Slot for the joint's tongue.
+  sketch fork_plan on yz { gap = rect(42.6 mm, 16.6 mm, center: [-8.3 mm, 0]) }
+  fork = cut(fork_plan)
+  frame top_side = place(origin: [0, 0, 13 mm], z: [0, 0, 1])
+  hinge_hole = hole(top_side, at: [0, 0], d: 8.2 mm)
+  // Room for the worm, closed above and below. The worm goes in from the hinge end.
+  sketch worm_plan on xy(8.3 mm) { worm_way = rect(20.6 mm, 22 mm, center: [0, 21 mm]) }
+  worm_room = cut(worm_plan, depth: 16.6 mm)
+  // Room for the motor, open at the top under a lid.
+  sketch drive_plan on xy(13 mm) { room = rect(20.6 mm, 50 mm, center: [0, 52.3 mm], corner: 3 mm) }
+  drive_room = cut(drive_plan, depth: 23.4 mm)
+  // Round rubber foot; a load sensor in it is meant to confirm floor contact.
+  sketch foot_plan on yz { foot = circle(d: 26.6 mm, center: [length, 0]) }
+  foot = extrude(foot_plan, 16.6 mm, both: true)
+  color foot "#2f3133"
+  // Pocket for the switch that is meant to close only when the foot carries load.
+  sketch switch_plan on xy(-4 mm) { pocket = slot(from: [0, length], to: [0, length + 20 mm], width: 12.4 mm) }
+  switch_pocket = cut(switch_plan, depth: 1.5 mm)
+  // Touch strips along both sides, flush with the leg.
+  // why: the leg folds against the track, and could trap a finger or a tail there. A touch stops it and swings it back out 20 deg. It moves at 15 deg a second, with its motor capped at about 20 N at the middle of the leg.
+  sketch strip_plan on yz(8 mm) { strip = slot(from: [100 mm, 0], to: [length - 30 mm, 0], width: 14 mm) }
+  strip_right = cut(strip_plan, depth: 0.8 mm)
+  strip_left = mirror(strip_right, across: yz)
+  color strip_right.floor + strip_left.floor "#26282b"
+  // Strips on both sides of the wide root. The inner one starts where the joint's plate ends.
+  sketch root_out_plan on yz(-way * 11.9 mm) { strip = slot(from: [13 mm, 0], to: [76 mm, 0], width: 14 mm) }
+  root_strip_out = extrude(root_out_plan, 0.9 mm, both: true)
+  sketch root_in_plan on yz(way * 11.9 mm) { strip = slot(from: [53 mm, 0], to: [76 mm, 0], width: 14 mm) }
+  root_strip_in = extrude(root_in_plan, 0.9 mm, both: true)
+  color root_strip_out + root_strip_in "#26282b"
+  frame drive = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame switch_seat = place(origin: [0, length, -5.4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame hinge = place(origin: [0, 0, 0], z: [0, 0, way], x: [0, 1, 0])
+}

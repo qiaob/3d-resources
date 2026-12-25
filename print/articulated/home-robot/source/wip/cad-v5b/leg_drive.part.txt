@@ -1,0 +1,26 @@
+partdown 3
+part "Leg swing drive" {
+  // Motor along the leg, a pair of bevel gears, and a worm across the leg that climbs round the wheel on the leg joint.
+  // why: a push on the foot should not turn the worm back. It is meant to hold about 12 N m, which is a foot with 130 N on it dragged sideways.
+  // why: the legs swing only while their feet are off the floor. Then about 1 N m is enough, and the motor can give about 4.
+  // rough: worked out by hand: 1090 N on the teeth at 12 N m, 170 MPa in the steel wheel. The lid is drawn with the drive.
+  bought
+  designation "12 V gearmotor 20 mm x 43 mm, 63:1, 220 rpm, 0.45 N·m stalled (Pololu 20D CB class), with module 1 bevel gears and a single-start worm, 11 mm"
+  color "#26282b"
+  mass 75 g
+  sketch motor_plan on xz(-30.5 mm) { motor = circle(d: 20 mm) }
+  motor = extrude(motor_plan, 43 mm, down: true)
+  sketch gear_plan on xz(-22.9 mm) { gear = circle(d: 11 mm) }
+  gear = extrude(gear_plan, 7.6 mm, down: true)
+  color gear "#c3c7ca"
+  sketch worm_plan on yz(0.6 mm) { worm = circle(d: 10.4 mm, center: [17.4 mm, 0]) }
+  worm = extrude(worm_plan, 9 mm, both: true)
+  color worm "#c3c7ca"
+  sketch bevel_plan on yz(-6.8 mm) { bevel = circle(d: 8.8 mm, center: [17.9 mm, 0]) }
+  bevel = extrude(bevel_plan, 6 mm, both: true)
+  color bevel "#c3c7ca"
+  sketch lid_plan on xy(11 mm) { lid = rect(20.2 mm, 49.6 mm, center: [0, 52.3 mm], corner: 2.8 mm) }
+  lid = extrude(lid_plan, 2 mm)
+  color lid "#ef8a6f"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

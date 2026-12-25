@@ -1,0 +1,31 @@
+partdown 3
+part "Arm lengthening drive" {
+  // Motor beside the tube, toothed belt, slipping clutch and screw. One for each half of an arm.
+  // why: a load should not turn the screw back, so the arm is meant to keep its length with no power, also when it points straight up or down.
+  // why: with 1 kg in the hand and the arm level, the tubes press on each other so hard that sliding them needs about 200 N on the screw of the upper arm and 70 N in the forearm, worked out by hand. The clutch in the belt wheel slips at about 1.5 times that.
+  // why: so the clutch does not keep a push on a person below 25 N. Only the motor board can do that, by watching the current, and only as well as it knows the friction. Lengthen slowly near people.
+  // why: it may only push out while all four feet stand on the floor; pulling in always works.
+  bought
+  designation "24 V gearmotor 25 mm x 48 mm, 9.7:1, 1000 rpm, 0.4 N·m stalled (Pololu 25D HP class), with 6 mm belt, clutch and screw"
+  color "#26282b"
+  mass 120 g
+  param side: count = 1 in -1..1
+  param offset = 33.5 mm in 29..34 mm "Motor beside the screw"
+  param screw_size = 8 mm in 6..8 mm "Screw diameter"
+  param belt_at = 23 mm in 22..31 mm "Belt wheels, from the hinge"
+  param tip_at = 139 mm in 130..140 mm "End of the screw, from the hinge"
+  param motor_at = 36 mm in 35..43 mm "Motor face, from the hinge"
+  sketch motor_plan on xy(motor_at) { motor = circle(d: 25 mm, center: [side * offset, 0]) }
+  motor = extrude(motor_plan, 48 mm)
+  sketch shaft_plan on xy(belt_at) { shaft = circle(d: 4 mm, center: [side * offset, 0]) }
+  shaft = extrude(shaft_plan, motor_at - belt_at)
+  sketch belt_plan on xy(belt_at) { belt = slot(from: [0, 0], to: [side * offset, 0], width: 13 mm) }
+  belt = extrude(belt_plan, 7 mm)
+  color belt "#d8b46a"
+  sketch bearing_plan on xy(belt_at + 7 mm) { bearing = circle(d: 10 mm) }
+  bearing = extrude(bearing_plan, 5.2 mm)
+  sketch screw_plan on xy(belt_at) { rod = circle(d: screw_size) }
+  screw = extrude(screw_plan, tip_at - belt_at)
+  color screw + bearing "#c3c7ca"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

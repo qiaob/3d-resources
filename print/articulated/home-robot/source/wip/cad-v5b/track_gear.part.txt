@@ -1,0 +1,11 @@
+partdown 3
+part "Track wheel gear" {
+  // Crown gear on the hollow rear wheel. The leg's shaft passes through its middle.
+  // rough: teeth are left out: 44 teeth, module 1, 6 mm wide.
+  material "1018 steel"
+  color "#c3c7ca"
+  made by machine
+  sketch plan on xy { gear = circle(d: 56 mm) - circle(d: 34 mm) }
+  gear = extrude(plan, 3.6 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

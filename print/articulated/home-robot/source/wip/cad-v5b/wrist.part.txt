@@ -1,0 +1,23 @@
+partdown 3
+part "Wrist" {
+  material "6061-T6"
+  color "#c3c7ca"
+  mass 74 g
+  made by machine
+  or made by print, material "PETG"
+  param side: count = 1 in -1..1
+  // Knuckle in the forearm's fork.
+  // rough: mass is a guess that includes the motor that turns the hand, about 12 x 10 x 26 mm with a worm, inside the knuckle. The worm holds the angle with no power. It should reach about 1 N m, enough to tip a basket out with both hands: not checked on a real motor.
+  sketch knuckle_plan on yz { knuckle = circle(d: 24 mm) }
+  knuckle = extrude(knuckle_plan, 18 mm, both: true)
+  // Axle and the 44-tooth gear that the wrist motor turns.
+  sketch axle_plan on yz(side * 16.5 mm) { axle = circle(d: 8 mm) }
+  axle = extrude(axle_plan, 15.4 mm, both: true)
+  sketch gear_plan on yz(side * 22.4 mm) { gear = circle(d: 33.8 mm) }
+  gear = extrude(gear_plan, 4 mm, both: true)
+  // Neck that turns the hand.
+  sketch neck_plan on xz { neck = circle(d: 17 mm) }
+  neck = extrude(neck_plan, 22 mm)
+  frame pitch = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame roll = place(origin: [0, -22 mm, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

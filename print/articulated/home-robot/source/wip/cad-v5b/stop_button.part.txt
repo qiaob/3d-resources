@@ -1,0 +1,18 @@
+partdown 3
+part "Emergency stop" {
+  // why: two of these, on the chest and low at the back of the base, in one series circuit. Either one cuts power to every motor by wiring, not by software. What then holds is in the power table (power.md).
+  // rough: stand-in for a bought latching button.
+  bought
+  designation "Latching emergency stop, 28 mm head, two normally closed contacts"
+  color "#c8281e"
+  mass 25 g
+  sketch collar_plan on xy { collar = circle(d: 32 mm) }
+  collar = extrude(collar_plan, 4 mm)
+  color collar "#f2c230"
+  sketch neck_plan on xy(4 mm) { neck = circle(d: 18 mm) }
+  neck = extrude(neck_plan, 5 mm)
+  sketch head_plan on xy(9 mm) { head = circle(d: 28 mm) }
+  head = extrude(head_plan, 10 mm)
+  soft = fillet(edges(head.end, head.sides), 3 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

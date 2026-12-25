@@ -1,0 +1,26 @@
+partdown 3
+part "Arm drive cover" {
+  // Closes in the motor and the toothed belt beside the tube.
+  // why: a finger or hair must not reach the belt. It comes off only with a tool.
+  material "PA12"
+  color "#f5f0e6"
+  made by print(process: "SLS")
+  or made by injection_mold, material "Polypropylene"
+  param side: count = 1 in -1..1
+  param offset = 33.5 mm in 29..34 mm "Motor beside the screw"
+  param inner = 20.2 mm in 16..21 mm "Outside of the arm's tube"
+  param start_at = 32.2 mm in 28..45 mm "Start, from the hinge"
+  param end_at = 86 mm in 80..95 mm "End, from the hinge"
+  param lip = 12.4 mm in 1..13 mm "Lip over the belt room, length"
+  param lip_wide = 1 mm in 1..22 mm "Lip, width"
+  param lip_tall = 17 mm in 12..28 mm "Lip, height"
+  param lip_at = 47.2 mm in 30..48 mm "Lip, distance from the screw"
+  let web = offset - inner
+  sketch outer_plan on xy(start_at) { outline = circle(d: 28.4 mm, center: [side * offset, 0]) + rect(web, 28.4 mm, center: [side * (inner + web / 2), 0]) - rect(20 mm, 40 mm, center: [side * (inner - 10 mm), 0]) }
+  shell_body = extrude(outer_plan, end_at - start_at)
+  sketch inner_plan on xy(end_at - 1.2 mm) { room = circle(d: 26.4 mm, center: [side * offset, 0]) + rect(web + 4 mm, 26.4 mm, center: [side * (inner + web / 2 - 2 mm), 0]) }
+  room = cut(inner_plan, depth: end_at - 1.2 mm - start_at)
+  sketch lip_plan on xy(start_at + 0.2 mm) { lip_area = rect(lip_wide, lip_tall, center: [side * lip_at, 0]) }
+  belt_lip = extrude(lip_plan, lip + 0.2 mm, down: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

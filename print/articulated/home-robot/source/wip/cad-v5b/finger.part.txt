@@ -1,0 +1,17 @@
+partdown 3
+part "Finger link" {
+  // rough: the second rod, which keeps the pad parallel, is left out, and so are the pins.
+  material "6061-T6"
+  color "#c3c7ca"
+  made by machine
+  or made by print(walls: 3, infill: 20), material "PETG"
+  param width = 9 mm in 8..20 mm "Finger width"
+  param length = 58 mm in 50..60 mm "Pivot to pad joint"
+  sketch side_view on yz { link = slot(from: [0, 0], to: [-length, 0], width: 9 mm) }
+  link = extrude(side_view, width, both: true)
+  // Narrow at the end, where it swings between the pad's ears.
+  sketch tongue_plan on xy { sides = rect(60 mm, 24 mm, center: [0, -length + 7 mm]) - rect(width - 4.4 mm, 60 mm, center: [0, -length]) }
+  tongue = cut(tongue_plan, both: true, depth: 20 mm)
+  frame pivot = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame pad = place(origin: [0, -length, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

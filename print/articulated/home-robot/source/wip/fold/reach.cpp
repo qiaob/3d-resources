@@ -1,0 +1,5 @@
+#include "arm.h"
+int main(){ // which table points can each hand reach with fingers pointing down, and how upright
+ for(double H:{.45,.75,.9}) for(double gapy:{.19,.30}){ Env E{H,gapy,1.4}; double best=-1,bh=0; for(double hs=.30;hs<=1.342;hs+=.0521){int ok=0,n=0; for(double y=gapy+.03;y<gapy+.85;y+=.1)for(double x=-.1;x<.75;x+=.1){n++;Arm A;A.s=-1;double c=solveArmMulti(A,hs,{x,y,H+.01},true,E); auto p=A.fk(A.q,hs); if((p.tcp-V3{x,y,H+.01}).len()<.005&&p.dir.z<-cos(35*Arm::D)&&c<60)ok++;} if(ok>best){best=ok;bh=hs;} }
+  printf("table %.2f, front edge %.2f m ahead: best shoulder height %.2f m\n",H,gapy,bh); for(double y=gapy+.83;y>gapy;y-=.1){printf("  y+%.2f ",y-gapy);for(double x=-.2;x<.95;x+=.1){Arm A;A.s=-1;double c=solveArmMulti(A,bh,{x,y,H+.01},true,E);auto p=A.fk(A.q,bh);double e=(p.tcp-V3{x,y,H+.01}).len();int t=acos(std::min(1.,-p.dir.z))*57.3+.5; if(e<.005)printf("%3d%c",t,c<60?' ':'!');else printf("  . ");}puts("");} puts("        x from -0.2 to 0.9 (left hand of the picture is inward); number = tilt from upright, deg");}
+}

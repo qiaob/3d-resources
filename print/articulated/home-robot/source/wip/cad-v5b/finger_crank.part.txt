@@ -1,0 +1,20 @@
+partdown 3
+part "Finger crank" {
+  // Stub shaft of a finger, with an arm whose pin runs in the slide's fork, 10 mm behind the pivot.
+  // why: no spring in here any more. The old coil reached about 1130 MPa. The pads give, the disc slips, and the pads' own sensors read the force.
+  material "4140 steel, quenched and tempered" (density: 7850 kg/m3)
+  color "#c3c7ca"
+  made by machine
+  param base = 9 mm in 0..9 mm "Distance of the pivot frame from the hand's middle"
+  param inner = 13.7 mm in 9..14 mm "Where the stub shaft starts"
+  param pin_from = 17 mm in 17..22 mm "Where the pin starts"
+  param pin_to = 21 mm in 21..25 mm "Where the pin ends"
+  sketch shaft_plan on yz(inner - base) { shaft = circle(d: 5 mm) }
+  shaft = extrude(shaft_plan, 22.2 mm - inner)
+  sketch arm_plan on yz(20.4 mm - base) { arm = slot(from: [0, 0], to: [10 mm, 0], width: 6.4 mm) }
+  arm = extrude(arm_plan, 1.8 mm)
+  sketch pin_plan on yz(pin_from - base) { pin = circle(d: 4 mm, center: [10 mm, 0]) }
+  pin = extrude(pin_plan, pin_to - pin_from)
+  frame finger = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame thumb = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, -1, 0])
+}

@@ -1,0 +1,14 @@
+partdown 3
+part "Bumper" {
+  material "TPU"
+  color "#ef8a6f"
+  made by print(walls: 3, infill: 20)
+  or made by mold, material "Silicone" (density: 1150 kg/m3)
+  // Soft bar with a touch switch behind it. It spans both tracks, and the track guard hangs below it.
+  sketch stem_plan on xy { stem = rect(124 mm, 16.5 mm, corner: 6 mm) }
+  stem = extrude(stem_plan, 15 mm)
+  sketch plan on xy(14 mm) { outline = rect(232 mm, 16.5 mm, corner: 6 mm) }
+  bar = extrude(plan, 9 mm)
+  soft = fillet(edges(bar.end, bar.sides), 4 mm)
+  frame mount = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
