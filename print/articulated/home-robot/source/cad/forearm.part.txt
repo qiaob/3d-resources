@@ -1,0 +1,29 @@
+partdown 3
+part "Forearm" {
+  // rough: mass is a guess that includes the small motor that lengthens it.
+  color "#f5f0e6"
+  mass 155 g
+  made by machine then weld then coat
+  or made by cast then machine
+  // Cradle that holds the elbow motor from the front and from below.
+  sketch front_plan on xz(25 mm) { front = rect(34.8 mm, 34.4 mm, center: [-6.4 mm, -19.4 mm], corner: 2 mm) }
+  cradle_front = extrude(front_plan, 5 mm)
+  sketch strap_plan on xy(-36.6 mm) { strap = rect(34.8 mm, 39 mm, center: [-6.4 mm, -10 mm], corner: 2 mm) }
+  cradle_strap = extrude(strap_plan, 2.4 mm)
+  // Outer tube; three more slide out of it.
+  sketch tube_plan on xz(28 mm) { ring = rect(28 mm, 32 mm, center: [0, -18 mm], corner: 5 mm) - rect(25 mm, 29 mm, center: [0, -18 mm], corner: 3.5 mm) }
+  tube = extrude(tube_plan, 134 mm)
+  // Glide pads: small springs push slim wedges in so that no play is left, and the wedge angle keeps loads from pushing them back.
+  // rough: the wedges are left out. 0.1 mm of play here would let the hand drop by several centimetres, so build one sliding pair and test it first.
+  sketch pad_plan on xz(152 mm) { ring = rect(26 mm, 30 mm, center: [0, -18 mm], corner: 4 mm) - rect(24.2 mm, 28.2 mm, center: [0, -18 mm], corner: 3.1 mm) }
+  pad = extrude(pad_plan, 10 mm)
+  color pad "#2f3133"
+  // Touch ribbon along the whole lower edge.
+  // why: the forearm comes down close to the track cover. A touch here is meant to stop and lift it.
+  sketch ribbon_plan on xy(-34 mm) { ribbon = rect(18 mm, 126 mm, center: [0, -96 mm], corner: 3 mm) }
+  touch_ribbon = extrude(ribbon_plan, 1 mm, down: true)
+  color touch_ribbon "#ef8a6f"
+  // why: the drive that lengthens it may only push out while all four feet stand on the floor; pulling in always works. It is meant to slip at about 25 N.
+  frame elbow = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame tip = place(origin: [0, -162 mm, -18 mm], z: [0, -1, 0], x: [1, 0, 0])
+}

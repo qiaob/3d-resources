@@ -1,0 +1,12 @@
+partdown 3
+part "Battery pack" {
+  // rough: stand-in block for a protected lithium pack; mass is a guess.
+  color "#5b8f8a"
+  bought
+  designation "24 V Li-ion pack in a sealed flame-retardant box, with BMS and its own 15 A fuse, 80 x 86 x 27 mm"
+  mass 0.5 kg
+  sketch plan on xy { outline = rect(80 mm, 86 mm, corner: 8 mm) }
+  pack = extrude(plan, 27 mm)
+  soft = fillet(edges(pack.top, pack.sides), 3 mm)
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

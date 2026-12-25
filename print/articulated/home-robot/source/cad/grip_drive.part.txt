@@ -1,0 +1,34 @@
+partdown 3
+part "Finger drive" {
+  // Motor, gears and holding clutch of the hand, as one unit.
+  // rough: stand-in for a 45.2 x 24.7 x 35 mm serial servo (STS3250 class, 5 N m stall) and steel gears, module 1, with 13, 14 and 20 teeth. Gears are drawn as plain discs of their pitch size.
+  bought
+  designation "Serial servo, STS3250 class, with 1:1 steel gears and an HF1012 one-way needle clutch"
+  color "#c3c7ca"
+  mass 118 g
+  sketch motor_plan on yz(-25.5 mm) { motor = rect(24.7 mm, 45.2 mm, center: [-16.85 mm, 0], corner: 1 mm) }
+  motor = extrude(motor_plan, 35 mm)
+  color motor "#26282b"
+  // Shaft, and the small cam that lifts the pawl when the motor turns to open.
+  // why: 8 deg of free turn lets the cam lift the pawl first, so opening needs no extra force.
+  sketch shaft_plan on yz(9 mm) { shaft = circle(d: 7 mm, center: [-16.85 mm, 11.3 mm]) }
+  shaft = extrude(shaft_plan, 7.5 mm)
+  sketch cam_plan on yz(10.2 mm) { cam = circle(d: 13 mm, center: [-16.85 mm, 11.3 mm]) }
+  cam = extrude(cam_plan, 2.6 mm)
+  sketch pinion_plan on yz(16 mm) { pinion = circle(d: 13.1 mm, center: [-16.85 mm, 11.3 mm]) }
+  pinion = extrude(pinion_plan, 9.4 mm)
+  // Two idlers turn the fingers one way and the thumb the other.
+  sketch idler_plan on yz(16 mm) { idlers = repeat(circle(d: 14.1 mm), at: [[-29.1 mm, 5.62 mm], [-28.02 mm, -8.35 mm]]) }
+  idlers = extrude(idler_plan, 5 mm)
+  // Holding clutch: turns freely to close, and holds the grip with no power.
+  sketch hold_gear_plan on yz(21.5 mm) { hold_gear = circle(d: 20.1 mm, center: [-12.9 mm, -4.7 mm]) }
+  hold_gear = extrude(hold_gear_plan, 3.9 mm)
+  sketch clutch_plan on yz(13.4 mm) { clutch = circle(d: 14 mm, center: [-12.9 mm, -4.7 mm]) }
+  clutch = extrude(clutch_plan, 8.3 mm)
+  color clutch "#d8b46a"
+  // Toothed wheel that the pawl holds.
+  sketch wheel_plan on yz(10.2 mm) { wheel = circle(d: 16 mm, center: [-12.9 mm, -4.7 mm]) }
+  wheel = extrude(wheel_plan, 3.4 mm)
+  color wheel "#8d9296"
+  frame roll = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

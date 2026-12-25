@@ -9,8 +9,8 @@
 <p align="center">
 <!-- badges:start -->
 <a href="https://github.com/qiaob/3d-resources/actions/workflows/check.yml"><img src="https://github.com/qiaob/3d-resources/actions/workflows/check.yml/badge.svg?branch=main" alt="检查"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3875-d9822b" alt="资源 3875"></a>
-<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3914-d9822b" alt="模型 3914"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E8%B5%84%E6%BA%90-3876-d9822b" alt="资源 3876"></a>
+<a href="docs/catalog.md"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3916-d9822b" alt="模型 3916"></a>
 <img src="https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-GLB%20%7C%20FBX%20%7C%20STL%20%7C%203MF-4a7c59" alt="格式 GLB | FBX | STL | 3MF">
 <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-3b6ea5" alt="协议 MIT"></a>
 <!-- badges:end -->
@@ -154,7 +154,7 @@
 ### 可动模型
 
 <table>
-<tr><td align="center" width="20%"><a href="print/articulated/dance-spider-robot"><img src="print/articulated/dance-spider-robot/preview/thumbs/dance-spider-robot.jpg" width="100%" alt="蜘蛛跳舞机器人"><br>蜘蛛跳舞机器人</a></td><td align="center" width="20%"><a href="print/articulated/mech-cat"><img src="print/articulated/mech-cat/preview/thumbs/mech-cat.jpg" width="100%" alt="机械猫"><br>机械猫</a></td><td align="center" width="20%"><a href="print/articulated/xiake-bot"><img src="print/articulated/xiake-bot/preview/thumbs/xiake-bot.jpg" width="100%" alt="小侠客机器人"><br>小侠客机器人</a></td></tr>
+<tr><td align="center" width="20%"><a href="print/articulated/dance-spider-robot"><img src="print/articulated/dance-spider-robot/preview/thumbs/dance-spider-robot.jpg" width="100%" alt="蜘蛛跳舞机器人"><br>蜘蛛跳舞机器人</a></td><td align="center" width="20%"><a href="print/articulated/home-robot"><img src="print/articulated/home-robot/preview/thumbs/home-robot.jpg" width="100%" alt="家庭小机器人"><br>家庭小机器人</a></td><td align="center" width="20%"><a href="print/articulated/mech-cat"><img src="print/articulated/mech-cat/preview/thumbs/mech-cat.jpg" width="100%" alt="机械猫"><br>机械猫</a></td><td align="center" width="20%"><a href="print/articulated/xiake-bot"><img src="print/articulated/xiake-bot/preview/thumbs/xiake-bot.jpg" width="100%" alt="小侠客机器人"><br>小侠客机器人</a></td></tr>
 </table>
 
 <!-- catalog:end -->

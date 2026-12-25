@@ -1,0 +1,29 @@
+partdown 3
+part "Corner leg" {
+  // Swings out like a crane's foot to brace the robot, or straight ahead to climb a step.
+  material "6061-T6"
+  color "#ef8a6f"
+  made by machine then coat
+  or made by injection_mold, material "PA12"
+  param length = 230 mm in 180..230 mm "Hinge to foot"
+  param way: count = 1 in -1..1
+  sketch side_view on yz { leg = slot(from: [0, 0], to: [length - 6 mm, 0], width: 26 mm) }
+  leg = extrude(side_view, 16 mm, both: true)
+  // Rounds the hinge end, seen from above.
+  sketch end_plan on xy { keep_area = slot(from: [0, 0], to: [0, length + 40 mm], width: 16.4 mm) }
+  end_round = cut(end_plan, outside: true)
+  // Slot for the joint's tongue.
+  sketch fork_plan on yz { gap = rect(42 mm, 10.8 mm, center: [-10 mm, 0]) }
+  fork = cut(fork_plan)
+  frame top_side = place(origin: [0, 0, 13 mm], z: [0, 0, 1])
+  hinge_hole = hole(top_side, at: [0, 0], d: 8.2 mm)
+  // Round rubber foot; a load sensor in it is meant to confirm floor contact.
+  sketch foot_plan on yz { foot = circle(d: 26.6 mm, center: [length, 0]) }
+  foot = extrude(foot_plan, 16.6 mm, both: true)
+  color foot "#2f3133"
+  // Pocket for the switch that is meant to close only when the foot carries load.
+  sketch switch_plan on xy(-4 mm) { pocket = slot(from: [0, length], to: [0, length + 20 mm], width: 12.4 mm) }
+  switch_pocket = cut(switch_plan, depth: 1.5 mm)
+  frame switch_seat = place(origin: [0, length, -5.4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame hinge = place(origin: [0, 0, 0], z: [0, 0, way], x: [0, 1, 0])
+}

@@ -1,0 +1,19 @@
+partdown 3
+part "Leg joint" {
+  material "1018 steel" (density: 7870 kg/m3, modulus: 205 GPa, yield: 370 MPa)
+  color "#9aa0a4"
+  made by machine
+  or made by cast then machine
+  param side: count = 1 in -1..1
+  param end: count = 1 in -1..1
+  // Turns on the track frame, and tilts the leg up or down.
+  sketch disc_plan on yz(-side * 10.6 mm) { disc = circle(d: 28 mm) }
+  disc = extrude(disc_plan, 3.4 mm, both: true)
+  // Tongue that the leg swings on.
+  sketch tongue_plan on xy { tongue = slot(from: [-side * 10 mm, 0], to: [0, 0], width: 17 mm) & rect(40 mm, 40 mm, center: [side * 9 mm, 0]) }
+  tongue = extrude(tongue_plan, 10 mm, both: true)
+  hinge_hole = hole(tongue.top, at: [0, 0], d: 8.2 mm)
+  frame tilt = place(origin: [0, 0, 0], z: [end, 0, 0], x: [0, 0, 1])
+  frame pin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame hinge = place(origin: [0, 0, 0], z: [0, 0, -side * end], x: [0, end, 0])
+}

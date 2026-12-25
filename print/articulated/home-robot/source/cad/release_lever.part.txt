@@ -1,0 +1,16 @@
+partdown 3
+part "Release lever" {
+  // why: the clutch keeps holding when the power is off, so anyone must be able to free a caught finger by hand. Pushing the red tab toward the fingertips lifts the pawl, and the fingers fall open.
+  // rough: the light spring that holds it in is left out. Teeth lean 7 deg, which should bring the push down to about 10 N by hand sum: measure it.
+  material "4140 steel, quenched and tempered" (density: 7850 kg/m3)
+  color "#c9372c"
+  made by laser then bend
+  or made by machine
+  sketch bar_plan on yz(10.3 mm) { bar = slot(from: [0, 0], to: [0, -40 mm], width: 3.4 mm) + polygon([[0, -19 mm], [5.2 mm, -20.4 mm], [5.2 mm, -22.6 mm], [0, -25.5 mm]]) }
+  bar = extrude(bar_plan, 2.4 mm)
+  sketch tab_plan on xy(-41.6 mm) { tab = rect(9.6 mm, 11 mm, center: [15.1 mm, -1.2 mm], corner: 1 mm) }
+  tab = extrude(tab_plan, 1.8 mm)
+  sketch ridge_plan on xy(-43.4 mm) { ridges = repeat(rect(9.6 mm, 1.8 mm), at: [[15.1 mm, -4.4 mm], [15.1 mm, -1.2 mm], [15.1 mm, 2 mm]]) }
+  ridges = extrude(ridge_plan, 1.9 mm)
+  frame pivot = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

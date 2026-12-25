@@ -1,0 +1,15 @@
+partdown 3
+part "Ballast" {
+  // why: two of these sit low in the hull, round and under the batteries, so the robot is steadier without growing taller. About 1.5 kg each.
+  // why: steel sits next to a battery here, so paint it and put 1 mm of rubber or fibre sheet between them.
+  material "Steel S235" (density: 7850 kg/m3, modulus: 210 GPa, yield: 235 MPa)
+  color "#5b6166"
+  made by "laser-cut steel plate, bolted together"
+  // Plate that lies between the battery ribs.
+  sketch base_plan on xy { base = rect(115 mm, 46 mm) }
+  base = extrude(base_plan, 7.6 mm)
+  // A bar on each side of the battery.
+  sketch bar_plan on xy { bars = repeat(rect(16 mm, 80 mm, corner: 1 mm), at: [[-49.5 mm, 0], [49.5 mm, 0]]) }
+  bars = extrude(bar_plan, 55 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

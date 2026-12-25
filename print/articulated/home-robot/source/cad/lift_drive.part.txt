@@ -1,0 +1,27 @@
+partdown 3
+part "Mast lift drive" {
+  // why: the brake sits on the drum and closes by spring when power is off, so the mast is meant to hold even if the belt breaks.
+  // why: a travelling nut on the drum meets the stop pin at 160 mm of lift. Only the closed circuit of all four planted feet pulls that pin back. Lowering is never blocked.
+  // why: two up ropes, each able to carry it all. The down rope pulls through a spring of about 60 N, so a trapped hand never feels the motor's full pull.
+  // why: a draw-wire sensor from cover to torso measures the real height.
+  // rough: stand-in shapes for bought parts. Sizes and mass are guesses to show that they fit.
+  bought
+  designation "24 V 60 W gearmotor, 24 mm rope drum, spring-applied 3 N·m brake, stop pin"
+  color "#5d6468"
+  mass 0.9 kg
+  sketch motor_plan on yz { motor = circle(d: 40 mm, center: [0, 34 mm]) }
+  motor = extrude(motor_plan, 106 mm, both: true)
+  sketch drum_plan on yz(-28 mm) { drum = circle(d: 24 mm, center: [0, -10 mm]) }
+  drum = extrude(drum_plan, 34 mm)
+  sketch flange_plan on yz(-31 mm) { flange = circle(d: 34 mm, center: [0, -10 mm]) }
+  flange = extrude(flange_plan, 3 mm)
+  sketch brake_plan on yz(6 mm) { brake = circle(d: 44 mm, center: [0, -10 mm]) }
+  brake = extrude(brake_plan, 24 mm)
+  sketch stop_plan on yz(30 mm) { stop = circle(d: 16 mm, center: [0, -10 mm]) }
+  stop = extrude(stop_plan, 20 mm)
+  color brake + stop "#26282b"
+  // Side plate that hangs it all from the cover.
+  sketch plate_plan on yz(-35 mm) { plate = rect(36 mm, 92 mm, center: [0, 15 mm], corner: 3 mm) }
+  plate = extrude(plate_plan, 4 mm)
+  frame hang = place(origin: [0, 0, 61 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

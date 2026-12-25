@@ -1,0 +1,22 @@
+partdown 3
+part "Track frame" {
+  // rough: solid stand-in for frame, wheels and drive motor; the mass is a guess for all of them.
+  color "#e6e0d4"
+  mass 2.2 kg
+  made by injection_mold
+  or made by machine
+  param side: count = 1 in -1..1
+  // Bolts flat against the hull, so there is no gap or rod between body and track.
+  sketch frame_plan on yz(side * 78.6 mm) { frame_shape = slot(from: [-108 mm, 45 mm], to: [108 mm, 45 mm], width: 75 mm) }
+  frame_body = extrude(frame_plan, 33 mm, both: true)
+  // End and road wheels, seen from the side.
+  sketch wheel_plan on yz(side * 95 mm) {
+    ends = repeat(circle(d: 62 mm), at: [[-108 mm, 45 mm], [108 mm, 45 mm]])
+    roads = repeat(circle(d: 38 mm), at: row(from: [-50 mm, 30 mm], to: [50 mm, 30 mm], count: 3))
+  }
+  wheels = extrude(wheel_plan, 3 mm, both: true)
+  color wheels "#9aa0a4"
+  frame rail = place(origin: [0, 0, 0], z: [side, 0, 0], x: [0, 1, 0])
+  frame front_axle = place(origin: [side * 109.5 mm, -128 mm, 28 mm], z: [1, 0, 0], x: [0, 0, 1])
+  frame rear_axle = place(origin: [side * 109.5 mm, 128 mm, 62 mm], z: [-1, 0, 0], x: [0, 0, 1])
+}

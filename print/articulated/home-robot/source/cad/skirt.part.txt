@@ -1,0 +1,23 @@
+partdown 3
+part "Track guard" {
+  // Hangs in front of both tracks, 10 mm off the floor, so that a finger or a tail meets it before the tracks do.
+  // why: pushed in by about 3 mm it is meant to stop the tracks. A small motor swings it up only for door sills and steps.
+  material "Flame-retardant PC-ABS" (density: 1190 kg/m3, modulus: 2.6 GPa, yield: 55 MPa)
+  color "#f5f0e6"
+  made by injection_mold
+  or made by print(process: "SLS"), material "PA12"
+  sketch side_view on yz { guard = polygon([[-160 mm, 10 mm], [-151 mm, 10 mm], [-151 mm, 18 mm], [-156 mm, 21 mm], [-156 mm, 70 mm], [-160 mm, 70 mm]]) + circle(d: 6 mm, center: [-157 mm, 70 mm]) }
+  guard = extrude(side_view, 196 mm, both: true)
+  // Notches for the hull's two hinge arms, with a pin across each.
+  sketch notch_plan on yz(50 mm) { notch = rect(20 mm, 20 mm, center: [-157 mm, 74 mm]) }
+  notch_right = cut(notch_plan, both: true, depth: 9 mm)
+  sketch notch_plan_left on yz(-50 mm) { notch = rect(20 mm, 20 mm, center: [-157 mm, 74 mm]) }
+  notch_left = cut(notch_plan_left, both: true, depth: 9 mm)
+  sketch pin_plan on yz { pin = circle(d: 3 mm, center: [-157 mm, 70 mm]) }
+  pins = extrude(pin_plan, 120 mm, both: true)
+  // Cliff sensors at the outer corners look down ahead of the tracks.
+  sketch cliff_plan on xy(12 mm) { spots = repeat(circle(d: 6 mm), at: [[-82 mm, -155.5 mm], [82 mm, -155.5 mm]]) }
+  cliff_sensors = cut(cliff_plan, depth: 2 mm)
+  color cliff_sensors.start "#26282b"
+  frame hinge = place(origin: [0, -157 mm, 70 mm], z: [-1, 0, 0], x: [0, 0, -1])
+}

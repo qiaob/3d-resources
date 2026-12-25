@@ -1,0 +1,12 @@
+partdown 3
+part "Leg hinge pin" {
+  // why: the switch in its head is meant to close only when the leg is swung out, anywhere from square to the side to its corner. A leg
+  // that is folded or points ahead must not count as a brace, even when it presses on the floor.
+  // rough: stand-in for a pin with a bought magnetic angle switch.
+  material "1018 steel"
+  color "#26282b"
+  made by machine
+  sketch plan on xy(-12.8 mm) { pin = circle(d: 8 mm) }
+  pin = extrude(plan, 25.6 mm)
+  frame hinge = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+}

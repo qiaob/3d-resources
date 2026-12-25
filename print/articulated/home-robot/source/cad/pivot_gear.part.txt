@@ -1,0 +1,19 @@
+partdown 3
+part "Finger gear and spring" {
+  // Gear on the finger pivot. It turns the finger through a coil spring, 2.5 mm wire, two turns.
+  // why: the spring gives about 15 deg at 25 N a side and 5 deg at 8 N, so a finger can be pushed open by hand and a hard stop doesn't shock the gears. Its twist also shows the force.
+  material "4140 steel, quenched and tempered" (density: 7850 kg/m3)
+  color "#c3c7ca"
+  made by machine
+  param base = 9 mm in 0..9 mm "Distance of the pivot frame from the hand's middle"
+  param inner = 13.7 mm in 9..14 mm "Where the stub shaft starts"
+  sketch shaft_plan on yz(inner - base) { shaft = circle(d: 5 mm) }
+  shaft = extrude(shaft_plan, 25.4 mm - inner)
+  sketch gear_plan on yz(16 mm - base) { gear = circle(d: 12.8 mm) }
+  gear = extrude(gear_plan, 5 mm)
+  sketch spring_plan on yz(21 mm - base) { spring = circle(d: 13.4 mm) }
+  spring = extrude(spring_plan, 4.4 mm)
+  color spring "#5f86b3"
+  frame finger = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame thumb = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, -1, 0])
+}

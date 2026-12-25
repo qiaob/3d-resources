@@ -1,0 +1,16 @@
+partdown 3
+part "Arm lock solenoid" {
+  // why: a spring pushes the pin out, and only power pulls it back. Its supply is meant to run in series
+  // through all four leg-out switches and all four foot-load switches, so a broken wire also leaves the arm locked short.
+  // why: the same circuit frees the lift above 160 mm and the forearm drives. The legs get power to fold only once the mast is below 160 mm and both arm pins are home.
+  // rough: stand-in for a bought spring-extended solenoid with 6 mm stroke.
+  bought
+  designation "24 V solenoid, spring-extended, 6 mm stroke, about 16 x 19 mm"
+  color "#26282b"
+  mass 45 g
+  sketch plan on yz { body = circle(d: 16 mm) }
+  body = extrude(plan, 19 mm, down: true)
+  sketch bore_plan on yz { bore = circle(d: 6.6 mm) }
+  bore = cut(bore_plan, depth: 18.7 mm)
+  frame seat = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

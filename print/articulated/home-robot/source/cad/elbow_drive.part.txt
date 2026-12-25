@@ -1,0 +1,28 @@
+partdown 3
+part "Elbow drive" {
+  // Motor, 4:1 planet gears and holding pin of the elbow, as one unit in line with the hinge and centred on the arm.
+  // why: a spring pushes the pin into a ring of holes whenever power is off, in both directions, so the forearm is held within 4 deg. Power pulls it out before each move.
+  // why: centred, so that a folded arm can rise straight past the basket.
+  // rough: stand-in for a 45.2 x 24.7 x 35 mm serial servo (STS3250 class) with a planet stage of 18, 18 and 54 teeth, module 0.75, and a 10 x 12 x 20 mm solenoid.
+  bought
+  designation "Serial servo, STS3250 class, with 4:1 planet stage and spring-out holding pin"
+  color "#26282b"
+  mass 150 g
+  sketch motor_plan on yz(-23.8 mm) { motor = rect(24.7 mm, 45.2 mm, center: [0, -11.3 mm], corner: 1 mm) }
+  motor = extrude(motor_plan, 35 mm)
+  sketch wheel_plan on yz(11.1 mm) { wheel = circle(d: 41 mm) }
+  wheel = extrude(wheel_plan, 2.9 mm)
+  color wheel "#8d9296"
+  sketch gear_plan on yz(14 mm) { gears = circle(d: 44 mm) }
+  gears = extrude(gear_plan, 9.9 mm)
+  color gears "#ef8a6f"
+  sketch axle_plan on yz(-27 mm) { axle = circle(d: 8 mm) }
+  axle = extrude(axle_plan, 54 mm)
+  color axle "#c3c7ca"
+  sketch coil_plan on yz(-10 mm) { coil = rect(10.3 mm, 12 mm, center: [-17.4 mm, -4 mm], corner: 1 mm) }
+  coil = extrude(coil_plan, 20 mm)
+  sketch pin_plan on yz(9 mm) { pin = circle(d: 4 mm, center: [-17.4 mm, -4 mm]) }
+  pin = extrude(pin_plan, 4 mm)
+  color pin "#b4b8bb"
+  frame elbow = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

@@ -1,0 +1,56 @@
+{
+ "title": "Forearm tube, 1 kg",
+ "format": "4.156",
+ "target": 2,
+ "maxDeflection": "3 mm",
+ "body": "fr3",
+ "inputs": [
+  "2 * (fork_r.mass + wrist_drive_r.mass + wrist_cover_r.mass + wrist_r.mass + palm_r.mass + palm_cover_r.mass + grip_drive_r.mass + release_r.mass + finger_gear_r.mass + thumb_gear_r.mass + 2 * fingers_r.mass + thumb_r.mass + 2 * pads_r.mass + thumb_pad_r.mass + 1 kg) * gravity",
+  "fr3.length"
+ ],
+ "partMaterial": "Carbon fiber tube",
+ "madeFor": {
+  "loads": "source=d1xqn7ea2166136261;axis=z;parts=0k3wg,2,0 1mcef,1,0 1t0rn,1,0 22pxr,2,0 2znop,2,0 48azf,2,0 633wd,1,0 63a54,2,0 787rv,2,0 9gpr7,2,0 a8s5z,1,0 all9g,9,0 as8v0,1,0 bwa07,4,0 dgilj,1,0 htydj,1,0 iat17,2,0 j7f3o,1,0 l2kc2,1,0 lb1tb,6,0 mdy15,2,0 mh49e,4,0 mpvj2,2,0 n19qu,4,0 ow00m,4,0 pd22g,2,0 pl2ht,2,0 qb1be,1,0 qpf90,2,0 r16um,2,0 rfz6d,1,0 so56d,2,0 ssfip,1,0 stak5,2,0 stj8e,4,1 svprk,2,0 tcm8w,2,0 te93p,4,0 tosdz,11,1 uiak9,4,0 uszw3,2,0 uzcx9,2,0 vvq9a,2,0 w0lkz,2,0 w4qwc,1,0 wxqkv,1,0 wz857,2,0 z5oas,2,0 zzda9,1,0 zzkg4,2,1;stj8e:contact=-8.4,8.4,-8.4,8.4 0,132,0,6.6 -10.4,10.4,-10.4,10.4;tosdz:contact=-8.4,8.4,-8.4,8.4 0,132,85,132 -10.4,10.4,-10.4,10.4;zzkg4:contact=-8.4,8.4,-8.4,8.4 0,132,0,22 -10.4,10.4,-10.4,10.4;2 * (fork_r.mass + wrist_drive_r.mass + wrist_cover_r.mass + wrist_r.mass + palm_r.mass + palm_cover_r.mass + grip_drive_r.mass + release_r.mass + finger_gear_r.mass + thumb_gear_r.mass + 2 * fingers_r.mass + thumb_r.mass + 2 * pads_r.mass + thumb_pad_r.mass + 1 kg) * gravity @ fork_r.mass:g1:58 wrist_drive_r.mass:g1:96 wrist_cover_r.mass:g1:3.091433 wrist_r.mass:g1:74 palm_r.mass:g1:40.66342 palm_cover_r.mass:g1:4.515594 grip_drive_r.mass:g1:118 release_r.mass:g1:5.089185 finger_gear_r.mass:g1:10.27623 thumb_gear_r.mass:g1:10.96983 fingers_r.mass:g1:23.7561 thumb_r.mass:g1:26.17707 pads_r.mass:g1:5.611767 thumb_pad_r.mass:g1:4.16073 @ ((2*(fork_r.mass+wrist_drive_r.mass+wrist_cover_r.mass+wrist_r.mass+palm_r.mass+palm_cover_r.mass+grip_drive_r.mass+release_r.mass+finger_gear_r.mass+thumb_gear_r.mass+2*fingers_r.mass+thumb_r.mass+2*pads_r.mass+thumb_pad_r.mass+1000)*9806.65)/1000000)=29.60979;fr3.length @ fr3.length:mm1:132 @ fr3.length=132;zzkg4:layout=7550,374.7,-246.1,251.4,49.6,16.8,132,20.8;r16um:layout=4500,375.4,-241.6,254,57.6,16.8,132,20.8;9gpr7:layout=4950,397.2,-244.5,236.3,62,16.8,132,20.8;48azf:layout=2630,388.6,-249,218.5,63,16.8,132,20.8;svprk:layout=5400,393.2,-258.6,176.4,71.3,16.8,132,20.8;pd22g:layout=4780,378.4,-250.6,168.1,77.4,16.8,132,20.8;2znop:layout=4600,391.4,-257.4,181.1,70.2,16.8,132,20.8;tcm8w:layout=1070,386.9,-253.8,169.8,74,16.8,132,20.8;mh49e:layout=793,386.5,-255.8,156.3,79.4,16.8,132,20.8;lb1tb:layout=4820,398.7,-267.5,138.1,84.4,16.8,132,20.8;te93p:layout=2770,397,-281.3,100.7,101.2,16.8,132,20.8;qpf90:layout=1790,427.1,-264.8,101.4,83.1,16.8,132,20.8;stj8e:layout=4670,348.7,-220.4,444.7,5.6,16.8,132,20.8;making=iyvxux;weighed=1lq5dui,3xya6z 1t14s3y,3xya6z 1glhgof,m9rfv ix8k4n,3xya6z b2l7xm,m9rfv 1x41fz6,m9rfv h203fz,3xya6z hwfduc,3xya6z qqs9rm,1o5yncp 6ke4rp,fswj53 18cmv9,1yvlix 11oqzim,m9rfv;#=e5bwcz",
+  "touches": "0=1;0:tosdz=1;1=1;1:zzkg4=1;1:stj8e=1",
+  "strength": "formed=layup;settings=1o5yncp;layers=",
+  "answer": "source=d1xqn7ea2166136261;axis=z;solid=1940807510;strength=671752338;up=[0,0.105,0.995];asked=1445040769;seconds=19",
+  "edges": "zmiso7=none;2tbvmw=none"
+ },
+ "partBox": [
+  [-8.4,0,-10.4],
+  [8.4,132,10.4]
+ ],
+ "partUp": [0,0.105,0.995],
+ "down": [0,0,-1],
+ "material": {
+  "name": "6061-T6",
+  "modulus": "68900 MPa",
+  "poisson": 0.33,
+  "yield": "276 MPa",
+  "density": "part"
+ },
+ "clamps": [
+  {
+   "name": "Tube before it",
+   "faces": [
+    "tube_wall flat [1,0,0] from [8,0,-7] to [8,122,7] 0t7z-s0yb-100-y9lx-@zkak",
+    "tube_wall flat [-1,0,0] from [-8,0,-7] to [-8,122,7] 0t7z-m3x4-100-l9z4-@z0yb",
+    "tube_wall flat [0,0,1] from [-5,0,10] to [5,122,10] 0t7z-bt4j-100-pq7l-@5mbb",
+    "tube_wall flat [0,0,-1] from [-5,0,-10] to [5,122,-10] 0t7z-m3x4-97-02gy-@bbe9"
+   ],
+   "between": {
+    "y": ["98 mm","121 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Hand and 1 kg, doubled",
+   "faces": [
+    "tube_wall flat [0,-1,0] from [-8,0,-10] to [8,0,10] 0t7z-lpm3-36-@amda"
+   ],
+   "through": [0,"-159 mm",0],
+   "force": [0,0,"-29.1 N"]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "title": "Test corner leg",
+ "format": "4.156",
+ "target": 2,
+ "maxDeflection": "2 mm",
+ "body": "knee_front_r",
+ "inputs": [
+  "leg_front_r.length"
+ ],
+ "partMaterial": "1018 steel",
+ "madeFor": {
+  "loads": "source=d1xqn7ea2166136261;axis=z;parts=0k3wg,2,0 1mcef,1,0 1t0rn,1,0 22pxr,2,1 2znop,2,0 48azf,2,0 633wd,1,0 63a54,2,0 787rv,2,0 9gpr7,2,0 a8s5z,1,0 all9g,9,0 as8v0,1,0 bwa07,3,0 dgilj,1,0 htydj,1,0 iat17,2,0 j7f3o,1,0 l2kc2,1,0 lb1tb,6,0 mdy15,2,1 mh49e,4,0 mpvj2,2,0 n19qu,4,1 ow00m,4,1 pd22g,2,0 pl2ht,2,0 qb1be,1,0 qpf90,2,0 r16um,2,0 rfz6d,1,0 so56d,2,0 ssfip,1,0 stak5,2,0 stj8e,4,0 svprk,2,0 tcm8w,2,0 te93p,4,0 tosdz,12,0 uiak9,4,0 uszw3,2,0 uzcx9,2,0 vvq9a,2,0 w0lkz,2,0 w4qwc,1,0 wxqkv,1,0 wz857,2,0 z5oas,2,0 zzda9,1,0 zzkg4,2,0;22pxr:contact=-12.3,8.5,-12.3,-12.3 -14,14,-14,14 -14,14,-14,14;mdy15:contact=-12.3,8.5,-12.3,-12.3 -14,14,-14,14 -14,14,-14,14;n19qu:contact=-12.3,8.5,-3.991,4 -14,14,-3.998,3.998 -14,14,-12.8,12.8;ow00m:contact=-12.3,8.5,-11.664,8.5 -14,14,-14,11.664 -14,14,-13.3,13.3;22pxr:material=Rubber;leg_front_r.length @ leg_front_r.length:mm1:230 @ leg_front_r.length=230;ow00m:layout=26800,284.5,-109.5,126,-9.7,20.8,28,28;n19qu:layout=819,169.3,-109.5,129,5.8,20.8,28,28;#=16ek6vm",
+  "touches": "0=1;0:mdy15=1;0:22pxr=1;1=1;1:ow00m=1;1:n19qu=1",
+  "strength": "formed=;settings=1o5yncp;layers=;figures=2108333632;yield=370",
+  "answer": "source=d1xqn7ea2166136261;axis=z;solid=3717535239;strength=708896557;up=[0,0.087,0.996];asked=2970452539;seconds=4",
+  "edges": "1qmmxz=none"
+ },
+ "partBox": [
+  [-12.3,-14,-14],
+  [8.5,14,14]
+ ],
+ "partUp": [0,0.087,0.996],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "履带架",
+   "faces": [
+    "disc flat [-1,0,0] from [-12.3,-14,-14] to [-12.3,14,14] 0t7z-lpm3-79-@o4qu"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "地面顶住支脚",
+   "faces": [
+    "hinge_hole hole [0,0,-1] from [-4.1,-4.1,-5] to [4.1,4.1,5] 0t7z-lpm3-314-@8n9f"
+   ],
+   "through": ["163 mm","-163 mm",0],
+   "force": [0,0,"130 N"]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+partdown 3
+part "Wrist fork" {
+  // Housing for the wrist motor. The gears sit on the outer side, away from the body.
+  color "#f5f0e6"
+  mass 58 g
+  made by machine then coat
+  or made by print
+  param side: count = 1 in -1..1
+  // Closes the end of the forearm, and holds the motor.
+  sketch body_plan on xz(2.5 mm) { body = rect(38.6 mm, 34 mm, center: [0, 0.5 mm], corner: 4 mm) }
+  body = extrude(body_plan, 48.5 mm)
+  sketch plug_plan on xz(3 mm) { plug = rect(11.8 mm, 15.8 mm, corner: 1 mm) }
+  plug = extrude(plug_plan, 25 mm, down: true)
+  // Ears for the wrist.
+  sketch fork_plan on yz { fork = slot(from: [-48 mm, 0], to: [-63.8 mm, 0], width: 24 mm) & rect(60 mm, 40 mm, center: [-70 mm, 0]) }
+  fork = extrude(fork_plan, 31 mm, both: true)
+  sketch gap_plan on yz { gap = rect(40 mm, 50 mm, center: [-71 mm, 0]) }
+  gap = cut(gap_plan, both: true, depth: 19 mm)
+  sketch axle_plan on yz { axle = circle(d: 9 mm, center: [-63.8 mm, 0]) }
+  axle_hole = cut(axle_plan, both: true, depth: 60 mm)
+  // Room for the motor, open to the outer side.
+  sketch room_plan on yz(side * 20 mm) { room = rect(45.6 mm, 25.1 mm, center: [-27.1 mm, -2 mm]) }
+  room = cut(room_plan, both: true, depth: 75.4 mm)
+  // Room for the holding pin's solenoid.
+  sketch coil_plan on yz(side * 21 mm) { coil_room = polygon([[-17 mm, 9 mm], [0 mm, 26 mm], [-11.3 mm, 37 mm], [-37 mm, 11.4 mm], [-37 mm, 0], [-26 mm, 0]]) }
+  coil_room = cut(coil_plan, both: true, depth: 14 mm)
+  trip_pins = hole(body.back, at: [[-11 mm, 13.4 mm], [11 mm, 13.4 mm]], d: 3.4 mm, depth: 11 mm)
+  frame mount = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame trip = place(origin: [0, -2.4 mm, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame wrist = place(origin: [0, -63.8 mm, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}
