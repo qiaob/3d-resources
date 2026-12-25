@@ -1,0 +1,1 @@
+{"v": 1, "createdOnFiles": {"v": 1, "at": "2026-12-25T07:29:01Z"}, "title": "家庭小机器人 B 版", "units": "metric", "couldInjure": true, "risks": ["injury"], "suggest": [{"title": "Try it", "about": "看它伸到床中间取东西"}, {"title": "Simulate tipping", "about": "四周各方向最多能伸多远不倒"}, {"title": "Test arm", "about": "手臂完全伸直提着东西时弯多少"}, {"title": "Build it", "about": "零件清单和组装顺序"}]}

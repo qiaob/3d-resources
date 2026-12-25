@@ -1,0 +1,12 @@
+partdown 3
+part "Foot load switch" {
+  // why: with both arms out and 1 kg in each hand, a rear foot carries only about 17 N, so the old 20 N switch would have opened in a pose that is allowed. An open switch now means that the foot is really leaving the floor.
+  // rough: stand-in for a bought thin force switch.
+  bought
+  designation "Force switch, 12 mm, closes at 8 N and opens at 5 N"
+  color "#ef8a6f"
+  mass 1 g
+  sketch plan on xy { disc = circle(d: 12 mm) }
+  disc = extrude(plan, 1.3 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

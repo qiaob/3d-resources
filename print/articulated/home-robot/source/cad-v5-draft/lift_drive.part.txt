@@ -1,0 +1,26 @@
+partdown 3
+part "Mast lift drive" {
+  // why: the brake sits on the chain wheel's own shaft and closes by spring when power is off, so the mast holds even if the gears fail. It needs 1.6 N m for 3 kg in each hand, and has 3.
+  // why: up at 160 mm/s only with both arms short, else 80. Down never faster than 40, all the way, so that the touch plate under the chest has room to stop it.
+  // why: above +160 mm it needs all four feet planted. The limit is a cam switch on the shaft, wired in the feet circuit, and not a line of software. Lowering is never blocked.
+  // why: motor current is capped at about 560 N of push. Going down it is capped at about 60 N.
+  // why: a draw-wire sensor from cover to chest measures the real height.
+  // rough: stand-in shapes for bought parts. Sizes and mass are guesses to show that they fit.
+  bought
+  designation "24 V 90 W motor with 58 x 40 mm worm gearbox, 10-tooth chain wheel, spring-applied 3 N·m brake"
+  color "#5d6468"
+  mass 1.1 kg
+  sketch box_plan on yz(10 mm) { box = rect(40 mm, 58 mm, center: [58 mm, 69 mm], corner: 3 mm) }
+  gearbox = extrude(box_plan, 36 mm)
+  sketch motor_plan on xy(98 mm) { motor = circle(d: 36 mm, center: [28 mm, 58 mm]) }
+  motor = extrude(motor_plan, 58 mm)
+  color motor "#26282b"
+  sketch shaft_plan on yz(-12 mm) { shaft = circle(d: 8 mm, center: [60 mm, 58 mm]) }
+  shaft = extrude(shaft_plan, 24 mm)
+  sketch wheel_plan on yz { wheel = circle(d: 13.4 mm, center: [60 mm, 58 mm]) }
+  wheel = extrude(wheel_plan, 5 mm, both: true)
+  sketch brake_plan on yz(-34 mm) { brake = circle(d: 42 mm, center: [60 mm, 58 mm]) }
+  brake = extrude(brake_plan, 24 mm)
+  color brake "#d8b46a"
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

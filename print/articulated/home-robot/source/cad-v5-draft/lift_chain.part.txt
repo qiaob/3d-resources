@@ -1,0 +1,13 @@
+partdown 3
+part "Mast push chain" {
+  // why: it is stiff when it stands and bends only backwards, so it can push the mast up and also pull it down. It can not go slack as a rope can.
+  // why: with 1.5 times the load it carries about 560 N, most of it from the tubes rubbing. The mast's bore keeps it from bowing.
+  // rough: a round line stands for the chain. It is drawn as it lies when the mast is down, and does not move with it.
+  // rough: NOT PROVEN. Nobody here has found a shop part this small with 1.1 m of travel. Build the chain and the nine tubes on a bench first.
+  bought
+  designation "One-way-bending push chain, 6.35 mm pitch, about 8 mm high and 8 mm wide, 1.35 m"
+  color "#8d9296"
+  mass 0.4 kg
+  chain = tube(along: [[0 mm, 0 mm, 192.0 mm], [0 mm, 0 mm, 68.3 mm], [0 mm, 114 mm, 68.3 mm], [0 mm, 114 mm, 204.0 mm], [0 mm, 47 mm, 204.0 mm], [0 mm, 47 mm, 76.3 mm], [0 mm, 106 mm, 76.3 mm], [0 mm, 106 mm, 196.0 mm], [0 mm, 55 mm, 196.0 mm], [0 mm, 55 mm, 84.3 mm], [0 mm, 98 mm, 84.3 mm], [0 mm, 98 mm, 188.0 mm], [0 mm, 63 mm, 188.0 mm], [0 mm, 63 mm, 92.3 mm], [0 mm, 90 mm, 92.3 mm], [0 mm, 90 mm, 180.0 mm], [0 mm, 71 mm, 180.0 mm], [0 mm, 71 mm, 100.3 mm], [0 mm, 79 mm, 100.3 mm]], d: 7 mm, bend: 7.9 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

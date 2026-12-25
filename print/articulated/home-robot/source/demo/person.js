@@ -1,7 +1,7 @@
 /* 有人在家：独立检查，不用程序自己的限速函数。每 0.05 秒量一次“人到机身或手臂的空隙”（人按半径 0.15 米，机身 0.2 米）
-   node person.js a b ；DIR 选程序目录，K3=1 用候选设计
+   node person.js a b ；DIR 选程序目录，环境变量 DESIGN=95e0 用旧设计，默认 K4
    严格 = 一越线就算；宽限 = 越线 0.5 秒后还没做到才算（0.2 秒发现 + 0.3 秒刹停） */
-const D=process.env.DIR||'.';require(D+'/world.js');require(D+'/brain.js');const {World,SPEC}=TidyWorld,{Runner}=TidyBrain;if(process.env.K3)TidyWorld.useK3();const [a,b]=[+process.argv[2],+process.argv[3]],GR=.5;
+const D=process.env.DIR||'.';require(D+'/world.js');require(D+'/brain.js');const {World,SPEC}=TidyWorld,{Runner}=TidyBrain;const [a,b]=[+process.argv[2],+process.argv[3]],GR=.5;
 const seg=(p,a,b)=>{const dx=b[0]-a[0],dz=b[1]-a[1],L=dx*dx+dz*dz||1e-9,u=Math.max(0,Math.min(1,((p.x-a[0])*dx+(p.z-a[1])*dz)/L));return Math.hypot(p.x-a[0]-dx*u,p.z-a[1]-dz*u)};
 const hand=(r,k,A)=>{const y=r.yaw+r.waist,sn=Math.sin(y),cs=Math.cos(y),s=k==='right'?1:-1,x=r.x+cs*s*SPEC.shoulderSide-sn*SPEC.shoulderFwd,z=r.z-sn*s*SPEC.shoulderSide-cs*SPEC.shoulderFwd;return[[x,z],[x+A.x*cs+A.z*sn,z-A.x*sn+A.z*cs]]};
 (async()=>{const V={},M={sec:0,near15:0,near05:0,minMove:9,minAny:9,v15:0,v15hi:0,v05:0,mast15:0,arm15:0,arm05:0,high15:0,up15:0,asks:0,strong:0,strong05:0,cbNew:0,cbNear:0,heavy:0},hit=(k,s,late,x)=>{const v=V[k]||=[0,0,new Set(),0];v[0]++;if(late){v[1]++;v[2].add(s)}v[3]=Math.max(v[3],x||0);if(process.env.DBG&&!/800/.test(k))console.log(s,late?'迟':'',k,(+x).toFixed(2),dbg())};let dbg=()=>'';

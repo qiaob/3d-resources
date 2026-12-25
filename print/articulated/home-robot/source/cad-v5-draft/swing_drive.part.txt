@@ -1,0 +1,24 @@
+partdown 3
+part "Sideways drive" {
+  // Swings the arm sideways. It hangs under the arm, behind the hinge.
+  // why: a push on the arm should not turn the worm back, so it is meant to hold the arm with no power. Test that, as shaking can make a worm creep.
+  // why: light flat books are slid to the table edge with one hand. That needs 9 to 15 N sideways: 8 N m with the arm at 0.55 m from this joint, 13 at 0.85 m.
+  // why: the same servo as in the elbow and wrist. It gives 1.57 N m steady; through 28:1, with 46 % left after friction, that is about 20 N m by hand, so the board caps it at 14. Slow: about 15 deg a second, so out to the side takes 6 to 7 s.
+  // rough: the wheel is drawn with the drive, though it stays with the shoulder, keyed to a hardened hinge pin. The bracket is left out. 800 N on the wheel's teeth is about 1.8 times below what aluminium bronze stands, by hand.
+  bought
+  designation "Serial servo 45.2 x 24.7 x 35 mm (STS3250 class), with single-start worm, 14 mm, and 28-tooth aluminium-bronze wheel, module 1.25, 16 mm wide"
+  color "#26282b"
+  mass 190 g
+  param side: count = 1 in -1..1
+  sketch wheel_plan on xy(-41.5 mm) { wheel = circle(d: 35 mm) - circle(d: 8.2 mm) }
+  wheel = extrude(wheel_plan, 16 mm)
+  color wheel "#d8b46a"
+  sketch worm_plan on xz(-9 mm) { worm = circle(d: 13.8 mm, center: [side * 24.5 mm, -33.5 mm]) }
+  worm = extrude(worm_plan, 18 mm)
+  sketch shaft_plan on xz(9 mm) { shaft = circle(d: 7 mm, center: [side * 24.5 mm, -33.5 mm]) }
+  shaft = extrude(shaft_plan, 14 mm)
+  color worm + shaft "#c3c7ca"
+  sketch motor_plan on xz(22 mm) { motor = rect(45.2 mm, 24.7 mm, center: [side * 13.2 mm, -33.6 mm], corner: 1 mm) }
+  motor = extrude(motor_plan, 35 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

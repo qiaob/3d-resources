@@ -1,0 +1,31 @@
+partdown 3
+part "Basket, front half" {
+  // Lifts straight off by hand. Two pegs drop into the cover, and a rubber ring on each is meant to grip it on a door sill.
+  // why: no magnets, since a child could swallow a loose one.
+  material "Polypropylene" (density: 905 kg/m3, modulus: 1.4 GPa, yield: 30 MPa)
+  color "#d9e6e1"
+  made by injection_mold
+  or made by print(walls: 3, infill: 20), material "PETG"
+  let wall = 1.6 mm
+  sketch wall_plan on xy(2.2 mm) { sides = rect(136.6 mm, 102.8 mm, center: [0, 4.4 mm]) - rect(133.4 mm, 112 mm, center: [0, 10.6 mm]) }
+  walls = extrude(wall_plan, 79.8 mm)
+  sketch floor_plan on xy(2.2 mm) { floor = rect(136.6 mm, 102.8 mm, center: [0, 4.4 mm]) }
+  floor = extrude(floor_plan, wall)
+  // Windows that the wall's buttons click into, down and up.
+  sketch window_plan on yz { windows = rect(9 mm, 6 mm, center: [-25 mm, 10.9 mm]) + rect(9 mm, 6 mm, center: [-25 mm, 72.9 mm]) }
+  windows = cut(window_plan, both: true, depth: 200 mm)
+  // Cut back to leave the hand slots free.
+  sketch hand_plan on yz { hand_room = rect(40 mm, 29 mm, center: [54 mm, 48.9 mm]) }
+  hand_room = cut(hand_plan, both: true, depth: 200 mm)
+  // The rear wall's buttons slide along here.
+  sketch channel_plan on yz { channel = rect(70 mm, 7 mm, center: [24 mm, 10.9 mm]) }
+  channels = cut(channel_plan, both: true, depth: 200 mm)
+  sketch peg_plan on xy(2.2 mm) { pegs = repeat(circle(d: 12 mm), at: [[-38 mm, -11 mm], [38 mm, -11 mm]]) }
+  pegs = extrude(peg_plan, 10.2 mm, down: true)
+  sketch grip_plan on xy(-3 mm) { rings = repeat(circle(d: 12.5 mm), at: [[-38 mm, -11 mm], [38 mm, -11 mm]]) }
+  grip_rings = extrude(grip_plan, 2 mm)
+  color grip_rings "#2f3133"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame slide = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame ring = place(origin: [0, 0, 4.4 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

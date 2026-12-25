@@ -1,0 +1,45 @@
+partdown 3
+part "Track frame" {
+  // rough: solid stand-in for frame, wheels and the track motor; the mass is a guess for all of them. The leg drives are drawn as parts of their own.
+  color "#e6e0d4"
+  mass 2.4 kg
+  made by machine then weld
+  or made by injection_mold
+  param side: count = 1 in -1..1
+  // Drive box between hull and belt. It holds the two leg presses, one above the other.
+  // why: the box makes each side 18 mm wider than before. That is the room the leg drives need.
+  sketch box_plan on yz(side * 72.6 mm) { box = rect(269 mm, 85.5 mm, center: [0, 50.25 mm], corner: 14 mm) }
+  box = extrude(box_plan, 21 mm, both: true)
+  // Core that the belt runs round. Its end wheels are hollow, and the leg shafts pass through them.
+  sketch core_plan on yz(side * 98.7 mm) { core = slot(from: [-108 mm, 45 mm], to: [108 mm, 45 mm], width: 75 mm) }
+  core = extrude(core_plan, 31.6 mm, both: true)
+  // End and road wheels, seen from the side.
+  sketch wheel_plan on yz(side * 113.3 mm) {
+    ends = repeat(circle(d: 62 mm), at: [[-108 mm, 45 mm], [108 mm, 45 mm]])
+    roads = repeat(circle(d: 38 mm), at: row(from: [-50 mm, 30 mm], to: [50 mm, 30 mm], count: 3))
+  }
+  wheels = extrude(wheel_plan, 3 mm, both: true)
+  color wheels "#9aa0a4"
+  sketch shaft_plan on yz(side * 90 mm) { shafts = repeat(circle(d: 18.6 mm), at: [[-108 mm, 45 mm], [108 mm, 45 mm]]) }
+  shaft_holes = cut(shaft_plan, both: true, depth: 70 mm)
+  sketch collar_plan on yz(side * 111.5 mm) { collars = repeat(circle(d: 44 mm), at: [[-108 mm, 45 mm], [108 mm, 45 mm]]) }
+  collar_rooms = cut(collar_plan, both: true, depth: 8.4 mm)
+  // Rooms for lever, link and screw, open to the hull side, so the drives bolt in from there.
+  sketch room_plan on yz(side * 72 mm) {
+    front = rect(116 mm, 27 mm, center: [-75 mm, 70 mm], corner: 4 mm) + slot(from: [-108 mm, 45 mm], to: [-108 mm, 66 mm], width: 32 mm)
+    rear = rect(116 mm, 24.8 mm, center: [75 mm, 20.6 mm], corner: 4 mm) + slot(from: [108 mm, 45 mm], to: [108 mm, 24.6 mm], width: 32 mm)
+  }
+  rooms = cut(room_plan, both: true, depth: 22.8 mm)
+  // Rooms for the two press motors.
+  sketch motor_plan on xz { bores = repeat(circle(d: 25.6 mm), at: [[side * 75 mm, 70 mm], [side * 75 mm, 20.5 mm]]) }
+  motor_rooms = cut(motor_plan, both: true, depth: 68 mm)
+  // why: a spring brake on each track motor closes when power goes, so the robot does not roll away, and stops at an edge even with a dead battery.
+  // rough: the track motor is not drawn. A 37 mm gearmotor, 70 mm long, fits along the middle of the core, with bevel gears to the rear wheel.
+  frame eye_front = place(origin: [side * 122 mm, -150 mm, 78 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame eye_rear = place(origin: [side * 122 mm, 150 mm, 78 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame rail = place(origin: [0, 0, 0], z: [side, 0, 0], x: [0, 1, 0])
+  frame front_axle = place(origin: [side * 133.5 mm, -108 mm, 45 mm], z: [1, 0, 0], x: [0, 0, 1])
+  frame rear_axle = place(origin: [side * 133.5 mm, 108 mm, 45 mm], z: [-1, 0, 0], x: [0, 0, 1])
+  frame press_front = place(origin: [side * 75 mm, 0, 70 mm], z: [0, -1, 0], x: [1, 0, 0])
+  frame press_rear = place(origin: [side * 75 mm, 0, 20.5 mm], z: [0, 1, 0], x: [1, 0, 0])
+}

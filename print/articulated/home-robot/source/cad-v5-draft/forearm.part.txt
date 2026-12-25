@@ -1,0 +1,41 @@
+partdown 3
+part "Forearm" {
+  // rough: mass is a guess. The motor and screw that lengthen it are a part of their own.
+  color "#f5f0e6"
+  mass 150 g
+  param side: count = 1 in -1..1
+  made by machine then weld then coat
+  or made by cast then machine
+  // Cradle that holds the elbow motor from the front and from below.
+  sketch front_plan on xz(25 mm) { front = rect(34.8 mm, 34.4 mm, center: [-6.4 mm, -19.4 mm], corner: 2 mm) }
+  cradle_front = extrude(front_plan, 5 mm)
+  sketch strap_plan on xy(-36.6 mm) { strap = rect(34.8 mm, 39 mm, center: [-6.4 mm, -10 mm], corner: 2 mm) }
+  cradle_strap = extrude(strap_plan, 2.4 mm)
+  // Outer tube; two more slide out of it.
+  sketch tube_plan on xz(28 mm) { ring = rect(32 mm, 32 mm, center: [0, -18 mm], corner: 5 mm) - rect(29 mm, 29 mm, center: [0, -18 mm], corner: 3.5 mm) }
+  tube = extrude(tube_plan, 134 mm)
+  // Glide pads: small springs push slim wedges in so that no play is left, and the wedge angle keeps loads from pushing them back.
+  // rough: the wedges are left out. 0.1 mm of play here would let the hand drop by several centimetres, so build one sliding pair and test it first.
+  sketch pad_plan on xz(152 mm) { ring = rect(30 mm, 30 mm, center: [0, -18 mm], corner: 4 mm) - rect(24.2 mm, 26.2 mm, center: [0, -18 mm], corner: 3.1 mm) - rect(80 mm, 13 mm, center: [0, -18 mm]) }
+  pad = extrude(pad_plan, 10 mm)
+  color pad "#2f3133"
+  // Plate that carries the motor beside the tube. The belt goes in through the tube's side.
+  sketch plate_plan on xz(38.5 mm) { plate = rect(28.5 mm, 27 mm, center: [side * 28.75 mm, -18 mm], corner: 3 mm) - circle(d: 8 mm, center: [side * 29.5 mm, -18 mm]) }
+  plate = extrude(plate_plan, 3 mm)
+  sketch slot_plan on yz(side * 15.2 mm) { way = rect(8.2 mm, 15 mm, center: [-34.3 mm, -18 mm]) }
+  belt_slot = cut(slot_plan, both: true, depth: 4 mm)
+  // Touch ribbon along the whole lower edge.
+  // why: the forearm comes down close to the track cover. A touch here is meant to stop and lift it.
+  sketch ribbon_plan on xy(-34 mm) { ribbon = rect(18 mm, 126 mm, center: [0, -96 mm], corner: 3 mm) }
+  touch_ribbon = extrude(ribbon_plan, 1 mm, down: true)
+  color touch_ribbon "#ef8a6f"
+  // Second ribbon on the side that folds onto the upper arm.
+  // why: the elbow can press with 120 N or more at the middle of the forearm. While it folds, it is meant to move at 20 deg a second at most with its motor capped at about 25 N there, and a touch opens it by 15 deg.
+  sketch crook_plan on xy(-2 mm) { ribbon = rect(18 mm, 126 mm, center: [0, -96 mm], corner: 3 mm) }
+  crook_ribbon = extrude(crook_plan, 1 mm)
+  color crook_ribbon "#ef8a6f"
+  // why: the drive that lengthens it may only push out while all four feet stand on the floor; pulling in always works. Its clutch only guards the gears: with 1 kg in the hand, sliding friction alone can reach about 20 N here and 70 N in the upper arm, so a slip at 25 N would stop it. The motor board is meant to stop it when the current is 25 N above what that load should need.
+  frame drive = place(origin: [0, 0, -18 mm], z: [0, -1, 0], x: [1, 0, 0])
+  frame elbow = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame tip = place(origin: [0, -162 mm, -18 mm], z: [0, -1, 0], x: [1, 0, 0])
+}

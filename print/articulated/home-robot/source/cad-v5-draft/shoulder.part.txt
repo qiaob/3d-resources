@@ -1,0 +1,28 @@
+partdown 3
+part "Shoulder joint" {
+  // rough: cover for a bought joint motor, 57 mm across and 56.5 mm long (DM-J4340P class, 9 N·m steady and 27 at its peak). It reaches 23 mm into the chest. The housing round it belongs to the chest.
+  // why: a position sensor after the gears reads the real angle at every joint, so that play in the gears does not hide it.
+  // why: the ring of holes is clamped to the joint by a spring washer and slips at about 26 N m, so a hand that is leaned on gives way before the robot tips, even with the pins in. With power on, the motor's current limit does that.
+  color "#ef8a6f"
+  mass 550 g
+  param side: count = 1 in -1..1
+  made by machine
+  or made by cast then machine
+  // Swings the arm to the front, up, down and back.
+  sketch drum_plan on yz { drum = circle(d: 60 mm) }
+  drum = extrude(drum_plan, 34 mm, both: true)
+  drum_edge = fillet(edges(drum.start, drum.sides) + edges(drum.end, drum.sides), 3 mm)
+  // Ring of 36 holes for the holding pins.
+  sketch ring_plan on yz(-side * 15.35 mm) { ring = circle(d: 72 mm) - circle(d: 58 mm) }
+  ring = extrude(ring_plan, 3.3 mm, both: true)
+  sketch ring_hole_plan on yz(-side * 15.35 mm) { holes = spin(circle(d: 3.5 mm, center: [34 mm, 0]), count: 36, step: 10 deg) }
+  ring_holes = cut(ring_hole_plan, both: true, depth: 3.2 mm)
+  color ring "#aeb4b8"
+  // Tongue that the upper arm swings out sideways on.
+  sketch tongue_plan on xy { tongue = slot(from: [0, 0], to: [0, -42 mm], width: 16 mm) }
+  tongue = extrude(tongue_plan, 14 mm, both: true)
+  hinge_hole = hole(tongue.top, at: [0, -42 mm], d: 8.2 mm)
+  frame pitch = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame spread_right = place(origin: [0, -42 mm, 0], z: [0, 0, 1], x: [0, -1, 0])
+  frame spread_left = place(origin: [0, -42 mm, 0], z: [0, 0, -1], x: [0, -1, 0])
+}

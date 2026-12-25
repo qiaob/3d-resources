@@ -1,0 +1,14 @@
+partdown 3
+part "Press link" {
+  param way: count = 1 in -1..1
+  // Two bars, one on each side of the screw, from the lever to the nut.
+  material "1018 steel" (density: 7870 kg/m3, modulus: 205 GPa, yield: 370 MPa)
+  color "#9aa0a4"
+  made by "laser-cut steel, two pieces"
+  sketch plan on yz { bar = slot(from: [0, 0], to: [way * 52 mm, 0], width: 9 mm) - circle(d: 6.1 mm) - circle(d: 6.1 mm, center: [way * 52 mm, 0]) }
+  bars = extrude(plan, 16 mm, both: true)
+  sketch gap_plan on yz { gap = rect(80 mm, 20 mm, center: [way * 26 mm, 0]) }
+  gap = cut(gap_plan, both: true, depth: 11 mm)
+  frame lever = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame nut = place(origin: [0, way * 52 mm, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

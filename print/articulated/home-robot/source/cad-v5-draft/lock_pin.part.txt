@@ -1,0 +1,12 @@
+partdown 3
+part "Arm lock pin" {
+  material "1018 steel"
+  color "#b4b8bb"
+  bought
+  designation ""
+  // Drawn pulled back; it springs out 6 mm through all three sliding tubes.
+  sketch plan on yz { pin = circle(d: 6 mm) }
+  pin = extrude(plan, 24.5 mm)
+  tip = chamfer(edges(pin.end, pin.sides), 0.6 mm)
+  frame seat = place(origin: [18.4 mm, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

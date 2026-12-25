@@ -1,0 +1,28 @@
+partdown 3
+part "Wrist drive" {
+  // Motor, first gear and holding pin of the wrist, as one unit.
+  // why: a spring pushes the pin into the toothed wheel whenever power is off, in both directions, so the hand is held within 5 deg. Power pulls it out before each move.
+  // rough: stand-in for a 45.2 x 24.7 x 35 mm serial servo (STS3250 class) with 2:1 steel gears, module 0.75, and a 10 x 12 x 20 mm solenoid. The gear is drawn as a plain disc.
+  bought
+  designation "Serial servo, STS3250 class, with 22-tooth gear and spring-out holding pin"
+  color "#26282b"
+  mass 96 g
+  param side: count = 1 in -1..1
+  sketch motor_plan on yz { motor = rect(45.2 mm, 24.7 mm, center: [-27.1 mm, -2 mm], corner: 1 mm) }
+  motor = extrude(motor_plan, 35 mm, both: true)
+  sketch shaft_plan on yz(side * 20.9 mm) { shaft = circle(d: 7 mm, center: [-38.4 mm, -2 mm]) }
+  shaft = extrude(shaft_plan, 7.2 mm, both: true)
+  sketch wheel_plan on yz(side * 19 mm) { wheel = circle(d: 16 mm, center: [-38.4 mm, -2 mm]) }
+  wheel = extrude(wheel_plan, 2.4 mm, both: true)
+  color wheel "#8d9296"
+  sketch gear_plan on yz(side * 22.4 mm) { gear = circle(d: 16.9 mm, center: [-38.4 mm, -2 mm]) }
+  gear = extrude(gear_plan, 4 mm, both: true)
+  color gear "#c3c7ca"
+  // Solenoid leans back over the motor, clear of the hand when it folds up.
+  sketch pin_plan on yz(side * 19 mm) { pin = polygon([[-33.8 mm, 0.5 mm], [-31.7 mm, 2.6 mm], [-18 mm, 16.3 mm], [-20.1 mm, 18.4 mm], [-35.9 mm, 2.6 mm]]) }
+  pin = extrude(pin_plan, 2.4 mm, both: true)
+  color pin "#b4b8bb"
+  sketch coil_plan on yz(side * 19.2 mm) { coil = polygon([[-17 mm, 10.9 mm], [-2.8 mm, 25.1 mm], [-11.3 mm, 33.6 mm], [-25.5 mm, 19.4 mm]]) }
+  coil = extrude(coil_plan, 9.6 mm, both: true)
+  frame mount = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}
