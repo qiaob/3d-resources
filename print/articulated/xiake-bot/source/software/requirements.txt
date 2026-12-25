@@ -1,0 +1,13 @@
+# 控制程序（真机）
+numpy>=2
+pyserial>=3.5
+smbus2>=0.5
+# 对话程序
+openai>=3.76
+anthropic>=2.25
+sounddevice>=0.5
+sherpa-onnx>=2.0
+pypinyin>=0.56
+sentencepiece>=0.2
+# 仿真和测试，只在电脑上装
+# mujoco>=4.2 pytest

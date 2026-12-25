@@ -1,0 +1,923 @@
+{
+ "links": [
+  {
+   "name": "pelvis",
+   "parent": null,
+   "pos": [
+    0.0,
+    327.4,
+    0.0
+   ],
+   "axis": null,
+   "limit": [
+    0,
+    0
+   ],
+   "mass": 0.31151,
+   "com": [
+    0.0,
+    -18.76,
+    -10.86
+   ]
+  },
+  {
+   "name": "torso",
+   "parent": "pelvis",
+   "pos": [
+    0.0,
+    327.4,
+    0.0
+   ],
+   "axis": "y",
+   "limit": [
+    -60,
+    60
+   ],
+   "mass": 0.7275,
+   "com": [
+    0.2,
+    47.51,
+    -39.53
+   ],
+   "id": 13,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "neck",
+   "parent": "torso",
+   "pos": [
+    0.0,
+    417.7,
+    0.0
+   ],
+   "axis": "y",
+   "limit": [
+    -80,
+    80
+   ],
+   "mass": 0.00709,
+   "com": [
+    -0.95,
+    14.75,
+    0.0
+   ],
+   "id": 26,
+   "servo": "STS3032",
+   "dir": 1
+  },
+  {
+   "name": "head",
+   "parent": "neck",
+   "pos": [
+    0.0,
+    436.7,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -12,
+    20
+   ],
+   "mass": 0.23458,
+   "com": [
+    -0.28,
+    34.1,
+    5.78
+   ],
+   "id": 27,
+   "servo": "STS3032",
+   "dir": 1
+  },
+  {
+   "name": "Lshoulder",
+   "parent": "torso",
+   "pos": [
+    47.2,
+    393.7,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -190,
+    70
+   ],
+   "mass": 0.09141,
+   "com": [
+    28.45,
+    13.2,
+    0.33
+   ],
+   "id": 20,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "LarmA",
+   "parent": "Lshoulder",
+   "pos": [
+    77.0,
+    393.7,
+    0.0
+   ],
+   "axis": "z",
+   "limit": [
+    4,
+    85
+   ],
+   "mass": 0.08304,
+   "com": [
+    0.0,
+    -36.53,
+    -11.02
+   ],
+   "id": 21,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "LarmB",
+   "parent": "LarmA",
+   "pos": [
+    77.0,
+    351.7,
+    0.0
+   ],
+   "axis": "y",
+   "limit": [
+    -110,
+    110
+   ],
+   "mass": 0.07429,
+   "com": [
+    0.42,
+    -45.08,
+    0.0
+   ],
+   "id": 22,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "Lforearm",
+   "parent": "LarmB",
+   "pos": [
+    77.0,
+    292.5,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -105,
+    0
+   ],
+   "mass": 0.04964,
+   "com": [
+    0.06,
+    -26.09,
+    -5.62
+   ],
+   "id": 23,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "Lwrist",
+   "parent": "Lforearm",
+   "pos": [
+    77.0,
+    274.5,
+    0.0
+   ],
+   "axis": "y",
+   "limit": [
+    -150,
+    150
+   ],
+   "mass": 0.03017,
+   "com": [
+    1.14,
+    -42.49,
+    5.78
+   ],
+   "id": 24,
+   "servo": "STS3032",
+   "dir": -1
+  },
+  {
+   "name": "Lhand",
+   "parent": "Lwrist",
+   "pos": [
+    77.0,
+    231.8,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -18,
+    65
+   ],
+   "mass": 0.02975,
+   "com": [
+    3.44,
+    -26.12,
+    -0.19
+   ],
+   "id": 25,
+   "servo": "STS3032",
+   "dir": 1
+  },
+  {
+   "name": "LfA1",
+   "parent": "Lhand",
+   "pos": [
+    73.3,
+    185.8,
+    7.6
+   ],
+   "axis": "z",
+   "limit": [
+    -95,
+    0
+   ],
+   "mass": 0.00243,
+   "com": [
+    -0.0,
+    -8.1,
+    -0.0
+   ]
+  },
+  {
+   "name": "LfA2",
+   "parent": "LfA1",
+   "pos": [
+    73.3,
+    168.8,
+    7.6
+   ],
+   "axis": "z",
+   "limit": [
+    -98,
+    0
+   ],
+   "mass": 0.00156,
+   "com": [
+    -0.0,
+    -6.47,
+    -0.19
+   ]
+  },
+  {
+   "name": "LfB1",
+   "parent": "Lhand",
+   "pos": [
+    73.3,
+    185.8,
+    -7.6
+   ],
+   "axis": "z",
+   "limit": [
+    -95,
+    0
+   ],
+   "mass": 0.00243,
+   "com": [
+    -0.0,
+    -8.1,
+    0.0
+   ]
+  },
+  {
+   "name": "LfB2",
+   "parent": "LfB1",
+   "pos": [
+    73.3,
+    168.8,
+    -7.6
+   ],
+   "axis": "z",
+   "limit": [
+    -98,
+    0
+   ],
+   "mass": 0.00139,
+   "com": [
+    -0.0,
+    -5.73,
+    0.25
+   ]
+  },
+  {
+   "name": "Lth1",
+   "parent": "Lhand",
+   "pos": [
+    77.2,
+    231.8,
+    11.8
+   ],
+   "axis": "y",
+   "limit": [
+    -85,
+    10
+   ],
+   "mass": 0.00134,
+   "com": [
+    0.0,
+    -24.05,
+    9.1
+   ]
+  },
+  {
+   "name": "LhipA",
+   "parent": "pelvis",
+   "pos": [
+    40.0,
+    290.0,
+    0.0
+   ],
+   "axis": "y",
+   "limit": [
+    -40,
+    40
+   ],
+   "mass": 0.07458,
+   "com": [
+    0.0,
+    -26.32,
+    0.31
+   ],
+   "id": 1,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "LhipB",
+   "parent": "LhipA",
+   "pos": [
+    40.0,
+    250.0,
+    0.0
+   ],
+   "axis": "z",
+   "limit": [
+    -20,
+    40
+   ],
+   "mass": 0.0174,
+   "com": [
+    0.5,
+    -20.0,
+    0.5
+   ],
+   "id": 2,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "Lthigh",
+   "parent": "LhipB",
+   "pos": [
+    40.0,
+    210.0,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -88,
+    40
+   ],
+   "mass": 0.16308,
+   "com": [
+    2.1,
+    -37.83,
+    0.33
+   ],
+   "id": 3,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "Lshin",
+   "parent": "Lthigh",
+   "pos": [
+    40.0,
+    135.0,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    0,
+    88
+   ],
+   "mass": 0.09724,
+   "com": [
+    0.31,
+    -46.64,
+    0.45
+   ],
+   "id": 4,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "Lankle",
+   "parent": "Lshin",
+   "pos": [
+    40.0,
+    65.0,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -44,
+    40
+   ],
+   "mass": 0.01796,
+   "com": [
+    0.5,
+    -22.0,
+    0.5
+   ],
+   "id": 5,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "Lfoot",
+   "parent": "Lankle",
+   "pos": [
+    40.0,
+    21.0,
+    0.0
+   ],
+   "axis": "z",
+   "limit": [
+    -20,
+    20
+   ],
+   "mass": 0.14061,
+   "com": [
+    10.45,
+    -2.85,
+    3.13
+   ],
+   "id": 6,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "Rshoulder",
+   "parent": "torso",
+   "pos": [
+    -47.2,
+    393.7,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -190,
+    70
+   ],
+   "mass": 0.09141,
+   "com": [
+    -28.45,
+    13.2,
+    0.33
+   ],
+   "id": 14,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "RarmA",
+   "parent": "Rshoulder",
+   "pos": [
+    -77.0,
+    393.7,
+    0.0
+   ],
+   "axis": "z",
+   "limit": [
+    -85,
+    -4
+   ],
+   "mass": 0.08304,
+   "com": [
+    0.0,
+    -36.53,
+    -11.02
+   ],
+   "id": 15,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "RarmB",
+   "parent": "RarmA",
+   "pos": [
+    -77.0,
+    351.7,
+    0.0
+   ],
+   "axis": "y",
+   "limit": [
+    -110,
+    110
+   ],
+   "mass": 0.07429,
+   "com": [
+    -0.42,
+    -45.08,
+    0.0
+   ],
+   "id": 16,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "Rforearm",
+   "parent": "RarmB",
+   "pos": [
+    -77.0,
+    292.5,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -105,
+    0
+   ],
+   "mass": 0.04964,
+   "com": [
+    -0.06,
+    -26.09,
+    -5.62
+   ],
+   "id": 17,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "Rwrist",
+   "parent": "Rforearm",
+   "pos": [
+    -77.0,
+    274.5,
+    0.0
+   ],
+   "axis": "y",
+   "limit": [
+    -150,
+    150
+   ],
+   "mass": 0.03017,
+   "com": [
+    -1.14,
+    -42.49,
+    5.78
+   ],
+   "id": 18,
+   "servo": "STS3032",
+   "dir": -1
+  },
+  {
+   "name": "Rhand",
+   "parent": "Rwrist",
+   "pos": [
+    -77.0,
+    231.8,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -18,
+    65
+   ],
+   "mass": 0.02975,
+   "com": [
+    -3.44,
+    -26.12,
+    -0.19
+   ],
+   "id": 19,
+   "servo": "STS3032",
+   "dir": -1
+  },
+  {
+   "name": "RfA1",
+   "parent": "Rhand",
+   "pos": [
+    -73.3,
+    185.8,
+    7.6
+   ],
+   "axis": "z",
+   "limit": [
+    0,
+    95
+   ],
+   "mass": 0.00243,
+   "com": [
+    0.0,
+    -8.1,
+    -0.0
+   ]
+  },
+  {
+   "name": "RfA2",
+   "parent": "RfA1",
+   "pos": [
+    -73.3,
+    168.8,
+    7.6
+   ],
+   "axis": "z",
+   "limit": [
+    0,
+    98
+   ],
+   "mass": 0.00156,
+   "com": [
+    0.0,
+    -6.47,
+    -0.19
+   ]
+  },
+  {
+   "name": "RfB1",
+   "parent": "Rhand",
+   "pos": [
+    -73.3,
+    185.8,
+    -7.6
+   ],
+   "axis": "z",
+   "limit": [
+    0,
+    95
+   ],
+   "mass": 0.00243,
+   "com": [
+    0.0,
+    -8.1,
+    0.0
+   ]
+  },
+  {
+   "name": "RfB2",
+   "parent": "RfB1",
+   "pos": [
+    -73.3,
+    168.8,
+    -7.6
+   ],
+   "axis": "z",
+   "limit": [
+    0,
+    98
+   ],
+   "mass": 0.00139,
+   "com": [
+    0.0,
+    -5.73,
+    0.25
+   ]
+  },
+  {
+   "name": "Rth1",
+   "parent": "Rhand",
+   "pos": [
+    -77.2,
+    231.8,
+    11.8
+   ],
+   "axis": "y",
+   "limit": [
+    -10,
+    85
+   ],
+   "mass": 0.00134,
+   "com": [
+    -0.0,
+    -24.05,
+    9.1
+   ]
+  },
+  {
+   "name": "RhipA",
+   "parent": "pelvis",
+   "pos": [
+    -40.0,
+    290.0,
+    0.0
+   ],
+   "axis": "y",
+   "limit": [
+    -40,
+    40
+   ],
+   "mass": 0.07458,
+   "com": [
+    -0.0,
+    -26.32,
+    0.31
+   ],
+   "id": 7,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "RhipB",
+   "parent": "RhipA",
+   "pos": [
+    -40.0,
+    250.0,
+    0.0
+   ],
+   "axis": "z",
+   "limit": [
+    -40,
+    20
+   ],
+   "mass": 0.0174,
+   "com": [
+    -0.5,
+    -20.0,
+    0.5
+   ],
+   "id": 8,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "Rthigh",
+   "parent": "RhipB",
+   "pos": [
+    -40.0,
+    210.0,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -88,
+    40
+   ],
+   "mass": 0.16308,
+   "com": [
+    -2.1,
+    -37.83,
+    0.33
+   ],
+   "id": 9,
+   "servo": "ST3215",
+   "dir": 1
+  },
+  {
+   "name": "Rshin",
+   "parent": "Rthigh",
+   "pos": [
+    -40.0,
+    135.0,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    0,
+    88
+   ],
+   "mass": 0.09724,
+   "com": [
+    -0.31,
+    -46.64,
+    0.45
+   ],
+   "id": 10,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "Rankle",
+   "parent": "Rshin",
+   "pos": [
+    -40.0,
+    65.0,
+    0.0
+   ],
+   "axis": "x",
+   "limit": [
+    -44,
+    40
+   ],
+   "mass": 0.01796,
+   "com": [
+    -0.5,
+    -22.0,
+    0.5
+   ],
+   "id": 11,
+   "servo": "ST3215",
+   "dir": -1
+  },
+  {
+   "name": "Rfoot",
+   "parent": "Rankle",
+   "pos": [
+    -40.0,
+    21.0,
+    0.0
+   ],
+   "axis": "z",
+   "limit": [
+    -20,
+    20
+   ],
+   "mass": 0.14061,
+   "com": [
+    -10.45,
+    -2.85,
+    3.13
+   ],
+   "id": 12,
+   "servo": "ST3215",
+   "dir": -1
+  }
+ ],
+ "clips": {
+  "AxeSwing": {
+   "weapon": "dao",
+   "loop": false
+  },
+  "BaoQuan": {
+   "weapon": null,
+   "loop": false
+  },
+  "Dance": {
+   "weapon": null,
+   "loop": true
+  },
+  "Hands": {
+   "weapon": null,
+   "loop": true
+  },
+  "Idle": {
+   "weapon": null,
+   "loop": true
+  },
+  "Kick": {
+   "weapon": null,
+   "loop": false
+  },
+  "Punch": {
+   "weapon": null,
+   "loop": false
+  },
+  "SpearIdle": {
+   "weapon": "spear",
+   "loop": true
+  },
+  "SpearSweep": {
+   "weapon": "spear",
+   "loop": false
+  },
+  "SpearThrust": {
+   "weapon": "spear",
+   "loop": false
+  },
+  "StaffIdle": {
+   "weapon": "staff",
+   "loop": true
+  },
+  "StaffPass": {
+   "weapon": "staff",
+   "loop": true
+  },
+  "StaffStrike": {
+   "weapon": "staff",
+   "loop": false
+  },
+  "SwordBlock": {
+   "weapon": "dao",
+   "loop": true
+  },
+  "SwordIdle": {
+   "weapon": "sword",
+   "loop": true
+  },
+  "SwordSlash1": {
+   "weapon": "sword",
+   "loop": false
+  },
+  "SwordSlash2": {
+   "weapon": "sword",
+   "loop": false
+  },
+  "SwordStab": {
+   "weapon": "sword",
+   "loop": false
+  },
+  "Wave": {
+   "weapon": null,
+   "loop": true
+  }
+ }
+}

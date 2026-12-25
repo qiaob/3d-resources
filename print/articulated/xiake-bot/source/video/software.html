@@ -1,0 +1,53 @@
+<!doctype html><meta charset="utf-8"><title>xiake software video</title><style>body{margin:0;background:#222}canvas{width:960px;display:block}</style><canvas id="o" width="1920" height="1080"></canvas>
+<script type="importmap">{"imports":{"three":"/three/package/build/three.module.js","three/addons/":"/three/package/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';import{GLTFLoader}from'three/addons/loaders/GLTFLoader.js';import{RoomEnvironment}from'three/addons/environments/RoomEnvironment.js';
+const W=1920,H=1080,FPS=30,o=document.getElementById('o').getContext('2d');
+const R=new T.WebGLRenderer({alpha:true,antialias:false,preserveDrawingBuffer:true,premultipliedAlpha:true});R.setSize(W,H,false);R.setPixelRatio(1);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.localClippingEnabled=true;R.toneMapping=T.NoToneMapping;R.setClearColor(0,0);R.autoClear=true;
+const S=new T.Scene(),pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;S.environmentIntensity=.42;
+const mk=(i,c)=>{const l=new T.DirectionalLight(c,i);l.castShadow=true;l.shadow.mapSize.set(2048,2048);l.shadow.camera.near=.05;l.shadow.camera.far=6;l.shadow.bias=-.0006;l.shadow.normalBias=.0006;S.add(l,l.target);return l},key=mk(2.5,'#fff2de'),dome=mk(1.5,'#dfe9f5');
+const fl=new T.Mesh(new T.PlaneGeometry(8,8),new T.ShadowMaterial({opacity:.6,color:'#2a2018'}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;S.add(fl);
+const cam=new T.PerspectiveCamera(26,W/H,.05,20),tgt=new T.WebGLRenderTarget(W,H,{type:T.HalfFloatType}),acc=new T.WebGLRenderTarget(W,H,{type:T.FloatType,depthBuffer:false});
+const qs=new T.Scene(),qc=new T.OrthographicCamera(-1,1,1,-1,0,1),vs='varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}';
+const add=new T.ShaderMaterial({uniforms:{t:{value:tgt.texture},k:{value:1}},vertexShader:vs,fragmentShader:'varying vec2 u;uniform sampler2D t;uniform float k;void main(){gl_FragColor=min(texture2D(t,u),vec4(8.))*k;}',blending:T.CustomBlending,blendSrc:T.OneFactor,blendDst:T.OneFactor,blendSrcAlpha:T.OneFactor,blendDstAlpha:T.OneFactor,depthTest:false,depthWrite:false,transparent:true});
+const fin=new T.ShaderMaterial({uniforms:{t:{value:acc.texture}},vertexShader:vs,fragmentShader:`varying vec2 u;uniform sampler2D t;vec3 aces(vec3 x){return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.);}void main(){vec4 c=texture2D(t,u);float a=clamp(c.a,0.,1.);vec3 r=a>0.001?c.rgb/a:vec3(0.);r=aces(r*.78);r=mix(12.92*r,1.055*pow(r,vec3(1./2.4))-.055,step(.0031308,r));gl_FragColor=vec4(r*a,a);}`,depthTest:false,depthWrite:false,blending:T.NoBlending});
+const quad=new T.Mesh(new T.PlaneGeometry(2,2),add);qs.add(quad);
+const hal=(i,b)=>{let f=1,r=0;while(i>0){f/=b;r+=f*(i%b);i=Math.floor(i/b)}return r};
+// 画的是 software/tools/film.py 录下的仿真，逐帧照放，不做修饰
+const [g,A,B,C]=await Promise.all([new GLTFLoader().loadAsync('/xiake-bot.glb'),...['walk-20','walk-40','talk'].map(n=>fetch('/film/'+n+'.json').then(r=>r.json()))]);
+const bot=g.scene;S.add(bot);const N={};bot.traverse(n=>{N[n.name]=N[n.name]||n;if(n.isMesh){n.castShadow=n.receiveShadow=true;n.material.envMapIntensity=1}if(/^weapon_/.test(n.name))n.visible=false});
+const LINK=await fetch('/robot.json').then(r=>r.json()).then(d=>Object.fromEntries(d.links.map(l=>[l.name,l]))),AX={x:[1,0,0],y:[0,1,0],z:[0,0,1]},v=new T.Vector3(),q1=new T.Quaternion(),q2=new T.Quaternion();
+for(const F of[A,B,C])F.ax=F.names.map(n=>new T.Vector3(...AX[LINK[n].axis]));
+function play(F,t){let i=F.t.findIndex(x=>x>t);i=i<0?F.t.length-1:Math.max(1,i);const a=F.rows[i-1],b=F.rows[i],u=Math.min(1,Math.max(0,(t-F.t[i-1])/(F.t[i]-F.t[i-1])));const m=k=>a[k]+(b[k]-a[k])*u;
+N.pelvis.position.set(m(0),m(1),m(2));N.pelvis.quaternion.copy(q1.set(a[4],a[5],a[6],a[3])).slerp(q2.set(b[4],b[5],b[6],b[3]),u);F.names.forEach((n,k)=>N[n].quaternion.setFromAxisAngle(F.ax[k],m(7+k)))}
+const ease=u=>{u=Math.min(1,Math.max(0,u));return u*u*(3-2*u)};
+function view(az,el,d,x,y,z,fov=26){cam.fov=fov;az*=Math.PI/180;el*=Math.PI/180;cam.position.set(x+d*Math.sin(az)*Math.cos(el),y+d*Math.sin(el),z+d*Math.cos(az)*Math.cos(el));cam.lookAt(x,y,z);return[x,z]}
+const bg=document.createElement('canvas');bg.width=W;bg.height=H;{const c=bg.getContext('2d'),gr=c.createLinearGradient(0,0,0,H);gr.addColorStop(0,'#efe9dc');gr.addColorStop(.62,'#e2d9c6');gr.addColorStop(.66,'#d8cdb7');gr.addColorStop(1,'#cbbea4');c.fillStyle=gr;c.fillRect(0,0,W,H);
+for(let L=0;L<4;L++){c.beginPath();const y0=430+L*62;c.moveTo(0,H*.68);for(let x=0;x<=W;x+=4){const n=Math.sin(x*.0021*(1+L*.35)+L*2.1)*70+Math.sin(x*.0063+L*5)*28+Math.sin(x*.017+L)*9+Math.sin(x*.041+L*3)*4;c.lineTo(x,y0-n)}c.lineTo(W,H*.68);c.closePath();const m=c.createLinearGradient(0,y0-90,0,H*.68);m.addColorStop(0,`rgba(74,88,92,${.10+L*.035})`);m.addColorStop(1,'rgba(216,205,183,0)');c.fillStyle=m;c.fill()}
+c.fillStyle='rgba(178,52,38,.82)';c.beginPath();c.arc(1735,190,58,0,7);c.fill();const fg=c.createLinearGradient(0,H*.5,0,H*.72);fg.addColorStop(0,'rgba(226,217,198,0)');fg.addColorStop(1,'rgba(216,205,183,1)');c.fillStyle=fg;c.fillRect(0,H*.5,W,H*.22);const f2=c.createLinearGradient(0,H*.72,0,H);f2.addColorStop(0,'#d8cdb7');f2.addColorStop(1,'#c9bca2');c.fillStyle=f2;c.fillRect(0,H*.72,W,H*.28)}
+const SO='"Songti SC","STSong",serif',PF='"PingFang SC","Hiragino Sans GB",sans-serif';
+function txt(s,x,y,sz,o_={}){o.save();o.globalAlpha=o_.a??1;o.font=`${o_.w||400} ${sz}px ${o_.f||PF}`;o.fillStyle=o_.c||'#26221d';o.textAlign=o_.al||'left';o.letterSpacing=(o_.ls||0)+'px';o.fillText(s,x,y);o.restore()}
+function cap(h,s,u=1,sub){const a=ease(u);txt(h,1080,930,60,{f:SO,w:700,a});txt(s,1082,984,31,{a:a*.86});if(sub)txt(sub,1082,1026,24,{a:a*.65})}
+function seal(x,y,a){o.save();o.globalAlpha=a;o.fillStyle='#b23426';o.beginPath();o.roundRect(x,y,84,84,9);o.fill();o.restore();txt('侠',x+42,y+62,56,{f:SO,w:700,c:'#f4ede0',al:'center',a})}
+function bubble(e,y,a){const me=e.who==='你',x=1080,w=700;o.font=`500 36px ${PF}`;const bw=o.measureText(e.text).width+64,bx=me?x+w-bw:x;txt(e.who,me?x+w-6:x+6,y-10,22,{al:me?'right':'left',a:a*.6});o.save();o.globalAlpha=a;o.fillStyle=me?'#26221d':'#fbf7ee';o.beginPath();o.roundRect(bx,y,bw,70,20);o.fill();o.restore();txt(e.text,bx+32,y+48,36,{w:500,c:me?'#f4ede0':'#26221d',a})}
+function chat(from,to,t){C.events.filter(e=>e.t>=from&&e.t<to&&e.t<=t).forEach((e,i)=>bubble(e,312+i*114,ease((t-e.t)/.25)))}
+// ---- 分镜：p 是画面里的几格，每格 [录像, 开始时刻, 相机] ----
+const fellAt=B.t[B.rows.findIndex(r=>r[1]<.2)]??1e9,h=new T.Vector3(),walkCam=u=>{bot.updateMatrixWorld(true);N.head.getWorldPosition(h).add(N.pelvis.position).multiplyScalar(.5);return view(56-u*12,9,2.6,h.x,.24,h.z)},FAKE='声音是电脑合成的，大模型和云端语音用本地假服务代替';
+const bowCam=u=>view(-26+u*22,8,1.75,0,.262,0),goCam=u=>view(-50+u*6,9,1.95,0,.25,.13); // 走路时镜头不跟，看得出它在前进
+const SEG=[
+{d:3.6,sx:330,p:[[C,1,u=>view(-34+u*24,8,1.75,0,.262,0)]],c(t){seal(1180,300,ease((t-.2)/.5));txt('控制程序实录',1174,500,104,{f:SO,w:700,a:ease((t-.2)/.5)});txt('动作由机器人自己的控制程序算出',1180,580,34,{a:ease((t-.6)/.5)*.9});txt('在物理仿真里录下，不是真机',1180,632,34,{w:600,c:'#a5301f',a:ease((t-.9)/.5)})}},
+{d:15,p:[[A,.6,walkCam],[B,.6,walkCam]],c(t){const T_=t+.6;[['延迟 20 毫秒','48 次里 45 次没摔',T_>A.t.at(-1)-2?'这次没摔':'','#2f6b4a'],['延迟 40 毫秒','24 次里 14 次没摔',T_>fellAt?'这次摔了':'','#a5301f']].forEach(([h,s_,r,c],i)=>{const x=110+i*960,a=ease(t/.4);txt(h,x,150,62,{f:SO,w:700,a});txt(s_,x+2,206,30,{a:a*.8});if(r)txt(r,x+2,268,40,{w:600,c})});o.fillStyle='rgba(38,34,29,.22)';o.fillRect(959,110,2,860);txt('走 14 步。左右两边的随机误差相同，只有延迟不同，特意选了会摔的一次',110,1012,28,{a:.75})}},
+{d:10.6,sx:330,p:[[C,1.7,bowCam]],c(t){chat(1.7,12.3,t+1.7);cap('说一句，做一个动作','叫名字，提示音后说话',t/.4,FAKE)}},
+{d:16,sx:330,p:[[C,16.3,goCam]],c(t){chat(16.3,32.3,t+16.3);const stop=C.events.findLast(e=>e.who==='你').t;t+16.3<stop?cap('走路','大模型决定动作，控制程序负责站稳',t/.4,FAKE):cap('喊停','在机器人上直接识别，不经过大模型',(t+16.3-stop)/.4,FAKE)}},
+{d:3.8,sx:330,p:[[C,32.3,u=>view(-44+u*10,9,1.95,0,.25,.13)]],c(t){const a=ease((t-.2)/.5);txt('接下来',1174,400,92,{f:SO,w:700,a});['打印和组装','真机校准，把延迟压低','接真实的大模型和语音'].forEach((s_,i)=>txt(s_,1180,490+i*62,36,{a:ease((t-.5-i*.2)/.5)}))}}];
+let T0=0;for(const s of SEG){s.t0=T0;T0+=s.d}const TOT=Math.round(T0*FPS);
+function shot(s,[F,from,look],lt,sx,NS){R.setRenderTarget(acc);R.setClearColor(0,0);R.clear();
+for(let k=0;k<NS;k++){const tt=Math.min(s.d-1e-3,lt+(k+.5)/NS*.5/FPS);play(F,from+tt);const[cx,cz]=look(tt/s.d),a=hal(k+1,2)*2*Math.PI,r=Math.sqrt(hal(k+1,3))*.16,b=.55;key.position.set(cx-.9+r*Math.cos(a),1.7+r*Math.sin(a),cz+1.25+r*Math.cos(a+1));key.target.position.set(cx,.2,cz);const z1=hal(k+1,5),p1=hal(k+1,7)*2*Math.PI,sn=Math.sqrt(1-(.5+.5*z1)**2);dome.position.set(cx+2*sn*Math.cos(p1),.2+2*(.5+.5*z1),cz+2*sn*Math.sin(p1));dome.target.position.set(cx,.2,cz);for(const l of[key,dome]){const c=l.shadow.camera;c.left=c.bottom=-b;c.right=c.top=b;c.updateProjectionMatrix();l.target.updateMatrixWorld()}
+cam.aspect=W/H;cam.setViewOffset(W,H,sx+hal(k+1,2)-.5,hal(k+1,3)-.5,W,H);cam.updateProjectionMatrix();R.setRenderTarget(tgt);R.setClearColor(0,0);R.clear();R.render(S,cam);add.uniforms.k.value=1/NS;quad.material=add;R.autoClear=false;R.setRenderTarget(acc);R.render(qs,qc);R.autoClear=true}
+quad.material=fin;R.setRenderTarget(null);R.render(qs,qc)}
+function frame(i,NS=24){const t=i/FPS,s=SEG.findLast(s=>t>=s.t0-1e-6),lt=t-s.t0;o.globalAlpha=1;o.drawImage(bg,0,0);
+if(s.p.length===1){shot(s,s.p[0],lt,s.sx||0,NS);o.drawImage(R.domElement,0,0)}else s.p.forEach((p,j)=>{shot(s,p,lt,j?-W/4:W/4,NS);o.drawImage(R.domElement,j*W/2,0,W/2,H,j*W/2,0,W/2,H)});
+s.c(lt);const f=Math.min(1,lt/.2,(s.d-lt)/.2);if(f<1){o.globalAlpha=(1-Math.max(0,f))*.9;o.fillStyle='#e9e1d0';o.fillRect(0,0,W,H);o.globalAlpha=1}}
+const post=(n,ql=.95)=>new Promise(r=>document.getElementById('o').toBlob(b=>fetch('/frame/'+n,{method:'POST',body:b}).then(r),'image/jpeg',ql));
+window.V={frame,TOT,SEG,done:0,err:null,async run(a,b,NS){for(let i=a;i<b;i++){frame(i,NS);await post('f'+String(i).padStart(5,'0'));V.done=i+1}},async at(list,NS=8){for(const t of list){frame(Math.round(t*FPS),NS);await post('t'+String(Math.round(t*10)).padStart(4,'0'),.8)}}};document.title='ready '+TOT;
+</script>
