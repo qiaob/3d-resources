@@ -1,0 +1,2 @@
+FROM xiake-cad
+RUN pip install --no-cache-dir mujoco

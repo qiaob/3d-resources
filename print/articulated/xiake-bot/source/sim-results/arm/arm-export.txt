@@ -1,0 +1,7 @@
+plate-0-fit-gauge {'parts': ['gauge'], 'size': [92.0, 42.0, 8.0], 'grams': 19, 'support': []}
+plate-1-stand {'parts': ['stand_post'], 'size': [135.0, 140.0, 225.0], 'grams': 258, 'support': []}
+plate-2-arm-light {'parts': ['link_a', 'link_d', 'link_c', 'palm_cover', 'middle_2', 'index_2', 'ring_2', 'little_2'], 'size': [199.0, 78.0, 61.2], 'grams': 89, 'support': ['link_a', 'link_d', 'link_c']}
+plate-3-arm-dark {'parts': ['link_b', 'stand_head', 'palm', 'link_e', 'index_1', 'middle_1', 'ring_1', 'little_1'], 'size': [192.0, 93.0, 51.4], 'grams': 81, 'support': ['link_b', 'palm', 'link_e']}
+plate-4-accent {'parts': ['thumb', 'hand_yoke'], 'size': [62.0, 29.0, 29.5], 'grams': 8, 'support': ['thumb', 'hand_yoke']}
+plate-5-sword {'parts': ['sword_a', 'sword_b'], 'size': [45.0, 200.0, 5.2], 'grams': 7, 'support': []}
+零件 22 不合格 0

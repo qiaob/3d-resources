@@ -1,0 +1,48 @@
+Idle         平衡关 推力 0 N：没有摔倒 腿部持续扭矩 Rthigh 6%
+Idle         平衡关 推力 6 N：没有摔倒 腿部持续扭矩 Rthigh 7%
+Idle         平衡关 推力15 N：第 3.2 秒摔倒 
+Idle         平衡开 推力 3 N：没有摔倒 腿部持续扭矩 Lankle 6%
+Idle         平衡开 推力10 N：没有摔倒 腿部持续扭矩 Rankle 9%
+AxeSwing     平衡关 推力 0 N：第 4.1 秒摔倒 
+BaoQuan      平衡关 推力 0 N：没有摔倒 腿部持续扭矩 Lthigh 9%
+Dance        平衡关 推力 0 N：第 2.2 秒摔倒 
+Hands        平衡关 推力 0 N：没有摔倒 腿部持续扭矩 Lshin 7%
+Kick         平衡关 推力 0 N：第 2.0 秒摔倒 
+Punch        平衡关 推力 0 N：第 2.3 秒摔倒 
+SpearIdle    平衡关 推力 0 N：没有摔倒 腿部持续扭矩 Lshin 12%
+SpearSweep   平衡关 推力 0 N：第 3.0 秒摔倒 
+SpearThrust  平衡关 推力 0 N：第 2.7 秒摔倒 
+StaffIdle    平衡关 推力 0 N：没有摔倒 腿部持续扭矩 RhipA 12%
+StaffPass    平衡关 推力 0 N：没有摔倒 腿部持续扭矩 Rshin 8%
+StaffStrike  平衡关 推力 0 N：第 2.9 秒摔倒 
+SwordBlock   平衡关 推力 0 N：没有摔倒 腿部持续扭矩 Lshin 15%
+SwordIdle    平衡关 推力 0 N：没有摔倒 腿部持续扭矩 RhipA 12%
+SwordSlash1  平衡关 推力 0 N：第 2.7 秒摔倒 
+SwordSlash2  平衡关 推力 0 N：没有摔倒 腿部持续扭矩 RhipB 43%
+SwordStab    平衡关 推力 0 N：没有摔倒 腿部持续扭矩 Lthigh 55%
+Walk         平衡关 推力 0 N：第 1.2 秒摔倒 
+Wave         平衡关 推力 0 N：没有摔倒 腿部持续扭矩 Lthigh 7%
+Idle         平衡关 推力 3 N：没有摔倒 腿部持续扭矩 Rthigh 6%
+Idle         平衡关 推力10 N：没有摔倒 腿部持续扭矩 Lankle 7%
+Idle         平衡开 推力 0 N：没有摔倒 腿部持续扭矩 Lankle 6%
+Idle         平衡开 推力 6 N：没有摔倒 腿部持续扭矩 Rankle 7%
+Idle         平衡开 推力15 N：第 2.4 秒摔倒 
+AxeSwing     平衡开 推力 0 N：没有摔倒 腿部持续扭矩 RhipB 42%
+BaoQuan      平衡开 推力 0 N：没有摔倒 腿部持续扭矩 Lankle 9%
+Dance        平衡开 推力 0 N：第 3.0 秒摔倒 
+Hands        平衡开 推力 0 N：没有摔倒 腿部持续扭矩 Rshin 7%
+Kick         平衡开 推力 0 N：第 2.0 秒摔倒 
+Punch        平衡开 推力 0 N：没有摔倒 腿部持续扭矩 RhipB 46%
+SpearIdle    平衡开 推力 0 N：没有摔倒 腿部持续扭矩 Lshin 14%
+SpearSweep   平衡开 推力 0 N：第 4.5 秒摔倒 
+SpearThrust  平衡开 推力 0 N：没有摔倒 腿部持续扭矩 RhipB 54%
+StaffIdle    平衡开 推力 0 N：没有摔倒 腿部持续扭矩 RhipA 13%
+StaffPass    平衡开 推力 0 N：没有摔倒 腿部持续扭矩 Lfoot 8%
+StaffStrike  平衡开 推力 0 N：没有摔倒 腿部持续扭矩 Lthigh 45%
+SwordBlock   平衡开 推力 0 N：没有摔倒 腿部持续扭矩 Lshin 20%
+SwordIdle    平衡开 推力 0 N：没有摔倒 腿部持续扭矩 Lfoot 14%
+SwordSlash1  平衡开 推力 0 N：没有摔倒 腿部持续扭矩 RhipB 44%
+SwordSlash2  平衡开 推力 0 N：没有摔倒 腿部持续扭矩 RhipB 43%
+SwordStab    平衡开 推力 0 N：第 6.5 秒摔倒 
+Walk         平衡开 推力 0 N：第 1.2 秒摔倒 
+Wave         平衡开 推力 0 N：没有摔倒 腿部持续扭矩 Rfoot 12%

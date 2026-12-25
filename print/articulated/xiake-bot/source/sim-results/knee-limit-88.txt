@@ -1,0 +1,7 @@
+(0, 88) (-88.0, 40)
+leg 0 姿势 42 4s
+   ('L_shin', '#L_knee') 2 mm3 {'Lthigh': -11, 'Lshin': 88}
+   ('L_hip_b', '#L_hip_pitch') 2 mm3 {'Lthigh': -88, 'Lshin': 0}
+(0, 88) (-88.0, 40)
+ankle 0 姿势 100 34s
+   ('L_shin', '#L_knee') 2 mm3 {'Lshin': 88, 'Lankle': -44, 'Lfoot': -20}
