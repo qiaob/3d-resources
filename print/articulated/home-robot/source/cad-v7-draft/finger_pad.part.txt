@@ -1,0 +1,18 @@
+partdown 3
+part "手指胶垫" {
+  // 指尖有一道小勾，能勾住杯子，圆东西不容易滑出去。
+  // rough: 里面的三向力传感器和接线没有画。
+  material "TPU 95A"
+  color "#ef8a6f"
+  made by print(walls: 3, infill: 60)
+  or made by injection_mold
+  param width = 13 mm in 12..26 mm "指垫宽"
+  sketch side_view on yz { pad = polygon([[4.5 mm, -7 mm], [4.5 mm, -12 mm], [0 mm, -12 mm], [-3 mm, -9.5 mm], [-23 mm, -9.5 mm], [-26 mm, -12 mm], [-30.6 mm, -12 mm], [-31.4 mm, -12.6 mm], [-35.2 mm, -12.6 mm], [-36 mm, -12 mm], [-36 mm, -10.2 mm], [-30 mm, -8.4 mm], [-24 mm, -7 mm]]) }
+  pad = extrude(side_view, width, both: true)
+  sketch slot_plan on xy { gap = rect(5.2 mm, 20 mm, center: [0, 4.6 mm]) }
+  gap = cut(slot_plan, both: true, depth: 40 mm)
+  sketch sensor_plan on xy(-6 mm) { sensor = rect(8 mm, 7 mm, center: [0, -2 mm], corner: 1 mm) }
+  sensor_pocket = cut(sensor_plan, depth: 2.2 mm)
+  color sensor_pocket.floor "#3f7d5c"
+  frame joint = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

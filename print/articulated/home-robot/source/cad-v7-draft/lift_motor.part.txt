@@ -1,0 +1,17 @@
+partdown 3
+part "升降电机" {
+  // 立柱后面的 42 步进电机，用同步带从两根横梁中间带动螺杆。
+  // rough: 外形简化，重量按 34 mm 机身约 230 g 加带轮估计，以卖家数据为准。
+  bought
+  designation "42 步进电机，机身 34 mm，24 V 闭环驱动，GT2 20 齿带轮"
+  color "#4a4e54"
+  mass 240 g
+  sketch body_plan on xy(43 mm) { body = rect(42.3 mm, 42.3 mm, center: [0, 62 mm], corner: 4 mm) }
+  body = extrude(body_plan, 34 mm)
+  sketch shaft_plan on xy(23 mm) { shaft = circle(d: 5 mm, center: [0, 62 mm]) }
+  shaft = extrude(shaft_plan, 20 mm)
+  sketch pulley_plan on xy(24 mm) { pulley = circle(d: 12.7 mm, center: [0, 62 mm]) }
+  pulley = extrude(pulley_plan, 9 mm)
+  color pulley "#c3c7ca"
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

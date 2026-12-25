@@ -1,0 +1,12 @@
+partdown 3
+part "小臂彩圈" {
+  // 夹在铝管上，压住轴承，也挡住灰。
+  material "PA12"
+  color "#e88a6c"
+  made by print(process: "SLS")
+  or made by print(walls: 3, infill: 40), material "PETG"
+  sketch plan on xy(34.6 mm) { ring = circle(d: 47 mm) - circle(d: 30.1 mm) }
+  ring = extrude(plan, 14 mm)
+  soft = fillet(edges(ring.end, ring.side(ring.rim)), 3 mm)
+  frame roll = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

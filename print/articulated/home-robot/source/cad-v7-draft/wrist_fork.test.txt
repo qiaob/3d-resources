@@ -1,0 +1,44 @@
+{
+ "title": "腕叉 提 0.5 kg",
+ "format": "5.159",
+ "target": 2,
+ "maxDeflection": "1.5 mm",
+ "body": "fork_r",
+ "inputs": [
+  "(cradle_r.mass + turn_servo_r.mass + hand_flange_r.mass + palm_r.mass + grip_drive_r.mass + thumb_r.mass + 2 * fingers_r[0].mass + camera_r.mass + 0.5 kg) * gravity"
+ ],
+ "partMaterial": "PA12",
+ "madeFor": {
+  "loads": "source=dgkn1b52166136261;axis=z;parts=14zrz,2,0 16ipt,1,0 1t0rn,1,0 20m8c,4,0 29sjb,2,1 2q5rn,4,0 2znop,2,1 4v8hu,2,0 63a54,1,0 65xwp,2,0 68wia,1,0 6gcxo,1,0 7n5jg,4,0 7w3wf,2,0 8fj32,4,0 8hbzn,2,0 agca4,1,0 b126v,2,0 bzx5b,1,0 c7i6f,6,0 ctlwl,2,0 cx4t2,2,0 da2rq,6,2 datzm,1,0 ddow4,2,0 eo9lx,1,0 fh292,1,0 fhec9,2,0 fmy1b,2,1 gib4f,2,0 jui1l,2,1 kp6z4,1,0 l6385,2,0 lb1tb,6,0 mc2u2,4,0 mqyj3,2,0 nzq8p,2,1 pcy9p,2,0 pd22g,2,1 pl2ht,2,0 q6rm1,2,1 qdov8,4,0 qp5eq,3,0 qpf90,2,0 qzto7,2,1 rfz6d,1,0 rnun5,2,0 stak5,2,0 svprk,2,1 swrvf,1,0 t1fwi,1,0 t3b50,1,0 t515c,2,0 tcm8w,2,0 te93p,4,0 tsfbr,1,0 uc9xs,4,2 uzcx9,1,0 vkyew,2,0 xhoy0,2,0 xibrx,4,0 xn93j,1,0 y2u18,1,0 yck89,2,0 z5oas,2,0 zaeei,1,0 zzkg4,1,0;29sjb:contact=-19.5,42.5,-19.5,-13.9 -27.5,100,-27.5,30.6 -27.5,27.5,-27.5,27.5;2znop:contact=-19.5,42.5,-19.5,33.4 -27.5,100,-27.5,-26.8 -27.5,27.5,-13.4,27.5;da2rq:contact=-19.5,42.5,-19.5,-11.3,18,33.9 -27.5,100,-26.9,24.7,18.2,69.9 -27.5,27.5,-15.9,-12.4,12.4,18.3;fmy1b:contact=-19.5,42.5,36.8,42.5 -27.5,100,-6.7,6.7 -27.5,27.5,-6.7,6.7;jui1l:contact=-19.5,42.5,-13.8,36.8 -27.5,100,-25.1,18.9 -27.5,27.5,-18.5,20.2;nzq8p:contact=-19.5,42.5,-15,15 -27.5,100,84,100 -27.5,27.5,-14.9,14.9;pd22g:contact=-19.5,42.5,34,36 -27.5,100,-27.5,-22.9 -27.5,27.5,-15.4,27.5;q6rm1:contact=-19.5,42.5,-19.5,-19.5 -27.5,100,-27.5,51.5 -27.5,27.5,-27.5,27.5;qzto7:contact=-19.5,42.5,-17,17 -27.5,100,-27.5,-19.3 -27.5,27.5,-10.1,24.2;svprk:contact=-19.5,42.5,-19.5,34 -27.5,100,-27.5,-22.5 -27.5,27.5,-16.4,27.5;uc9xs:contact=-19.5,42.5,-19.5,37.5,-14.5,42.5 -27.5,100,-8,-8,8,8 -27.5,27.5,-8,-8,8,8;nzq8p:material=6061-T6;(cradle_r.mass + turn_servo_r.mass + hand_flange_r.mass + palm_r.mass + grip_drive_r.mass + thumb_r.mass + 2 * fingers_r[0].mass + camera_r.mass + 0.5 kg) * gravity @ cradle_r.mass:g1:15.80771 turn_servo_r.mass:g1:55 hand_flange_r.mass:g1:10.67489 palm_r.mass:g1:41.74176 grip_drive_r.mass:g1:116 thumb_r.mass:g1:26.17707 fingers_r[0].mass:g1:11.87805 camera_r.mass:g1:28 @ (((cradle_r.mass+turn_servo_r.mass+hand_flange_r.mass+palm_r.mass+grip_drive_r.mass+thumb_r.mass+2*fingers_r[0].mass+camera_r.mass+500)*9806.65)/1000000)=8.013578;da2rq:layout=10800,291.2,-181.8,306.2,5.2,62,127.5,55;uc9xs:layout=1020,319.7,-194.1,238.8,49.3,62,127.5,55;29sjb:layout=4990,318.7,-224.5,241.4,42.2,62,127.5,55;jui1l:layout=3790,319,-194.4,235.6,49.6,62,127.5,55;qzto7:layout=2310,319.3,-206.9,213.1,49.4,62,127.5,55;svprk:layout=6200,319.8,-206.1,185.7,52.6,62,127.5,55;2znop:layout=5370,319.6,-204.6,193.6,51.9,62,127.5,55;lb1tb:layout=4820,322,-213.9,146.5,63.9,62,127.5,55;pcy9p:layout=2090,321.7,-217.5,195.1,88.4,62,127.5,55;making=iyvxux;weighed=1t821vm,fswj53 tzpnen,m9rfv 311gmb,3xya6z b2l7xm,m9rfv h203fz,3xya6z 6ke4rp,fswj53 1saztmv,3xya6z;#=1go4a0e",
+  "touches": "0=0.95;0:nzq8p=0.95;1=1;1:uc9xs=1;1:29sjb=0.5",
+  "strength": "formed=",
+  "answer": "source=dgkn1b52166136261;axis=z;solid=3032415741;strength=2571429290;up=[0,0.94,0.342];asked=3490167570;seconds=22",
+  "edges": "ql99zf=x 11~11 -19.5~42.5 middle min0:-14.6 min1:37.6,y -105~-105 -8~8 near min:-8 min:-8,z 0~0 -8~8 middle min:-8 max:8|gap flat [1,0,0] from [-14.6,-14,-14] to [-14.6,24.5,14] 0t7z-lpm3-74-@y6o1|gap flat [-1,0,0] from [37.6,-14,-14] to [37.6,24.5,14] 0t7z-lpm3-74-@rqbm"
+ },
+ "partBox": [
+  [-19.5,-27.5,-27.5],
+  [42.5,100,27.5]
+ ],
+ "partUp": [0,0.94,0.342],
+ "down": [0,0,-1],
+ "loadDuration": "720000 s",
+ "clamps": [
+  {
+   "name": "小臂管",
+   "faces": [
+    "tube_bore hole [0,-1,0] from [-15.05,82,-15.05] to [15.05,100,15.05] 0t7z-lpm3-188-@9sba"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "手和 0.5 kg，乘 1.5",
+   "faces": [
+    "bearing_a hole [-1,0,0] from [-19.5,-8,-8] to [-14.6,8,8] 0t7z-lpm3-96-@2ycu",
+    "bearing_b hole [-1,0,0] from [37.6,-8,-8] to [42.5,8,8] 0t7z-lpm3-96-@bn8f"
+   ],
+   "through": ["11 mm","-105 mm",0],
+   "force": [0,0,"-12.8 N"]
+  }
+ ]
+}

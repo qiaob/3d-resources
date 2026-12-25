@@ -1,0 +1,16 @@
+partdown 3
+part "关节电机 DM-J4340P" {
+  // 抬肩和弯肘用同一种电机。
+  // rough: 外形按直径 57、长 53.3 mm 画，安装孔没有核对厂家图纸。下单前以厂家图纸为准。
+  bought
+  designation "达妙 DM-J4340P-2EC，额定 9 N·m，峰值 27 N·m"
+  color "#6b7076"
+  mass 375 g
+  sketch body_plan on xy { body = circle(d: 57 mm) }
+  body = extrude(body_plan, 49.3 mm)
+  soft = chamfer(edges(body.end, body.sides), 1.5 mm)
+  sketch flange_plan on xy(49.3 mm) { flange = circle(d: 42 mm) }
+  flange = extrude(flange_plan, 4 mm)
+  color flange "#c3c7ca"
+  frame back = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

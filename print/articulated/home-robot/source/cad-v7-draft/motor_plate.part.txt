@@ -1,0 +1,12 @@
+partdown 3
+part "升降电机板" {
+  // 架在两根横梁上，长孔用来拉紧同步带。
+  material "6061-T6"
+  color "#c3c7ca"
+  made by laser
+  sketch plan on xy(40 mm) {
+    outline = rect(60 mm, 46 mm, center: [0, 62 mm], corner: 4 mm) - slot(from: [0, 59 mm], to: [0, 65 mm], width: 23 mm)
+  }
+  plate = extrude(plan, 3 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

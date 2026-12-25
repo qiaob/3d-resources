@@ -1,0 +1,55 @@
+{
+ "title": "肩横梁 两臂都伸平",
+ "format": "5.159",
+ "target": 2,
+ "maxDeflection": "1 mm",
+ "body": "cross",
+ "inputs": [
+  "(turret_r.mass + pitch_motor_r.mass + yaw_motor_r.mass + upper_r.mass + elbow_motor_r.mass + fore_r.mass + roll_servo_r.mass + 2 * roll_bearings_r[0].mass + tube_r.mass + tube_plug_r.mass + roll_ring_r.mass + fork_r.mass + wrist_servo_r.mass + pinion_r.mass + wrist_wheel_r.mass + gear_cover_r.mass + cradle_r.mass + turn_servo_r.mass + hand_flange_r.mass + palm_r.mass + grip_drive_r.mass + thumb_r.mass + 2 * fingers_r[0].mass + camera_r.mass + 0.5 kg) * gravity"
+ ],
+ "partMaterial": "6061-T6",
+ "madeFor": {
+  "loads": "source=d1u6a1bn2166136261;axis=z;parts=14zrz,2,0 16ipt,1,1 1t0rn,1,0 20m8c,4,0 29sjb,2,0 2q5rn,4,0 2znop,2,0 4v8hu,2,0 63a54,1,0 65xwp,2,0 68wia,1,0 6gcxo,1,0 7n5jg,4,0 7w3wf,2,2 8fj32,4,0 agca4,1,0 b126v,2,0 bzx5b,1,0 c7i6f,6,0 ctlwl,2,0 cx4t2,2,2 da2rq,6,0 datzm,1,1 ddow4,2,0 eo9lx,1,0 fh292,1,1 fhec9,2,0 fmy1b,2,0 gib4f,2,0 jui1l,2,0 kp6z4,1,1 l6385,2,0 lb1tb,6,0 mc2u2,4,0 mqyj3,2,0 nzq8p,2,0 pcy9p,2,0 pd22g,2,0 pl2ht,2,0 q6rm1,2,0 qdov8,4,0 qp5eq,3,0 qpf90,2,0 qzto7,2,0 rfz6d,1,0 rnun5,2,2 stak5,2,0 svprk,2,0 swrvf,1,1 t3b50,1,1 tcm8w,2,0 te93p,4,0 tsfbr,1,0 uc9xs,4,0 uzcx9,1,0 vkyew,2,2 xhoy0,2,0 xibrx,4,0 xn93j,1,0 y2u18,1,0 yck89,2,0 z5oas,2,0 zaeei,1,0 zzkg4,2,0;16ipt:contact=-135,135,-17.9,17.9 -96,-24,-75.9,-40.1 375,399,375,375;7w3wf:contact=-135,135,-135,63,-63,135 -96,-24,-96,-96,-24,-24 375,399,375,375,375,375;cx4t2:contact=-135,135,-135,56.1,-61.4,135 -96,-24,-96,-96,-24,-24 375,399,392,392,399,399;datzm:contact=-135,135,-20,20 -96,-24,-78,-38 375,399,375,375;fh292:contact=-135,135,-10,10 -96,-24,-28,-24 375,399,375,399;kp6z4:contact=-135,135,-26,26 -96,-24,-84.5,-24 375,399,375,399;rnun5:contact=-135,135,-127.5,70.5,-70.5,127.5 -96,-24,-88.5,-88.5,-31.5,-31.5 375,399,375,375,392,392;swrvf:contact=-135,135,-26,26 -96,-24,-51.6,-37.8 375,399,392,399;t3b50:contact=-135,135,-4.5,4.5 -96,-24,-34.5,-28 375,399,375,399;vkyew:contact=-135,135,-131.5,66.5,-66.5,131.5 -96,-24,-92.5,-92.5,-27.5,-27.5 375,399,392,392,399,399;kp6z4:material=PA12;(turret_r.mass + pitch_motor_r.mass + yaw_motor_r.mass + upper_r.mass + elbow_motor_r.mass + fore_r.mass + roll_servo_r.mass + 2 * roll_bearings_r[0].mass + tube_r.mass + tube_plug_r.mass + roll_ring_r.mass + fork_r.mass + wrist_servo_r.mass + pinion_r.mass + wrist_wheel_r.mass + gear_cover_r.mass + cradle_r.mass + turn_servo_r.mass + hand_flange_r.mass + palm_r.mass + grip_drive_r.mass + thumb_r.mass + 2 * fingers_r[0].mass + camera_r.mass + 0.5 kg) * gravity @ turret_r.mass:g1:298.9481 pitch_motor_r.mass:g1:375 yaw_motor_r.mass:g1:300 upper_r.mass:g1:231.8922 elbow_motor_r.mass:g1:375 fore_r.mass:g1:73.61861 roll_servo_r.mass:g1:55 roll_bearings_r[0].mass:g1:26 tube_r.mass:g1:37.81718 tube_plug_r.mass:g1:11.18722 roll_ring_r.mass:g1:13.99789 fork_r.mass:g1:52.32163 wrist_servo_r.mass:g1:75 pinion_r.mass:g1:17.12861 wrist_wheel_r.mass:g1:20.86019 gear_cover_r.mass:g1:8.793519 cradle_r.mass:g1:15.80771 turn_servo_r.mass:g1:55 hand_flange_r.mass:g1:10.67489 palm_r.mass:g1:41.74176 grip_drive_r.mass:g1:116 thumb_r.mass:g1:26.17707 fingers_r[0].mass:g1:11.87805 camera_r.mass:g1:28 @ (((turret_r.mass+pitch_motor_r.mass+yaw_motor_r.mass+upper_r.mass+elbow_motor_r.mass+fore_r.mass+roll_servo_r.mass+2*roll_bearings_r[0].mass+tube_r.mass+tube_plug_r.mass+roll_ring_r.mass+fork_r.mass+wrist_servo_r.mass+pinion_r.mass+wrist_wheel_r.mass+gear_cover_r.mass+cradle_r.mass+turn_servo_r.mass+hand_flange_r.mass+palm_r.mass+grip_drive_r.mass+thumb_r.mass+2*fingers_r[0].mass+camera_r.mass+500)*9806.65)/1000000)=27.61281;rnun5:layout=6490,99,0,-60,367,270,72,24;vkyew:layout=8450,99,0,-60,395.5,270,72,24;cx4t2:layout=20100,105.1,-2.7,-84.5,436.7,270,72,24;20m8c:layout=13000,204.9,10.6,-200.5,536.9,270,72,24;pl2ht:layout=54300,149.9,4.8,-200.5,536.9,270,72,24;14zrz:layout=18100,215.1,12.4,-318.7,604.2,270,72,24;da2rq:layout=10800,291.2,4.3,-431.9,518.5,270,72,24;8fj32:layout=7050,230.7,14.3,-354.4,577.5,270,72,24;nzq8p:layout=9180,251.1,9.6,-393.1,548.5,270,72,24;gib4f:layout=1540,226.8,15.3,-346.9,583.1,270,72,24;xhoy0:layout=4420,238.6,12.4,-370.4,565.5,270,72,24;zzkg4:layout=15800,302.4,10.9,-473.9,488,270,72,24;yck89:layout=1350,302.5,-24.4,-474.1,487.8,270,72,24;29sjb:layout=4990,318.7,-23.3,-497.5,470.3,270,72,24;q6rm1:layout=8690,313.2,-26.3,-489.7,476.1,270,72,24;jui1l:layout=3790,319,8.1,-498.9,467.4,270,72,24;qzto7:layout=2310,319.3,-2.3,-509.2,446.2,270,72,24;svprk:layout=6200,319.8,1.5,-521.1,421.6,270,72,24;2znop:layout=5370,319.6,2.2,-517.4,428.7,270,72,24;lb1tb:layout=4820,322,-0.2,-546.2,388.5,270,72,24;pcy9p:layout=2090,321.7,-2.2,-553.3,442.6,270,72,24;making=iyvxux;weighed=1gax5c5,3xya6z 1fxkkvk,3xya6z 1qvr3by,1o5yncp 1d6zlzx,m9rfv mf4ueh,m9rfv 1t821vm,fswj53 nf0u7i,1o5yncp sijzeh,3xya6z 1q36ccr,3xya6z qiaz6c,m9rfv amgxsa,m9rfv vqemab,3xya6z pdzdun,3xya6z dvbw8f,m9rfv tzpnen,m9rfv 311gmb,3xya6z b2l7xm,m9rfv h203fz,3xya6z 6ke4rp,fswj53 1saztmv,3xya6z;#=1a4axwp",
+  "touches": "0=1;0:kp6z4=1;1=1;1:vkyew=1;1:cx4t2=0.95;2=1;2:vkyew=1;2:cx4t2=0.94",
+  "strength": "formed=;settings=1o5yncp;layers=",
+  "answer": "source=d1u6a1bn2166136261;axis=z;solid=260603831;strength=3673184331;up=[0,0,1];asked=3544056023;seconds=13",
+  "edges": "ifu2re=x 99~99 66.5~131.5 middle min0:97.3 max0:100.7,y -460~-460 -92.5~-27.5 near min:-92.5 min:-92.5,z 450~450 392~399 near max:399 max:399|motor_screws hole [0,0,-1] from [97.3,-87.7,388] to [100.7,-84.3,392] 0t7z-uaop-314-eaay-0bgg-@rmj3;13wwuqt=x -99~-99 -131.5~-66.5 middle min0:-100.7 max0:-97.3,y -460~-460 -92.5~-27.5 near min:-92.5 min:-92.5,z 450~450 392~399 near max:399 max:399|motor_screws hole [0,0,-1] from [-100.7,-87.7,388] to [-97.3,-84.3,392] 0t7z-pn45-314-4y7x-z7ub-@t3tf"
+ },
+ "partBox": [
+  [-135,-96,375],
+  [135,-24,399]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "升降管",
+   "faces": [
+    "tube_socket flat [-1,0,0] from [20.1,-75.1,375] to [20.1,-40.9,388] 0t7z-lpm3-100-@du80",
+    "tube_socket flat [1,0,0] from [-20.1,-75.1,375] to [-20.1,-40.9,388] 0t7z-lpm3-100-@edin",
+    "tube_socket flat [0,-1,0] from [-17.1,-37.9,375] to [17.1,-37.9,388] 0t7z-lpm3-100-@q7zp",
+    "tube_socket flat [0,1,0] from [-17.1,-78.1,375] to [17.1,-78.1,388] 0t7z-lpm3-100-@5e0b"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "右臂，乘 1.5",
+   "faces": [
+    "bearing_bores hole [0,0,-1] from [66.5,-92.5,392] to [131.5,-27.5,399] 0t7z-s0yb-34-yq6i-@x9s5"
+   ],
+   "through": ["99 mm","-460 mm","450 mm"],
+   "force": [0,0,"-41 N"],
+   "supports": false
+  },
+  {
+   "name": "左臂，乘 1.5",
+   "faces": [
+    "bearing_bores hole [0,0,-1] from [-131.5,-92.5,392] to [-66.5,-27.5,399] 0t7z-m3x4-34-p27b-@ocva"
+   ],
+   "through": ["-99 mm","-460 mm","450 mm"],
+   "force": [0,0,"-41 N"],
+   "supports": false
+  }
+ ]
+}

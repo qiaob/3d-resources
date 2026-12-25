@@ -1,0 +1,11 @@
+partdown 3
+part "腕轴短轴" {
+  material "304 stainless"
+  color "#aeb4b8"
+  made by turn
+  sketch plan on xy { pin = circle(d: 8 mm) - circle(d: 3.2 mm) }
+  pin = extrude(plan, 6.2 mm)
+  sketch head_plan on xy(6.2 mm) { head = circle(d: 11 mm) - circle(d: 3.2 mm) }
+  head = extrude(head_plan, 1.2 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

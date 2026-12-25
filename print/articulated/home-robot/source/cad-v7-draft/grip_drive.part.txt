@@ -1,0 +1,21 @@
+partdown 3
+part "抓握电机" {
+  // 舵机、小齿轮，还有断电时抱住东西的止退轴。断电后靠摩擦片保留约 8 N 的夹力，数值要在实物上量。
+  bought
+  designation "飞特 STS3250 舵机，1 模 13 齿小齿轮，单向滚针离合器，26 mm 摩擦片组"
+  color "#c3c7ca"
+  mass 116 g
+  sketch motor_plan on yz(-25.5 mm) { motor = rect(24.7 mm, 45.2 mm, center: [-16.85 mm, 0], corner: 1 mm) }
+  motor = extrude(motor_plan, 35 mm)
+  color motor "#26282b"
+  sketch shaft_plan on yz(9 mm) { shaft = circle(d: 6 mm, center: [-16.85 mm, 11.3 mm]) }
+  shaft = extrude(shaft_plan, 11 mm)
+  sketch pinion_plan on yz(15 mm) { pinions = repeat(circle(d: 13 mm), at: [[-16.85 mm, 11.3 mm], [-16.85 mm, -10 mm]]) }
+  pinions = extrude(pinion_plan, 5 mm)
+  sketch hold_plan on yz(12 mm) { hold = circle(d: 6 mm, center: [-16.85 mm, -10 mm]) }
+  hold_shaft = extrude(hold_plan, 21.4 mm)
+  sketch pack_plan on yz(24.9 mm) { pack = circle(d: 26 mm, center: [-16.85 mm, -10 mm]) }
+  slip_discs = extrude(pack_plan, 6.4 mm)
+  color slip_discs "#d8b46a"
+  frame roll = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

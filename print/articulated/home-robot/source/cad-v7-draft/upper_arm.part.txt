@@ -1,0 +1,49 @@
+partdown 3
+part "上臂芯" {
+  // 打印的空心芯，线走在里面。两侧各贴一块铝板，弯曲由铝板承受。
+  // why: 全塑料的上臂在受力测试里太软，手会往下垂十几毫米，所以加了铝侧板。
+  // why: 靠肘的 118 mm 下面敞开，小臂才能折回来 140 度。
+  material "PA12"
+  color "#f4efe4"
+  made by print(process: "SLS")
+  or made by print(walls: 4, infill: 30), material "PETG"
+  param length = 290 mm in 250..330 mm "肩轴到肘轴"
+  param wall = 1.8 mm in 1.6..4 mm "壁厚"
+  let y1 = -length
+  let left = -44.9 mm
+  let right = 26.3 mm
+  // 侧面轮廓：两个圆头加中间的梁。
+  sketch side_plan on yz(left) {
+    ends = repeat(circle(d: 62 mm), at: [[0, 0], [y1, 0]])
+    beam = polygon([[0, -31 mm], [0, 31 mm], [-60 mm, 24 mm], [y1 + 60 mm, 24 mm], [y1, 31 mm], [y1, -31 mm], [y1 + 50 mm, -10 mm], [y1 + 118 mm, -24 mm], [-60 mm, -24 mm]])
+    outline = ends + beam
+  }
+  body = extrude(side_plan, right - left)
+  // 两头给电机和小臂让位，只留支撑轴承那一侧的耳朵。
+  sketch gap_plan on xy {
+    shoulder_gap = rect(66 mm, 80 mm, center: [-3.5 mm, 0.5 mm])
+    elbow_gap = rect(66 mm, 77 mm, center: [-3.5 mm, y1 + 1 mm])
+  }
+  gaps = cut(gap_plan, both: true, depth: 90 mm)
+  // 折臂时小臂要从下面进来。
+  sketch fold_plan on yz(-3.5 mm) { way = polygon([[y1 - 40 mm, -40 mm], [y1 - 40 mm, 20 mm], [y1 + 60 mm, 20 mm], [y1 + 118 mm, -26 mm], [y1 + 118 mm, -40 mm]]) }
+  fold_way = cut(fold_plan, both: true, depth: 66 mm)
+  // 梁是空心的，从肩这头开口。
+  sketch hollow_plan on yz((left + right) / 2) { room = polygon([[-38 mm, 24 mm - wall], [y1 + 64 mm, 24 mm - wall], [y1 + 121 mm, -24 mm + wall], [-38 mm, -24 mm + wall]], corner: 1 mm) }
+  hollow = cut(hollow_plan, both: true, depth: right - left - 2 * wall)
+  // 五根横柱，长 M3 螺丝从一侧铝板穿到另一侧，把三件夹紧。
+  sketch post_plan on yz(left) { posts = repeat(circle(d: 8 mm), at: [[-60 mm, 15 mm], [-60 mm, -15 mm], [-150 mm, 15 mm], [-150 mm, -15 mm], [y1 + 74 mm, 17.5 mm]]) }
+  posts = extrude(post_plan, right - left)
+  sketch bolt_plan on yz(left) { bolts = repeat(circle(d: 3.4 mm), at: [[-60 mm, 15 mm], [-60 mm, -15 mm], [-150 mm, 15 mm], [-150 mm, -15 mm], [y1 + 74 mm, 17.5 mm]]) }
+  bolts = cut(bolt_plan)
+  // 线从梁里出来，走到肘部。
+  sketch exit_plan on xz(length - 60 mm) { way = circle(d: 11 mm, center: [-5 mm, 6 mm]) }
+  cable_exit = cut(exit_plan, both: true, depth: 120 mm)
+  sketch seat_plan on yz(left) { seats = repeat(circle(d: 37 mm), at: [[0, 0], [y1, 0]]) }
+  bearing_seats = cut(seat_plan, both: true, depth: 17 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame pitch = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame elbow = place(origin: [0, y1, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame bearing_a = place(origin: [-36.5 mm, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame bearing_b = place(origin: [-36.5 mm, y1, 0], z: [-1, 0, 0], x: [0, -1, 0])
+}

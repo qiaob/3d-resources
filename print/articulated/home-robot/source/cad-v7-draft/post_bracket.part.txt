@@ -1,0 +1,17 @@
+partdown 3
+part "立柱角座" {
+  // 左右各一个，把立柱牢牢拧在两根横梁上。两条手臂往前伸时，全靠它不让立柱晃。
+  material "6061-T6"
+  color "#aeb4b8"
+  made by machine
+  or made by bend, material "304 stainless"
+  sketch side_plan on xz(-35 mm) { angle = polygon([[10 mm, 40 mm], [30 mm, 40 mm], [30 mm, 45 mm], [15 mm, 45 mm], [15 mm, 100 mm], [10 mm, 100 mm]]) }
+  angle = extrude(side_plan, 60 mm)
+  // 两片加强筋。
+  sketch rib_plan on xz(-35 mm) { rib = polygon([[14 mm, 44 mm], [29 mm, 44 mm], [15 mm, 96 mm], [14 mm, 96 mm]]) }
+  rib_a = extrude(rib_plan, 5 mm)
+  rib_b = extrude(rib_plan, 5 mm, from: 55 mm)
+  post_screws = hole(angle.right, at: [[-15 mm, 60 mm], [5 mm, 60 mm], [25 mm, 60 mm], [-15 mm, 88 mm], [5 mm, 88 mm], [25 mm, 88 mm]], d: 5.3 mm)
+  beam_screws = hole(angle.near([22 mm, 5 mm, 45 mm]), at: [[21.5 mm, -10 mm], [21.5 mm, 20 mm]], d: 5.3 mm)
+  frame origin = place(origin: [0, 5 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 3
+part "转肩电机罩" {
+  // 盖住吊在横梁两头的电机，底下的圆角碰到人也不扎。
+  material "PA12"
+  color "#e88a6c"
+  made by print(process: "SLS")
+  or made by print(walls: 3, infill: 15), material "PETG"
+  sketch half on xz { side = path([0, 0], line([29 mm, 0]), arc([36 mm, 7 mm], center: [29 mm, 7 mm], way: ccw), line([36 mm, 36 mm]), line([34.2 mm, 36 mm]), line([34.2 mm, 7 mm]), arc([29 mm, 1.8 mm], center: [29 mm, 7 mm], way: cw), line([0, 1.8 mm])) }
+  cup = revolve(half, axis: y)
+  // 散热孔。
+  vents = hole(cup.bottom, at: ring(center: [0, 0], d: 34 mm, count: 8), d: 6 mm)
+  frame seat = place(origin: [0, 0, 36 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

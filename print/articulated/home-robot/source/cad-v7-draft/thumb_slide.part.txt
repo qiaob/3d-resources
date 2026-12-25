@@ -1,0 +1,15 @@
+partdown 3
+part "拇指齿条" {
+  // 带动拇指，止退小齿轮也咬在它上面。
+  // rough: 齿没有画，叉口比真件宽 1.4 mm。
+  material "4140 steel, quenched and tempered" (density: 7850 kg/m3)
+  color "#aeb4b8"
+  made by machine
+  sketch rack_plan on yz(15 mm) { rack = rect(3.8 mm, 36 mm, center: [-8.3 mm, -3.7 mm]) }
+  rack = extrude(rack_plan, 5 mm)
+  sketch web_plan on yz(20 mm) { web = rect(3.8 mm, 9 mm, center: [-8.3 mm, 5.5 mm]) }
+  web = extrude(web_plan, 4.3 mm)
+  sketch plate_plan on yz(22.5 mm) { plate = (rect(28 mm, 9 mm, center: [-20.4 mm, 5.5 mm]) + rect(7 mm, 27.2 mm, center: [-29.2 mm, -3.6 mm]) + rect(12.2 mm, 10.4 mm, center: [-32.1 mm, -12 mm])) - rect(12 mm, 5.6 mm, center: [-34.5 mm, -12 mm]) }
+  plate = extrude(plate_plan, 1.8 mm)
+  frame roll = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

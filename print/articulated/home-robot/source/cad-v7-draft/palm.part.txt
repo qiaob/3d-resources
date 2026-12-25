@@ -1,0 +1,38 @@
+partdown 3
+part "手掌" {
+  // 手的外壳。抓握电机从右侧放进去，盖子封住。
+  color "#4a4e54"
+  material "PA12" 
+  made by print(process: "SLS")
+  or made by injection_mold, material "Polypropylene"
+  sketch palm_plan on xz { palm = rect(64 mm, 50 mm, center: [4 mm, 0], corner: 5 mm) }
+  palm = extrude(palm_plan, 50 mm)
+  soft = fillet(edges(palm.back, palm.sides), 3 mm)
+  sketch side_plan on yz(37 mm) { side = rect(60 mm, 60 mm, center: [-24 mm, 0]) }
+  side_open = cut(side_plan, depth: 3 mm)
+  sketch slot_plan on palm.front { gap = rect(28 mm, 60 mm) }
+  finger_slot = cut(slot_plan, depth: 16 mm)
+  sketch motor_plan on yz(34 mm) { motor_room = rect(25.4 mm, 45.8 mm, center: [-16.85 mm, 0]) }
+  motor_room = cut(motor_plan, depth: 59.8 mm)
+  sketch gear_plan on yz(34 mm) { gear_room = rect(30.8 mm, 47 mm, center: [-17.4 mm, 0]) }
+  gear_room = cut(gear_plan, depth: 24.2 mm)
+  sketch pivot_plan on yz(34 mm) { pivot_room = rect(18 mm, 47 mm, center: [-39.4 mm, 0]) }
+  pivot_room = cut(pivot_plan, depth: 18.4 mm)
+  sketch axle_plan on yz(16 mm) { axles = repeat(circle(d: 6 mm), at: [[-41 mm, 12 mm], [-41 mm, -12 mm]]) }
+  axle_holes = cut(axle_plan, depth: 3 mm)
+  sketch window_plan on xy(-20 mm) { window = rect(9 mm, 15 mm, center: [30.4 mm, -41.2 mm], corner: 1.5 mm) }
+  release_window = cut(window_plan, depth: 8 mm)
+  sketch range_plan on finger_slot.floor { window = rect(8 mm, 4 mm, center: [0, -5 mm]) }
+  range_sensor = cut(range_plan, depth: 0.8 mm)
+  color range_sensor.floor "#26282b"
+  // 背面四颗螺丝接转手舵机，顶上两颗装摄像头。
+  back_screws = hole(palm.back, at: ring(center: [0, 0], d: 27 mm, count: 4, start: 45 deg), thread: "M3", depth: 4 mm)
+  camera_screws = hole(palm.top, at: [[0, -12 mm], [0, -32 mm]], thread: "M3", depth: 1.4 mm)
+  frame camera = place(origin: [0, -21 mm, 25 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame roll = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame slides = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame finger_a = place(origin: [-9 mm, -41 mm, 12 mm], z: [-1, 0, 0], x: [0, -1, 0])
+  frame finger_b = place(origin: [9 mm, -41 mm, 12 mm], z: [-1, 0, 0], x: [0, -1, 0])
+  frame thumb = place(origin: [0, -41 mm, -12 mm], z: [1, 0, 0], x: [0, -1, 0])
+  frame release = place(origin: [0, -16.85 mm, -10 mm], z: [-1, 0, 0], x: [0, -1, 0])
+}

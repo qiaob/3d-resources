@@ -1,0 +1,13 @@
+partdown 3
+part "铜螺母 Tr8x2" {
+  // why: 导程只有 2 mm，断电时靠摩擦自己停住，手臂不会掉下来。真机要实测。
+  bought
+  designation "Tr8x2 法兰铜螺母，外径 22 mm"
+  color "#c9a24b"
+  mass 20 g
+  sketch plan on xy(53 mm) { flange = circle(d: 22 mm, center: [0, -58 mm]) - circle(d: 8.2 mm, center: [0, -58 mm]) }
+  flange = extrude(plan, 3.5 mm)
+  sketch body_plan on xy(56.5 mm) { body = circle(d: 12 mm, center: [0, -58 mm]) - circle(d: 8.2 mm, center: [0, -58 mm]) }
+  body = extrude(body_plan, 10 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

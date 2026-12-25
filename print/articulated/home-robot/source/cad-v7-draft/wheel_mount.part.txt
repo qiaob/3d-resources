@@ -1,0 +1,26 @@
+partdown 3
+part "行走电机架" {
+  // 一块 2 mm 铝板折成槽，从横梁一直伸到车轮边，电机躺在槽里。
+  // why: 只靠 2 mm 底板托车轮会往上弯，槽的两条立边把它撑硬。
+  material "5052-H32" (density: 2680 kg/m3)
+  color "#aeb4b8"
+  made by laser then bend
+  // 局部坐标：z 是车轮轴，朝外；y 朝上；轮轴离地 40 mm，底板顶面是 y = -20。
+  sketch floor_plan on xz(18 mm) {
+    floor = rect(50 mm, 128 mm, center: [0, -83 mm])
+    // 中间开口，让开圆的减速箱，也减重。
+    slot = rect(18 mm, 100 mm, center: [0, -76 mm], corner: 4 mm)
+    outline = floor - slot
+  }
+  floor = extrude(floor_plan, 2 mm)
+  sketch side_plan on yz(-25 mm) { side = polygon([[-20 mm, -19 mm], [2 mm, -19 mm], [2 mm, -60 mm], [-8 mm, -147 mm], [-20 mm, -147 mm]], corner: 2 mm) }
+  side_a = extrude(side_plan, 2 mm)
+  sketch side_far on yz(23 mm) { side = polygon([[-20 mm, -19 mm], [2 mm, -19 mm], [2 mm, -60 mm], [-8 mm, -147 mm], [-20 mm, -147 mm]], corner: 2 mm) }
+  side_b = extrude(side_far, 2 mm)
+  sketch wall_plan on xy(-19 mm) { wall = rect(50 mm, 42 mm, center: [0, 1 mm], corner: [0, 0, 8 mm, 8 mm]) }
+  wall = extrude(wall_plan, 2 mm)
+  shaft_way = hole(wall.top, at: [0, 0], d: 22.4 mm)
+  motor_screws = hole(wall.top, at: ring(center: [0, 0], d: 28 mm, count: 4, start: 45 deg), d: 3.4 mm)
+  floor_screws = hole(floor.back, at: [[16 mm, -40 mm], [-16 mm, -40 mm], [16 mm, -138 mm], [-16 mm, -138 mm]], d: 4.3 mm)
+  frame axle = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

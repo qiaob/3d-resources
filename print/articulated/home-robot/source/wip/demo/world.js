@@ -877,7 +877,7 @@ const DESIGN = {
 };
 DESIGN.V7 = { id: '草稿', SPEC: { ...DESIGN.V6.SPEC, shoulderLow: .55, lift: 0, short: .723, long: .723, armCam: true, camLow: .80, camRate: 0, scan: 0, total: 9.6, arm: 1.95,
       masses: { base: 5, torso: .7, shoulder: .66, upper: .15, elbow: .36, fore: .25, wrist: .15, hand: .38 } }, TRAY: {}, BIN: {}, ext: 0, cup: 'counter',
-    ARM: { yaw: 1, fwd: .05, hinge: 0, off: 0, foff: 0, up: .29, fore: .302, qo: .03, lim: { p: [-60, 150], s: [-60, 170], e: [-155, 155], w: [-115, 115] }, R: { upper: .024, elbow: .03, motor: .029, fore: .021, wrist: .026, palm: .027, finger: .014 } },
+    ARM: { yaw: 1, fwd: .05, hinge: 0, off: 0, foff: 0, up: .29, fore: .302, qo: .03, lim: { p: [-60, 150], s: [-60, 170], e: [-140, 125], w: [-100, 100] } /* 图纸上关节能转的范围 */, R: { upper: .024, elbow: .03, motor: .029, fore: .021, wrist: .026, palm: .027, finger: .014 } },
     up: { p: 120, s: 0, e: -150, w: -60, u: 0, f: 0 }, SELF: null };
 { const E = { H7: .45, L7: .30, B7: .22, LEN: '.29,.315', HAND: .142, ...(typeof process !== 'undefined' && process.env || {}) }, V = DESIGN.V7, H = V.SPEC.shoulderLow = +(E.H7 || .55); if (E.LEN) { const [a, b] = E.LEN.split(',').map(Number); Object.assign(V.ARM, { up: a, fore: b }); } if (E.HAND) Object.assign(V.ARM, { hand: +E.HAND, tip: +(+E.HAND + .026).toFixed(3) }); /* 手腕到夹爪中心、到指尖 */ V.SPEC.short = V.SPEC.long = +(V.ARM.fwd + V.ARM.up + V.ARM.fore + (V.ARM.hand || ARM.hand)).toFixed(4); V.SPEC.camLow = +(H + .25).toFixed(3); const B7 = +(E.B7 || .18), k7 = B7 / .18; V.SPEC.body = B7; V.SPEC.feet = DESIGN.V6.SPEC.feet.map(p => p.map(v => +(v * (B7 - .022) / .158).toFixed(3))); if (E.M7) V.SPEC.masses.base = +E.M7;
   /* 圆底盘、一根固定短柱、两个肩座（竖轴电机竖着装在肩下面） */

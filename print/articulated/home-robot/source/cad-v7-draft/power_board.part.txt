@@ -1,0 +1,18 @@
+partdown 3
+part "电源和驱动板" {
+  // 24 V 转 12 V 和 5 V，行走和升降电机的驱动，急停继电器也在这里。
+  // rough: 几块小板合画成一块，重量 180 g 是估计。
+  bought
+  designation "24 V 转 12 V/5 V 降压板、双路电机驱动板、步进驱动、安全继电器"
+  color "#3f7d5c"
+  mass 180 g
+  sketch plan on xy { board = rect(100 mm, 75 mm, corner: 2 mm) }
+  board = extrude(plan, 2 mm)
+  sketch chip_plan on board.top { chips = rect(30 mm, 30 mm, center: [-30 mm, 15 mm]) + rect(30 mm, 30 mm, center: [8 mm, 15 mm]) + rect(18 mm, 40 mm, center: [38 mm, 5 mm]) + rect(60 mm, 14 mm, center: [-10 mm, -25 mm]) }
+  chips = extrude(chip_plan, 18 mm)
+  color chips "#4a4e54"
+  // 四个塑料柱把电路板和铝底板隔开，不会短路。
+  sketch leg_plan on board.bottom { legs = repeat(circle(d: 6 mm), at: grid(center: [0, 0], count: [2, 2], step: [90 mm, 65 mm])) }
+  legs = extrude(leg_plan, 6 mm)
+  frame base = place(origin: [0, 0, -6 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

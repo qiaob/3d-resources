@@ -1,0 +1,19 @@
+partdown 3
+part "立柱（2060 铝型材）" {
+  // 固定不动的立柱，导轨装在它的正面。60 mm 的一边朝前后，手臂往前伸时最硬。
+  // rough: 截面是简化的，重量按常见 2060 型材约 0.95 kg/m 填写。
+  material "6063-T5" (density: 2700 kg/m3)
+  color "#c3c7ca"
+  made by saw then thread
+  param top = 532 mm in 480..560 mm "顶端高度"
+  let length = top - 36 mm
+  mass length * 0.95 g/mm
+  sketch section on xy(36 mm) {
+    bar = rect(20 mm, 60 mm, center: [0, 2 mm], corner: 1 mm)
+    slots = repeat(rect(6.2 mm, 6 mm), at: [[0, -25 mm], [0, 29 mm]]) + repeat(rect(6 mm, 6.2 mm), at: [[7.1 mm, -18 mm], [7.1 mm, 2 mm], [7.1 mm, 22 mm], [-7.1 mm, -18 mm], [-7.1 mm, 2 mm], [-7.1 mm, 22 mm]])
+    cores = repeat(rect(5 mm, 10 mm, corner: 2 mm), at: [[0, -8 mm], [0, 12 mm]])
+    outline = bar - slots - cores
+  }
+  post = extrude(section, length)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

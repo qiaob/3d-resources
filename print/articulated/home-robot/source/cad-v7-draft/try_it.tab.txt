@@ -1,0 +1,560 @@
+{
+ "title": "Try it",
+ "show": "world",
+ "format": "4.159",
+ "physics": 8,
+ "result": "simulated",
+ "place": "living_room",
+ "joints": {
+  "drive_r": {
+   "friction": "1.5 N·m"
+  },
+  "drive_l": {
+   "friction": "1.5 N·m"
+  }
+ },
+ "props": {
+  "block": {
+   "model": "toy_block",
+   "at": [
+    "300 mm",
+    "-330 mm",
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    "36.7 deg"
+   ]
+  },
+  "ball": {
+   "model": "tennis_ball",
+   "at": [
+    "-300 mm",
+    "-330 mm",
+    0
+   ]
+  },
+  "basket": {
+   "mass": "0.8 kg",
+   "at": [
+    "0 mm",
+    "-540 mm",
+    0
+   ],
+   "material": "PP",
+   "color": "#7a8fb8",
+   "shapes": [
+    {
+     "lathe": [
+      [
+       0,
+       0
+      ],
+      [
+       "120 mm",
+       0
+      ],
+      [
+       "150 mm",
+       "190 mm"
+      ]
+     ],
+     "wall": "4 mm"
+    }
+   ]
+  }
+ },
+ "camera": {
+  "from": [
+   "-40 deg",
+   "12 deg"
+  ],
+  "at": [
+   0,
+   "-240 mm",
+   "440 mm"
+  ],
+  "span": "1950 mm"
+ },
+ "scenes": [
+  {
+   "title": "收拾玩具",
+   "duration": "15 s",
+   "expect": [
+    "block on basket",
+    "ball on basket",
+    "design stays upright",
+    "r_grip fails at 2.9 s",
+    "l_grip fails at 9.9 s"
+   ],
+   "inputs": [
+    "286 mm <= upper_r.length <= 294 mm",
+    "311 mm <= tube_r.length <= 319 mm"
+   ],
+   "steps": [
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "r_yaw",
+     "to": "14.0 deg",
+     "most": "7 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "r_pitch",
+     "to": "15.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "r_elbow",
+     "to": "-85.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "r_wrist",
+     "to": "15.0 deg",
+     "most": "6 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "l_yaw",
+     "to": "-14.0 deg",
+     "most": "7 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "l_pitch",
+     "to": "70.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "l_elbow",
+     "to": "-72.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "l_wrist",
+     "to": "-70.0 deg",
+     "most": "6 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "lift",
+     "to": "60 mm",
+     "most": "400 N",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "r_roll",
+     "to": "0 deg",
+     "most": "3 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "r_turn",
+     "to": "0 deg",
+     "most": "3 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "r_grip",
+     "to": "28 deg",
+     "most": "0.5 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "l_roll",
+     "to": "0 deg",
+     "most": "3 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "l_turn",
+     "to": "0 deg",
+     "most": "3 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0 s",
+     "for": "0.3 s",
+     "drive": "l_grip",
+     "to": "28 deg",
+     "most": "0.5 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0.6 s",
+     "for": "1.0 s",
+     "drive": "lift",
+     "to": "130 mm",
+     "most": "400 N",
+     "hold": "999 s",
+     "hand": false,
+     "button": "右手捡积木"
+    },
+    {
+     "t": "0.6 s",
+     "for": "0.8 s",
+     "drive": "r_grip",
+     "to": "50 deg",
+     "most": "0.5 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0.8 s",
+     "for": "1.2 s",
+     "drive": "r_yaw",
+     "to": "36.7 deg",
+     "most": "7 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0.8 s",
+     "for": "1.2 s",
+     "drive": "r_pitch",
+     "to": "7.8 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0.8 s",
+     "for": "1.2 s",
+     "drive": "r_elbow",
+     "to": "-99.6 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "0.8 s",
+     "for": "1.2 s",
+     "drive": "r_wrist",
+     "to": "5.7 deg",
+     "most": "6 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "2.0 s",
+     "for": "0.8 s",
+     "drive": "lift",
+     "to": "0 mm",
+     "most": "400 N",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "2.9 s",
+     "for": "0.5 s",
+     "drive": "r_grip",
+     "to": "8 deg",
+     "most": "1.2 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "3.5 s",
+     "for": "1.3 s",
+     "drive": "lift",
+     "to": "200 mm",
+     "most": "400 N",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "4.1 s",
+     "for": "1.4 s",
+     "drive": "r_yaw",
+     "to": "-8.5 deg",
+     "most": "7 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "4.1 s",
+     "for": "1.4 s",
+     "drive": "r_pitch",
+     "to": "19.7 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "4.1 s",
+     "for": "1.4 s",
+     "drive": "r_elbow",
+     "to": "-89.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "4.1 s",
+     "for": "1.4 s",
+     "drive": "r_wrist",
+     "to": "-6.7 deg",
+     "most": "6 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "5.7 s",
+     "for": "0.4 s",
+     "drive": "r_grip",
+     "to": "50 deg",
+     "most": "0.5 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "6.3 s",
+     "for": "1.1 s",
+     "drive": "r_yaw",
+     "to": "14.0 deg",
+     "most": "7 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "6.3 s",
+     "for": "1.1 s",
+     "drive": "r_pitch",
+     "to": "70.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "6.3 s",
+     "for": "1.1 s",
+     "drive": "r_elbow",
+     "to": "-95.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "6.3 s",
+     "for": "1.1 s",
+     "drive": "r_wrist",
+     "to": "-55.0 deg",
+     "most": "6 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "7.6 s",
+     "for": "1.0 s",
+     "drive": "lift",
+     "to": "130 mm",
+     "most": "400 N",
+     "hold": "999 s",
+     "hand": false,
+     "button": "左手捡网球"
+    },
+    {
+     "t": "7.6 s",
+     "for": "0.8 s",
+     "drive": "l_grip",
+     "to": "50 deg",
+     "most": "0.5 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "7.8 s",
+     "for": "1.2 s",
+     "drive": "l_yaw",
+     "to": "-36.7 deg",
+     "most": "7 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "7.8 s",
+     "for": "1.2 s",
+     "drive": "l_pitch",
+     "to": "9.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "7.8 s",
+     "for": "1.2 s",
+     "drive": "l_elbow",
+     "to": "-100.6 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "7.8 s",
+     "for": "1.2 s",
+     "drive": "l_wrist",
+     "to": "5.6 deg",
+     "most": "6 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "9.0 s",
+     "for": "0.8 s",
+     "drive": "lift",
+     "to": "0 mm",
+     "most": "400 N",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "9.9 s",
+     "for": "0.5 s",
+     "drive": "l_grip",
+     "to": "16 deg",
+     "most": "1.2 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "10.5 s",
+     "for": "1.3 s",
+     "drive": "lift",
+     "to": "200 mm",
+     "most": "400 N",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "11.1 s",
+     "for": "1.4 s",
+     "drive": "l_yaw",
+     "to": "8.5 deg",
+     "most": "7 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "11.1 s",
+     "for": "1.4 s",
+     "drive": "l_pitch",
+     "to": "19.7 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "11.1 s",
+     "for": "1.4 s",
+     "drive": "l_elbow",
+     "to": "-89.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "11.1 s",
+     "for": "1.4 s",
+     "drive": "l_wrist",
+     "to": "-6.7 deg",
+     "most": "6 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "12.7 s",
+     "for": "0.4 s",
+     "drive": "l_grip",
+     "to": "50 deg",
+     "most": "0.5 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "13.3 s",
+     "for": "1.1 s",
+     "drive": "l_yaw",
+     "to": "-14.0 deg",
+     "most": "7 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "13.3 s",
+     "for": "1.1 s",
+     "drive": "l_pitch",
+     "to": "70.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "13.3 s",
+     "for": "1.1 s",
+     "drive": "l_elbow",
+     "to": "-95.0 deg",
+     "most": "27 N·m",
+     "hold": "999 s",
+     "hand": false
+    },
+    {
+     "t": "13.3 s",
+     "for": "1.1 s",
+     "drive": "l_wrist",
+     "to": "-55.0 deg",
+     "most": "6 N·m",
+     "hold": "999 s",
+     "hand": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+partdown 3
+part "总线舵机" {
+  // 飞特 STS 系列，自带位置反馈，一根总线串起来。
+  // rough: 外形按 45.2 x 24.7 x 35 mm 画，重量是常见标称值，没有核对厂家图纸。
+  bought
+  designation "飞特 STS3215 或 STS3250，12 V，见各处标注"
+  color "#4a4e54"
+  param weight = 55 g in 50..80 g "重量"
+  mass weight
+  sketch body_plan on xy(-35 mm) { body = rect(45.2 mm, 24.7 mm, center: [11.3 mm, 0], corner: 1 mm) }
+  body = extrude(body_plan, 35 mm)
+  sketch horn_plan on xy { horn = circle(d: 20 mm) }
+  horn = extrude(horn_plan, 5 mm)
+  color horn "#c3c7ca"
+  frame shaft = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

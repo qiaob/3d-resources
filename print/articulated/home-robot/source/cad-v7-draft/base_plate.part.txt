@@ -1,0 +1,41 @@
+partdown 3
+part "底盘底板" {
+  // 一整块激光切割的铝板，所有东西都装在它上面。
+  // rough: 装支架和电池用的小螺丝孔没有画全，加工前按实际买到的零件补孔。
+  material "6061-T6"
+  color "#c3c7ca"
+  made by laser then thread
+  param base_d = 440 mm in 400..460 mm "底盘直径（含防撞条）"
+  param thick = 2 mm in 2..4 mm "板厚"
+  let caster_x = 0.218 * base_d
+  let caster_y = 0.377 * base_d
+  sketch plan on xy(20 mm) {
+    disc = circle(d: base_d - 20 mm)
+    wheels = repeat(rect(38 mm, 92 mm, corner: 5 mm), at: [[base_d / 2 - 41 mm, 0], [-base_d / 2 + 41 mm, 0]])
+    outline = disc - wheels
+  }
+  plate = extrude(plan, thick, down: true)
+  // 万向球座穿过底板。
+  caster_holes = hole(plate.top, at: [[caster_x, caster_y], [-caster_x, caster_y], [caster_x, -caster_y], [-caster_x, -caster_y]], d: 31 mm)
+  // 防跌落传感器朝下看的孔。
+  eyes = hole(plate.top, at: [[0, -base_d / 2 + 20 mm], [base_d / 2 - 66 mm, -base_d / 2 + 95 mm], [-base_d / 2 + 66 mm, -base_d / 2 + 95 mm]], d: 14 mm)
+  // 两根横梁从下面拧紧。
+  beam_screws = hole(plate.top, at: [[20 mm, -160 mm], [20 mm, -70 mm], [20 mm, 20 mm], [20 mm, 110 mm], [20 mm, 160 mm], [-20 mm, -160 mm], [-20 mm, -70 mm], [-20 mm, 20 mm], [-20 mm, 110 mm], [-20 mm, 160 mm]], d: 5.3 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame lift = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame casters = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame caster_a = place(origin: [caster_x, caster_y, 20 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame caster_b = place(origin: [-caster_x, caster_y, 20 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame caster_c = place(origin: [caster_x, -caster_y, 20 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame caster_d = place(origin: [-caster_x, -caster_y, 20 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame wheel_a = place(origin: [base_d / 2 - 41 mm, 0, 40 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame wheel_b = place(origin: [-base_d / 2 + 41 mm, 0, 40 mm], z: [-1, 0, 0], x: [0, -1, 0])
+  // 电池、主板、电源板的位置。
+  frame battery_a = place(origin: [68.5 mm, 106 mm, 20 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame battery_b = place(origin: [-68.5 mm, 106 mm, 20 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame computer = place(origin: [82 mm, -76 mm, 20 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame power = place(origin: [-82 mm, -76 mm, 20 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame eye_a = place(origin: [0, -base_d / 2 + 20 mm, 20 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame eye_b = place(origin: [base_d / 2 - 66 mm, -base_d / 2 + 95 mm, 20 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame eye_c = place(origin: [-base_d / 2 + 66 mm, -base_d / 2 + 95 mm, 20 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

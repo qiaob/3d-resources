@@ -1,0 +1,46 @@
+partdown 3
+part "转肩座" {
+  // 坐在转肩轴承上，前面的圆筒抱住抬肩电机。
+  // why: 抬肩轴比转肩轴靠前 50 mm，手臂往下伸时才不会碰到肩横梁。
+  material "6061-T6"
+  color "#4a4e54"
+  made by machine then coat
+  or made by print(process: "SLS"), material "PA12"
+  let y0 = -50 mm
+  let z0 = 62 mm
+  let neck_side = formula(is: polygon([[25 mm, 12 mm], [25 mm, 18 mm], [-18 mm, z0 + 20 mm], [y0, z0 + 20 mm], [-68 mm, 38 mm], [-29 mm, 12 mm]]))
+  // 轴承里的轴颈和压住轴承的圆盘。
+  sketch neck_plan on xy(4 mm) { neck = circle(d: 50 mm) }
+  neck = extrude(neck_plan, 8 mm)
+  sketch collar_plan on xy(11 mm) { collar = circle(d: 54 mm) }
+  collar = extrude(collar_plan, 1 mm)
+  sketch disc_plan on xy(11.6 mm) { disc = circle(d: 62 mm) }
+  disc = extrude(disc_plan, 5 mm)
+  // 圆筒后壁，电机从外侧插进来，用后面的螺丝固定。
+  sketch side_plan on yz(-32 mm) {
+    outline = circle(d: 63 mm, center: [y0, z0]) + neck_side()
+  }
+  body = extrude(side_plan, 40 mm)
+  sketch bore_plan on yz(8 mm) { bore = circle(d: 57.6 mm, center: [y0, z0]) }
+  motor_bore = cut(bore_plan, depth: 35 mm)
+  // 颈部挖空减重，中间留一条筋。
+  sketch pocket_plan on yz(8 mm) {
+    pocket = offset(neck_side(), -3 mm) - circle(d: 63 mm, center: [y0, z0]) - rect(3 mm, 120 mm, center: [-15 mm, 60 mm]) - rect(80 mm, 6 mm, center: [0, 13.6 mm])
+  }
+  pocket = cut(pocket_plan, depth: 37.5 mm)
+  // 支撑轴承内圈靠的小台阶。
+  sketch step_plan on yz(-36.5 mm) { step = circle(d: 29 mm, center: [y0, z0]) }
+  step = extrude(step_plan, 5 mm)
+  // 轴颈中间挖空，底下留 4 mm 接电机输出盘。
+  sketch core_plan on xy(20 mm) { core = circle(d: 38 mm) }
+  core = cut(core_plan, depth: 12 mm)
+  // 走线孔，也让电机后盖露出来散热。
+  sketch cable_plan on yz(-32 mm) { cable = circle(d: 12 mm, center: [y0, z0]) }
+  cable_way = cut(cable_plan, depth: 18 mm, both: true)
+  sketch screw_plan on yz(-32 mm) { screws = repeat(circle(d: 3.4 mm), at: ring(center: [y0, z0], d: 44 mm, count: 6)) + repeat(circle(d: 2.5 mm), at: ring(center: [y0, z0], d: 18 mm, count: 4, start: 45 deg)) }
+  motor_screws = cut(screw_plan, depth: 18 mm, both: true)
+  frame base = place(origin: [0, 0, 4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame motor = place(origin: [-27 mm, y0, z0], z: [1, 0, 0], x: [0, -1, 0])
+  frame idler = place(origin: [-36.5 mm, y0, z0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame pitch = place(origin: [0, y0, z0], z: [-1, 0, 0], x: [0, -1, 0])
+}

@@ -1,0 +1,15 @@
+partdown 3
+part "直线导轨 MGN9" {
+  // why: 比 MGN12 轻一百多克，两个加长滑块仍然够用。
+  // rough: 截面简化，重量按 MGN9 约 0.38 kg/m 估计，以卖家数据为准。
+  bought
+  designation "MGN9 直线导轨 484 mm"
+  color "#aeb4b8"
+  param length = 484 mm in 400..520 mm "长度"
+  mass length * 0.38 g/mm
+  sketch section on xy(44 mm) { bar = rect(9 mm, 6.5 mm, center: [0, -31.25 mm], corner: 0.6 mm) }
+  rail = extrude(section, length)
+  sketch hole_plan on rail.front { screws = repeat(circle(d: 6 mm), at: row(from: [0, 56 mm], to: [0, 516 mm], count: 12)) }
+  screws = cut(hole_plan, depth: 3.5 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

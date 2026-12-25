@@ -1,0 +1,49 @@
+{
+ "title": "小臂座 伸平提 0.5 kg",
+ "format": "5.159",
+ "target": 2,
+ "maxDeflection": "2 mm",
+ "body": "fore_r",
+ "inputs": [
+  "(fore_r.mass + roll_servo_r.mass + 2 * roll_bearings_r[0].mass + tube_r.mass + tube_plug_r.mass + roll_ring_r.mass + fork_r.mass + wrist_servo_r.mass + pinion_r.mass + wrist_wheel_r.mass + gear_cover_r.mass + cradle_r.mass + turn_servo_r.mass + hand_flange_r.mass + palm_r.mass + grip_drive_r.mass + thumb_r.mass + 2 * fingers_r[0].mass + camera_r.mass + 0.5 kg) * gravity",
+  "tube_r.length"
+ ],
+ "partMaterial": "PA12",
+ "madeFor": {
+  "loads": "source=dgkn1b52166136261;axis=z;parts=14zrz,1,0 16ipt,1,0 1t0rn,1,0 20m8c,4,1 29sjb,2,0 2q5rn,4,0 2znop,2,0 4v8hu,2,0 63a54,1,0 65xwp,2,0 68wia,1,0 6gcxo,1,0 7n5jg,4,0 7w3wf,2,0 8fj32,4,2 8hbzn,2,0 agca4,1,0 b126v,2,0 bzx5b,1,0 c7i6f,6,0 ctlwl,2,0 cx4t2,2,0 da2rq,6,1 datzm,1,0 ddow4,2,0 eo9lx,1,0 fh292,1,0 fhec9,2,0 fmy1b,2,0 gib4f,2,1 jui1l,2,0 kp6z4,1,0 l6385,2,0 lb1tb,6,0 mc2u2,4,1 mqyj3,2,0 nzq8p,2,1 pcy9p,2,0 pd22g,2,0 pl2ht,2,1 q6rm1,2,0 qdov8,4,0 qp5eq,3,0 qpf90,2,0 qzto7,2,0 rfz6d,1,0 rnun5,2,0 stak5,2,0 svprk,2,0 swrvf,1,0 t1fwi,1,0 t3b50,1,0 t515c,2,0 tcm8w,2,0 te93p,4,0 tsfbr,1,0 uc9xs,4,0 uzcx9,1,0 vkyew,2,0 xhoy0,2,1 xibrx,4,1 xn93j,1,0 y2u18,1,0 yck89,2,0 z5oas,2,0 zaeei,1,0 zzkg4,2,0;20m8c:contact=-36.5,23.5,-27,23.5 -112,31.5,-28.5,28.5 -31.5,31.5,-28.5,28.5;8fj32:contact=-36.5,23.5,-21,-21,21,21 -112,31.5,-110,-87,-103,-80 -31.5,31.5,-21,-21,21,21;da2rq:contact=-36.5,23.5,-33.9,11.3 -112,31.5,-77,-37 -31.5,31.5,-12.4,12.4;gib4f:contact=-36.5,23.5,-13.9,13.9 -112,31.5,-90,-77 -31.5,31.5,-13.9,13.9;mc2u2:contact=-36.5,23.5,-36.5,-36.5 -112,31.5,-14.5,14.5 -31.5,31.5,-14.5,14.5;nzq8p:contact=-36.5,23.5,-15,15 -112,31.5,-112,-78 -31.5,31.5,-14.9,14.9;pl2ht:contact=-36.5,23.5,-36.5,23.5 -112,31.5,-33.6,31.5 -31.5,31.5,-31.5,31.5;xhoy0:contact=-36.5,23.5,-23.5,23.5 -112,31.5,-112,-112 -31.5,31.5,-23.5,23.5;xibrx:contact=-36.5,23.5,-36.5,-36.5 -112,31.5,-20,20 -31.5,31.5,-20,20;pl2ht:material=PA12;(fore_r.mass + roll_servo_r.mass + 2 * roll_bearings_r[0].mass + tube_r.mass + tube_plug_r.mass + roll_ring_r.mass + fork_r.mass + wrist_servo_r.mass + pinion_r.mass + wrist_wheel_r.mass + gear_cover_r.mass + cradle_r.mass + turn_servo_r.mass + hand_flange_r.mass + palm_r.mass + grip_drive_r.mass + thumb_r.mass + 2 * fingers_r[0].mass + camera_r.mass + 0.5 kg) * gravity @ fore_r.mass:g1:73.61861 roll_servo_r.mass:g1:55 roll_bearings_r[0].mass:g1:26 tube_r.mass:g1:37.81718 tube_plug_r.mass:g1:11.18722 roll_ring_r.mass:g1:13.99789 fork_r.mass:g1:52.32163 wrist_servo_r.mass:g1:75 pinion_r.mass:g1:17.12861 wrist_wheel_r.mass:g1:20.86019 gear_cover_r.mass:g1:8.793519 cradle_r.mass:g1:15.80771 turn_servo_r.mass:g1:55 hand_flange_r.mass:g1:10.67489 palm_r.mass:g1:41.74176 grip_drive_r.mass:g1:116 thumb_r.mass:g1:26.17707 fingers_r[0].mass:g1:11.87805 camera_r.mass:g1:28 @ (((fore_r.mass+roll_servo_r.mass+2*roll_bearings_r[0].mass+tube_r.mass+tube_plug_r.mass+roll_ring_r.mass+fork_r.mass+wrist_servo_r.mass+pinion_r.mass+wrist_wheel_r.mass+gear_cover_r.mass+cradle_r.mass+turn_servo_r.mass+hand_flange_r.mass+palm_r.mass+grip_drive_r.mass+thumb_r.mass+2*fingers_r[0].mass+camera_r.mass+500)*9806.65)/1000000)=12.11006;tube_r.length @ tube_r.length:mm1:315 @ tube_r.length=315;da2rq:layout=10800,291.2,-181.8,-8.8,5.2,60,143.5,63;8fj32:layout=7050,230.7,-153.4,71.5,-43.1,60,143.5,63;nzq8p:layout=9180,251.1,-167.3,31.8,-18.8,60,143.5,63;gib4f:layout=1540,226.8,-150.7,79.2,-47.8,60,143.5,63;xhoy0:layout=4420,238.6,-159.1,55.1,-33.1,60,143.5,63;zzkg4:layout=15800,302.4,-185.6,-52,34.5,60,143.5,63;yck89:layout=1350,302.5,-219.9,-49.3,26.6,60,143.5,63;29sjb:layout=4990,318.7,-224.5,-73.6,42.2,60,143.5,63;q6rm1:layout=8690,313.2,-225.5,-65.3,36.4,60,143.5,63;jui1l:layout=3790,319,-194.4,-79.4,49.6,60,143.5,63;qzto7:layout=2310,319.3,-206.9,-101.9,49.4,60,143.5,63;svprk:layout=6200,319.8,-206.1,-129.3,52.6,60,143.5,63;2znop:layout=5370,319.6,-204.6,-121.4,51.9,60,143.5,63;lb1tb:layout=4820,322,-213.9,-168.5,63.9,60,143.5,63;pcy9p:layout=2090,321.7,-217.5,-119.9,88.4,60,143.5,63;making=iyvxux;weighed=mf4ueh,m9rfv 1t821vm,fswj53 nf0u7i,1o5yncp sijzeh,3xya6z 1q36ccr,3xya6z qiaz6c,m9rfv amgxsa,m9rfv vqemab,3xya6z pdzdun,3xya6z dvbw8f,m9rfv tzpnen,m9rfv 311gmb,3xya6z b2l7xm,m9rfv h203fz,3xya6z 6ke4rp,fswj53 1saztmv,3xya6z;#=ezw1ah",
+  "touches": "0=1;0:pl2ht=1;1=0.59;1:8fj32=0.51",
+  "strength": "formed=",
+  "answer": "source=dgkn1b52166136261;axis=z;solid=3859256832;strength=319739266;up=[0,0.94,0.342];asked=1567729085;seconds=31",
+  "edges": "kjokt2=x 0~0 -21~21 middle min:-21 max:21,y -377~-377 -112~-80 near min:-112 min:-112,z 0~0 -21~21 middle min:-21 max:21"
+ },
+ "partBox": [
+  [-36.5,-112,-31.5],
+  [23.47,31.5,31.5]
+ ],
+ "partUp": [0,0.94,0.342],
+ "down": [0,0,-1],
+ "loadDuration": "720000 s",
+ "clamps": [
+  {
+   "name": "弯肘电机螺丝",
+   "faces": [
+    "cable_way hole [-1,0,0] from [-35.9,-23.7,-1.7] to [-27,-20.3,1.7] 0t7z-qpjt-314-yvsn-1980-@qzbf",
+    "cable_way hole [-1,0,0] from [-32,-12.7,-20.75] to [-27,-9.3,-17.35] 0t7z-537b-314-yvsn-itke-@d0ye",
+    "cable_way hole [-1,0,0] from [-32,9.3,-20.75] to [-27,12.7,-17.35] 0t7z-tzza-314-itke-yvsn-@k6gl",
+    "cable_way hole [-1,0,0] from [-32,20.3,-1.7] to [-27,23.7,1.7] 0t7z-2k3r-314-itke-7sl7-@v97u",
+    "cable_way hole [-1,0,0] from [-32,9.3,17.35] to [-27,12.7,20.75] 0t7z-jh53-314-7sl7-1980-@zowp",
+    "cable_way hole [-1,0,0] from [-32,-12.7,17.35] to [-27,-9.3,20.75] 0t7z-d3py-314-1980-7sl7-@0bck"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "小臂管、手和 0.5 kg，乘 1.5",
+   "faces": [
+    "bearing_bore hole [0,1,0] from [-21,-112,-21] to [21,-80,21] 0t7z-lpm3-239-@ee04"
+   ],
+   "through": [0,"-377 mm",0],
+   "force": [0,0,"-16.7 N"]
+  }
+ ]
+}

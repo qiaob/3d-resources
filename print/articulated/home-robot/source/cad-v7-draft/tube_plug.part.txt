@@ -1,0 +1,13 @@
+partdown 3
+part "小臂管接头" {
+  // 塞进铝管，和舵机的输出盘拧在一起。
+  material "6061-T6"
+  color "#aeb4b8"
+  made by turn then drill
+  sketch flange_plan on xy(-1 mm) { flange = circle(d: 27.8 mm) - circle(d: 9 mm) }
+  flange = extrude(flange_plan, 13 mm)
+  sketch bore_plan on flange.end { bore = circle(d: 22 mm) }
+  bore = cut(bore_plan, depth: 9 mm)
+  screws = hole(flange.start, at: ring(center: [0, 0], d: 14 mm, count: 4), d: 2.7 mm)
+  frame roll = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

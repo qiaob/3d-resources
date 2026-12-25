@@ -1,0 +1,12 @@
+partdown 3
+part "升降螺母座" {
+  // 塞在升降管底部，带着铜螺母沿螺杆上下走。
+  material "6061-T6"
+  color "#aeb4b8"
+  made by machine
+  sketch plan on xy(43 mm) { plug = rect(35.8 mm, 35.8 mm, center: [0, -58 mm], corner: 1 mm) - circle(d: 10.4 mm, center: [0, -58 mm]) }
+  plug = extrude(plan, 10 mm)
+  sketch pocket_plan on plug.top { pocket = repeat(circle(d: 9 mm), at: [[11.5 mm, -46.5 mm], [-11.5 mm, -46.5 mm], [11.5 mm, -69.5 mm], [-11.5 mm, -69.5 mm]]) }
+  pockets = cut(pocket_plan, depth: 6 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

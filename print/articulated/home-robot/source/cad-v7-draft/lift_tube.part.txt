@@ -1,0 +1,19 @@
+partdown 3
+part "升降管（40 方铝管）" {
+  // 会升降的部分。螺杆藏在管子里，背面装在两个滑块上，顶上托着两条手臂。
+  // why: 降到最低时管底离横梁 2 mm；升到最高时管底仍不高出护套口，所以手指伸不进护套和管子之间。
+  material "6061-T6"
+  color "#d7dbdd"
+  made by saw then drill
+  param wall = 2 mm in 1.5..3 mm "壁厚"
+  sketch section on xy(42 mm) {
+    outside = rect(40 mm, 40 mm, center: [0, -58 mm], corner: 3 mm)
+    inside = rect(40 mm - 2 * wall, 40 mm - 2 * wall, center: [0, -58 mm], corner: 1 mm)
+    outline = outside - inside
+  }
+  tube = extrude(section, 333 mm)
+  carriage_screws = hole(tube.back, at: [[-7.5 mm, 68 mm], [7.5 mm, 68 mm], [-7.5 mm, 84 mm], [7.5 mm, 84 mm], [-7.5 mm, 193 mm], [7.5 mm, 193 mm], [-7.5 mm, 209 mm], [7.5 mm, 209 mm]], d: 3.4 mm, depth: 4 mm)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame block_a = place(origin: [0, 0, 76 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame block_b = place(origin: [0, 0, 201 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

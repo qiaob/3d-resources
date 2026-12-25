@@ -1,0 +1,36 @@
+partdown 3
+part "底盘外壳" {
+  // 分成四瓣打印，每瓣都能放进常见的打印机，再从里面拧在一起。
+  // why: 顶面不高过 108 mm，底盘能伸进床底。
+  material "PA12"
+  color "#f4efe4"
+  made by print(process: "SLS")
+  or made by print(walls: 3, infill: 15), material "PETG"
+  or made by thermoform, material "ABS"
+  param base_d = 440 mm in 400..460 mm "底盘直径（含防撞条）"
+  param wall = 1.8 mm in 1.6..3 mm "壁厚"
+  param side_x: count = 0 in 0..1 "左或右"
+  param side_y: count = 0 in 0..1 "前或后"
+  let ro = base_d / 2 - 6.2 mm
+  let ri = ro - wall
+  let round_out = 36 mm
+  let round_in = round_out - wall
+  let c = ro - round_out
+  sketch half on xz {
+    skin = path([0, 108 mm], line([c, 108 mm]), arc([ro, 72 mm], center: [c, 72 mm], way: cw), line([ro, 14 mm]), line([ri, 14 mm]), line([ri, 72 mm]), arc([c, 108 mm - wall], center: [c, 72 mm], way: ccw), line([0, 108 mm - wall]))
+  }
+  dome = revolve(half, axis: y)
+  // 雷达坐的浅井。
+  sketch well_plan on xy(108 mm) { well = circle(d: 84 mm, center: [0, -138 mm]) }
+  well = extrude(well_plan, 22 mm, down: true)
+  sketch well_room_plan on xy(108 mm) { room = circle(d: 80 mm, center: [0, -138 mm]) }
+  well_room = cut(well_room_plan, depth: 20 mm)
+  // 立柱护套穿过的口。
+  sketch post_plan on xy(120 mm) { way = rect(52.8 mm, 126.8 mm, center: [0, -21.5 mm], corner: 12.4 mm) }
+  post_way = cut(post_plan, depth: 60 mm)
+  sketch stop_plan on xy(120 mm) { stop = circle(d: 22.4 mm, center: [62 mm, 128 mm]) }
+  stop_hole = cut(stop_plan, depth: 40 mm)
+  half_x = split(by: yz, half: side_x)
+  half_y = split(by: xz(21.5 mm), half: side_y)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

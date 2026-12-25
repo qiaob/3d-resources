@@ -1,0 +1,18 @@
+partdown 3
+part "底盘横梁（2020 铝型材）" {
+  // 两根型材夹住立柱的下端，把手臂的力传到底板。
+  // rough: 截面是简化的，重量按常见 2020 型材约 0.47 kg/m 填写。
+  material "6063-T5" (density: 2700 kg/m3)
+  color "#c3c7ca"
+  made by saw then thread
+  param length = 360 mm in 300..400 mm "长度"
+  mass length * 0.47 g/mm
+  sketch section on xz(length / 2) {
+    square = rect(20 mm, 20 mm, center: [0, 30 mm], corner: 1 mm)
+    slots = repeat(rect(6.2 mm, 6 mm), at: [[0, 38 mm], [0, 22 mm]]) + repeat(rect(6 mm, 6.2 mm), at: [[8 mm, 30 mm], [-8 mm, 30 mm]])
+    core = circle(d: 4.2 mm, center: [0, 30 mm])
+    outline = square - slots - core
+  }
+  bar = extrude(section, length, down: true)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

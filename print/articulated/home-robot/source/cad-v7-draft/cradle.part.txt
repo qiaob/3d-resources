@@ -1,0 +1,24 @@
+partdown 3
+part "手腕架" {
+  // 抱住转手舵机。舵机就在弯腕轴上，所以手离手腕很近。
+  material "PA12"
+  color "#4a4e54"
+  made by print(process: "SLS")
+  or made by machine, material "6061-T6"
+  sketch box_plan on xz(-15.5 mm) { box = rect(50.6 mm, 30 mm, center: [11.5 mm, 0], corner: 3 mm) }
+  box = extrude(box_plan, 37.5 mm)
+  sketch room_plan on xz(19.5 mm) { room = rect(45.6 mm, 25 mm, center: [11.3 mm, 0]) }
+  servo_room = cut(room_plan, depth: 35 mm)
+  sketch horn_plan on xz(22 mm) { horn = circle(d: 23 mm) }
+  horn_way = cut(horn_plan, depth: 10 mm, both: true)
+  // 两边的轴孔。
+  sketch pin_plan on yz(-13.8 mm) { pin = circle(d: 3.4 mm) }
+  pin_a = cut(pin_plan, both: true, depth: 6 mm)
+  sketch pin_far on yz(36.8 mm) { pin = circle(d: 3.4 mm) }
+  pin_b = cut(pin_far, both: true, depth: 6 mm)
+  frame pitch = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  frame wheel = place(origin: [-22.6 mm, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame pin = place(origin: [36.8 mm, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame servo = place(origin: [0, -19.5 mm, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame turn = place(origin: [0, -24.5 mm, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

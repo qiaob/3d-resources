@@ -1,0 +1,14 @@
+partdown 3
+part "手掌侧盖" {
+  // 封住手掌侧面，也托住止退轴的外端。
+  color "#4a4e54"
+  material "PA12"
+  made by print(process: "SLS")
+  or made by injection_mold, material "Polypropylene"
+  sketch plan on xz { palm = rect(64 mm, 50 mm, center: [4 mm, 0], corner: 5 mm) }
+  body = extrude(plan, 50 mm)
+  soft = fillet(edges(body.back, body.sides), 3 mm)
+  sketch side_plan on yz(34 mm) { side = rect(60 mm, 60 mm, center: [-24 mm, 0]) }
+  inner = cut(side_plan, depth: 70 mm)
+  frame roll = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

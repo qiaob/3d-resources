@@ -1,0 +1,15 @@
+partdown 3
+part "转肩电机 DM-J4310" {
+  // rough: 外形按直径 57、长 46 mm 画，安装孔没有核对厂家图纸。下单前以厂家图纸为准。
+  bought
+  designation "达妙 DM-J4310-2EC，额定 3 N·m，峰值 7 N·m"
+  color "#4a4e54"
+  mass 300 g
+  sketch body_plan on xy(-46 mm) { body = circle(d: 57 mm) }
+  body = extrude(body_plan, 46 mm)
+  soft = chamfer(edges(body.start, body.sides), 2 mm)
+  sketch flange_plan on xy { flange = circle(d: 40 mm) }
+  flange = extrude(flange_plan, 4 mm)
+  color flange "#c3c7ca"
+  frame face = place(origin: [0, 0, 4 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

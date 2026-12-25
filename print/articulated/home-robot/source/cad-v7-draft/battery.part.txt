@@ -1,0 +1,13 @@
+partdown 3
+part "电池包" {
+  // 左右各一块，6 节 21700 叠两层，两块并联，共约 216 Wh。放在车尾，抵消前伸的手臂。
+  // rough: 每节按 70 g 估计，加保护板和外壳。要买带保护板、有检测报告的成品电池包。
+  bought
+  designation "6 串 21700 锂电池包，21.6 V 5 Ah，带保护板"
+  color "#3f7d5c"
+  mass 475 g
+  sketch plan on xy { case = rect(72 mm, 76 mm, corner: 6 mm) }
+  case = extrude(plan, 46 mm)
+  soft = fillet(edges(case.top, case.sides), 2 mm)
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
