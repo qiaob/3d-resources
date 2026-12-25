@@ -83,7 +83,7 @@ const homeId = o => { const K = KINDS[o.kind]; return K.sorts ? K.sorts[o.sort |
 const SPEC = {
   shoulderLow: 0.245, lift: 1.096, shoulderSide: 0.099, shoulderFwd: 0.06,
   short: 0.545, long: 1.133, load: 0.5, loadFar: 0.5, loadHandle: 0.55, loadTwo: 1.0, loadBox: 1.0, swing: 0, close: 3, tipFactor: 1.5, total: 20.4, highOne: 0.8, soft: 0.04, softZone: 0.06, clearOf: 1.5, arm: 1.968,
-  camLow: 0.475, fovH: 78, fovV: 50, range: 6, rangeSmall: 3.6,
+  camLow: 0.475, camRate: 1, noLegs: false, noWaist: false, noTray: false, fovH: 78, fovV: 50, range: 6, rangeSmall: 3.6,
   drive: 0.6, fast: 0.6, slow: 0.3, door: 0.3, people: 0.3, peopleHigh: 0.15, peopleAt: 1.5, stopAt: 0.5, balance: true, accel: 0.98, sill: 0.1, turn: 60, shot: 0.2, scan: 0.7, mast: 0.16, mastOut: 0.08, mastN: 187, driveLift: 0.16, driveLiftFlat: 0.16, feetRule: true, waistLift: 0.208, waistLiftTray: 0.272, stashLift: 0.336, radiusTray: 0.225, loadShort: 0.5, legs: 4, armMove: 3, armShort: 0.8, armFull: 0.5, armPeople: 0.25, armRule: true, frame: 0.8, sideRule: false, gripTable: false, pressShort: false, bookEdge: false, mastDown: 9, foldRate: 0, sideNm: 14, armCap: [1.5, 1.5, 1],
   standby: 15, battery: 130, charge: 90, armPower: 30, radius: 0.2,
 };
@@ -184,11 +184,20 @@ const RAD = Math.PI / 180, QK = ['p', 's', 'e', 'w', 'u', 'f'];
 const STOW = { p: -160, s: 0, e: 160, w: 70, u: 0, f: 0 };
 /* 返回各点：H 外展轴，A 上臂末端，E 肘轴，Q 肘电机内端，K 前臂起点，W 腕轴，J 手掌起点，P 手掌末端，G 夹点，T 指尖；C 手的方向，M 与手垂直、在手臂平面内 */
 function armFK(q, sg) {
+  if (ARM.yaw) return yawFK(q, sg);
   const sp = Math.sin(q.p * RAD), cp = Math.cos(q.p * RAD), ss = Math.sin(q.s * RAD), cs = Math.cos(q.s * RAD), F = [0, sp, -cp], N = [0, cp, sp], A = [sg * ss, cs * F[1], cs * F[2]], k = ARM;
   const at = (a, n) => [a * A[0], k.hinge * F[1] + a * A[1] + n * N[1], k.hinge * F[2] + a * A[2] + n * N[2]], se = Math.sin(q.e * RAD), ce = Math.cos(q.e * RAD), so = Math.sin((q.e + q.w) * RAD), co = Math.cos((q.e + q.w) * RAD);
   const a1 = k.up + q.u, L = k.fore + q.f, wa = a1 + L * ce + k.foff * se, wn = k.off + L * se - k.foff * ce, on = d => at(wa + d * co, wn + d * so), I = [-sg * cs, ss * F[1] * 1, ss * F[2] * 1];
   const E = at(a1, k.off); return { S: [0, 0, 0], H: at(0, 0), A: at(a1 - .03, 0), E, Q: [E[0] + I[0] * .045, E[1] + I[1] * .045, E[2] + I[2] * .045], K: at(a1 + .03 * ce + k.foff * se, k.off + .03 * se - k.foff * ce), W: on(0), J: on(.035), P: on(.062), G: on(k.hand), T: on(k.tip), I, C: [co * A[0], co * A[1] + so * N[1], co * A[2] + so * N[2]], M: [-so * A[0], -so * A[1] + co * N[1], -so * A[2] + co * N[2]] };
 }
+/* 多关节手臂（V7）：先绕竖直轴左右转 s（向外为正），再抬肩 p（平伸为 0，朝上 90），弯肘 e（负数是肘在上、小臂往下折），弯腕 w。手掌自己还能转；小臂也能转，这里没算进去。没有伸缩 */
+function yawFK(q, sg) {
+  const k = ARM, ss = Math.sin(q.s * RAD), cs = Math.cos(q.s * RAD), D = [sg * ss, -cs], dir = t => [D[0] * Math.cos(t), Math.sin(t), D[1] * Math.cos(t)], add = (a, d, m) => [a[0] + d[0] * m, a[1] + d[1] * m, a[2] + d[2] * m];
+  const F = dir(q.p * RAD), L = dir((q.p + q.e) * RAD), t = (q.p + q.e + q.w) * RAD, C = dir(t), M = [-D[0] * Math.sin(t), Math.cos(t), -D[1] * Math.sin(t)], I = [-sg * cs, 0, -ss], S = [k.fwd * D[0], 0, k.fwd * D[1]], E = add(S, F, k.up), W = add(E, L, k.fore); /* 抬肩的轴在转底座的轴前面 fwd，手臂才能朝下伸而不撞自己的底座 */
+  return { S, H: S, A: add(S, F, k.up - .03), E, Q: add(E, I, k.qo), K: add(E, L, .03), W, J: add(W, C, .035), P: add(W, C, .062), G: add(W, C, k.hand), T: add(W, C, k.tip), I, C, M };
+}
+/* 反解：在过肩的竖直平面里，夹点离肩水平 r、高 y。手的朝向每 10 度试一次，肘在上、在下都试 */
+function yawIK(r, y) { const k = ARM, out = [], N = a => { a %= 360; return a > 180 ? a - 360 : a < -180 ? a + 360 : a; }; for (let o = -150; o <= 18; o += 7) { const u = r - k.fwd - k.hand * Math.cos(o * RAD), v = y - k.hand * Math.sin(o * RAD), d2 = u * u + v * v, c = (d2 - k.up * k.up - k.fore * k.fore) / (2 * k.up * k.fore); if (c < -1 || c > 1) continue; for (const g of [-1, 1]) { const e = g * Math.acos(c) / RAD, a = Math.atan2(v, u) - Math.atan2(k.fore * Math.sin(e * RAD), k.up + k.fore * Math.cos(e * RAD)); let p = N(a / RAD); if (p < k.lim.p[0]) p += 360; const w = N(o - p - e); if (p > k.lim.p[1] || e < k.lim.e[0] || e > k.lim.e[1] || w < k.lim.w[0] || w > k.lim.w[1]) continue; out.push({ p, s: 0, e, w, u: 0, f: 0 }); } } return out; }
 /* 反解：夹点到 (x,y,z)，两段一共可以加长 max。返回所有离散解 */
 function armIK(x, y, z, sg, max = 0, fine = 0) {
   const k = ARM, X = sg * x, R2 = y * y + z * z, out = [], el = Math.atan2(y, -z), Es = fine ? [0, 6, 12, 20, 30, 40, 52, 64, 78, 92, 106, 120, 135, 150, 162] : [0, 12, 28, 48, 70, 95, 120, 150];
@@ -211,24 +220,26 @@ function armShell(q, sg, kind) {
 function boxDist(x, y, z, b) { const dx = Math.max(b[0] - x, x - b[1]), dy = Math.max(b[2] - y, y - b[3]), dz = Math.max(b[4] - z, z - b[5]); if (dx <= 0 && dy <= 0 && dz <= 0) return Math.max(dx, dy, dz); const a = Math.max(dx, 0), c = Math.max(dy, 0), d = Math.max(dz, 0); return Math.sqrt(a * a + c * c + d * d); }
 /* 自己的车身、筐（随车转），躯干、头（随腰转，以肩高为准） */
 const SELF = { base: [[-.098, .098, 0, .1, -.16, .16], [-.078, .078, .1, .214, -.144, .144]], tray: [-.077, .077, .206, .298, .064, .17], torso: [[-.078, .078, -.049, .023, -.092, .06], [-.044, .044, .03, .125, 0, .06]] };
+/* 升降柱，和装在柱顶的头（只有 V6；K4 的头在 torso 里）。高度以地面为准 */
+const mastBoxes = lift => { const m = SELF.mast; if (!m) return ARM.yaw ? SPEC.lift ? [[-.035, .035, .11, SPEC.shoulderLow + lift - .11, -.075, -.005]] : [] : [[-.036, .036, .2, SPEC.shoulderLow + lift, -.036, .036]]; const t = m.top + lift / 2; return [[-m.w, m.w, .1, t, -m.back, m.front], [-m.head[0], m.head[0], t, t + m.head[1], -m.head[2], m.head[2]]]; };
 /* 手臂平时的样子：折在头两侧、朝上，离车身中心最远 0.18 米，低头伸手时从上面过去。STOW 是收纳时的样子 */
 const UP = { p: 80, s: 0, e: 135, w: 80, u: 0, f: 0 }, qMix = (a, b, t) => ({ p: a.p + (b.p - a.p) * t, s: a.s + (b.s - a.s) * t, e: a.e + (b.e - a.e) * t, w: a.w + (b.w - a.w) * t, u: a.u + (b.u - a.u) * t, f: a.f + (b.f - a.f) * t });
 /* 从 a 到 b 手和肘大约要走多远 */
 const qGap = (a, b) => Math.hypot(a.p - b.p, a.s - b.s) * RAD * (.6 + Math.max(a.u + a.f, b.u + b.f)) + Math.abs(a.e - b.e) * RAD * (.36 + Math.max(a.f, b.f)) + Math.abs(a.w - b.w) * RAD * .16 + Math.abs(a.u - b.u) + Math.abs(a.f - b.f);
 const IKT = new Map();
 /* 反解按 (向外, 到肩轴的距离) 每 8 mm 存一次，挑中以后再修到准 */
-function ikTable(X, R, long) { const a = Math.round(X / .008), b = Math.round(R / .008), k = (long ? 1e8 : 0) + (a + 500) * 1000 + b; let v = IKT.get(k); if (!v) { if (IKT.size > 60000) IKT.clear(); v = armIK(a * .008, 0, -b * .008, 1, long ? .588 : 0); IKT.set(k, v); } return v; }
+function ikTable(X, R, long) { const a = Math.round(X / .008), b = Math.round(R / .008), k = (long ? 1e8 : 0) + (a + 500) * 1000 + b; let v = IKT.get(k); if (!v) { if (IKT.size > 60000) IKT.clear(); v = armIK(a * .008, 0, -b * .008, 1, long ? 2 * ARM.ext : 0); IKT.set(k, v); } return v; }
 function qRefine(q, G, sg) { q = { ...q }; const V = q.u + q.f > .02 ? ['p', 's', q.u >= q.f ? 'u' : 'f'] : ['p', 's', 'e'], H = { p: .5, s: .5, e: .5, u: .003, f: .003 }; for (let n = 0; n < 6; n++) { const g = armFK(q, sg).G, d = [G[0] - g[0], G[1] - g[1], G[2] - g[2]]; if (hyp(...d) < .0008) return ok(q); const J = V.map(k => { const h = armFK({ ...q, [k]: q[k] + H[k] }, sg).G; return [(h[0] - g[0]) / H[k], (h[1] - g[1]) / H[k], (h[2] - g[2]) / H[k]]; }), D = (a, b, c) => a[0] * (b[1] * c[2] - b[2] * c[1]) - a[1] * (b[0] * c[2] - b[2] * c[0]) + a[2] * (b[0] * c[1] - b[1] * c[0]), T = D(...J); if (Math.abs(T) < 1e-12) return null; const x = [D(d, J[1], J[2]) / T, D(J[0], d, J[2]) / T, D(J[0], J[1], d) / T]; V.forEach((k, i) => q[k] += clamp(x[i], k < 'g' && k !== 'f' || k === 'p' || k === 's' ? -8 : -.05, k < 'g' && k !== 'f' || k === 'p' || k === 's' ? 8 : .05)); } return null;
-  function ok(q) { const L = ARM.lim; return q.p >= L.p[0] && q.p <= L.p[1] && q.s >= L.s[0] && q.s <= L.s[1] && q.e >= L.e[0] && q.e <= L.e[1] && q.u >= -1e-6 && q.f >= -1e-6 && q.u <= ARM.ext && q.f <= ARM.ext ? { ...q, u: Math.max(0, q.u), f: Math.max(0, q.f) } : null; } }
+  function ok(q) { const L = ARM.lim; return q.p >= L.p[0] && q.p <= L.p[1] && q.s >= L.s[0] - 1e-6 && q.s <= L.s[1] + 1e-6 && q.e >= L.e[0] && q.e <= L.e[1] && q.u >= -1e-6 && q.f >= -1e-6 && q.u <= ARM.ext && q.f <= ARM.ext ? { ...q, u: Math.max(0, q.u), f: Math.max(0, q.f) } : null; } }
 
 /* 点到线段的距离 */
 const segDist = (x, y, z, a, b) => { const dx = b[0] - a[0], dy = b[1] - a[1], dz = b[2] - a[2], l = dx * dx + dy * dy + dz * dz, u = l ? clamp(((x - a[0]) * dx + (y - a[1]) * dy + (z - a[2]) * dz) / l, 0, 1) : 0; return hyp(x - a[0] - dx * u, y - a[1] - dy * u, z - a[2] - dz * u); };
 /* 拿着某类东西时，离车身中心最近、又不碰自己的折叠姿势。只算一次 */
 const CARRY = {};
-function selfPen(q, kind) { let w = -9; const Y = SPEC.shoulderLow; for (const [n, a, b, R] of armShell(q, 1, kind)) { const m = Math.max(1, Math.ceil(hyp(a[0] - b[0], a[1] - b[1], a[2] - b[2]) / .03)); for (let i = 0; i <= m; i++) { const u = i / m, x = a[0] + (b[0] - a[0]) * u + ARM.sh[0], y = a[1] + (b[1] - a[1]) * u, z = a[2] + (b[2] - a[2]) * u - ARM.sh[1]; for (const B of SELF.torso) w = Math.max(w, R - boxDist(x, y, z, B)); for (const B of [...SELF.base, SELF.tray]) w = Math.max(w, R - boxDist(x, y + Y, z, B)); if (n !== '上臂') w = Math.max(w, R - boxDist(x, y + Y, z, [-.036, .036, .2, Y, -.036, .036])); w = Math.max(w, R - y - Y, R - x + .004); } } return w; }
+function selfPen(q, kind) { let w = -9; const Y = SPEC.shoulderLow; for (const [n, a, b, R] of armShell(q, 1, kind)) { const m = Math.max(1, Math.ceil(hyp(a[0] - b[0], a[1] - b[1], a[2] - b[2]) / .03)); for (let i = 0; i <= m; i++) { const u = i / m, x = a[0] + (b[0] - a[0]) * u + ARM.sh[0], y = a[1] + (b[1] - a[1]) * u, z = a[2] + (b[2] - a[2]) * u - ARM.sh[1]; for (const B of SELF.torso) w = Math.max(w, R - boxDist(x, y, z, B)); for (const B of SPEC.noTray ? SELF.base : [...SELF.base, SELF.tray]) w = Math.max(w, R - boxDist(x, y + Y, z, B)); if (n !== '上臂' || SELF.mast) for (const v of SELF.mast ? [0, .1, .2, .35, .5, .7, SPEC.lift] : [0]) for (const B of mastBoxes(v)) w = Math.max(w, R - boxDist(x, y + Y + v, z, B)); w = Math.max(w, R - y - Y, R - x + .004); } } return w; }
 const outOf = (q, kind) => { let m = 0; for (const [, a, b, R] of armShell(q, 1, kind)) for (const p of [a, b]) m = Math.max(m, hyp(p[0] + ARM.sh[0], p[2] - ARM.sh[1]) + R); return m; };
-function carryFor(kind) { let best = null; for (const down of [true, false]) { for (let p = 0; p <= 120; p += 10) for (let s = 0; s <= 20; s += 5) for (let e = 0; e <= 162; e += 9) for (let w = -80; w <= 80; w += 10) { const q = { p, s, e, w, u: 0, f: 0 }, P = armFK(q, 1); if (down && P.C[1] > -.7) continue; const c = outOf(q, kind) + Math.max(0, P.G[1] - .25) * .3 + s * .0003; if (best && c >= best.c || selfPen(q, kind) > -.003) continue; best = { c, q }; } if (best) return best.q; } return UP; }
-function duoFor() { let best = null; for (let p = -40; p <= 120; p += 5) for (let e = 0; e <= 162; e += 9) for (let w = -80; w <= 80; w += 10) { const q = { p, s: 0, e, w, u: 0, f: 0 }, P = armFK(q, 1), G = [0, P.G[1], P.G[2] - ARM.sh[1]]; const c = Math.max(outOf(q, null), Math.abs(G[2]) + .1) + Math.max(0, G[1] - .3) * .3; if (best && c >= best.c || SELF.torso.some(b => boxDist(...G, b) < .095) || G[1] + SPEC.shoulderLow < .42 || selfPen(q, null) > -.003) continue; best = { c, q }; } return best.q; }
+function carryFor(kind) { let best = null; if (ARM.yaw) { const L = ARM.lim; for (const down of [true, false]) { for (let p = 0; p <= L.p[1]; p += 5) for (let s = 0; s <= (kind === 'shoe' ? 160 : 40); s += 20) for (let e = L.e[0]; e <= -40; e += 5) for (let w = L.w[0]; w <= L.w[1]; w += 15) { /* 肘一直朝同一边弯：换边要先把手臂伸直，又慢又占地方 */ const q = { p, s, e, w, u: 0, f: 0 }, P = yawFK(q, 1); if (down && P.C[1] > -.7 || P.G[1] + SPEC.shoulderLow < .16) continue; const c = outOf(q, kind) + Math.max(0, P.E[1] - .3) * .1 + Math.max(0, P.G[1] - .1) * .3 + s * .0006; if (best && c >= best.c || selfPen(q, kind) > -.003) continue; best = { c, q }; } if (best) return best.q; } return UP; } for (const down of [true, false]) { for (let p = 0; p <= 120; p += 10) for (let s = 0; s <= 20; s += 5) for (let e = 0; e <= 162; e += 9) for (let w = -80; w <= 80; w += 10) { const q = { p, s, e, w, u: 0, f: 0 }, P = armFK(q, 1); if (down && P.C[1] > -.7) continue; const c = outOf(q, kind) + Math.max(0, P.G[1] - .25) * .3 + s * .0003; if (best && c >= best.c || selfPen(q, kind) > -.003) continue; best = { c, q }; } if (best) return best.q; } return UP; }
+function duoFor() { let best = null; for (let p = -40; p <= ARM.lim.p[1]; p += 5) for (let e = ARM.lim.e[0]; e <= (ARM.yaw ? -40 : ARM.lim.e[1]); e += 9) for (let w = ARM.lim.w[0]; w <= ARM.lim.w[1]; w += 10) { const q = { p, s: 0, e, w, u: 0, f: 0 }, P = armFK(q, 1), G = [0, P.G[1], P.G[2] - ARM.sh[1]]; const c = Math.max(outOf(q, null), Math.abs(G[2]) + .1) + Math.max(0, G[1] - .3) * .3; if (best && c >= best.c || SELF.torso.some(b => boxDist(...G, b) < .095) || ARM.yaw && SELF.base.some(b => boxDist(0, G[1] + SPEC.shoulderLow, G[2], b) < .075) || G[1] + SPEC.shoulderLow < .42 || selfPen(q, null) > -.003) continue; best = { c, q }; } return best.q; }
 const smooth = u => u * u * (3 - 2 * u), SIDE = { right: '右手', left: '左手' };
 class Refuse extends Error {}
 
@@ -305,7 +316,7 @@ class World {
   stateOf(o) { return o.kind === 'cup' ? (o.full ? '有水' : '空杯') : ''; }
 
   /* ---------- 摄像头：只有 shoot 能把真实物品写进机器人的记忆 ---------- */
-  camPos() { const r = this.r, y = r.yaw + r.waist; return [r.x + 0.042 * Math.sin(y), SPEC.camLow + r.lift, r.z + 0.042 * Math.cos(y)]; }
+  camPos() { const r = this.r, y = r.yaw + r.waist; return [r.x + 0.042 * Math.sin(y), SPEC.camLow + r.lift * SPEC.camRate, r.z + 0.042 * Math.cos(y)]; }
   clear(a, b) { return !BLOCK.some(B => segBox(a, b, B)); }
   inView(c, yaw, tilt, p) {
     const dx = p[0] - c[0], dy = p[1] - c[1], dz = p[2] - c[2], s = Math.sin(yaw), k = Math.cos(yaw), f0 = -dx * s - dz * k, right = dx * k - dz * s, ct = Math.cos(tilt), st = Math.sin(tilt), f = f0 * ct + dy * st, up = -f0 * st + dy * ct;
@@ -319,6 +330,7 @@ class World {
   }
   remember(o, x, z) { const old = this.mem.get(o.id), w = this.whereOf(o.x, o.y, o.z), m = { id: o.id, kind: o.kind, sort: o.sort, name: this.label(o), x, y: o.y, z, where: w, room: roomOf(o.x, o.z), seen: this.t, state: this.stateOf(o), heavy: old && old.heavy, stuck: old && old.stuck, two: o.kind === 'book' && !(this.hardTop(w) && !(old && old.stuck)) || old && old.two && o.kind !== 'book' && o.mass > this.capOf(o), big: old && old.big, tipped: !!o.tipped }; this.mem.set(o.id, m); return m; }
   shoot(yaw, tilt) {
+    if (SPEC.armCam && this.hold.right && this.hold.left) return { found: [], gone: [] }; /* 摄像头在手臂上：两只手都拿着东西时不拿它找东西，只靠底盘雷达走路 */
     const c = this.camPos(), found = [], gone = [];
     for (const o of this.objs) if (!this.held(o) && this.visible(o, c, yaw, tilt)) {
       const old = this.mem.get(o.id), e = () => (this.rand() - 0.5) * 0.02, m = this.remember(o, o.x + e(), o.z + e());
@@ -334,7 +346,7 @@ class World {
     for (const p of this.seenPts) if (p.t == null) { const P = [p.x, p.y + 0.02, p.z]; if (hyp(p.x - c[0], p.z - c[2]) < SPEC.rangeSmall && this.inView(c, yaw, tilt, P) && this.clear(c, P)) { let n = 0; for (const [a, b] of [[.11, 0], [-.11, 0], [0, .11], [0, -.11]]) { const Q = [P[0] + a, P[1], P[2] + b]; if (this.inView(c, yaw, tilt, Q) && this.clear(c, Q)) n++; } if (n >= 2 || p.tight) p.t = this.t; } }
     this.on('frame'); return { found, gone };
   }
-  canSee(x, y, z) { for (let r = .35; r < 1.7; r += .22) for (let a = 0; a < 6.28; a += .39) { const X = x + r * Math.cos(a), Z = z + r * Math.sin(a); if (this.free(X, Z) && (this.clear([X, 1.5, Z], [x, y + .02, z]) || this.clear([X, .48, Z], [x, y + .02, z]))) return true; } return false; }
+  canSee(x, y, z) { for (let r = .35; r < 1.7; r += .22) for (let a = 0; a < 6.28; a += .39) { const X = x + r * Math.cos(a), Z = z + r * Math.sin(a); if (this.free(X, Z) && (this.clear([X, Math.min(1.5, SPEC.camLow + SPEC.lift * SPEC.camRate), Z], [x, y + .02, z]) || this.clear([X, SPEC.camLow, Z], [x, y + .02, z]))) return true; } return false; }
   coveragePoints() {
     if (World.pts) return World.pts.map(p => ({ ...p })); const P = this.allPoints(); World.pts = P.map(p => ({ ...p })); return P;
   }
@@ -403,7 +415,7 @@ class World {
   boxes(x, z) { const c = this.bx; if (c && c.x === x && c.z === z) return c.L; const L = SOLID.filter(b => near([b[0], b[1], b[4], b[5]], x, z, 1.5)); this.bx = { x, z, L }; return L; }
   /* 手臂姿势 q 碰到什么。at：站位、朝向、腰、升降。返回最深的一处 {pen, part, who}；stop 给出允许值时，一超过就返回 */
   touch(k, q, at, o = {}) {
-    const sg = k === 'right' ? 1 : -1, S = armShell(q, sg, o.kind), ta = at.yaw + (at.waist || 0), sn = Math.sin(ta), cs = Math.cos(ta), w = at.waist || 0, wn = Math.sin(w), wc = Math.cos(w), Y = SPEC.shoulderLow + (at.lift || 0), B = this.boxes(at.x, at.z), other = o.other, feet = at.legs ? this.footLines(at) : null; let best = { pen: -9 };
+    const sg = k === 'right' ? 1 : -1, S = armShell(q, sg, o.kind), ta = at.yaw + (at.waist || 0), sn = Math.sin(ta), cs = Math.cos(ta), w = at.waist || 0, wn = Math.sin(w), wc = Math.cos(w), Y = SPEC.shoulderLow + (at.lift || 0), B = this.boxes(at.x, at.z), other = o.other, feet = at.legs && !SPEC.noLegs ? this.footLines(at) : null, mast = mastBoxes(at.lift || 0); let best = { pen: -9 };
     const tolOf = n => o.tol != null ? o.tol : n === '手指' || n === '手里的东西' ? .004 : -.004;
     for (const [n, a, b, R] of S) {
       const tol = tolOf(n), len = hyp(a[0] - b[0], a[1] - b[1], a[2] - b[2]), m = Math.max(1, Math.ceil(len / .03)), mx = (a[0] + b[0]) / 2 + sg * ARM.sh[0], mz = (a[2] + b[2]) / 2 - ARM.sh[1], CX = at.x + mx * cs + mz * sn, CZ = at.z - mx * sn + mz * cs, CY = (a[1] + b[1]) / 2 + Y, near_ = [], reach = len / 2 + R + .02;
@@ -412,7 +424,7 @@ class World {
       for (let i = 0; i <= m; i++) {
         const u = i / m, x = a[0] + (b[0] - a[0]) * u + sg * ARM.sh[0], y = a[1] + (b[1] - a[1]) * u, z = a[2] + (b[2] - a[2]) * u - ARM.sh[1], X = at.x + x * cs + z * sn, Z = at.z - x * sn + z * cs, H = y + Y;
         put(R - H, '地面'); for (const q of near_) { if (n === '手里的东西' && q.bin) continue; put(R - boxDist(X, H, Z, q), q.who); }
-        for (const q of SELF.torso) put(R - boxDist(x, y, z, q), '自己的躯干', own); const rx = x * wc + z * wn, rz = -x * wn + z * wc; if (H < .4) { for (const q of SELF.base) put(R - boxDist(rx, H, rz, q), '自己的车身', own); if (this.tray && !(o.over && (n === '手指' || n === '手里的东西'))) put(R - boxDist(rx, H, rz, SELF.tray), '自己的筐', own); } if (n !== '上臂') put(R - boxDist(rx, H, rz, [-.036, .036, .2, Y, -.036, .036]), '升降柱', own);
+        for (const q of SELF.torso) put(R - boxDist(x, y, z, q), '自己的躯干', own); const rx = x * wc + z * wn, rz = -x * wn + z * wc; if (H < (SELF.baseTop || .4)) { for (const q of SELF.base) put(R - boxDist(rx, H, rz, q), '自己的车身', own); if (this.tray && !(o.over && (n === '手指' || n === '手里的东西'))) put(R - boxDist(rx, H, rz, SELF.tray), '自己的筐', own); } if (n !== '上臂' || SELF.mast) for (const q of mast) put(R - boxDist(rx, H, rz, q), '升降柱', own);
         if (feet && H < .12 + R) for (const f of feet) put(R + .014 - segDist(X, H, Z, f[0], f[1]), '自己的支脚');
         if (other) for (const c of other) put(R + c[3] - segDist(x, y, z, c[1], c[2]), '另一只手臂');
       }
@@ -433,12 +445,12 @@ class World {
   }
   findWay(k, a, b, at, o, ok) {
     if (this.hits(k, b, at, o)) return null; if (ok(a, b)) return [a, b];
-    const long = Math.min(a.u + a.f, b.u + b.f), V = [UP, { ...UP, s: 35 }, { p: 60, s: 0, e: 70, w: 20, u: 0, f: 0 }, { p: 60, s: 45, e: 70, w: 20, u: 0, f: 0 }, { p: 30, s: 0, e: 110, w: 60, u: 0, f: 0 }, { p: 10, s: 60, e: 120, w: 40, u: 0, f: 0 }, { p: -30, s: 80, e: 120, w: 20, u: 0, f: 0 }]; let best = null; const len = P => P.slice(1).reduce((s, q, i) => s + qGap(P[i], q), 0);
+    const long = Math.min(a.u + a.f, b.u + b.f), V = ARM.yaw ? [UP, { ...UP, s: b.s }, { ...UP, s: 45 }, { p: 95, s: b.s, e: -100, w: -60, u: 0, f: 0 }, { p: 95, s: 0, e: -100, w: -60, u: 0, f: 0 }, { p: 70, s: b.s, e: -60, w: -80, u: 0, f: 0 }, { p: 120, s: b.s, e: -140, w: -40, u: 0, f: 0 }, { p: 95, s: 60, e: -110, w: -60, u: 0, f: 0 }] : [UP, { ...UP, s: 35 }, { p: 60, s: 0, e: 70, w: 20, u: 0, f: 0 }, { p: 60, s: 45, e: 70, w: 20, u: 0, f: 0 }, { p: 30, s: 0, e: 110, w: 60, u: 0, f: 0 }, { p: 10, s: 60, e: 120, w: 40, u: 0, f: 0 }, { p: -30, s: 80, e: 120, w: 20, u: 0, f: 0 }]; let best = null; const len = P => P.slice(1).reduce((s, q, i) => s + qGap(P[i], q), 0);
     for (const v of V) { if (this.hits(k, v, at, o)) continue; if (ok(a, v) && ok(v, b)) { const P = [a, v, b]; if (!best || len(P) < len(best)) best = P; } }
     const tr = (this.trail || {})[k]; if (!best && tr && qGap(tr.at(-1), a) < .02) { const P = [a, ...tr.slice().reverse()]; for (let i = P.length; i > 1 && !best; i--) { const Q = P.slice(0, i); if (Q.every((q, j) => !j || ok(Q[j - 1], q)) && ok(Q.at(-1), b)) best = [...Q, b]; } }
     if (!best) {
       const R = rng(977), L = ARM.lim, xm = at.legs ? ARM.ext : 0, A = [{ q: a, p: -1 }], Z = [{ q: b, p: -1 }], step = .22, grow = (T, g) => { let n = 0, d = 1e9; T.forEach((t, i) => { const e = qGap(t.q, g); if (e < d) { d = e; n = i; } }); const f = Math.min(1, step / (d || 1)), q = qMix(T[n].q, g, f); if (!ok(T[n].q, q)) return null; T.push({ q, p: n }); return { i: T.length - 1, end: f === 1 }; };
-      let P = null; for (let i = 0; i < (o.more ? 2500 : 350) && !P; i++) { const [T, U] = i % 2 ? [Z, A] : [A, Z], g = { p: L.p[0] + R() * 310, s: -20 + R() * 110, e: R() * 162, w: -80 + R() * 160, u: xm * R() * R(), f: xm * R() * R() }, x = grow(T, g); if (!x) continue; for (let j = 0; j < 14; j++) { const y = grow(U, T[x.i].q); if (!y) break; if (y.end) { const line = (T, i) => { const r = []; while (i >= 0) { r.push(T[i].q); i = T[i].p; } return r; }, l1 = line(T, x.i), l2 = line(U, y.i); P = T === A ? l1.reverse().concat(l2.slice(1)) : l2.reverse().concat(l1.slice(1)); break; } } }
+      let P = null; for (let i = 0; i < (o.more ? 2500 : 350) && !P; i++) { const [T, U] = i % 2 ? [Z, A] : [A, Z], g = { p: L.p[0] + R() * (L.p[1] - L.p[0]), s: L.s[0] + R() * (L.s[1] - L.s[0]), e: L.e[0] + R() * (L.e[1] - L.e[0]), w: L.w[0] + R() * (L.w[1] - L.w[0]), u: xm * R() * R(), f: xm * R() * R() }, x = grow(T, g); if (!x) continue; for (let j = 0; j < 14; j++) { const y = grow(U, T[x.i].q); if (!y) break; if (y.end) { const line = (T, i) => { const r = []; while (i >= 0) { r.push(T[i].q); i = T[i].p; } return r; }, l1 = line(T, x.i), l2 = line(U, y.i); P = T === A ? l1.reverse().concat(l2.slice(1)) : l2.reverse().concat(l1.slice(1)); break; } } }
       if (!P) return null; best = P;
     }
     /* 抄近路 */
@@ -471,6 +483,7 @@ class World {
   async waistTo(world) { const r = this.r, a = r.waist, d = angN(world - r.yaw - a); if (Math.abs(d) < 0.01) return; if (r.lift < this.minWaist()) await this.liftTo(this.minWaist()); await this.spend(Math.abs(d) * 57.3 / 90 + 0.3, 10, u => r.waist = a + d * u, 'turn'); r.waist = angN(r.waist); }
   /* 拍一张要停 0.2 秒，识别在后台做，头接着转；最后一张等识别完 */
   async look(dir, height) {
+    if (SPEC.armCam) { if (this.hold.right && this.hold.left) return this.news(); await this.join(); await this.spend(2.4, SPEC.armPower, null, 'look'); } /* 把空着的那只手臂抬起来看、看完收回，按 2.4 秒算（假设） */
     const r = this.r, y = { low: 0, mid: 0.16, high: SPEC.scan, top: 1.0 }[height] ?? 0.16, N = this.news(); await this.join(); if (y > .16) { const lm = this.legMode(); if (lm === 'corner' || lm && !SPEC.sideRule) await this.feetFor(y); } this.mastBg(y); const base = r.yaw + r.waist + r.head, yaws = dir == null ? [0, 1, 2, 3, 4].map(i => base + i * Math.PI * 2 / 5) : [dir]; if (dir != null || height === 'low') await this.join('mast');
     for (const [n, t] of [-0.75, -0.12].entries()) { if (n) await this.join('mast'); for (const y of n ? yaws.slice().reverse() : yaws) { await this.headTo(y, t); N.add(this.shoot(y, t)); await this.spend(SPEC.shot, 0, null, 'look'); } }
     await this.spend(SPEC.frame - SPEC.shot, 0, null, 'look'); return N;
@@ -479,7 +492,7 @@ class World {
 
   /* ---------- 走路 ---------- */
   free(x, z, m = this.tray === null ? SPEC.radius : SPEC.radiusTray) { return x > m && x < HOUSE.x1 - m && z > m && z < HOUSE.z1 - m && !WALLS.some(w => near(w, x, z, m)) && !FL.some(([, f]) => !f.flat && near(f.rect, x, z, m)) && !(this.ex && EXTRA.some(b => near([b[0], b[1], b[4], b[5]], x, z, m))); }
-  field(from = this.r, plain) { if (plain) return this.flood(from, plain); /* 位置和地上的东西都没变，就用上次算好的 */
+  field(from = this.r, plain) { if (from === this.r && this.r.nudge && ARM.yaw) from = { x: this.r.x + Math.sin(this.r.yaw) * this.r.nudge, z: this.r.z + Math.cos(this.r.yaw) * this.r.nudge }; /* 底盘还伸在家具下面：从退出来以后的位置算路 */ if (plain) return this.flood(from, plain); /* 位置和地上的东西都没变，就用上次算好的 */
     const k = from.x + ',' + from.z + ',' + !!this.tray + this.objs.map(o => o.y < .05 && !this.held(o) ? o.x + ' ' + o.z + (KINDS[o.kind].no && this.mem.has(o.id) ? '!' : '') : '').join(); if (!this.memo || this.memo.k !== k) this.memo = { k, f: this.flood(from) }; return this.memo.f; }
   flood(from, plain) {
     const S = 0.08, nx = Math.round(HOUSE.x1 / S), nz = Math.round(HOUSE.z1 / S), id = (i, j) => j * nx + i, X = i => (i + 0.5) * S, Z = j => (j + 0.5) * S, I = x => clamp(Math.floor(x / S), 0, nx - 1), J = z => clamp(Math.floor(z / S), 0, nz - 1);
@@ -494,7 +507,7 @@ class World {
     return { D, X, Z, nx, nz, id, I, J, cost, path: (x, z) => { let c = id(I(x), J(z)); if (D[c] > 1e8) return null; const r = [[x, z]]; while ((c = P[c]) >= 0 && c !== s) r.push([X(c % nx), Z(Math.floor(c / nx))]); return r.reverse(); } };
   }
   /* 四只脚能不能都撑开：corner 四角；square 前脚朝两侧（床边、沙发边） */
-  legMode(x = this.r.x, z = this.r.z, yaw = this.r.yaw) { return !this.legClear(x, z, yaw).length ? 'corner' : !this.legClear(x, z, yaw, true).length ? 'square' : null; }
+  legMode(x = this.r.x, z = this.r.z, yaw = this.r.yaw) { if (SPEC.noLegs) return 'corner'; return !this.legClear(x, z, yaw).length ? 'corner' : !this.legClear(x, z, yaw, true).length ? 'square' : null; }
   legClear(x, z, yaw, square) {
     const s = Math.sin(yaw), c = Math.cos(yaw), bad = [], P = (lx, lz) => [x + lx * c + lz * s, z - lx * s + lz * c], F = SOLID.filter(q => q[2] < .07 && near([q[0], q[1], q[4], q[5]], x, z, .6)); /* 从贴着车身一路摆到位，每 5° 看一次 */
     for (const [n, a, b] of [['右前', 1, -1], ['左前', -1, -1], ['右后', 1, 1], ['左后', -1, 1]]) {
@@ -508,10 +521,10 @@ class World {
   /* 选站位：sides 是要用的手。结果带上升降高度，走路时就能先准备 */
   stand(T, legs, sides = ['right', 'left'], both = false) {
     const G = this.field(), C = []; let best = null, n = 0, bad1 = 0; const walled = (x, z) => { for (let i = 1; i < 12; i++) { const u = i / 12, X = x + (T.x - x) * u, Z = z + (T.z - z) * u; if (WALLS.some(q => X > q[0] && X < q[1] && Z > q[2] && Z < q[3])) return true; } return false; }; /* 中间隔着墙的站位不用试 */
-    for (let j = G.J(T.z - 1.3); j <= G.J(T.z + 1.3); j++) for (let i = G.I(T.x - 1.3); i <= G.I(T.x + 1.3); i++) { const x = G.X(i), z = G.Z(j), d = G.D[G.id(i, j)], h = hyp(T.x - x, T.z - z); if (d < 1e8 && h <= (legs ? 1.3 : .72) && h >= .26) C.push({ x, z, h, base: d + Math.abs(h - (legs ? .65 : .42)) * .5 }); }
+    for (let j = G.J(T.z - 1.3); j <= G.J(T.z + 1.3); j++) for (let i = G.I(T.x - 1.3); i <= G.I(T.x + 1.3); i++) { const x = G.X(i), z = G.Z(j), d = G.D[G.id(i, j)], h = hyp(T.x - x, T.z - z); if (d < 1e8 && h <= (legs && !SPEC.noLegs ? 1.3 : SPEC.short + .126) && h >= .26) C.push({ x, z, h, base: d + Math.abs(h - (legs && !SPEC.noLegs ? .65 : .42)) * .5 }); }
     C.sort((a, b) => a.base - b.base); /* 从最省时间的开始试，整条手臂的路线都走得通才停 */
     for (const { x, z, h, base } of C) { if (n > 260 || bad1 > 24) break; if (!this.free(x, z) || walled(x, z)) continue; const yaw = this.bearing(T.x, T.z, x, z) + (both ? 0 : (sides[0] === 'right' ? 1 : -1) * Math.asin(Math.min(.9, ARM.sh[0] / h))); /* 单手：让这条手臂的肩正对目标 */
-      for (const nudge of legs ? [0, .05, .1] : [0]) { /* 够不到就正对着再往前蹭几厘米，车头离家具至少留 1.5 cm */
+      for (const nudge of legs ? ARM.yaw ? [0, .05, .1, .15] : [0, .05, .1] : [0]) { /* 够不到就正对着再往前蹭几厘米，车头离家具至少留 1.5 cm */
         const X = x - Math.sin(yaw) * nudge, Z = z - Math.cos(yaw) * nudge, lm = legs ? this.legMode(X, Z, yaw) : null; if (nudge && !this.frontClear(X, Z, yaw)) break; if (legs && (!lm || legs === 'corner' && lm !== 'corner')) continue;
         const at = { x: X, z: Z, yaw, waist: 0, legs: lm, both }; n++; let g, why; if (both) { g = this.planTwo({ ...T, at }); why = g.why; g = g.g; } else { g = this.reach(sides[0], T, at); why = g.why || T.also && (T.also(at, sides[0], g) || {}).why; if (!why) { why = this.verify(sides[0], g, T); if (why) bad1++; } }
         if (!why) return { s: base + nudge * 9, x, z, yaw, ok: true, nudge, lift: g.lift }; const s = base + 60 + h * 10; if (!best || s < best.s) best = { s, x, z, yaw, ok: false, why, nudge, lift: null }; }
@@ -521,7 +534,7 @@ class World {
   /* 离这里最近、撑得开支腿的位置：低头看筐里要升高，得先撑开支腿 */
   legSpot(corner) { const G = this.field(); let b = null; for (let j = G.J(this.r.z - 1.5); j <= G.J(this.r.z + 1.5); j++) for (let i = G.I(this.r.x - 1.5); i <= G.I(this.r.x + 1.5); i++) { const x = G.X(i), z = G.Z(j), d = G.D[G.id(i, j)]; if (d > 1e8 || b && b.s <= d || !this.free(x, z)) continue; for (const yaw of [this.r.yaw, this.r.yaw + Math.PI / 2]) if (corner || SPEC.sideRule ? this.legMode(x, z, yaw) === 'corner' && (!corner || this.free(x - Math.sin(yaw) * .5, z - Math.cos(yaw) * .5, .16)) : this.legMode(x, z, yaw)) { b = { s: d, x, z, yaw }; break; } } return b; }
   /* 找一个真能看到这个点的位置：同一个房间、中间没东西挡、要升高时撑得开支腿 */
-  viewSpot(u, lift) { const G = this.field(), room = roomOf(u.x, u.z), y = SPEC.camLow + lift; let b = null; for (let j = G.J(u.z - 1.8); j <= G.J(u.z + 1.8); j++) for (let i = G.I(u.x - 1.8); i <= G.I(u.x + 1.8); i++) { const x = G.X(i), z = G.Z(j), d = G.D[G.id(i, j)], h = hyp(x - u.x, z - u.z), s = d + Math.abs(h - .8) * .8; if (d > 1e8 || h < .3 || b && b.s <= s || roomOf(x, z) !== room || !this.free(x, z)) continue; const yaw = this.bearing(u.x, u.z, x, z); if (lift > this.topLift(false) && !(SPEC.sideRule ? this.legMode(x, z, yaw) === 'corner' : this.legMode(x, z, yaw)) || !this.clear([x, y, z], [u.x, (u.y || 0) + .03, u.z])) continue; b = { s, x, z, yaw }; } return b; }
+  viewSpot(u, lift) { const G = this.field(), room = roomOf(u.x, u.z), y = SPEC.camLow + Math.min(lift, SPEC.lift) * SPEC.camRate; let b = null; for (let j = G.J(u.z - 1.8); j <= G.J(u.z + 1.8); j++) for (let i = G.I(u.x - 1.8); i <= G.I(u.x + 1.8); i++) { const x = G.X(i), z = G.Z(j), d = G.D[G.id(i, j)], h = hyp(x - u.x, z - u.z), s = d + Math.abs(h - .8) * .8; if (d > 1e8 || h < .3 || b && b.s <= s || roomOf(x, z) !== room || !this.free(x, z)) continue; const yaw = this.bearing(u.x, u.z, x, z); if (lift > this.topLift(false) && !(SPEC.sideRule ? this.legMode(x, z, yaw) === 'corner' : this.legMode(x, z, yaw)) || !this.clear([x, y, z], [u.x, (u.y || 0) + .03, u.z])) continue; b = { s, x, z, yaw }; } return b; }
   /* 离台阶、楼梯口 1 米内走 0.3；过门槛要抬起护板，前后 0.5 米也走 0.3，压过去时 0.1。这套房子没有台阶 */
   /* 雷达和地图给出的限速：门口、人附近慢 */
   /* 最快走多快。K5 平时 0.3；主人说过家里没有台阶、没有会掉下去的地方，才走 0.6 */
@@ -533,7 +546,11 @@ class World {
   pull(path, G) { const ok = (a, b) => { const L = hyp(b[0] - a[0], b[1] - a[1]), n = Math.ceil(L / .04); for (let i = 0; i <= n; i++) { const u = i / n; if (G.cost[G.id(G.I(a[0] + (b[0] - a[0]) * u), G.J(a[1] + (b[1] - a[1]) * u))] !== 1) return false; } return true; }, out = []; let a = [this.r.x, this.r.z], i = 0; while (i < path.length) { let k = i; for (let j = path.length - 1; j > i; j--) if (ok(a, path[j])) { k = j; break; } out.push(a = path[k]); i = k + 1; } return out; }
   async drive(p) {
     const r = this.r, G = this.field(), raw = G.path(p.x, p.z); if (!raw) throw new Refuse('没有能走过去的路'); const N = this.news(); N.dropped = []; N.len = 0;
-    await this.join('right', 'left'); if (Math.abs(r.waist) > 0.02) await this.waistTo(r.yaw); if (r.legs > 0.01) await this.legsTo(0); if (r.nudge) { await this.creep(-r.nudge); r.nudge = 0; }
+    await this.join('right', 'left'); if (Math.abs(r.waist) > 0.02) await this.waistTo(r.yaw); 
+    /* 站得离家具近时，手臂降下来会擦到台面：升着先慢慢退开几厘米，再降 */
+    if (SPEC.noLegs && r.nudge) { await this.creep(-r.nudge); r.nudge = 0; }
+    if (SPEC.noLegs && r.lift > .02) for (const d of [0, .05, .1, .15]) { const X = r.x + Math.sin(r.yaw) * d, Z = r.z + Math.cos(r.yaw) * d; if (d && !this.free(X, Z)) break; if (!this.lowerHits(X, Z)) { if (d) await this.creep(-d); break; } }
+    if (r.legs > 0.01) await this.legsTo(0); if (r.nudge) { await this.creep(-r.nudge); r.nudge = 0; }
     const pts = this.pull(raw, G), sills = raw.some(([x, z]) => DOORS.some(d => d.sill && hyp(d.x - x, d.z - z) < 0.5)), want = p.lift ?? Math.min(r.lift, SPEC.driveLift);
     if (r.lift > SPEC.driveLiftFlat && !this.busy('mast')) await this.liftTo(SPEC.driveLiftFlat); if (sills) await this.join('mast', 'right', 'left');
     let total = 0, a0 = [r.x, r.z]; for (const q of pts) { total += hyp(q[0] - a0[0], q[1] - a0[1]); a0 = q; } /* 升降柱落到底才能走 0.6 米/秒；快到时再升回要用的高度，这一段走 0.3 */
@@ -556,7 +573,12 @@ class World {
     }
     this.jolt(N.len); await turn(p.yaw); if (p.nudge) { r.nudge = p.nudge; await this.creep(p.nudge); } return N;
   }
-  frontClear(x, z, yaw) { const s = Math.sin(yaw), c = Math.cos(yaw); for (const a of [-.12, -.06, 0, .06, .12]) for (const b of [.05, .16]) { if (!this.free(x + a * c - b * s, z - a * s - b * c, .015)) return false; } return true; }
+  /* 手臂保持现在的样子，从现在的高度降到底，会不会碰到家具 */
+  lowerHits(x, z) { const r = this.r, two = this.duo(), o = two && { kind: this.hold.right.kind, om: this.om }; for (let v = r.lift; v > -.04; v -= .04) { const at = { ...this.here(), x, z, lift: Math.max(0, v) }; if (two ? this.hitsTwo(r.q.right, at, null, o) : ['right', 'left'].some(k => this.hits(k, r.q[k], at, { other: null }))) return true; } return false; }
+  frontClear(x, z, yaw) { if (ARM.yaw) { /* 底盘只有 11 cm 高，能伸进床底；只要底盘、短柱、肩座都不碰东西就行，手臂另外检查 */
+      const sn = Math.sin(yaw), cs = Math.cos(yaw), B = this.boxes(x, z); if (this.objs.some(o => !this.held(o) && o.y < .12 && this.mem.has(o.id) && hyp(o.x - x, o.z - z) < SPEC.body + KINDS[o.kind].r)) return false;
+      for (const q of SELF.base) for (let i = 0; i <= 4; i++) for (let j = 0; j <= 4; j++) { const a = q[0] + (q[1] - q[0]) * i / 4, b = q[4] + (q[5] - q[4]) * j / 4, X = x + a * cs + b * sn, Z = z - a * sn + b * cs; if (X < .012 || Z < .012 || X > HOUSE.x1 - .012 || Z > HOUSE.z1 - .012) return false; for (const b of B) { const y = clamp((b[2] + b[3]) / 2, q[2], q[3]); if (boxDist(X, y, Z, b) < .012) return false; } } return true; }
+    if (SPEC.noLegs) return this.free(x, z, SPEC.body + .012); const s = Math.sin(yaw), c = Math.cos(yaw); for (const a of [-.12, -.06, 0, .06, .12]) for (const b of [.05, .16]) { if (!this.free(x + a * c - b * s, z - a * s - b * c, .015)) return false; } return true; }
   async creep(d) { const r = this.r, x = r.x, z = r.z; await this.spend(Math.abs(d) / .1, 10, u => { r.x = x - Math.sin(r.yaw) * d * u; r.z = z - Math.cos(r.yaw) * d * u; }, 'drive'); }
   drop(side) { const o = this.hold[side], y = this.r.yaw, s = side === 'right' ? 1 : -1; if (!o) return; this.drops++; if (this.duo()) { const q = side === 'right' ? 'left' : 'right'; this.hold[q] = null; this.belief[q] = 'empty'; this.lanes[q] = []; this.armBg(q, UP); } this.hold[side] = null; Object.assign(o, { how: 'dropped', folded: false }); this.mem.delete(o.id); this.belief[side] = 'empty';
     this.settle(o, this.r.x - Math.sin(y) * 0.34 + Math.cos(y) * 0.12 * s, this.r.z - Math.cos(y) * 0.34 - Math.sin(y) * 0.12 * s); }
@@ -574,19 +596,20 @@ class World {
      T：目标点；T.y0 台面高度；T.kind 手里或要拿的东西；T.shift 两只手一起时向外偏多少。o：{ys, torso} 指定肩高和躯干朝向 */
   solve(side, T, r, o = {}) {
     const S = SPEC, sg = side === 'right' ? 1 : -1, cm = v => (v * 100).toFixed(0) + ' cm', kind = T.kind, y0 = T.y0 ?? T.y - .04, G = { x: T.x, y: Math.max(T.y, y0 + .028, kind && HELD[kind] ? y0 + HELD[kind][0] : 0), z: T.z }, long = !!r.legs && !(T.press && S.pressShort) && !o.short;
-    const h = hyp(T.x - r.x, T.z - r.z), turned = this.bearing(T.x, T.z, r.x, r.z) + Math.atan2(sg * S.shoulderSide, Math.sqrt(Math.max(1e-6, h * h - S.shoulderSide ** 2))), TO = o.torso != null ? [o.torso] : [r.yaw + (r.waist || 0)]; if (o.torso == null) { if (Math.abs(r.waist || 0) > .02) TO.push(r.yaw); if (!r.both && r.legs) TO.push(turned); }
+    const h = hyp(T.x - r.x, T.z - r.z), turned = this.bearing(T.x, T.z, r.x, r.z) + Math.atan2(sg * S.shoulderSide, Math.sqrt(Math.max(1e-6, h * h - S.shoulderSide ** 2))), TO = o.torso != null ? [o.torso] : [r.yaw + (r.waist || 0)]; if (o.torso == null) { if (Math.abs(r.waist || 0) > .02) TO.push(r.yaw); if (!r.both && r.legs && !SPEC.noWaist) TO.push(turned); }
     const C = [], top = this.topLift(!!r.legs, r.legs); let near1 = 9;
     for (const [n, torso] of TO.entries()) {
       const tw = angN(torso - r.yaw), low = Math.abs(tw) > .02 ? this.minWaist() : 0, sn = Math.sin(torso), cs = Math.cos(torso), sx = r.x + cs * sg * ARM.sh[0] - sn * ARM.sh[1], sz = r.z - sn * sg * ARM.sh[0] - cs * ARM.sh[1], dx = T.x - sx, dz = T.z - sz, lx = dx * cs - dz * sn + sg * (T.shift || 0), lz = dx * sn + dz * cs, X = sg * lx, a = G.y - S.shoulderLow, LF = o.lift != null ? [o.lift] : [];
       if (!LF.length) { const lo = clamp(a - .45, low, top), hi = clamp(a + .7, low, top); for (let v = lo; v <= hi + 1e-6; v += .07) LF.push(v); if (hi - LF.at(-1) > .02) LF.push(hi); }
-      for (const lift of LF) { if (r.both && lift > S.highOne && long && o.lift == null) { /* 升高超过 80 cm 时两只手只能收短 */ } const y = G.y - S.shoulderLow - lift, R = hyp(y, lz); near1 = Math.min(near1, hyp(X, R)); if (hyp(X, R) > (long ? 1.2 : .62)) continue; const ex = long && !(r.both && lift > S.highOne), el = Math.atan2(y, -lz) / RAD;
-        for (const q0 of ikTable(X, R, ex)) { let p = q0.p + el; while (p > 120) p -= 360; while (p < -190) p += 360; if (p > 120) continue; const om = (q0.e + q0.w) * RAD, cy = Math.cos(om) * Math.cos(q0.s * RAD) * Math.sin(p * RAD) + Math.sin(om) * Math.cos(p * RAD); if (cy > -.08) continue; const t = q0.u + q0.f;
-          C.push({ c: lift * (1 / S.mast + 1 / Math.min(S.mast, S.mastDown)) * .8 + t * 3 + (cy > -.35 ? 2 : cy > -.6 ? .7 : 0) + q0.e / 160 + Math.abs(q0.s) / 90 + n * 1.2 + (r.both ? Math.abs(p + q0.e + q0.w + 90) / 15 : 0), /* 两只手端：手尽量竖直朝下，这样拿起和放下时东西都是平的 */ q: { ...q0, p }, lift, torso, tw, rel: [lx, y, lz], n }); } }
+      for (const lift of LF) { if (r.both && lift > S.highOne && long && o.lift == null) { /* 升高超过 80 cm 时两只手只能收短 */ } const y = G.y - S.shoulderLow - lift, R = hyp(y, lz); near1 = Math.min(near1, hyp(X, R)); if (hyp(X, R) > (long ? S.long + .018 : S.short + .026)) continue; const ex = long && !(r.both && lift > S.highOne), el = Math.atan2(y, -lz) / RAD;
+        const YS = ARM.yaw ? Math.atan2(X, -lz) / RAD : 0; if (ARM.yaw && (YS < ARM.lim.s[0] || YS > ARM.lim.s[1])) continue;
+        for (const q0 of ARM.yaw ? yawIK(hyp(X, lz), y) : ikTable(X, R, ex)) { let p = q0.p + (ARM.yaw ? 0 : el); if (ARM.yaw) q0.s = YS; else { while (p > 120) p -= 360; while (p < -190) p += 360; if (p > 120) continue; } const om = (q0.e + q0.w) * RAD, cy = ARM.yaw ? Math.sin(p * RAD + om) : Math.cos(om) * Math.cos(q0.s * RAD) * Math.sin(p * RAD) + Math.sin(om) * Math.cos(p * RAD); if (cy > (ARM.yaw ? y > .3 ? .3 : y < -.35 ? .06 : -.08 : -.08)) continue; /* 比肩高 30 cm 以上的毛巾架、柜面，手可以平着或稍微朝上伸过去 */ const t = q0.u + q0.f;
+          C.push({ c: lift * (1 / S.mast + 1 / Math.min(S.mast, S.mastDown)) * .8 + t * 3 + (cy > -.35 ? 2 : cy > -.6 ? .7 : 0) + Math.abs(q0.e) / 160 + (ARM.yaw && q0.e > 0 ? 3 : 0) + Math.abs(q0.s) / (ARM.yaw ? 400 : 90) + n * 1.2 + (r.both ? Math.abs(p + q0.e + q0.w + 90) / 15 : 0), /* 两只手端：手尽量竖直朝下，这样拿起和放下时东西都是平的 */ q: { ...q0, p }, lift, torso, tw, rel: [lx, y, lz], n }); } }
     }
-    if (!C.length) return { L: 9, why: near1 > (long ? 1.18 : .6) ? `要伸 ${cm(near1)}，超过${long ? '手臂最长的 ' + cm(S.long) : (r.legs ? '收短时的 ' : '没撑支腿时的 ') + cm(S.short)}` : '手臂弯不成能到那里的样子' };
+    if (!C.length) return { L: 9, why: near1 > (long ? S.long - .002 : S.short + .006) ? `要伸 ${cm(near1)}，超过${long ? '手臂最长的 ' + cm(S.long) : (r.legs ? '收短时的 ' : '没撑支腿时的 ') + cm(S.short)}` : '手臂弯不成能到那里的样子' };
     C.sort((a, b) => a.c - b.c); let bad = null, tries = 0, looked = 0; const why = {}, note = t => { const k = t.say || t.part + '|' + t.who; (why[k] ||= { n: 0, t }).n++; }, B = this.boxes(r.x, r.z).filter(b => near([b[0], b[1], b[4], b[5]], T.x, T.z, 1.3));
     /* 先只看肘、前臂中间、腕三个点，明显碰到的不细算 */
-    const mid = (a, b, u) => [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u], quick = c => { const P = armFK(c.q, sg), ta = c.torso, sn = Math.sin(ta), cs = Math.cos(ta), wn = Math.sin(c.tw), wc = Math.cos(c.tw), Y = S.shoulderLow + c.lift; for (const [p, R] of [[P.W, .027], [mid(P.K, P.W, .8), .021], [mid(P.K, P.W, .6), .021], [mid(P.K, P.W, .3), .021], [P.E, .027], [P.J, .03], [P.P, .03], [P.A, .023], [P.Q, .023], [mid(P.H, P.A, .5), .023]]) { const x = p[0] + sg * ARM.sh[0], z = p[2] - ARM.sh[1], X = r.x + x * cs + z * sn, Z = r.z - x * sn + z * cs, H = p[1] + Y; if (H < R) return { part: '手臂', who: '地面' }; for (const b of B) if (boxDist(X, H, Z, b) < R) return { part: '手臂', who: b.who }; if (H < .24) { const rx = x * wc + z * wn, rz = -x * wn + z * wc; for (const b of SELF.base) if (boxDist(rx, H, rz, b) < R - .008) return { part: '手臂', who: '自己的车身' }; } } return null; };
+    const mid = (a, b, u) => [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u], quick = c => { const P = armFK(c.q, sg), ta = c.torso, sn = Math.sin(ta), cs = Math.cos(ta), wn = Math.sin(c.tw), wc = Math.cos(c.tw), Y = S.shoulderLow + c.lift; for (const [p, R] of [[P.W, .027], [mid(P.K, P.W, .8), .021], [mid(P.K, P.W, .6), .021], [mid(P.K, P.W, .3), .021], [P.E, .027], [P.J, .03], [P.P, .03], [P.A, .023], [P.Q, .023], [mid(P.H, P.A, .5), .023]]) { const x = p[0] + sg * ARM.sh[0], z = p[2] - ARM.sh[1], X = r.x + x * cs + z * sn, Z = r.z - x * sn + z * cs, H = p[1] + Y; if (H < R) return { part: '手臂', who: '地面' }; for (const b of B) if (boxDist(X, H, Z, b) < R) return { part: '手臂', who: b.who }; if (H < (SELF.baseTop || .24)) { const rx = x * wc + z * wn, rz = -x * wn + z * wc; for (const b of SELF.base) if (boxDist(rx, H, rz, b) < R - .008) return { part: '手臂', who: '自己的车身' }; } } return null; };
     const seen = {}, ob = o.other !== undefined ? o.other : this.duo() || r.both ? null : this.shellOf(side === 'right' ? 'left' : 'right'), key = c => c.lift.toFixed(2) + c.n + '|' + Math.round(c.q.e / 25) + '|' + Math.round(c.q.w / 25) + '|' + Math.round(c.q.s / 25) + '|' + Math.round((c.q.u + c.q.f) * 5);
     for (const c of C) { if (tries >= (o.tries || 60) || ++looked > 2500) break; const kk = key(c); if (seen[kk]) continue; const f = quick(c); if (f) { note(f); continue; } seen[kk] = 1; tries++;
       const q = qRefine(c.q, c.rel, sg); if (!q) continue; const at = { x: r.x, z: r.z, yaw: r.yaw, waist: c.tw, lift: c.lift, legs: r.legs }, cx = { kind, other: ob, over: o.over }, t = this.hits(side, q, at, cx); if (t) { note(t); continue; }
@@ -602,13 +625,21 @@ class World {
     for (let v = 0; v <= g.lift + .001; v += .05) for (const [k, q, kind] of [[side, rest0, k0], [side, rest1, k1], [side === 'right' ? 'left' : 'right', this.restQ(side === 'right' ? 'left' : 'right'), this.hold[side === 'right' ? 'left' : 'right'] && this.hold[side === 'right' ? 'left' : 'right'].kind]]) { const t = this.hits(k, q, { ...at, waist: 0, lift: v }, { kind, tol: .006 }); if (t) return `升降时${t.part}会刮到${t.who}`; }
     if (!this.way(side, rest0, g.qh, at, { kind: k0, other, okey })) return '手臂伸过去的路上避不开家具'; if (!this.way(side, g.qh, rest1, at, { kind: k1, other, okey })) return '拿着东西收回来的路上避不开家具'; return null; }
   /* 查表：按方向插值 */
-  limit(r, T, both) { const t = REACH[(both ? 'both' : '') + (r.legs === 'corner' ? (both ? 'Feet' : 'feet') : r.legs === 'square' ? (both ? 'Square' : 'square') : both ? 'None' : 'none')], a = Math.abs(angN(this.bearing(T.x, T.z, r.x, r.z) - r.yaw)) / (Math.PI / 4), i = Math.min(3, Math.floor(a)); return both && (!t[i] || !t[i + 1] && a - i > .1) ? t[Math.round(a)] || 0 : t[i] + (t[i + 1] - t[i]) * (a - i); }
+  limit(r, T, both) { const t = REACH[(both ? 'both' : '') + (SPEC.noLegs ? (both ? 'Feet' : 'feet') : r.legs === 'corner' ? (both ? 'Feet' : 'feet') : r.legs === 'square' ? (both ? 'Square' : 'square') : both ? 'None' : 'none')], a = Math.abs(angN(this.bearing(T.x, T.z, r.x, r.z) - r.yaw)) / (Math.PI / 4), i = Math.min(3, Math.floor(a)); return both && (!t[i] || !t[i + 1] && a - i > .1) ? t[Math.round(a)] || 0 : t[i] + (t[i + 1] - t[i]) * (a - i); }
   tip(side, g, r, load) {
+    if (SPEC.masses) return this.tipReal(side, g, r, load);
     const s = side === 'right' ? 1 : -1, w = g.torso - r.yaw, sn = Math.sin(w), cs = Math.cos(w), R = (x, z) => [x * cs + z * sn, -x * sn + z * cs], ux = (g.lx || 0) / (g.fwd || 1), uz = g.lz == null ? -1 : g.lz / (g.fwd || 1), S = SPEC, e = clamp((g.L - S.short) / 6, 0, 0.098), f = g.fwd / (g.L || 1);
     const ms = [[S.total - 2 * S.arm, 0, 0]], put = (m, l) => ms.push([m, ...R(s * S.shoulderSide + l * f * ux, -S.shoulderFwd + l * f * uz)]), H = 0.233 + 3 * e, T = H + 0.162 + 3 * e;
     if (S.gripTable) { const h = .253 + 3 * e, t = h + .182 + 3 * e; put(.52, 0); put(.3, .14); put(.239, .238 + 3 * e); put(.16, h + .08); put(.231, t + .02); put(.235, t + .11); [.07, .061, .052].forEach((m, i) => put(m, .16 + e * (i + 1))); [.052, .043, .034].forEach((m, i) => put(m, h + .1 + e * (i + 1))); } else { put(.48, 0); put(.38, .132); [.07, .061, .052].forEach((m, i) => put(m, .142 + e * (i + 1))); put(.103, .218 + 3 * e); put(.38, H + .08); [.052, .043, .034].forEach((m, i) => put(m, H + .096 + e * (i + 1))); put(.12, T + .02); put(.06, T + .07); put(.128, T + .115); } if (this.tray) ms.push([this.tray.reduce((a, o) => a + o.mass, 0), 0, S.gripTable ? TRAY.z : .111]); put(load, g.L);
     const other = this.duo() ? null : this.hold[s > 0 ? 'left' : 'right']; if (g.cb) { const q = Math.hypot(g.cb.p.x, g.cb.p.z), dx = g.cb.p.x / q, dz = g.cb.p.z / q; for (const [m, u] of [[S.arm * .45, .12], [S.arm * .3, .5], [S.arm * .25, .88]]) ms.push([m, ...R(-s * S.shoulderSide + dx * q * u, -S.shoulderFwd + dz * q * u)]); if (other) ms.push([other.mass, ...R(-s * S.shoulderSide + dx * q, -S.shoulderFwd + dz * q)]); } else if (other) ms.push([S.arm * .6, ...R(-s * S.shoulderSide, -.08)], [S.arm * .4 + other.mass, ...R(-s * S.shoulderSide, -.06 + this.r.arm[s > 0 ? 'left' : 'right'].z)]); else ms.push([S.arm, ...R(-s * S.shoulderSide, -.05)]);
     const Q = [[.272, .284], [-.272, .284]].concat(r.legs === 'square' ? [[HINGE[0] + LEG * Math.sin(SQ * RAD), LEG * Math.cos(SQ * RAD) - HINGE[1]], [-HINGE[0] - LEG * Math.sin(SQ * RAD), LEG * Math.cos(SQ * RAD) - HINGE[1]]] : [[-.272, -.29], [.272, -.29]]), K = [[.097, -.108], [.097, .108], [-.097, .108], [-.097, -.108]]; return tipRatio(ms, hull(r.legs ? Q.concat(K) : K));
+  }
+  /* 每一段手臂按关节角算出真实位置，再对支撑多边形取力矩。两只手一起端：两条手臂都伸着，各分一半 */
+  tipReal(side, g, r, load) {
+    const M = SPEC.masses, ms = [[M.base, 0, 0], [M.torso, 0, -.05]], tw = g.torso - r.yaw, sn = Math.sin(tw), cs = Math.cos(tw), both = r.both || this.duo();
+    const arm = (k, q, extra) => { const sg = k === 'right' ? 1 : -1, P = armFK(q, sg), mid = (a, b) => a.map((v, i) => (v + b[i]) / 2); for (const [m, p] of [[M.shoulder, P.S], [M.upper, mid(P.H, P.A)], [M.elbow, P.E], [M.fore, mid(P.K, P.W)], [M.wrist, P.W], [M.hand, P.P], [extra, P.G]]) { const x = p[0] + sg * ARM.sh[0], z = p[2] - ARM.sh[1]; ms.push([m, x * cs + z * sn, -x * sn + z * cs]); } };
+    const o = side === 'right' ? 'left' : 'right'; arm(side, g.q, both ? load / 2 : load); if (both) arm(o, g.q, load / 2); else { const h = this.hold[o]; arm(o, this.r.q[o], h ? h.mass : 0); }
+    return tipRatio(ms, hull(SPEC.feet.map(p => p.slice())));
   }
   /* 先升到位再伸手，免得手臂刮到桌沿；升降、转头同时做 */
   /* 另一只手往反方向平伸，当配重。只在有用时做：前脚朝两侧又要伸长，或者升高超过 800 mm；身后不够 250 mm 就不做 */
@@ -691,7 +722,7 @@ class World {
   hitsTwo(q, at, tol, obj) { q = { ...q, s: 0 }; const o = { other: null, ...(tol != null ? { tol } : {}) }; const t = this.hits('right', q, at, o) || this.hits('left', q, at, o); if (t || !obj) return t; const s = Math.sin(at.yaw), c = Math.cos(at.yaw), B = this.boxes(at.x, at.z); for (const [y, z, R] of this.duoShape(q, obj)) { const Y = y + SPEC.shoulderLow + at.lift, b = B.find(b => R - boxDist(at.x + z * s, Y, at.z + z * c, b) > .005 && !b.bin) || SELF.torso.find(b => R - boxDist(0, y, z, b) > 0) || [...SELF.base, SELF.tray].find(b => R - boxDist(0, Y, z, b) > 0) || (R - Y > .005 ? { who: '地面' } : null); if (b) return { part: '两手端着的东西', who: b.who || '自己的车身' }; } return null; }
   /* 两只手中间的东西：书是 15 cm 宽的一块平板，箱子、筐是半径 6.5 cm 的球，跟着手一起转。om：夹住时手的角度，那时它是平的。返回 [高, 前后, 半径]，以躯干为准 */
   duoShape(q, obj) { const G = armFK(q, 1).G, z = G[2] - ARM.sh[1]; if (obj.kind !== 'book') return [[G[1], z, .065]]; const a = (q.p + q.e + q.w - obj.om) * RAD; return [-.075, -.0375, 0, .0375, .075].map(t => [G[1] + t * Math.sin(a), z - t * Math.cos(a), .016]); }
-  wayTwo(a, b, at, obj) { a = { ...a, s: 0 }; b = { ...b, s: 0 }; const ok = (p, q) => { const n = Math.max(1, Math.ceil(qGap(p, q) / .03)); for (let i = 1; i <= n; i++) if (this.hitsTwo(qMix(p, q, i / n), at, null, obj)) return false; return true; }; if (this.hitsTwo(b, at, null, obj)) return null; if (ok(a, b)) return [a, b]; const key = 'two' + [at.x.toFixed(3), at.z.toFixed(3), at.yaw.toFixed(3), at.lift.toFixed(3), obj ? obj.kind + Math.round(obj.om) : '', ...QK.map(k => a[k].toFixed(2) + b[k].toFixed(2))], M = this.ways ||= new Map(); if (M.has(key)) return M.get(key); let best = null, L = 1e9; for (let p = -20; p <= 100; p += 15) for (let e = 0; e <= 150; e += 30) for (const w of [-60, -20, 20, 60]) { const v = { p, s: 0, e, w, u: 0, f: 0 }, l = qGap(a, v) + qGap(v, b); if (l < L && !this.hitsTwo(v, at, null, obj) && ok(a, v) && ok(v, b)) { L = l; best = [a, v, b]; } } M.set(key, best); return best; }
+  wayTwo(a, b, at, obj) { a = { ...a, s: 0 }; b = { ...b, s: 0 }; const ok = (p, q) => { const n = Math.max(1, Math.ceil(qGap(p, q) / .03)); for (let i = 1; i <= n; i++) if (this.hitsTwo(qMix(p, q, i / n), at, null, obj)) return false; return true; }; if (this.hitsTwo(b, at, null, obj)) return null; if (ok(a, b)) return [a, b]; const key = 'two' + [at.x.toFixed(3), at.z.toFixed(3), at.yaw.toFixed(3), at.lift.toFixed(3), obj ? obj.kind + Math.round(obj.om) : '', ...QK.map(k => a[k].toFixed(2) + b[k].toFixed(2))], M = this.ways ||= new Map(); if (M.has(key)) return M.get(key); let best = null, L = 1e9; for (let p = -20; p <= (ARM.yaw ? 145 : 100); p += 15) for (let e = ARM.yaw ? -150 : 0; e <= 150; e += 30) for (const w of ARM.yaw ? [-100, -60, -20, 20, 60] : [-60, -20, 20, 60]) { const v = { p, s: 0, e, w, u: 0, f: 0 }, l = qGap(a, v) + qGap(v, b); if (l < L && !this.hitsTwo(v, at, null, obj) && ok(a, v) && ok(v, b)) { L = l; best = [a, v, b]; } } M.set(key, best); return best; }
   async moveTwo(q, obj) { await this.join('right', 'left'); const a = this.r.q.right, P = this.wayTwo(a, q, this.here(), obj) || (this.forced = (this.forced || 0) + 1, (this.forcedAt ||= []).push(['two', JSON.stringify(a), JSON.stringify(q), this.r.lift, obj]), [a, q]), T = this.wayTimes(P); if (T.at(-1) < .01) return; const f = this.follow('right', P, T), h = this.follow('left', P, T); await this.spend(T.at(-1) + .15, SPEC.armPower * 2, u => { f(u); h(u); }, 'arm'); }
   async twoTo(P) { await this.join(); const q = this.planTwo(P); if (q.why) throw new Refuse(q.why); await this.clearPeople(); if (Math.abs(this.r.waist) > .02) await this.waistTo(this.r.yaw); this.mastBg(q.g.lift); this.headBg(this.r.yaw, -.6); await this.join('mast', 'head'); const o = this.duo() && { kind: this.hold.right.kind, om: this.om }; await this.moveTwo(q.g.qh, o); await this.moveTwo(q.g.q, o); return q.g; }
   async lift2(id) {
@@ -781,7 +812,9 @@ class World {
       if (id === 'counter' && Math.abs(x - SINK.x) < .35) continue; const d = hyp(x - this.r.x, z - this.r.z); if (d > 1.3) continue;
       if (this.objs.some(p => p !== o && !this.held(p) && Math.abs(p.y - f.top) < 0.12 && hyp(p.x - x, p.z - z) < (p.folded ? 0.12 : KINDS[p.kind].r) + r)) continue;
       out.push({ x, z, y: f.top, d }); }
-    out.sort((a, b) => a.d - b.d); for (const c of out.slice(0, 24)) { const T = { x: c.x, y: f.top + .04, y0: f.top, z: c.z, load: o.mass, kind: o.kind }, g = this.reach(side, T); if (!g.why && !this.verify(side, g, T)) return c; } return out[0];
+    out.sort((a, b) => a.d - b.d); /* 先试选站位时算通的那一点，再试最近的 24 个，最后在剩下的里隔着挑 24 个：只试最近的，会全挤在台面前沿，鞋就老放不上鞋架 */
+    const A = this.aim && this.aim.id === id && inRect(q, this.aim.x, this.aim.z, .001 - m) && !this.objs.some(p => p !== o && !this.held(p) && Math.abs(p.y - f.top) < .12 && hyp(p.x - this.aim.x, p.z - this.aim.z) < (p.folded ? .12 : KINDS[p.kind].r) + r) ? [{ x: this.aim.x, z: this.aim.z, y: f.top, d: 0 }] : [], rest = out.slice(24), st = Math.max(1, rest.length / 24);
+    for (const c of A.concat(out.slice(0, 24), Array.from({ length: Math.min(24, rest.length) }, (_, i) => rest[Math.floor(i * st)]))) { const T = { x: c.x, y: f.top + .04, y0: f.top, z: c.z, load: o.mass, kind: o.kind }, g = this.reach(side, T); if (!g.why && !this.verify(side, g, T)) return c; } return out[0];
   }
   async place(side, id) {
     await this.join(); const o = this.hold[side]; if (!o) { await this.check(side); throw new Refuse('手掌摄像头看到手里是空的，没有东西可放'); } let p; const duo = this.duo(); if (duo && o.full) throw new Refuse('杯子有水，先倒掉');
@@ -828,12 +861,37 @@ const DESIGN = {
      支腿 135° 按 15°/秒是 9 秒，踩实 2 秒是假设；肘往回折 20°/秒；升降柱往下全程 40 mm/秒 */
   K5: { id: '未保存', SPEC: { short: .594, long: 1.182, total: 21.6, arm: 2.055, waistLift: .112, waistLiftTray: .112, stashLift: .274, radius: .21, radiusTray: .25, sideRule: true, gripTable: true, pressShort: true, bookEdge: true, drive: .3, fast: .6, mastDown: .04, foldRate: 20, legs: 11, battery: 97, armCap: [2.49, 1.49, .99], sideNm: 14 },
     TRAY: { litres: 1.7, own: .19, load: 1.5, dump: 1.7, z: .153, tipOnly: true, roll: 8 / 60, stay: 2 / 180, size: '12.5 × 17 cm，深 7.8 cm' }, BIN: { w: .125, d: .170, h: .078 }, reach: .049 },
+  /* V6 轻量版：直径 36 cm 的圆底盘，两个驱动轮加四个万向轮，没有支脚、配重、转腰、收纳筐；升降柱两节，每节走一半；手臂不伸缩。
+     手沿用 K5 的手和 K4 的指垫。头装在里面那节的顶上，所以升得只有肩的一半快。重量是估计，等图纸出来再换。
+     升 160、降 80 毫米/秒是假设。杯子改放厨房台面，因为够不到 1.5 米高柜 */
+  V6: { id: '草稿', SPEC: { noLegs: true, noWaist: true, noTray: true, feetRule: false, sideRule: false, balance: false, gripTable: true, bookEdge: true, legs: 0,
+      shoulderLow: .245, lift: .85, short: .723, long: .723, load: .5, loadFar: .5, loadHandle: .55, loadTwo: .8, loadBox: .8, armCap: [1, 1, 1], sideNm: 14, total: 10.9, arm: 1.65,
+      camLow: .70, camRate: .5, scan: .7, drive: .3, fast: .6, mast: .16, mastDown: .08, mastN: 70, battery: 120, radius: .225, body: .18, highOne: 9,
+      masses: { base: 6.95, torso: .65, shoulder: .45, upper: .38, elbow: .22, fore: .13, wrist: .21, hand: .26 },
+      feet: [[.158, 0], [.079, -.137], [-.079, -.137], [-.158, 0], [-.079, .137], [.079, .137]] },
+    TRAY: {}, BIN: {}, ext: 0, cup: 'counter', ARM: { up: .27, fore: .28 }, up: { p: 80, s: 0, e: 151, w: 40, u: 0, f: 0 },
+    SELF: { base: [[.18, .062], [.165, .09], [.139, .129], [.09, .165], [.062, .18]].map(([a, b]) => [-a, a, .012, .11, -b, b]), torso: [[-.072, .072, -.049, .035, -.092, -.034]], mast: { w: .034, back: .032, front: .036, top: .63, head: [.055, .12, .045] } } },
 };
+DESIGN.V7 = { id: '草稿', SPEC: { ...DESIGN.V6.SPEC, shoulderLow: .55, lift: 0, short: .723, long: .723, armCam: true, camLow: .80, camRate: 0, scan: 0, total: 9.6, arm: 1.95,
+      masses: { base: 5, torso: .7, shoulder: .66, upper: .15, elbow: .36, fore: .25, wrist: .15, hand: .38 } }, TRAY: {}, BIN: {}, ext: 0, cup: 'counter',
+    ARM: { yaw: 1, fwd: .05, hinge: 0, off: 0, foff: 0, up: .29, fore: .302, qo: .03, lim: { p: [-60, 150], s: [-60, 170], e: [-155, 155], w: [-115, 115] }, R: { upper: .024, elbow: .03, motor: .029, fore: .021, wrist: .026, palm: .027, finger: .014 } },
+    up: { p: 120, s: 0, e: -150, w: -60, u: 0, f: 0 }, SELF: null };
+{ const E = typeof process !== 'undefined' && process.env || {}, V = DESIGN.V7, H = V.SPEC.shoulderLow = +(E.H7 || .55); if (E.LEN) { const [a, b] = E.LEN.split(',').map(Number); Object.assign(V.ARM, { up: a, fore: b }); } V.SPEC.short = V.SPEC.long = +(V.ARM.fwd + V.ARM.up + V.ARM.fore + ARM.hand).toFixed(4); V.SPEC.camLow = +(H + .25).toFixed(3); const B7 = +(E.B7 || .18), k7 = B7 / .18; V.SPEC.body = B7; V.SPEC.feet = DESIGN.V6.SPEC.feet.map(p => p.map(v => +(v * (B7 - .022) / .158).toFixed(3))); if (E.M7) V.SPEC.masses.base = +E.M7;
+  /* 圆底盘、一根固定短柱、两个肩座（竖轴电机竖着装在肩下面） */
+  V.SELF = { base: [...DESIGN.V6.SELF.base.map(q => q.map((v, i) => i === 2 || i === 3 ? v : +(v * k7).toFixed(4))), [-.045, .045, .11, H - .11, -.085, .005], [-.13, .13, H - .11, H - .06, -.09, -.03]], baseTop: H + .1, torso: [] };
+  if (E.L7) { /* 短柱能升 L7 米：肩座跟着升 */ V.SPEC.lift = +E.L7; V.SPEC.camRate = 1; V.SPEC.masses.base += 1; V.SPEC.total += 1; V.SELF.torso = [V.SELF.base.pop().map((v, i) => i === 2 || i === 3 ? +(v - H).toFixed(3) : v)]; } }
+const UP0 = { ...UP }, SELF0 = JSON.stringify(SELF), ARM0 = JSON.stringify(ARM), CUP0 = [KINDS.cup.home, KINDS.cup.rule];
 function use(name) {
-  const D = DESIGN[name], b = JSON.parse(BASE); Object.assign(SPEC, b.SPEC, D.SPEC); Object.assign(TRAY, b.TRAY, D.TRAY); Object.assign(BIN, b.BIN, D.BIN); SPEC.name = name; SPEC.id = D.id; load(name); World.dist = World.grid = null;
+  const D = DESIGN[name], b = JSON.parse(BASE); Object.assign(SPEC, b.SPEC, D.SPEC); Object.assign(TRAY, b.TRAY, D.TRAY); Object.assign(BIN, b.BIN, D.BIN); SPEC.name = name; SPEC.id = D.id; for (const k of ['masses', 'feet', 'body']) if (!(D.SPEC && k in D.SPEC)) delete SPEC[k];
+  delete SELF.mast; delete SELF.baseTop; delete ARM.yaw; Object.assign(SELF, JSON.parse(SELF0), D.SELF); Object.assign(ARM, JSON.parse(ARM0), D.ARM); ARM.ext = D.ext ?? ARM.ext; Object.assign(UP, UP0, D.up); for (const k in CARRY) delete CARRY[k]; IKT.clear(); World.pts = null;
+  [KINDS.cup.home, KINDS.cup.rule] = D.cup ? [D.cup, '空杯放到厨房台面；有水的不碰，你说过是凉的才先到水槽倒掉再放'] : CUP0; load(RATES[name] ? name : 'K5'); World.dist = World.grid = null;
   for (const k in REACH) REACH[k] = b.REACH[k].map(v => !D.reach || v === .998 || !['feet', 'square', 'bothFeet'].includes(k) ? v : +(v + D.reach).toFixed(3)); /* 0.998 受翻倒限制，不随手臂变长；K4 没有单独算过翻倒表 */
+  if (SPEC.noLegs) for (const k in REACH) REACH[k] = [9, 9, 9, 9, 9]; /* 直接用 tip 算，不查表 */
   if (SPEC.sideRule) REACH.bothSquare = [0, 0, 0, 0, 0];
+  if (ARM.yaw) Object.assign(UP, carryFor());
 }
+if (typeof process !== 'undefined' && process.env && process.env.LEN && process.env.DESIGN !== 'V7') { const [a, b] = process.env.LEN.split(',').map(Number), L = +(ARM.hinge + a + b + ARM.hand).toFixed(4); DESIGN.V6.ARM = { up: a, fore: b }; DESIGN.V6.SPEC.short = DESIGN.V6.SPEC.long = L; DESIGN.V6.up = process.env.UPQ ? JSON.parse(process.env.UPQ) : undefined; } /* 试手臂长度 */
+if (typeof process !== 'undefined' && process.env && process.env.LIFT) { const L = +process.env.LIFT, V = DESIGN.V6; V.SPEC.camLow += (L - V.SPEC.lift) / 2; V.SELF.mast.top += (L - V.SPEC.lift) / 2; V.SPEC.lift = L; }
 use((typeof process !== 'undefined' && process.env && process.env.DESIGN) || 'K4');
-root.TidyWorld = { World, HOUSE, ROOMS, DOORS, WALLS, FURN, KINDS, SPEC, TRAY, NOFIT, REACH, ODDS, MEASURED, RATES, GRIP, use, homeId, LEAVE, DROPS, WEAK, PLACE, BIN, PACK, VOL, DIRTY, SINK, DOCK, HINGE, LEG, SQ, ARM, HELD, UP, STOW, SOLID, SELF, armFK, armShell, boxDist, segDist, qMix, Refuse, SIDE, angN, inRect, clamp, roomOf, rng };
+root.TidyWorld = { selfPen, outOf, carryFor, duoFor, World, HOUSE, ROOMS, DOORS, WALLS, FURN, KINDS, SPEC, TRAY, NOFIT, REACH, ODDS, MEASURED, RATES, GRIP, use, homeId, LEAVE, DROPS, WEAK, PLACE, BIN, PACK, VOL, DIRTY, SINK, DOCK, HINGE, LEG, SQ, ARM, HELD, UP, STOW, SOLID, SELF, mastBoxes, armFK, armShell, boxDist, segDist, qMix, Refuse, SIDE, angN, inRect, clamp, roomOf, rng };
 })(typeof window !== 'undefined' ? window : globalThis);
