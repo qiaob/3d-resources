@@ -15,7 +15,7 @@ part "机械手爪" {
   arm = extrude(arm_plan, 3 mm)
   // 爪芯,外面套软胶套
   sketch prong_plan on xy(5.4 mm) { outline = circle(d: 4.4 mm, center: [10 mm, 0]) }
-  prong = extrude(prong_plan, 18.6 mm)
+  prong = extrude(prong_plan, 16.6 mm)
   soft_end = fillet(edges(prong.end), 1.5 mm)
   // 转轴螺丝孔
   pin_hole = hole(arm.end, at: [0, 0], d: 3.2 mm, countersink_d: 6.2 mm)

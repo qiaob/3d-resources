@@ -3,9 +3,14 @@ part "尼龙柱 M3x25" {
   material "Nylon 66"
   color "#20242c"
   bought
-  designation "M3 x 25 mm 双通六角尼龙柱"
+  designation "M3 x 25+6 mm 单头六角尼龙柱(一头带 6 mm 长的外螺纹)"
 
   sketch plan on xy { outline = ngon(6, across: 5.5 mm) - circle(d: 2.5 mm) }
   post = extrude(plan, 25 mm)
+  // 外螺纹穿过托盘,拧进腹部立柱
+  sketch stud_plan on xy { outline = circle(d: 2.4 mm) }
+  stud = extrude(stud_plan, 6 mm, down: true)
+  sketch root_plan on xy { outline = circle(d: 3 mm) }
+  root = extrude(root_plan, 5 mm)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

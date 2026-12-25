@@ -878,8 +878,8 @@
      "el4": "min(rl4 * rl4 + zl4 * zl4, 20000 mm2)",
      "g1": "(1 - cos(180 deg * clamp(2 * g, 0, 1))) / 2",
      "g2": "(1 - cos(180 deg * clamp(2 * g - 1, 0, 1))) / 2",
-     "shr": "(clamp((clamp((u - 0) / 0.54, 0, 1)) / 0.22, 0, 1)) * 78 deg - s3r * 66 deg + g1 * 12 deg - g2 * 16.2 deg + (0.75 * h + 0.25 * k) * 46 deg",
-     "shl": "(clamp((clamp((u - 0.46) / 0.54, 0, 1)) / 0.22, 0, 1)) * 78 deg - s3l * 66 deg + g1 * 12 deg - g2 * 16.2 deg + (0.75 * h + 0.25 * k) * 46 deg",
+     "shr": "(clamp((clamp((u - 0) / 0.54, 0, 1)) / 0.22, 0, 1)) * 78 deg - s3r * 66 deg + g1 * 12 deg - g2 * 13.2 deg + (0.75 * h + 0.25 * k) * 50 deg",
+     "shl": "(clamp((clamp((u - 0.46) / 0.54, 0, 1)) / 0.22, 0, 1)) * 78 deg - s3l * 66 deg + g1 * 12 deg - g2 * 13.2 deg + (0.75 * h + 0.25 * k) * 50 deg",
      "q": "clamp(q + if(st > 3.5, dt, -dt) / 0.6 s, 0, 1)"
     },
     "outputs": [

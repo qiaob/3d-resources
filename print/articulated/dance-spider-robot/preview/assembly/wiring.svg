@@ -1,0 +1,755 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3240 2330" width="3240" height="2330" font-family="'PingFang SC','Noto Sans CJK SC','Microsoft YaHei','Source Han Sans SC',sans-serif"><title>蜘蛛跳舞机器人接线图</title><rect width="3240" height="2330" fill="#fff"/><rect x="60" y="240" width="240" height="220" rx="10" fill="#fdeeee" stroke="#a33" stroke-width="3"/>
+<rect x="410" y="250" width="180" height="80" rx="10" fill="#fff6e0" stroke="#b7791f" stroke-width="3"/>
+<rect x="770" y="250" width="160" height="80" rx="10" fill="#f1f1f1" stroke="#444" stroke-width="3"/>
+<rect x="1020" y="240" width="290" height="220" rx="10" fill="#eef2fb" stroke="#3a4a86" stroke-width="3"/>
+<rect x="1660" y="240" width="290" height="240" rx="10" fill="#eaf5ff" stroke="#3a4a86" stroke-width="3"/>
+<rect x="1680" y="560" width="230" height="145" rx="10" fill="#f3ecfb" stroke="#8a3fc0" stroke-width="3"/>
+<rect x="2210" y="170" width="270" height="200" rx="10" fill="#fdf1e6" stroke="#c0560a" stroke-width="3"/>
+<rect x="2210" y="650" width="270" height="200" rx="10" fill="#fdf1e6" stroke="#c0560a" stroke-width="3"/>
+<rect x="2640" y="170" width="280" height="400" rx="10" fill="#fff9e8" stroke="#b7791f" stroke-width="3"/>
+<rect x="2640" y="650" width="280" height="400" rx="10" fill="#fff9e8" stroke="#b7791f" stroke-width="3"/>
+<rect x="960" y="890" width="280" height="200" rx="10" fill="#fdf1e6" stroke="#c0560a" stroke-width="3"/>
+<rect x="480" y="900" width="210" height="580" rx="10" fill="#eaf7ee" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="60" y="900" width="190" height="580" rx="10" fill="#eef9fb" stroke="#187a8a" stroke-width="3"/>
+<rect x="980" y="1190" width="280" height="290" rx="10" fill="#f3ecfb" stroke="#8a3fc0" stroke-width="3"/>
+<rect x="1480" y="1190" width="320" height="290" rx="10" fill="#eef2fb" stroke="#3a4a86" stroke-width="3"/>
+<rect x="1960" y="1190" width="580" height="290" rx="10" fill="#fffbe9" stroke="#b08a00" stroke-width="3"/>
+<rect x="980" y="1620" width="320" height="180" rx="10" fill="#eaf7ee" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="1960" y="1620" width="580" height="220" rx="10" fill="#eef4ff" stroke="#1f6fd0" stroke-width="3"/>
+<rect x="60" y="1620" width="280" height="120" rx="10" fill="#eef9fb" stroke="#187a8a" stroke-width="3"/>
+<rect x="60" y="1960" width="1360" height="330" rx="10" fill="#fbfcff" stroke="#8893b5" stroke-width="3"/>
+<rect x="310" y="2170" width="290" height="100" rx="10" fill="#fffbe9" stroke="#b08a00" stroke-width="3"/>
+<rect x="670" y="2170" width="290" height="100" rx="10" fill="#fffbe9" stroke="#b08a00" stroke-width="3"/>
+<rect x="1030" y="2170" width="290" height="100" rx="10" fill="#eef4ff" stroke="#1f6fd0" stroke-width="3"/>
+<rect x="1480" y="1960" width="1700" height="330" rx="10" fill="#fbfcff" stroke="#8893b5" stroke-width="3"/>
+<path d="M300 290 L410 290" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+<path d="M300 290 L410 290" fill="none" stroke="#d02a2a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M590 290 L770 290" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+<path d="M590 290 L770 290" fill="none" stroke="#d02a2a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M930 290 L1020 290" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+<path d="M930 290 L1020 290" fill="none" stroke="#d02a2a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M300 410 L1020 410" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+<path d="M300 410 L1020 410" fill="none" stroke="#222222" stroke-width="10" stroke-linejoin="round"/>
+<path d="M1310 290 L1400 290" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+<path d="M1310 290 L1400 290" fill="none" stroke="#d02a2a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M1470 290 L1660 290" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+<path d="M1470 290 L1660 290" fill="none" stroke="#d02a2a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M1310 410 L1360 410 L1360 570" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+<path d="M1310 410 L1360 410 L1360 570" fill="none" stroke="#222222" stroke-width="10" stroke-linejoin="round"/>
+<path d="M1652 360 L1620 360" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1652 360 L1620 360" fill="none" stroke="#e8720c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1652 430 L1620 430" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1652 430 L1620 430" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1950 290 L2050 290" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+<path d="M1950 290 L2050 290" fill="none" stroke="#d02a2a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M1840 480 L1840 560" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1840 480 L1840 560" fill="none" stroke="#8a3fc0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1672 620 L1645 620" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1672 620 L1645 620" fill="none" stroke="#e8720c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1918 620 L1940 620" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1918 620 L1940 620" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M2085 325 L2085 700 L2210 700" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+<path d="M2085 325 L2085 700 L2210 700" fill="none" stroke="#d02a2a" stroke-width="8" stroke-linejoin="round"/>
+<path d="M2120 290 L2160 290 L2160 220 L2210 220" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+<path d="M2120 290 L2160 290 L2160 220 L2210 220" fill="none" stroke="#d02a2a" stroke-width="8" stroke-linejoin="round"/>
+<path d="M1430 630 L1470 630 L1470 745 L2030 745 L2030 560 L2070 560 A15 15 0 0 1 2100 560 L2130 560 L2130 330 L2210 330" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+<path d="M1430 630 L1470 630 L1470 745 L2030 745 L2030 560 L2070 560 A15 15 0 0 1 2100 560 L2130 560 L2130 330 L2210 330" fill="none" stroke="#222222" stroke-width="8" stroke-linejoin="round"/>
+<path d="M1430 680 L1440 680 L1440 810 L2210 810" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+<path d="M1430 680 L1440 680 L1440 810 L2210 810" fill="none" stroke="#222222" stroke-width="8" stroke-linejoin="round"/>
+<path d="M2085 255 L2085 116" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M2085 255 L2085 116" fill="none" stroke="#d02a2a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M2085 116 L2180 116" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M2085 116 L2180 116" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1925 116 L2085 116" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1925 116 L2085 116" fill="none" stroke="#8a3fc0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M2480 220 L2640 220" fill="none" stroke="#fff" stroke-width="15" stroke-linejoin="round"/>
+<path d="M2480 220 L2640 220" fill="none" stroke="#e8720c" stroke-width="9" stroke-linejoin="round"/>
+<path d="M2480 330 L2640 330" fill="none" stroke="#fff" stroke-width="15" stroke-linejoin="round"/>
+<path d="M2480 330 L2640 330" fill="none" stroke="#222222" stroke-width="9" stroke-linejoin="round"/>
+<path d="M2920 220 L2970 220" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 220 L2970 220" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 220 L3165 220" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 220 L3165 220" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2920 276 L2970 276" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 276 L2970 276" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 276 L3165 276" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 276 L3165 276" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2920 332 L2970 332" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 332 L2970 332" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 332 L3165 332" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 332 L3165 332" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2920 388 L2970 388" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 388 L2970 388" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 388 L3165 388" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 388 L3165 388" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2920 444 L2970 444" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 444 L2970 444" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 444 L3165 444" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 444 L3165 444" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3165 220 L3165 525 L2920 525" fill="none" stroke="#fff" stroke-width="15" stroke-linejoin="round"/>
+<path d="M3165 220 L3165 525 L2920 525" fill="none" stroke="#222222" stroke-width="9" stroke-linejoin="round"/>
+<path d="M2480 700 L2640 700" fill="none" stroke="#fff" stroke-width="15" stroke-linejoin="round"/>
+<path d="M2480 700 L2640 700" fill="none" stroke="#e8720c" stroke-width="9" stroke-linejoin="round"/>
+<path d="M2480 810 L2640 810" fill="none" stroke="#fff" stroke-width="15" stroke-linejoin="round"/>
+<path d="M2480 810 L2640 810" fill="none" stroke="#222222" stroke-width="9" stroke-linejoin="round"/>
+<path d="M2920 700 L2970 700" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 700 L2970 700" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 700 L3165 700" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 700 L3165 700" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2920 756 L2970 756" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 756 L2970 756" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 756 L3165 756" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 756 L3165 756" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2920 812 L2970 812" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 812 L2970 812" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 812 L3165 812" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 812 L3165 812" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2920 868 L2970 868" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 868 L2970 868" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 868 L3165 868" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 868 L3165 868" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2920 924 L2970 924" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2920 924 L2970 924" fill="none" stroke="#e8720c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3132 924 L3165 924" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M3132 924 L3165 924" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M3165 700 L3165 1005 L2920 1005" fill="none" stroke="#fff" stroke-width="15" stroke-linejoin="round"/>
+<path d="M3165 700 L3165 1005 L2920 1005" fill="none" stroke="#222222" stroke-width="9" stroke-linejoin="round"/>
+<path d="M1435 325 L1435 520 L1375 520 A15 15 0 0 0 1345 520 L1230 520 L1230 745 L1120 745 L1120 890" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M1435 325 L1435 520 L1375 520 A15 15 0 0 0 1345 520 L1230 520 L1230 745 L1120 745 L1120 890" fill="none" stroke="#d02a2a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M1330 700 L1330 870 L1190 870 L1190 890" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M1330 700 L1330 870 L1190 870 L1190 890" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M960 950 L900 950" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M960 950 L900 950" fill="none" stroke="#e8720c" stroke-width="7" stroke-linejoin="round"/>
+<path d="M960 1050 L900 1050" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M960 1050 L900 1050" fill="none" stroke="#222222" stroke-width="7" stroke-linejoin="round"/>
+<path d="M830 950 L690 950" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M830 950 L690 950" fill="none" stroke="#e8720c" stroke-width="7" stroke-linejoin="round"/>
+<path d="M830 1050 L690 1050" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M830 1050 L690 1050" fill="none" stroke="#222222" stroke-width="7" stroke-linejoin="round"/>
+<path d="M865 915 L865 815" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M865 915 L865 815" fill="none" stroke="#e8720c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M865 1085 L865 1120" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M865 1085 L865 1120" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M698 1420 L715 1420" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M698 1420 L715 1420" fill="none" stroke="#8a3fc0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M250 950 L480 950" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M250 950 L480 950" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M275 925 L376 925 L376 950" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M275 925 L376 925 L376 950" fill="none" stroke="#d02a2a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M250 1006 L480 1006" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M250 1006 L480 1006" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M275 981 L376 981 L376 1006" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M275 981 L376 981 L376 1006" fill="none" stroke="#d02a2a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M250 1062 L480 1062" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M250 1062 L480 1062" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M275 1037 L376 1037 L376 1062" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M275 1037 L376 1037 L376 1062" fill="none" stroke="#d02a2a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M250 1118 L480 1118" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M250 1118 L480 1118" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M275 1093 L376 1093 L376 1118" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M275 1093 L376 1093 L376 1118" fill="none" stroke="#d02a2a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M250 1174 L480 1174" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M250 1174 L480 1174" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M275 1149 L376 1149 L376 1174" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M275 1149 L376 1149 L376 1174" fill="none" stroke="#d02a2a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M250 1230 L480 1230" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M250 1230 L480 1230" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M275 1205 L376 1205 L376 1230" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M275 1205 L376 1205 L376 1230" fill="none" stroke="#d02a2a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M275 1300 L275 1239 A9 9 0 0 0 275 1221 L275 1183 A9 9 0 0 0 275 1165 L275 1127 A9 9 0 0 0 275 1109 L275 1071 A9 9 0 0 0 275 1053 L275 1015 A9 9 0 0 0 275 997 L275 959 A9 9 0 0 0 275 941 L275 925" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>
+<path d="M275 1300 L275 1239 A9 9 0 0 0 275 1221 L275 1183 A9 9 0 0 0 275 1165 L275 1127 A9 9 0 0 0 275 1109 L275 1071 A9 9 0 0 0 275 1053 L275 1015 A9 9 0 0 0 275 997 L275 959 A9 9 0 0 0 275 941 L275 925" fill="none" stroke="#d02a2a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M250 1300 L480 1300" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M250 1300 L480 1300" fill="none" stroke="#d02a2a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M250 1360 L480 1360" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M250 1360 L480 1360" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M690 1200 L760 1200 L760 1240 L980 1240" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M690 1200 L760 1200 L760 1240 L980 1240" fill="none" stroke="#d02a2a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M690 1260 L790 1260 L790 1300 L980 1300" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M690 1260 L790 1260 L790 1300 L980 1300" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M690 1320 L820 1320 L820 1360 L980 1360" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M690 1320 L820 1320 L820 1360 L980 1360" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M972 1420 L945 1420" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M972 1420 L945 1420" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1268 1240 L1290 1240" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1268 1240 L1290 1240" fill="none" stroke="#e8720c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1260 1300 L1480 1300" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1260 1300 L1480 1300" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1260 1360 L1480 1360" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1260 1360 L1480 1360" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1472 1240 L1450 1240" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1472 1240 L1450 1240" fill="none" stroke="#e8720c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1472 1430 L1450 1430" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1472 1430 L1450 1430" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1800 1340 L1960 1340" fill="none" stroke="#fff" stroke-width="15" stroke-linejoin="round"/>
+<path d="M1800 1340 L1960 1340" fill="none" stroke="#b08a00" stroke-width="9" stroke-linejoin="round"/>
+<path d="M620 1480 L620 1700 L980 1700" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M620 1480 L620 1700 L980 1700" fill="none" stroke="#1c8a4a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M1300 1670 L1960 1670" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M1300 1670 L1960 1670" fill="none" stroke="#1f6fd0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M530 1480 L530 1680 L340 1680" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M530 1480 L530 1680 L340 1680" fill="none" stroke="#187a8a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M260 2030 L1330 2030" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M260 2030 L1330 2030" fill="none" stroke="#e8720c" stroke-width="7" stroke-linejoin="round"/>
+<path d="M260 2090 L1330 2090" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M260 2090 L1330 2090" fill="none" stroke="#222222" stroke-width="7" stroke-linejoin="round"/>
+<path d="M360 2030 L360 2075 A15 15 0 0 1 360 2105 L360 2170" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M360 2030 L360 2075 A15 15 0 0 1 360 2105 L360 2170" fill="none" stroke="#e8720c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M450 2090 L450 2170" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M450 2090 L450 2170" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M540 2170 L540 2130" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M540 2170 L540 2130" fill="none" stroke="#b08a00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M720 2030 L720 2075 A15 15 0 0 1 720 2105 L720 2170" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M720 2030 L720 2075 A15 15 0 0 1 720 2105 L720 2170" fill="none" stroke="#e8720c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M810 2090 L810 2170" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M810 2090 L810 2170" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M900 2170 L900 2130" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M900 2170 L900 2130" fill="none" stroke="#b08a00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1080 2030 L1080 2075 A15 15 0 0 1 1080 2105 L1080 2170" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1080 2030 L1080 2075 A15 15 0 0 1 1080 2105 L1080 2170" fill="none" stroke="#e8720c" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1170 2090 L1170 2170" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1170 2090 L1170 2170" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1260 2170 L1260 2130" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+<path d="M1260 2170 L1260 2130" fill="none" stroke="#1f6fd0" stroke-width="5" stroke-linejoin="round"/>
+<path d="M2060 2000 L2140 2000" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2060 2000 L2140 2000" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2100 1975 L2100 2025" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2100 1975 L2100 2025" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2100 2045 L2100 2095" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2100 2045 L2100 2095" fill="none" stroke="#d02a2a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M2060 2070 L2085 2070 A15 15 0 0 1 2115 2070 L2140 2070" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<path d="M2060 2070 L2085 2070 A15 15 0 0 1 2115 2070 L2140 2070" fill="none" stroke="#222222" stroke-width="6" stroke-linejoin="round"/>
+<rect x="2050" y="255" width="70" height="70" rx="8" fill="#ffe7cf" stroke="#c0560a" stroke-width="3"/>
+<rect x="2037.0" y="173" width="96" height="34" rx="6" fill="#ececec" stroke="#555" stroke-width="2"/>
+<rect x="2102.0" y="99" width="68" height="34" rx="6" fill="#ececec" stroke="#555" stroke-width="2"/>
+<rect x="1971.0" y="99" width="68" height="34" rx="6" fill="#ececec" stroke="#555" stroke-width="2"/>
+<circle cx="2085" cy="116" r="9" fill="#8a3fc0"/>
+<rect x="2740" y="203" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="198" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="2740" y="259" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="254" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="2740" y="315" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="310" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="2740" y="371" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="366" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="2740" y="427" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="422" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="2740" y="683" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="678" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="2740" y="739" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="734" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="2740" y="795" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="790" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="2740" y="851" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="846" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="2740" y="907" width="118" height="34" rx="17" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="2970" y="902" width="162" height="44" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<rect x="1290" y="570" width="140" height="130" rx="8" fill="#ffe7cf" stroke="#c0560a" stroke-width="3"/>
+<rect x="1400" y="255" width="70" height="70" rx="8" fill="#ffe7cf" stroke="#c0560a" stroke-width="3"/>
+<rect x="813.0" y="849" width="104" height="34" rx="6" fill="#ffd97a" stroke="#b7791f" stroke-width="2"/>
+<rect x="830" y="915" width="70" height="70" rx="8" fill="#ffe7cf" stroke="#c0560a" stroke-width="3"/>
+<rect x="830" y="1015" width="70" height="70" rx="8" fill="#ffe7cf" stroke="#c0560a" stroke-width="3"/>
+<circle cx="275" cy="925" r="6" fill="#d02a2a"/><circle cx="376" cy="950" r="7" fill="#1f6fd0"/>
+<rect x="296" y="913" width="60" height="24" rx="5" fill="#ececec" stroke="#555" stroke-width="2"/>
+<circle cx="275" cy="981" r="6" fill="#d02a2a"/><circle cx="376" cy="1006" r="7" fill="#1f6fd0"/>
+<rect x="296" y="969" width="60" height="24" rx="5" fill="#ececec" stroke="#555" stroke-width="2"/>
+<circle cx="275" cy="1037" r="6" fill="#d02a2a"/><circle cx="376" cy="1062" r="7" fill="#1f6fd0"/>
+<rect x="296" y="1025" width="60" height="24" rx="5" fill="#ececec" stroke="#555" stroke-width="2"/>
+<circle cx="275" cy="1093" r="6" fill="#d02a2a"/><circle cx="376" cy="1118" r="7" fill="#1f6fd0"/>
+<rect x="296" y="1081" width="60" height="24" rx="5" fill="#ececec" stroke="#555" stroke-width="2"/>
+<circle cx="275" cy="1149" r="6" fill="#d02a2a"/><circle cx="376" cy="1174" r="7" fill="#1f6fd0"/>
+<rect x="296" y="1137" width="60" height="24" rx="5" fill="#ececec" stroke="#555" stroke-width="2"/>
+<circle cx="275" cy="1205" r="6" fill="#d02a2a"/><circle cx="376" cy="1230" r="7" fill="#1f6fd0"/>
+<rect x="296" y="1193" width="60" height="24" rx="5" fill="#ececec" stroke="#555" stroke-width="2"/>
+<circle cx="275" cy="1300" r="8" fill="#d02a2a"/>
+<rect x="275" y="2008" width="56" height="104" rx="8" fill="#e6f4ea" stroke="#1c8a4a" stroke-width="3"/>
+<circle cx="300" cy="290" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="300" cy="410" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="410" cy="290" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="590" cy="290" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="770" cy="290" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="930" cy="290" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="1020" cy="290" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="1020" cy="410" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1310" cy="290" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="1310" cy="410" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1660" cy="290" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="1950" cy="290" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="1950" cy="430" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1660" cy="360" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="1660" cy="430" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1840" cy="480" r="7" fill="#fff" stroke="#8a3fc0" stroke-width="4"/>
+<circle cx="1840" cy="560" r="7" fill="#fff" stroke="#8a3fc0" stroke-width="4"/>
+<circle cx="1680" cy="620" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="1910" cy="620" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="2210" cy="220" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="2210" cy="330" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="2480" cy="220" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2480" cy="330" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="2210" cy="700" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="2210" cy="810" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="2480" cy="700" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2480" cy="810" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="2640" cy="220" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2640" cy="330" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="2920" cy="220" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="276" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="332" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="388" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="444" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="525" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="2640" cy="700" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2640" cy="810" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="2920" cy="700" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="756" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="812" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="868" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="924" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="2920" cy="1005" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1120" cy="890" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="1190" cy="890" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="960" cy="950" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="960" cy="1050" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="690" cy="950" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="690" cy="1050" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="690" cy="1200" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="690" cy="1260" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="690" cy="1320" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="690" cy="1420" r="7" fill="#fff" stroke="#8a3fc0" stroke-width="4"/>
+<circle cx="250" cy="950" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="480" cy="950" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="250" cy="1006" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="480" cy="1006" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="250" cy="1062" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="480" cy="1062" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="250" cy="1118" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="480" cy="1118" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="250" cy="1174" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="480" cy="1174" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="250" cy="1230" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="480" cy="1230" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="250" cy="1300" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="480" cy="1300" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="250" cy="1360" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="480" cy="1360" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="980" cy="1240" r="7" fill="#fff" stroke="#d02a2a" stroke-width="4"/>
+<circle cx="1260" cy="1240" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="980" cy="1300" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="1260" cy="1300" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="980" cy="1360" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="1260" cy="1360" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="980" cy="1420" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1260" cy="1420" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1480" cy="1240" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="1480" cy="1300" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="1480" cy="1360" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="1480" cy="1430" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1800" cy="1340" r="7" fill="#fff" stroke="#b08a00" stroke-width="4"/>
+<circle cx="1960" cy="1340" r="7" fill="#fff" stroke="#b08a00" stroke-width="4"/>
+<circle cx="620" cy="1480" r="7" fill="#fff" stroke="#1c8a4a" stroke-width="4"/>
+<circle cx="980" cy="1700" r="7" fill="#fff" stroke="#1c8a4a" stroke-width="4"/>
+<circle cx="1300" cy="1670" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="1300" cy="1740" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1960" cy="1670" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<circle cx="530" cy="1480" r="7" fill="#fff" stroke="#187a8a" stroke-width="4"/>
+<circle cx="340" cy="1680" r="7" fill="#fff" stroke="#187a8a" stroke-width="4"/>
+<circle cx="360" cy="2170" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="450" cy="2170" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="540" cy="2170" r="7" fill="#fff" stroke="#b08a00" stroke-width="4"/>
+<circle cx="720" cy="2170" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="810" cy="2170" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="900" cy="2170" r="7" fill="#fff" stroke="#b08a00" stroke-width="4"/>
+<circle cx="1080" cy="2170" r="7" fill="#fff" stroke="#e8720c" stroke-width="4"/>
+<circle cx="1170" cy="2170" r="7" fill="#fff" stroke="#222222" stroke-width="4"/>
+<circle cx="1260" cy="2170" r="7" fill="#fff" stroke="#1f6fd0" stroke-width="4"/>
+<text x="60" y="62" font-size="44" text-anchor="start" fill="#1b2030" font-weight="800">蜘蛛跳舞机器人 接线图</text>
+<text x="60" y="102" font-size="24" text-anchor="start" fill="#9b1c1c" font-weight="600">没有实物验证过。通电前按 ASSEMBLY.md 的“分级上电测试”逐项测。模块的端子顺序以你手上那块板子的丝印为准。</text>
+<text x="180.0" y="206" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">2S 锂电池</text>
+<text x="180.0" y="230" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">7.4 V 2200 mAh,胸部</text>
+<text x="180" y="340" font-size="22" text-anchor="middle" fill="#1b2030" font-weight="400">满电 8.4 V</text>
+<text x="180" y="372" font-size="22" text-anchor="middle" fill="#1b2030" font-weight="400">XT60 插头</text>
+<text x="500.0" y="216" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">保险丝 15 A</text>
+<text x="500.0" y="240" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">刀片式,紧挨电池</text>
+<text x="850.0" y="216" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">主开关</text>
+<text x="850.0" y="240" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">直流 12 V 20 A,尾部</text>
+<text x="1165.0" y="206" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">低压切断 XY-CD63L</text>
+<text x="1165.0" y="230" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">腹部上层</text>
+<text x="1165" y="330" font-size="21" text-anchor="middle" fill="#9b1c1c" font-weight="600">断开 dn 6.8 V</text>
+<text x="1165" y="360" font-size="21" text-anchor="middle" fill="#9b1c1c" font-weight="600">接通 UP 7.4 V</text>
+<rect x="318" y="247" width="74" height="25" fill="#fff"/>
+<text x="355" y="265" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">14 AWG</text>
+<rect x="609" y="247" width="141" height="25" fill="#fff"/>
+<text x="680" y="265" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">14 AWG 过细腰</text>
+<rect x="938" y="247" width="74" height="25" fill="#fff"/>
+<text x="975" y="265" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">14 AWG</text>
+<rect x="478" y="397" width="344" height="26" fill="#fff"/>
+<text x="650" y="416" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="600">14 AWG 过细腰;电池负极只接 VIN−</text>
+<text x="285" y="297" font-size="28" text-anchor="end" fill="#1b2030" font-weight="400">+</text>
+<text x="285" y="417" font-size="28" text-anchor="end" fill="#1b2030" font-weight="400">−</text>
+<text x="425" y="297" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400"></text>
+<text x="575" y="297" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<text x="785" y="297" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400"></text>
+<text x="915" y="297" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<text x="500" y="298" font-size="24" text-anchor="middle" fill="#1b2030" font-weight="700">15 A</text>
+<text x="850" y="298" font-size="22" text-anchor="middle" fill="#1b2030" font-weight="400">断 / 通</text>
+<text x="1035" y="297" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">VIN+</text>
+<text x="1035" y="417" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">VIN−</text>
+<text x="1295" y="297" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400">OUT+</text>
+<text x="1295" y="417" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400">OUT−</text>
+<rect x="1528" y="247" width="74" height="25" fill="#fff"/>
+<text x="1565" y="265" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">14 AWG</text>
+<text x="1805.0" y="206" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">急停继电器 5 V 30 A</text>
+<text x="1805.0" y="230" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">腹部上层;跳线选“高电平触发”</text>
+<text x="1805" y="350" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">吸合:COM–NO 通</text>
+<text x="1805" y="378" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">失电:断开</text>
+<text x="1675" y="297" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">COM</text>
+<text x="1935" y="297" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400">NO</text>
+<text x="1935" y="437" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">NC 空着</text>
+<text x="1675" y="367" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">DC+</text>
+<text x="1675" y="437" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">DC−</text>
+<polygon points="1620,360 1606,343 1571.96,343 1571.96,377 1606,377" fill="#e8720c"/>
+<text x="1590.98" y="367" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">5V</text>
+<polygon points="1620,430 1606,413 1560.94,413 1560.94,447 1606,447" fill="#222222"/>
+<text x="1585.47" y="437" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">GND</text>
+<rect x="1963" y="247" width="74" height="25" fill="#fff"/>
+<text x="2000" y="265" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">14 AWG</text>
+<text x="1795" y="662" font-size="21" text-anchor="middle" fill="#1b2030" font-weight="700">RX480E-4</text>
+<text x="1795" y="690" font-size="18" text-anchor="middle" fill="#9b1c1c" font-weight="700">点动:按住 A 才通电</text>
+<rect x="1847" y="508" width="122" height="25" fill="#fff"/>
+<text x="1852" y="526" font-size="19" text-anchor="start" fill="#8a3fc0" font-weight="600">26 AWG 控制</text>
+<text x="1840" y="464" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="400">IN</text>
+<text x="1840" y="590" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="400">D0</text>
+<text x="1695" y="627" font-size="17" text-anchor="start" fill="#1b2030" font-weight="400">+V</text>
+<text x="1895" y="627" font-size="17" text-anchor="end" fill="#1b2030" font-weight="400">GND</text>
+<polygon points="1645,620 1631,603 1596.96,603 1596.96,637 1631,637" fill="#e8720c"/>
+<text x="1615.98" y="627" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">5V</text>
+<polygon points="1940,620 1954,603 1999.06,603 1999.06,637 1954,637" fill="#222222"/>
+<text x="1974.53" y="627" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">GND</text>
+<text x="2345.0" y="136" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">6 V 稳压 右</text>
+<text x="2345.0" y="160" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">Hobbywing UBEC 10A,拨到 6.0 V</text>
+<text x="2345.0" y="616" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">6 V 稳压 左</text>
+<text x="2345.0" y="640" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">Hobbywing UBEC 10A,拨到 6.0 V</text>
+<rect x="1620" y="714" width="160" height="25" fill="#fff"/>
+<text x="1700" y="732" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">14 AWG 右路负极</text>
+<rect x="1620" y="824" width="160" height="25" fill="#fff"/>
+<text x="1700" y="842" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">14 AWG 左路负极</text>
+<rect x="2048" y="452" width="74" height="25" fill="#fff"/>
+<text x="2085" y="470" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">14 AWG</text>
+<text x="2225" y="227" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">IN+</text>
+<text x="2225" y="337" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">IN−</text>
+<text x="2465" y="227" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400">6 V +</text>
+<text x="2465" y="337" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400">6 V −</text>
+<text x="2225" y="707" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">IN+</text>
+<text x="2225" y="817" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">IN−</text>
+<text x="2465" y="707" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400">6 V +</text>
+<text x="2465" y="817" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400">6 V −</text>
+<text x="2085.0" y="298.0" font-size="24" text-anchor="middle" fill="#1b2030" font-weight="800">P2</text>
+<text x="2040" y="352" font-size="18" text-anchor="end" fill="#8a4a10" font-weight="600">5 孔端子</text>
+<text x="2085" y="197" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">1.8 kΩ</text>
+<text x="2136" y="123" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">1 kΩ</text>
+<polygon points="2180,116 2194,99 2217.02,99 2217.02,133 2194,133" fill="#222222"/>
+<text x="2203.51" y="123" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">G</text>
+<text x="2005" y="123" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">1 kΩ</text>
+<polygon points="1925,116 1911,99 1823.0,99 1823.0,133 1911,133" fill="#8a3fc0"/>
+<text x="1869.0" y="123" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">急停检测</text>
+<text x="1925" y="164" font-size="18" text-anchor="middle" fill="#55607a" font-weight="400">电阻紧挨 P2;G 是接地汇流端子</text>
+<text x="2780.0" y="136" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">保险丝板 右列</text>
+<text x="2780.0" y="160" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">洞洞板,正极两列绝不相连</text>
+<rect x="2519" y="187" width="82" height="24" fill="#fff"/>
+<text x="2560" y="204" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">两根并联</text>
+<rect x="2519" y="343" width="82" height="24" fill="#fff"/>
+<text x="2560" y="360" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">两根并联</text>
+<text x="2655" y="227" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">6V 进</text>
+<text x="2655" y="337" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">GND 出</text>
+<text x="2799" y="227" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF185</text>
+<text x="3051" y="227" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 右腿 1</text>
+<text x="2905" y="227" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="220" r="8" fill="#222222"/>
+<text x="2799" y="283" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF185</text>
+<text x="3051" y="283" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 右腿 2</text>
+<text x="2905" y="283" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="276" r="8" fill="#222222"/>
+<text x="2799" y="339" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF185</text>
+<text x="3051" y="339" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 右腿 3</text>
+<text x="2905" y="339" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="332" r="8" fill="#222222"/>
+<text x="2799" y="395" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF185</text>
+<text x="3051" y="395" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 右腿 4</text>
+<text x="2905" y="395" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="388" r="8" fill="#222222"/>
+<text x="2799" y="451" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF250</text>
+<text x="3051" y="451" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 右臂</text>
+<text x="2905" y="451" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="444" r="8" fill="#222222"/>
+<text x="2905" y="532" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">GND 进</text>
+<rect x="2963" y="541" width="205" height="23" fill="#fff"/>
+<text x="3066" y="557" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="600">胸部汇总,14 AWG 过细腰</text>
+<text x="2780.0" y="616" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">保险丝板 左列</text>
+<text x="2780.0" y="640" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">洞洞板,正极两列绝不相连</text>
+<rect x="2519" y="667" width="82" height="24" fill="#fff"/>
+<text x="2560" y="684" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">两根并联</text>
+<rect x="2519" y="823" width="82" height="24" fill="#fff"/>
+<text x="2560" y="840" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">两根并联</text>
+<text x="2655" y="707" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">6V 进</text>
+<text x="2655" y="817" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">GND 出</text>
+<text x="2799" y="707" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF185</text>
+<text x="3051" y="707" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 左腿 1</text>
+<text x="2905" y="707" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="700" r="8" fill="#222222"/>
+<text x="2799" y="763" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF185</text>
+<text x="3051" y="763" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 左腿 2</text>
+<text x="2905" y="763" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="756" r="8" fill="#222222"/>
+<text x="2799" y="819" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF185</text>
+<text x="3051" y="819" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 左腿 3</text>
+<text x="2905" y="819" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="812" r="8" fill="#222222"/>
+<text x="2799" y="875" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF185</text>
+<text x="3051" y="875" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 左腿 4</text>
+<text x="2905" y="875" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="868" r="8" fill="#222222"/>
+<text x="2799" y="931" font-size="19" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF250</text>
+<text x="3051" y="931" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="700">XT30 左臂</text>
+<text x="2905" y="931" font-size="20" text-anchor="end" fill="#1b2030" font-weight="400"></text>
+<circle cx="3165" cy="924" r="8" fill="#222222"/>
+<text x="2905" y="1012" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">GND 进</text>
+<rect x="2963" y="1021" width="205" height="23" fill="#fff"/>
+<text x="3066" y="1037" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="600">胸部汇总,14 AWG 过细腰</text>
+<text x="3060" y="118" font-size="18" text-anchor="middle" fill="#8a4a10" font-weight="600">每路 20 AWG 过细腰;红黑两线</text>
+<text x="3060" y="144" font-size="18" text-anchor="middle" fill="#8a4a10" font-weight="600">同走一个 XT30,孔芯在供电侧</text>
+<text x="1360.0" y="643.0" font-size="24" text-anchor="middle" fill="#1b2030" font-weight="800">G</text>
+<text x="1212" y="612" font-size="18" text-anchor="end" fill="#8a4a10" font-weight="600">接地汇流</text>
+<text x="1212" y="638" font-size="18" text-anchor="end" fill="#8a4a10" font-weight="600">5 孔端子</text>
+<text x="1435.0" y="298.0" font-size="24" text-anchor="middle" fill="#1b2030" font-weight="800">P1</text>
+<text x="1435" y="238" font-size="18" text-anchor="middle" fill="#8a4a10" font-weight="600">3 孔端子</text>
+<rect x="1143" y="542" width="74" height="25" fill="#fff"/>
+<text x="1212" y="560" font-size="19" text-anchor="end" fill="#1b2030" font-weight="600">18 AWG</text>
+<text x="1145" y="975" font-size="24" text-anchor="middle" fill="#1b2030" font-weight="700">5 V 稳压</text>
+<text x="1145" y="1005" font-size="18" text-anchor="middle" fill="#55607a" font-weight="400">Hobbywing UBEC</text>
+<text x="1145" y="1035" font-size="18" text-anchor="middle" fill="#55607a" font-weight="400">拨到 5.0 V,胸部</text>
+<text x="1145" y="1063" font-size="18" text-anchor="middle" fill="#55607a" font-weight="400">急停时照常供电</text>
+<text x="1120" y="920" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">IN+</text>
+<text x="1190" y="920" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">IN−</text>
+<text x="975" y="957" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">5 V +</text>
+<text x="975" y="1057" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">5 V −</text>
+<rect x="701" y="909" width="119" height="24" fill="#fff"/>
+<text x="760" y="926" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">2 根 20 AWG</text>
+<rect x="701" y="1063" width="119" height="24" fill="#fff"/>
+<text x="760" y="1080" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">2 根 20 AWG</text>
+<text x="865" y="873" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="600">RUEF090</text>
+<polygon points="865,815 879,798 913.04,798 913.04,832 879,832" fill="#e8720c"/>
+<text x="894.02" y="822" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">5V</text>
+<polygon points="865,1120 879,1103 924.06,1103 924.06,1137 879,1137" fill="#222222"/>
+<text x="899.53" y="1127" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">GND</text>
+<text x="865.0" y="958.0" font-size="24" text-anchor="middle" fill="#1b2030" font-weight="800">P3</text>
+<text x="865.0" y="1058.0" font-size="24" text-anchor="middle" fill="#1b2030" font-weight="800">P4</text>
+<text x="585.0" y="866" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">树莓派 5</text>
+<text x="585.0" y="890" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">胸部,40 针排针</text>
+<text x="675" y="957" font-size="19" text-anchor="end" fill="#1b2030" font-weight="400">5V 针 2、4</text>
+<text x="675" y="1057" font-size="19" text-anchor="end" fill="#1b2030" font-weight="400">GND 针 6、9</text>
+<text x="675" y="1207" font-size="19" text-anchor="end" fill="#1b2030" font-weight="400">3V3 针 1</text>
+<text x="675" y="1267" font-size="19" text-anchor="end" fill="#1b2030" font-weight="400">SDA 针 3</text>
+<text x="675" y="1327" font-size="19" text-anchor="end" fill="#1b2030" font-weight="400">SCL 针 5</text>
+<text x="675" y="1427" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">GPIO26 针 37</text>
+<polygon points="715,1420 729,1403 817.0,1403 817.0,1437 729,1437" fill="#8a3fc0"/>
+<text x="771.0" y="1427" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">急停检测</text>
+<text x="155.0" y="866" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">桌边传感器 × 6</text>
+<text x="155.0" y="890" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">Pololu 4054</text>
+<text x="235" y="957" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">右前 OUT</text>
+<text x="495" y="957" font-size="17" text-anchor="start" fill="#1b2030" font-weight="400">针 11</text>
+<rect x="406" y="927" width="60" height="21" fill="#fff"/>
+<text x="436" y="941" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">GPIO17</text>
+<text x="326" y="931" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">10 kΩ</text>
+<text x="235" y="1013" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">左前 OUT</text>
+<text x="495" y="1013" font-size="17" text-anchor="start" fill="#1b2030" font-weight="400">针 13</text>
+<rect x="406" y="983" width="60" height="21" fill="#fff"/>
+<text x="436" y="997" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">GPIO27</text>
+<text x="326" y="987" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">10 kΩ</text>
+<text x="235" y="1069" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">右后 OUT</text>
+<text x="495" y="1069" font-size="17" text-anchor="start" fill="#1b2030" font-weight="400">针 15</text>
+<rect x="406" y="1039" width="60" height="21" fill="#fff"/>
+<text x="436" y="1053" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">GPIO22</text>
+<text x="326" y="1043" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">10 kΩ</text>
+<text x="235" y="1125" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">左后 OUT</text>
+<text x="495" y="1125" font-size="17" text-anchor="start" fill="#1b2030" font-weight="400">针 16</text>
+<rect x="406" y="1095" width="60" height="21" fill="#fff"/>
+<text x="436" y="1109" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">GPIO23</text>
+<text x="326" y="1099" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">10 kΩ</text>
+<text x="235" y="1181" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">右侧 OUT</text>
+<text x="495" y="1181" font-size="17" text-anchor="start" fill="#1b2030" font-weight="400">针 18</text>
+<rect x="406" y="1151" width="60" height="21" fill="#fff"/>
+<text x="436" y="1165" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">GPIO24</text>
+<text x="326" y="1155" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">10 kΩ</text>
+<text x="235" y="1237" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">左侧 OUT</text>
+<text x="495" y="1237" font-size="17" text-anchor="start" fill="#1b2030" font-weight="400">针 22</text>
+<rect x="406" y="1207" width="60" height="21" fill="#fff"/>
+<text x="436" y="1221" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">GPIO25</text>
+<text x="326" y="1211" font-size="15" text-anchor="middle" fill="#1b2030" font-weight="600">10 kΩ</text>
+<text x="235" y="1307" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">VIN × 6</text>
+<text x="495" y="1307" font-size="17" text-anchor="start" fill="#1b2030" font-weight="400">3V3 针 17</text>
+<text x="235" y="1367" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">GND × 6</text>
+<text x="495" y="1367" font-size="17" text-anchor="start" fill="#1b2030" font-weight="400">GND 针 14</text>
+<text x="155" y="1410" font-size="19" text-anchor="middle" fill="#9b1c1c" font-weight="700">只能接 3.3 V</text>
+<text x="155" y="1440" font-size="17" text-anchor="middle" fill="#55607a" font-weight="400">高电平 = 没有桌面</text>
+<text x="1120" y="1150" font-size="25" text-anchor="middle" fill="#1b2030" font-weight="700">I²C 电平转换板</text>
+<text x="1120" y="1176" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">BSS138 型,贴在驱动板旁边</text>
+<text x="995" y="1247" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">LV</text>
+<text x="1245" y="1247" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">HV</text>
+<text x="995" y="1307" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">LV1</text>
+<text x="1245" y="1307" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">HV1</text>
+<text x="995" y="1367" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">LV2</text>
+<text x="1245" y="1367" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">HV2</text>
+<text x="995" y="1427" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">GND</text>
+<text x="1245" y="1427" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">GND</text>
+<polygon points="945,1420 931,1403 885.94,1403 885.94,1437 931,1437" fill="#222222"/>
+<text x="910.47" y="1427" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">GND</text>
+<rect x="828" y="1210" width="124" height="23" fill="#fff"/>
+<text x="890" y="1226" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="600">3.3 V 26 AWG</text>
+<rect x="871" y="1270" width="39" height="23" fill="#fff"/>
+<text x="890" y="1286" font-size="17" text-anchor="middle" fill="#1f6fd0" font-weight="600">SDA</text>
+<rect x="871" y="1330" width="39" height="23" fill="#fff"/>
+<text x="890" y="1346" font-size="17" text-anchor="middle" fill="#1f6fd0" font-weight="600">SCL</text>
+<polygon points="1290,1240 1304,1223 1338.04,1223 1338.04,1257 1304,1257" fill="#e8720c"/>
+<text x="1319.02" y="1247" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">5V</text>
+<text x="1640.0" y="1156" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">舵机驱动板 PCA9685</text>
+<text x="1640.0" y="1180" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">腹部,I²C 地址 0x40</text>
+<rect x="1332" y="1274" width="77" height="23" fill="#fff"/>
+<text x="1370" y="1290" font-size="17" text-anchor="middle" fill="#1f6fd0" font-weight="600">SDA 5 V</text>
+<rect x="1332" y="1374" width="77" height="23" fill="#fff"/>
+<text x="1370" y="1390" font-size="17" text-anchor="middle" fill="#1f6fd0" font-weight="600">SCL 5 V</text>
+<text x="1495" y="1247" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">VCC</text>
+<polygon points="1450,1240 1436,1223 1401.96,1223 1401.96,1257 1436,1257" fill="#e8720c"/>
+<text x="1420.98" y="1247" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">5V</text>
+<text x="1495" y="1307" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">SDA</text>
+<text x="1495" y="1367" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">SCL</text>
+<text x="1495" y="1437" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">GND</text>
+<polygon points="1450,1430 1436,1413 1390.94,1413 1390.94,1447 1436,1447" fill="#222222"/>
+<text x="1415.47" y="1437" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">GND</text>
+<text x="1700" y="1250" font-size="20" text-anchor="middle" fill="#9b1c1c" font-weight="700">V+ 端子空着</text>
+<text x="1700" y="1276" font-size="18" text-anchor="middle" fill="#9b1c1c" font-weight="400">不接任何电源</text>
+<text x="1785" y="1347" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">PWM 0–15</text>
+<rect x="1816" y="1305" width="129" height="24" fill="#fff"/>
+<text x="1880" y="1322" font-size="18" text-anchor="middle" fill="#7a6000" font-weight="600">16 根 26 AWG</text>
+<text x="2250.0" y="1156" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">16 个 MG92B 的信号线</text>
+<text x="2250.0" y="1180" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">每个插座只接黄色信号针;红、棕两根不接</text>
+<text x="1975" y="1347" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400"></text>
+<text x="2010" y="1236" font-size="20" text-anchor="start" fill="#1b2030" font-weight="700">腿</text>
+<text x="2110" y="1236" font-size="20" text-anchor="start" fill="#1b2030" font-weight="700">转向通道</text>
+<text x="2250" y="1236" font-size="20" text-anchor="start" fill="#1b2030" font-weight="700">膝部通道</text>
+<text x="2010" y="1266" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">右腿 1</text>
+<text x="2150" y="1266" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">0</text>
+<text x="2290" y="1266" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">1</text>
+<text x="2010" y="1293" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">右腿 2</text>
+<text x="2150" y="1293" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">2</text>
+<text x="2290" y="1293" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">3</text>
+<text x="2010" y="1320" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">右腿 3</text>
+<text x="2150" y="1320" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">4</text>
+<text x="2290" y="1320" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">5</text>
+<text x="2010" y="1347" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">右腿 4</text>
+<text x="2150" y="1347" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">6</text>
+<text x="2290" y="1347" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">7</text>
+<text x="2010" y="1374" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">左腿 1</text>
+<text x="2150" y="1374" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">8</text>
+<text x="2290" y="1374" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">9</text>
+<text x="2010" y="1401" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">左腿 2</text>
+<text x="2150" y="1401" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">10</text>
+<text x="2290" y="1401" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">11</text>
+<text x="2010" y="1428" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">左腿 3</text>
+<text x="2150" y="1428" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">12</text>
+<text x="2290" y="1428" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">13</text>
+<text x="2010" y="1455" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">左腿 4</text>
+<text x="2150" y="1455" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">14</text>
+<text x="2290" y="1455" font-size="20" text-anchor="middle" fill="#1b2030" font-weight="400">15</text>
+<text x="2370" y="1310" font-size="19" text-anchor="start" fill="#55607a" font-weight="400">松开 A 后,</text>
+<text x="2370" y="1338" font-size="19" text-anchor="start" fill="#55607a" font-weight="400">程序要停发</text>
+<text x="2370" y="1366" font-size="19" text-anchor="start" fill="#55607a" font-weight="400">PWM 脉冲</text>
+<text x="1140.0" y="1586" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">总线转接板</text>
+<text x="1140.0" y="1610" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">微雪 Bus Servo Adapter (A),胸部</text>
+<rect x="688" y="1672" width="224" height="25" fill="#fff"/>
+<text x="800" y="1690" font-size="19" text-anchor="middle" fill="#1c8a4a" font-weight="600">USB-A 转 USB-C 数据线</text>
+<text x="620" y="1464" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="400">USB-A</text>
+<text x="995" y="1707" font-size="18" text-anchor="start" fill="#1b2030" font-weight="400">USB-C</text>
+<text x="1130" y="1650" font-size="19" text-anchor="middle" fill="#9b1c1c" font-weight="700">跳线帽放 B 位</text>
+<text x="1130" y="1780" font-size="19" text-anchor="middle" fill="#9b1c1c" font-weight="700">电源端子和 V 针空着</text>
+<text x="1285" y="1677" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">DATA</text>
+<text x="1285" y="1747" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">GND 空着</text>
+<rect x="1540" y="1634" width="179" height="25" fill="#fff"/>
+<text x="1630" y="1652" font-size="19" text-anchor="middle" fill="#1f6fd0" font-weight="600">26 AWG,只有这一根</text>
+<text x="1630" y="1736" font-size="19" text-anchor="middle" fill="#9b1c1c" font-weight="700">GND 不接到四肢负极:</text>
+<text x="1630" y="1764" font-size="19" text-anchor="middle" fill="#9b1c1c" font-weight="400">参考地经 USB、树莓派、P4 回到 G</text>
+<text x="2250.0" y="1586" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">18 个 STS3032 总线舵机</text>
+<text x="2250.0" y="1610" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">数据线全部并在一起;ID 逐个设好</text>
+<text x="1975" y="1677" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400"></text>
+<text x="1990" y="1672" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">抬腿:右腿 1–4 是 ID 1–4,左腿 1–4 是 ID 5–8</text>
+<text x="1990" y="1714" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">右臂:底座 11,肩 12,肘 13,腕 14,爪 15</text>
+<text x="1990" y="1756" font-size="20" text-anchor="start" fill="#1b2030" font-weight="400">左臂:底座 21,肩 22,肘 23,腕 24,爪 25</text>
+<text x="1990" y="1798" font-size="20" text-anchor="start" fill="#9b1c1c" font-weight="600">ID 一次接一个来改;电源来自四肢的 6 V,不从转接板来</text>
+<text x="200.0" y="1586" font-size="26" text-anchor="middle" fill="#1b2030" font-weight="700">摄像头 Module 3</text>
+<text x="200.0" y="1610" font-size="19" text-anchor="middle" fill="#55607a" font-weight="400">头部</text>
+<text x="530" y="1464" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="400">CAM</text>
+<text x="325" y="1687" font-size="18" text-anchor="end" fill="#1b2030" font-weight="400">排线</text>
+<rect x="380" y="1704" width="111" height="23" fill="#fff"/>
+<text x="435" y="1720" font-size="17" text-anchor="middle" fill="#187a8a" font-weight="600">500 mm 排线</text>
+<text x="80" y="1945" font-size="28" text-anchor="start" fill="#1b2030" font-weight="800">一条腿怎么接(8 条都一样;手臂是 5 个 STS3032 照同样方法并联)</text>
+<polygon points="260,2030 246,2013 113.91999999999999,2013 113.91999999999999,2047 246,2047" fill="#e8720c"/>
+<text x="181.95999999999998" y="2037" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">保险丝板 OUT</text>
+<polygon points="260,2090 246,2073 120.0,2073 120.0,2107 246,2107" fill="#222222"/>
+<text x="185.0" y="2097" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">四肢负极汇合</text>
+<text x="303" y="2054" font-size="18" text-anchor="middle" fill="#1b2030" font-weight="700">XT30</text>
+<text x="303" y="2080" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="700">插头</text>
+<text x="196" y="2150" font-size="18" text-anchor="middle" fill="#1c6a3a" font-weight="600">左边孔芯(供电)</text>
+<text x="196" y="2176" font-size="18" text-anchor="middle" fill="#1c6a3a" font-weight="600">右边针芯(腿)</text>
+<text x="455" y="2254" font-size="22" text-anchor="middle" fill="#1b2030" font-weight="700">转向 MG92B</text>
+<circle cx="360" cy="2030" r="10" fill="#e8720c"/><circle cx="450" cy="2090" r="10" fill="#222222"/>
+<rect x="543" y="2134" width="82" height="23" fill="#fff"/>
+<text x="548" y="2150" font-size="17" text-anchor="start" fill="#7a6000" font-weight="600">PWM 通道</text>
+<text x="360" y="2200" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="400">红 +</text>
+<text x="450" y="2200" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="400">棕 −</text>
+<text x="540" y="2200" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="400">黄 信号</text>
+<text x="815" y="2254" font-size="22" text-anchor="middle" fill="#1b2030" font-weight="700">膝部 MG92B</text>
+<circle cx="720" cy="2030" r="10" fill="#e8720c"/><circle cx="810" cy="2090" r="10" fill="#222222"/>
+<rect x="903" y="2134" width="82" height="23" fill="#fff"/>
+<text x="908" y="2150" font-size="17" text-anchor="start" fill="#7a6000" font-weight="600">PWM 通道</text>
+<text x="720" y="2200" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="400">红 +</text>
+<text x="810" y="2200" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="400">棕 −</text>
+<text x="900" y="2200" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="400">黄 信号</text>
+<text x="1175" y="2254" font-size="22" text-anchor="middle" fill="#1b2030" font-weight="700">抬腿 STS3032</text>
+<circle cx="1080" cy="2030" r="10" fill="#e8720c"/><circle cx="1170" cy="2090" r="10" fill="#222222"/>
+<rect x="1263" y="2134" width="92" height="23" fill="#fff"/>
+<text x="1268" y="2150" font-size="17" text-anchor="start" fill="#1f6fd0" font-weight="600">总线 DATA</text>
+<text x="1080" y="2200" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="400">2 Vcc</text>
+<text x="1170" y="2200" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="400">1 GND</text>
+<text x="1260" y="2200" font-size="17" text-anchor="middle" fill="#1b2030" font-weight="400">3 信号</text>
+<text x="1500" y="1945" font-size="28" text-anchor="start" fill="#1b2030" font-weight="800">图例和要点</text>
+<path d="M1510 2000 H1590" stroke="#d02a2a" stroke-width="10"/>
+<text x="1605" y="2008" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">电池电压 6.8–8.4 V(细线为 3.3 V)</text>
+<path d="M1510 2040 H1590" stroke="#e8720c" stroke-width="8"/>
+<text x="1605" y="2048" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">6 V 舵机电源,或 5 V</text>
+<path d="M1510 2080 H1590" stroke="#222222" stroke-width="8"/>
+<text x="1605" y="2088" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">负极 / GND</text>
+<path d="M1510 2120 H1590" stroke="#1f6fd0" stroke-width="5"/>
+<text x="1605" y="2128" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">总线、I²C、传感器信号</text>
+<path d="M1510 2160 H1590" stroke="#b08a00" stroke-width="5"/>
+<text x="1605" y="2168" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">MG92B 的 PWM 信号</text>
+<path d="M1510 2200 H1590" stroke="#1c8a4a" stroke-width="7"/>
+<text x="1605" y="2208" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">USB</text>
+<path d="M1510 2240 H1590" stroke="#8a3fc0" stroke-width="5"/>
+<text x="1605" y="2248" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">急停控制和急停检测</text>
+<circle cx="2100" cy="2000" r="10" fill="#222222"/>
+<text x="2155" y="2008" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">圆点 = 接在一起</text>
+<text x="2155" y="2078" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">拱起 = 跨过,不相连</text>
+<polygon points="2060,2130 2074,2113 2108.04,2113 2108.04,2147 2074,2147" fill="#e8720c"/>
+<text x="2089.02" y="2137" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">5V</text>
+<polygon points="2060,2180 2074,2163 2119.06,2163 2119.06,2197 2074,2197" fill="#222222"/>
+<text x="2094.53" y="2187" font-size="19" text-anchor="middle" fill="#fff" font-weight="700">GND</text>
+<text x="2155" y="2137" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">同名标签 = 接在一起,经 RUEF090 到 P3</text>
+<text x="2155" y="2187" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">同名标签 = 接在一起,都接到 P4</text>
+<text x="2060" y="2232" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">5V、GND 两根 22 AWG 过细腰</text>
+<text x="2060" y="2264" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">急停检测一根 26 AWG 过细腰</text>
+<text x="2590" y="2000" font-size="21" text-anchor="start" fill="#1b2030" font-weight="600">1. 两路 6 V 的正极在任何地方都不能碰到一起。</text>
+<text x="2590" y="2039" font-size="21" text-anchor="start" fill="#1b2030" font-weight="600">2. 舵机电流不经过 PCA9685 和总线转接板。</text>
+<text x="2590" y="2078" font-size="21" text-anchor="start" fill="#1b2030" font-weight="600">3. 遥控按住 A = 通电,松开 = 断电(接收器设成点动)。</text>
+<text x="2590" y="2117" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">    断电后机器人会瘫软、塌下来。</text>
+<text x="2590" y="2156" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">4. 急停只切两个 6 V 模块的输入;树莓派、继电器</text>
+<text x="2590" y="2195" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">    线圈和接收器一直有电。再通电前先关主开关,手离开。</text>
+<text x="2590" y="2234" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">5. 先焊好所有负极,再接正极。</text>
+<text x="2590" y="2273" font-size="21" text-anchor="start" fill="#1b2030" font-weight="400">6. G、P2、P3、P4 是 5 孔杠杆端子;P1 是 3 孔。</text></svg>

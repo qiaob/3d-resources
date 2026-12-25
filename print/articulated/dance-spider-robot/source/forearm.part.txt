@@ -10,25 +10,31 @@ part "机械臂前臂" {
   let s = side
   // 原点在肘轴上,y 指向机械手,手的转轴在 x = -4
   // 肘部舵机座
-  sketch elbow_plan on yz(-3.25 mm * s) { outline = rect(35 mm, 16.6 mm, center: [-6 mm, 0], corner: 3 mm) }
-  elbow_box = extrude(elbow_plan, 17.5 mm, both: true)
+  sketch elbow_plan on yz(-5.75 mm * s) { outline = rect(39 mm, 16.6 mm, center: [-4 mm, 0], corner: 3 mm) }
+  elbow_box = extrude(elbow_plan, 22.5 mm, both: true)
   // 削圆外角,转动时不碰翅盖
   sketch elbow_round_plan on yz(-3.25 mm * s) { outline = rect(20 mm, 40 mm, center: [-20 mm, 0]) - circle(d: 47 mm) }
   elbow_round = cut(elbow_round_plan, depth: 40 mm, both: true)
   // 手腕舵机座
-  sketch wrist_plan on xz(-19.5 mm) { outline = rect(33.2 mm, 16.4 mm, center: [-9.1 mm * s, 0], corner: 3 mm) }
-  wrist_box = extrude(wrist_plan, 17 mm, both: true)
+  sketch wrist_plan on xz(-20.5 mm) { outline = rect(33.2 mm, 16.4 mm, center: [-9.4 mm * s, 0], corner: 3 mm) }
+  wrist_box = extrude(wrist_plan, 21 mm, both: true)
   // 舵机仓
-  sketch elbow_bay_plan on yz(-2.6 mm * s) { outline = rect(23.6 mm, 12.6 mm, center: [-5.4 mm, 0]) }
-  elbow_bay = cut(elbow_bay_plan, depth: 16.3 mm, both: true)
-  sketch wrist_bay_plan on xz(-19.95 mm) { outline = rect(23.6 mm, 12.6 mm, center: [-9.4 mm * s, 0]) }
-  wrist_bay = cut(wrist_bay_plan, depth: 16.3 mm, both: true)
+  sketch elbow_bay_plan on yz(-4.85 mm * s) { outline = rect(23.5 mm, 12.5 mm, center: [-5.79 mm, 0]) + rect(5 mm, 5.6 mm, center: [8 mm, 0]) }
+  elbow_bay = cut(elbow_bay_plan, depth: 20.7 mm, both: true)
+  sketch wrist_bay_plan on xz(-20.65 mm) { outline = rect(23.5 mm, 12.5 mm, center: [-9.79 mm * s, 0]) + rect(5 mm, 5.6 mm, center: [3.6 mm * s, 0]) }
+  wrist_bay = cut(wrist_bay_plan, depth: 20.7 mm, both: true)
+  // 给肘部舵机的安装耳让位
+  sketch ear_plan on xy(6.4 mm) { outline = rect(2.4 mm, 1.4 mm, center: [6.7 mm * s, 10.1 mm]) }
+  ear_relief = cut(ear_plan, depth: 12.8 mm)
+  // 出线窗口:两个舵机的线从下面出来
+  sketch wire_plan on xy(-6 mm) { outline = rect(5 mm, 11 mm, center: [3.4 mm * s, 16.5 mm], corner: 1 mm) + rect(11 mm, 4 mm, center: [-6 mm * s, 8.4 mm], corner: 1 mm) }
+  wire_windows = cut(wire_plan, depth: 9 mm, both: true)
   frame elbow_servo = place(origin: [5.5 mm * s, 0, 0], z: [s, 0, 0], x: [0, -1, 0])
-  frame wrist_servo = place(origin: [-4 mm * s, 28 mm, 0], z: [0, 1, 0], x: [-s, 0, 0])
+  frame wrist_servo = place(origin: [-4 mm * s, 31 mm, 0], z: [0, 1, 0], x: [-s, 0, 0])
   // 舵机安装螺丝孔
-  elbow_screws = hole(elbow_servo, at: [[-8.5 mm, 0], [19.3 mm, 0]], d: 1.7 mm, depth: 8 mm)
-  wrist_screws = hole(wrist_servo, at: [[-8.5 mm, 0], [19.3 mm, 0]], d: 1.7 mm, depth: 8 mm)
+  elbow_screws = hole(elbow_servo, at: [[19.79 mm, 3.1 mm], [19.79 mm, -3.1 mm]], d: 1.7 mm, depth: 8 mm)
+  wrist_screws = hole(wrist_servo, at: [[19.79 mm, 3.1 mm], [19.79 mm, -3.1 mm]], d: 1.7 mm, depth: 8 mm)
 
   frame elbow = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
-  frame wrist = place(origin: [-4 mm * s, 41 mm, 0], z: [0, 1, 0], x: [0, 0, 1])
+  frame wrist = place(origin: [-4 mm * s, 44 mm, 0], z: [0, 1, 0], x: [0, 0, 1])
 }

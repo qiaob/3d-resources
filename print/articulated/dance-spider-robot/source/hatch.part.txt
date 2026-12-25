@@ -10,6 +10,9 @@ part "电池护板" {
   sketch plan on xy { outline = rect(43 mm, 122 mm, center: [0, -3 mm], corner: 5 mm) + rect(33 mm, 40 mm, center: [4.5 mm, 65 mm], corner: 5 mm) }
   plate = extrude(plan, 4 mm, down: true)
   soft_edge = chamfer(edges(plate.end, plate.sides), 1.5 mm)
+  // 两条护筋,压在底盘开口的边上:机器人塌在不平的地方时,先碰到护筋和腿的下轴螺丝,力传给底盘,不压电池和手拧螺丝
+  sketch rib_plan on xy(-3.5 mm) { outline = repeat(rect(3 mm, 104 mm, corner: 1 mm), at: [[-18.4 mm, -4 mm], [18.4 mm, -4 mm]]) }
+  ribs = extrude(rib_plan, 5.5 mm, down: true)
   // 手拧螺丝孔
   screws = hole(plate.end, at: [[4.5 mm, -79 mm], [0, 58 mm]], d: 3.2 mm)
   // 透气孔,只开在插头下面

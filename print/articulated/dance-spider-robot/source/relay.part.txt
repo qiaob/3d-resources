@@ -1,16 +1,16 @@
 partdown 3
 part "急停继电器 5V 30A" {
   material "FR4" (density: 1850 kg/m3)
-  mass 32 g
+  mass 36.5 g
   color "#1f2a4d"
   bought
-  designation "1 路 5 V 继电器模块,30 A(SLA-05VDC-SL-A),带光耦,约 50 x 26 x 18 mm;舵机电源接常开触点"
+  designation "1 路 5 V 继电器模块,继电器上要印 SLA-05VDC(30 A),带光耦、高低电平跳线,约 50 x 33 x 22 mm;外形相近的 SRD-05VDC 模块只有 10 A,不能用;舵机电源接常开触点 NO"
 
-  // rough: 各商家的板子大小不同,孔位是估计,买到后要量
-  sketch board_plan on xy { outline = rect(26 mm, 50 mm, corner: 2 mm) - repeat(circle(d: 3 mm), at: [[10 mm, 22 mm], [-10 mm, 22 mm], [10 mm, -22 mm], [-10 mm, -22 mm]]) }
+  // rough: 尺寸取自商家:50 x 33 x 22 mm,孔距 44 x 27.5 mm;也有 47 x 36 mm 的,买到后要量
+  sketch board_plan on xy { outline = rect(33 mm, 50 mm, corner: 2 mm) - repeat(circle(d: 3 mm), at: [[13.75 mm, 22 mm], [-13.75 mm, 22 mm], [13.75 mm, -22 mm], [-13.75 mm, -22 mm]]) }
   board = extrude(board_plan, 1.6 mm)
-  sketch relay_plan on board.top { outline = rect(25 mm, 28 mm, center: [0, 1 mm], corner: 1 mm) }
-  relay = extrude(relay_plan, 16.4 mm)
+  sketch relay_plan on board.top { outline = rect(27.6 mm, 32 mm, center: [0, 1 mm], corner: 1 mm) }
+  relay = extrude(relay_plan, 20.4 mm)
   sketch port_plan on board.top { outline = rect(16 mm, 4.5 mm, center: [0, -16.4 mm]) + rect(16 mm, 4 mm, center: [0, 17.6 mm]) }
   ports = extrude(port_plan, 9 mm)
   color relay "#2f6fd0"

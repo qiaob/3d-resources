@@ -6,13 +6,14 @@ part "机械手中心齿轮" {
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
 
-  // 固定在抓取舵盘上,同时带动三根爪;抓取舵机的扭矩上限设为 20%
-  sketch disc_plan on xy { outline = circle(d: 14.4 mm) }
+  // 从指座上面放入,套在舵盘的四个 M2 螺丝尖上,中间一颗 M2.3 螺丝压紧;同时带动三根爪,抓取舵机的扭矩上限设为 20%
+  sketch disc_plan on xy { outline = circle(d: 15.2 mm) }
   disc = extrude(disc_plan, 4.1 mm)
   sketch gear_plan on xy(4 mm) { outline = gear(12, module: 0.8 mm, backlash: 0.15 mm) }
   teeth = extrude(gear_plan, 5.1 mm)
-  // 舵盘螺丝从背面拧入
-  screws = hole(disc.start, at: [[5.5 mm, 0], [-5.5 mm, 0], [0, 5.5 mm], [0, -5.5 mm]], d: 1.6 mm, depth: 3.6 mm)
-  center_hole = hole(disc.start, at: [0, 0], d: 5 mm)
+  // 舵盘上四个 M2 螺丝尖插进这里传力
+  drive_holes = hole(disc.start, at: [[6 mm, 0], [-6 mm, 0], [0, 6 mm], [0, -6 mm]], d: 2.2 mm, depth: 4.4 mm)
+  center_hole = hole(disc.start, at: [0, 0], d: 2.6 mm)
+  screw_head = hole(teeth.end, at: [0, 0], d: 5 mm, depth: 6.6 mm)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

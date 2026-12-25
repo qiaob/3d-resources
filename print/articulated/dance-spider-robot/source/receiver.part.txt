@@ -4,7 +4,7 @@ part "急停遥控接收器" {
   mass 3 g
   color "#1f7a4c"
   bought
-  designation "RX480E-4 433 MHz 接收模块,3.3-5 V,配 4 键遥控器;设成锁定模式,A 键通电,B 键急停"
+  designation "RX480E-4 433 MHz 接收模块,3.3-5 V,配 4 键遥控器;学习键按 1 次设成点动模式,按住 A 键才通电,松开就断电"
 
   // rough: 尺寸没有找到官方数字,按常见的 30 x 14 x 6 mm 估计
   sketch board_plan on xy { outline = rect(30 mm, 14 mm, corner: 1 mm) }

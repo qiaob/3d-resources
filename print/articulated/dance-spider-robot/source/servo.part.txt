@@ -4,26 +4,31 @@ part "微型舵机 MG92B" {
   mass 13.8 g
   color "#39404f"
   bought
-  designation "TowerPro MG92B 数字金属齿舵机,22.8 x 12 x 31 mm,自带舵盘和螺丝"
+  designation "TowerPro MG92B 数字金属齿舵机,外壳 22.6 x 12 mm,到轴端总高 35 mm,自带舵盘和螺丝"
 
-  // rough: 外形取自商家的总尺寸,安装耳和孔位按 MG90S 同类舵机估计,买到后要量一下
+  // 尺寸取自 TowerPro 产品页的尺寸表(A 35、B 22.6、C 31、D 12、E 31.5、F 22.8 mm)
+  // rough: 输出轴到端面的距离和孔位按该页的图量出,买到后要量
   // 舵机外壳,输出轴在原点
-  sketch case_plan on xy { outline = rect(22.8 mm, 12.2 mm, center: [5.4 mm, 0], corner: 0.8 mm) }
-  case = extrude(case_plan, 22.7 mm)
+  sketch case_plan on xy { outline = rect(22.6 mm, 12 mm, center: [5.65 mm, 0], corner: 0.8 mm) }
+  case = extrude(case_plan, 26.1 mm)
   // 两侧安装耳
-  sketch tab_plan on xy(16 mm) { outline = rect(32.2 mm, 12.2 mm, center: [5.4 mm, 0], corner: 0.8 mm) }
-  tabs = extrude(tab_plan, 2.5 mm)
+  sketch tab_plan on xy(22.8 mm) { outline = rect(31.5 mm, 12 mm, center: [5.65 mm, 0], corner: 0.8 mm) }
+  tabs = extrude(tab_plan, 2.3 mm)
   // 齿轮箱凸台
-  sketch turret_plan on xy(22 mm) { outline = circle(d: 11.8 mm) + circle(d: 5.6 mm, center: [6.4 mm, 0]) }
-  turret = extrude(turret_plan, 4.5 mm)
+  sketch turret_plan on xy(25.6 mm) { outline = circle(d: 11.8 mm) + circle(d: 5.6 mm, center: [6.4 mm, 0]) }
+  turret = extrude(turret_plan, 5.4 mm)
   // 花键输出轴
-  sketch spline_plan on xy(26 mm) { outline = circle(d: 4.8 mm) }
-  spline = extrude(spline_plan, 4 mm)
+  sketch spline_plan on xy(30.5 mm) { outline = circle(d: 4.8 mm) }
+  spline = extrude(spline_plan, 4.5 mm)
   // 安装螺丝孔
-  ears = hole(tabs.end, at: [[-8.5 mm, 0], [19.3 mm, 0]], d: 2.2 mm)
+  ears = hole(tabs.end, at: [[-8.5 mm, 0], [19.5 mm, 0], [-8.5 mm, 3.5 mm], [19.5 mm, 3.5 mm], [-8.5 mm, -3.5 mm], [19.5 mm, -3.5 mm]], d: 2.2 mm)
+  // 出线口在靠近输出轴的一端,贴近底面
+  sketch lead_plan on xy(1 mm) { outline = rect(3 mm, 4.4 mm, center: [-7 mm, 0], corner: 0.6 mm) }
+  lead = extrude(lead_plan, 2.4 mm)
   color spline "#d8b26a"
   color turret "#8f96a3"
+  color lead "#c8702e"
 
-  frame seat = place(origin: [0, 0, 16 mm], z: [0, 0, 1], x: [1, 0, 0])
-  frame shaft = place(origin: [0, 0, 31.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame seat = place(origin: [0, 0, 22.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame shaft = place(origin: [0, 0, 36.5 mm], z: [0, 0, 1], x: [1, 0, 0])
 }

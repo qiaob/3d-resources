@@ -1,0 +1,2221 @@
+{
+ "title": "Build it",
+ "about": "要买什么,怎么打印、组装、接线和上电测试",
+ "show": "build",
+ "format": "4.156",
+ "buy": [
+  {
+   "name": "{material} 打印线材",
+   "parts": [
+    "chassis.part",
+    "hatch.part",
+    "arm_deck.part",
+    "cap.part",
+    "neck.part",
+    "head.part",
+    "eyes.part",
+    "waist.part",
+    "abdomen.part",
+    "tray.part",
+    "power_deck.part",
+    "tail_panel.part",
+    "sensor_mount.part",
+    "coxa.part",
+    "femur.part",
+    "femur_plate.part",
+    "tibia.part",
+    "turret.part",
+    "upper_arm.part",
+    "forearm.part",
+    "hand.part",
+    "sun.part",
+    "finger.part"
+   ],
+   "note": "至少买 1.5 kg,留出试印和支撑",
+   "inputs": [
+    "material = PETG or ABS"
+   ]
+  },
+  {
+   "name": "{material} 软性打印线材",
+   "parts": [
+    "foot.part",
+    "claw_cap.part"
+   ],
+   "note": "用量很少,最小一卷就够",
+   "inputs": [
+    "material = TPU 95A or TPU"
+   ]
+  },
+  {
+   "name": "microSD 卡,32 GB 以上",
+   "note": "装树莓派系统",
+   "count": 1
+  },
+  {
+   "name": "USB-A 转 USB-C 数据线,15 到 30 cm",
+   "note": "树莓派接总线转接板,要能传数据",
+   "count": 1
+  },
+  {
+   "name": "I²C 双向电平转换板,4 路 BSS138",
+   "note": "树莓派是 3.3 V,驱动板要用 5 V",
+   "count": 1
+  },
+  {
+   "name": "5 孔杠杆接线端子,可接 4 mm² 软线",
+   "note": "如 WAGO 221-415;用作 G、P2、P3、P4,另备 2 个",
+   "count": 6
+  },
+  {
+   "name": "3 孔杠杆接线端子,可接 4 mm² 软线",
+   "note": "如 WAGO 221-413;用作 P1,另备 1 个",
+   "count": 2
+  },
+  {
+   "name": "XT60 插头,公母成对",
+   "note": "一半装在机器人里接电池,另一半给限流电源用",
+   "count": "1 对"
+  },
+  {
+   "name": "XT60 延长线,30 到 50 cm,中间带刀片保险丝座",
+   "note": "第一次通电到测试 4,电池放在外面的防火袋里用;保险丝座靠近电池一头",
+   "count": 1
+  },
+  {
+   "name": "XT30U 插头,公母成对(Amass),持续 15 A",
+   "note": "每条四肢 1 对,孔芯在供电一侧;另备 2 对",
+   "count": 12
+  },
+  {
+   "name": "自恢复保险丝 RUEF090",
+   "note": "5 V 去腹部的支路,用 1 个",
+   "count": 2
+  },
+  {
+   "name": "1/4 W 电阻:10 kΩ、1.8 kΩ、1 kΩ",
+   "note": "10 kΩ 用 6 个,1.8 kΩ 用 1 个,1 kΩ 用 2 个",
+   "count": "各 10"
+  },
+  {
+   "name": "3 A 和 15 A 中号刀片保险丝",
+   "note": "3 A 只在测试时用",
+   "count": "各 4"
+  },
+  {
+   "name": "6.3 mm 绝缘插簧",
+   "note": "接尾部开关,配 14 AWG 线",
+   "count": 4
+  },
+  {
+   "name": "14 AWG 硅胶线,红、黑",
+   "note": "电池主线和负极回线",
+   "count": "红 2 m,黑 3 m"
+  },
+  {
+   "name": "18 AWG 硅胶线,红、黑",
+   "note": "给 5 V 稳压供电",
+   "count": "各 1 m"
+  },
+  {
+   "name": "20 AWG 硅胶线,红、黑",
+   "note": "每条四肢一路",
+   "count": "红 8 m,黑 5 m"
+  },
+  {
+   "name": "22 AWG 三芯硅胶线",
+   "note": "每只手臂一根,红、黑、数据各一芯;5 V 支路也用它",
+   "count": "3 m"
+  },
+  {
+   "name": "26 AWG 硅胶线,多种颜色",
+   "note": "信号线,过细腰 20 根",
+   "count": "15 m"
+  },
+  {
+   "name": "5264-3P 插头和端子,带压线钳",
+   "note": "接 STS3032;或买现成延长线",
+   "count": "30 套"
+  },
+  {
+   "name": "杜邦头套装",
+   "note": "树莓派、驱动板和传感器",
+   "count": "1 套"
+  },
+  {
+   "name": "热缩管套装和 1 mm 裸铜线",
+   "note": "保险丝板的正负极母线用裸铜线",
+   "count": "1 套"
+  },
+  {
+   "name": "M2×8 自攻螺丝",
+   "note": "舵机安装耳;舵机自带的能用就先用",
+   "count": 80
+  },
+  {
+   "name": "M2×8 机牙螺丝,头高 1.6 mm 以内",
+   "note": "转台和上臂的圆舵盘",
+   "count": 30
+  },
+  {
+   "name": "M2×5 机牙螺丝",
+   "note": "大腿和手掌的圆舵盘",
+   "count": 50
+  },
+  {
+   "name": "M2×5 自攻螺丝",
+   "note": "单臂舵盘",
+   "count": 40
+  },
+  {
+   "name": "M2×6 自攻螺丝",
+   "note": "摄像头、传感器支架和托盘上的板子",
+   "count": 30
+  },
+  {
+   "name": "M2×6 无头螺丝(DIN 913)",
+   "note": "机械手的圆舵盘",
+   "count": 10
+  },
+  {
+   "name": "M2.3×8 机牙螺丝",
+   "note": "压紧中心齿轮,先和舵机原配螺丝比对螺纹",
+   "count": 4
+  },
+  {
+   "name": "M2.5×6 圆头螺丝",
+   "note": "树莓派和总线转接板",
+   "count": 10
+  },
+  {
+   "name": "M3×6 圆头螺丝",
+   "note": "脖子、细腰、低压切断、继电器",
+   "count": 20
+  },
+  {
+   "name": "M3×8 沉头螺丝",
+   "note": "断电保护板",
+   "count": 6
+  },
+  {
+   "name": "M3×12 圆头螺丝",
+   "note": "底板、背甲、上盖、细腰",
+   "count": 20
+  },
+  {
+   "name": "2 位螺丝接线端子,间距 5.08 mm,能接 14 AWG,15 A 以上",
+   "note": "焊在保险丝板上,用 8 个",
+   "count": 10
+  },
+  {
+   "name": "木块,至少 12 cm 高",
+   "note": "架空测试时垫机器人",
+   "count": 2
+  },
+  {
+   "name": "2.5 × 100 mm 扎带",
+   "note": "每个关节固定线",
+   "count": "1 包"
+  },
+  {
+   "name": "1 mm 厚泡棉双面胶",
+   "note": "传感器、接收器、电平转换板和保险丝座",
+   "count": "1 卷"
+  },
+  {
+   "name": "PVC 绝缘胶带",
+   "note": "包住暂时不接的线头",
+   "count": "1 卷"
+  },
+  {
+   "name": "中强度螺纹胶、柔性胶、热熔胶",
+   "note": "塑料螺丝孔里不要用螺纹胶",
+   "count": "各 1"
+  },
+  {
+   "name": "2S 平衡充电器和锂电池防火袋",
+   "note": "充电电流能设到 1 到 2 A",
+   "count": "各 1"
+  }
+ ],
+ "tools": [
+  "PH00 和 PH0 长螺丝刀,杆长至少 60 mm",
+  "0.9、1.5、2 和 2.5 mm 内六角扳手",
+  "2 mm L 形内六角扳手,短边约 16 mm",
+  "2 mm 内六角长杆,杆长至少 60 mm",
+  "数显卡尺",
+  "万用表",
+  "电烙铁和焊锡",
+  "剥线钳和压线钳",
+  "热风枪",
+  "舵机测试仪",
+  "斜口钳",
+  "可调限流电源(建议)"
+ ],
+ "inputs": [
+  "coxa.reach = 36 mm",
+  "femur.length = 54 mm",
+  "tibia.length = 88 mm"
+ ],
+ "flexible": [
+  "power_tie",
+  "tie_r1",
+  "tie_r2",
+  "tie_l1",
+  "tie_l2"
+ ],
+ "before": [
+  {
+   "title": "先量买来的零件",
+   "note": "每种先量 1 个,再打印。\nSTS3032:外壳 23 × 12 mm,安装耳底面到外壳底 20.5 mm。\nMG92B:外壳 22.6 × 12 mm,安装耳底面到外壳底 22.8 mm。\n圆舵盘:外径 18 mm,孔在 12 mm 的圆上。\n差 0.3 mm 以上,先改图再印。"
+  },
+  {
+   "title": "一个一个设总线舵机 ID",
+   "note": "舵机出厂 ID 相同,一次只接一个。\n转接板跳线放 B 位,用 6 V 供电。\n腿:右 1–4 设 1–4,左 1–4 设 5–8。\n右臂从底座到爪设 11–15,左臂设 21–25。\n设完转到 2048,贴标签。"
+  },
+  {
+   "title": "16 个 MG92B 回中",
+   "note": "用舵机测试仪发 1500 µs,5 到 6 V 供电。\n回中后不要再用手转。\n这时不要装舵盘。"
+  },
+  {
+   "title": "先只印一条腿",
+   "note": "髋部支架、大腿连杆、大腿支撑片、小腿和脚套各 1 个。\n按后面的步骤试装。\n舵机、轴承和舵盘都合适,再印其他零件。"
+  }
+ ],
+ "making": [],
+ "steps": [
+  {
+   "title": "把轴承压进髋部支架",
+   "note": "从下面压,压到顶住 1 mm 挡边。\n用手指转内圈,要顺滑。",
+   "moves": [
+    {
+     "add": "leg_r1.bearing",
+     "on": "leg_r1.coxa",
+     "from": "-z",
+     "by": "press",
+     "up": "-z"
+    }
+   ]
+  },
+  {
+   "title": "装抬腿舵机",
+   "note": "线先进出线槽,从朝身体的窗口拉出来。\n远离输出轴的一端拧 2 颗 M2×8 自攻螺丝。\n用 2.5 mm 扎带把线扎在支架上。",
+   "moves": [
+    {
+     "add": "leg_r1.hip_servo",
+     "on": "leg_r1.coxa",
+     "from": [
+      -0.743,
+      -0.669,
+      0
+     ],
+     "up": "+z"
+    }
+   ]
+  },
+  {
+   "title": "装膝部舵机和脚套",
+   "note": "线从膝部上面的窗口出来。\n远离输出轴的一端拧 2 颗 M2×8 自攻螺丝。\n脚套压到底。",
+   "moves": [
+    {
+     "add": "leg_r1.knee_servo",
+     "on": "leg_r1.tibia",
+     "from": [
+      -0.743,
+      -0.669,
+      0
+     ]
+    },
+    {
+     "add": "leg_r1.foot",
+     "on": "leg_r1.tibia",
+     "from": "-z",
+     "by": "press"
+    }
+   ]
+  },
+  {
+   "title": "把两个舵盘装到大腿",
+   "note": "圆舵盘:4 颗 M2×5 机牙螺丝。\n单臂舵盘:2 颗 M2×5 自攻螺丝。\n舵盘上的螺丝先不加胶。",
+   "moves": [
+    {
+     "add": "leg_r1.hip_horn",
+     "on": "leg_r1.femur",
+     "from": [
+      0.743,
+      0.669,
+      0
+     ]
+    },
+    {
+     "add": "leg_r1.knee_horn",
+     "on": "leg_r1.femur",
+     "from": [
+      0.743,
+      0.669,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "大腿套上抬腿舵机",
+   "note": "舵机先回中(2048)。\n大腿抬高约 34 度时套上花键。\n螺丝刀穿过中间的大孔,拧紧舵盘中心螺丝。",
+   "moves": [
+    {
+     "add": "leg_r1.femur",
+     "on": "leg_r1.hip_servo",
+     "from": [
+      -0.743,
+      -0.669,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "装上小腿",
+   "note": "膝部舵机先回中(1500 µs)。\n大腿和小腿夹角约 73 度时套上花键。\n穿过大孔拧紧中心螺丝。",
+   "moves": [
+    {
+     "add": "leg_r1.tibia",
+     "on": "leg_r1.femur",
+     "from": [
+      0.743,
+      0.669,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "装大腿支撑片",
+   "note": "4 颗 M3×8 沉头螺丝。\n中间两颗拧紧。\n两端是转轴:拧到不晃,再退约八分之一圈。",
+   "moves": [
+    {
+     "add": "leg_r1.plate",
+     "on": "leg_r1.femur",
+     "from": [
+      0.743,
+      0.669,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_r1.hip_pivot",
+      "leg_r1.knee_pivot",
+      "leg_r1.plate_screw_a",
+      "leg_r1.plate_screw_b"
+     ],
+     "on": "leg_r1.plate",
+     "from": [
+      0.743,
+      0.669,
+      0
+     ],
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "先试这条腿",
+   "note": "断电,用手慢慢转两个关节。\n不能碰到,也不能一处紧一处松。\n这条腿没问题,再印其余的零件。",
+   "show": [
+    "leg_r1"
+   ]
+  },
+  {
+   "title": "照样装好另外 7 条腿",
+   "note": "左腿和右腿是镜像,别拿错支架。\n每条腿贴上编号和舵机 ID。",
+   "moves": [
+    {
+     "add": "leg_r2.bearing",
+     "on": "leg_r2.coxa",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": "leg_r2.hip_servo",
+     "on": "leg_r2.coxa",
+     "from": [
+      -0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_r2.knee_servo"
+     ],
+     "on": "leg_r2.tibia",
+     "from": [
+      -0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_r2.foot",
+     "on": "leg_r2.tibia",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": [
+      "leg_r2.hip_horn",
+      "leg_r2.knee_horn"
+     ],
+     "on": "leg_r2.femur",
+     "from": [
+      0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_r2.femur",
+     "on": "leg_r2.hip_servo",
+     "from": [
+      -0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_r2.tibia",
+     "on": "leg_r2.femur",
+     "from": [
+      0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_r2.plate",
+     "on": "leg_r2.femur",
+     "from": [
+      0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_r2.hip_pivot",
+      "leg_r2.knee_pivot",
+      "leg_r2.plate_screw_a",
+      "leg_r2.plate_screw_b"
+     ],
+     "on": "leg_r2.plate",
+     "from": [
+      0.242,
+      0.97,
+      0
+     ],
+     "by": "screw"
+    },
+    {
+     "add": "leg_r3.bearing",
+     "on": "leg_r3.coxa",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": "leg_r3.hip_servo",
+     "on": "leg_r3.coxa",
+     "from": [
+      0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_r3.knee_servo"
+     ],
+     "on": "leg_r3.tibia",
+     "from": [
+      0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_r3.foot",
+     "on": "leg_r3.tibia",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": [
+      "leg_r3.hip_horn",
+      "leg_r3.knee_horn"
+     ],
+     "on": "leg_r3.femur",
+     "from": [
+      -0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_r3.femur",
+     "on": "leg_r3.hip_servo",
+     "from": [
+      0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_r3.tibia",
+     "on": "leg_r3.femur",
+     "from": [
+      -0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_r3.plate",
+     "on": "leg_r3.femur",
+     "from": [
+      -0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_r3.hip_pivot",
+      "leg_r3.knee_pivot",
+      "leg_r3.plate_screw_a",
+      "leg_r3.plate_screw_b"
+     ],
+     "on": "leg_r3.plate",
+     "from": [
+      -0.242,
+      0.97,
+      0
+     ],
+     "by": "screw"
+    },
+    {
+     "add": "leg_r4.bearing",
+     "on": "leg_r4.coxa",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": "leg_r4.hip_servo",
+     "on": "leg_r4.coxa",
+     "from": [
+      0.719,
+      -0.695,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_r4.knee_servo"
+     ],
+     "on": "leg_r4.tibia",
+     "from": [
+      0.719,
+      -0.695,
+      0
+     ]
+    },
+    {
+     "add": "leg_r4.foot",
+     "on": "leg_r4.tibia",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": [
+      "leg_r4.hip_horn",
+      "leg_r4.knee_horn"
+     ],
+     "on": "leg_r4.femur",
+     "from": [
+      -0.719,
+      0.695,
+      0
+     ]
+    },
+    {
+     "add": "leg_r4.femur",
+     "on": "leg_r4.hip_servo",
+     "from": [
+      0.719,
+      -0.695,
+      0
+     ]
+    },
+    {
+     "add": "leg_r4.tibia",
+     "on": "leg_r4.femur",
+     "from": [
+      -0.719,
+      0.695,
+      0
+     ]
+    },
+    {
+     "add": "leg_r4.plate",
+     "on": "leg_r4.femur",
+     "from": [
+      -0.719,
+      0.695,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_r4.hip_pivot",
+      "leg_r4.knee_pivot",
+      "leg_r4.plate_screw_a",
+      "leg_r4.plate_screw_b"
+     ],
+     "on": "leg_r4.plate",
+     "from": [
+      -0.719,
+      0.695,
+      0
+     ],
+     "by": "screw"
+    },
+    {
+     "add": "leg_l1.bearing",
+     "on": "leg_l1.coxa",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": "leg_l1.hip_servo",
+     "on": "leg_l1.coxa",
+     "from": [
+      0.743,
+      -0.669,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_l1.knee_servo"
+     ],
+     "on": "leg_l1.tibia",
+     "from": [
+      0.743,
+      -0.669,
+      0
+     ]
+    },
+    {
+     "add": "leg_l1.foot",
+     "on": "leg_l1.tibia",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": [
+      "leg_l1.hip_horn",
+      "leg_l1.knee_horn"
+     ],
+     "on": "leg_l1.femur",
+     "from": [
+      -0.743,
+      0.669,
+      0
+     ]
+    },
+    {
+     "add": "leg_l1.femur",
+     "on": "leg_l1.hip_servo",
+     "from": [
+      0.743,
+      -0.669,
+      0
+     ]
+    },
+    {
+     "add": "leg_l1.tibia",
+     "on": "leg_l1.femur",
+     "from": [
+      -0.743,
+      0.669,
+      0
+     ]
+    },
+    {
+     "add": "leg_l1.plate",
+     "on": "leg_l1.femur",
+     "from": [
+      -0.743,
+      0.669,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_l1.hip_pivot",
+      "leg_l1.knee_pivot",
+      "leg_l1.plate_screw_a",
+      "leg_l1.plate_screw_b"
+     ],
+     "on": "leg_l1.plate",
+     "from": [
+      -0.743,
+      0.669,
+      0
+     ],
+     "by": "screw"
+    },
+    {
+     "add": "leg_l2.bearing",
+     "on": "leg_l2.coxa",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": "leg_l2.hip_servo",
+     "on": "leg_l2.coxa",
+     "from": [
+      0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_l2.knee_servo"
+     ],
+     "on": "leg_l2.tibia",
+     "from": [
+      0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_l2.foot",
+     "on": "leg_l2.tibia",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": [
+      "leg_l2.hip_horn",
+      "leg_l2.knee_horn"
+     ],
+     "on": "leg_l2.femur",
+     "from": [
+      -0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_l2.femur",
+     "on": "leg_l2.hip_servo",
+     "from": [
+      0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_l2.tibia",
+     "on": "leg_l2.femur",
+     "from": [
+      -0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_l2.plate",
+     "on": "leg_l2.femur",
+     "from": [
+      -0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_l2.hip_pivot",
+      "leg_l2.knee_pivot",
+      "leg_l2.plate_screw_a",
+      "leg_l2.plate_screw_b"
+     ],
+     "on": "leg_l2.plate",
+     "from": [
+      -0.242,
+      0.97,
+      0
+     ],
+     "by": "screw"
+    },
+    {
+     "add": "leg_l3.bearing",
+     "on": "leg_l3.coxa",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": "leg_l3.hip_servo",
+     "on": "leg_l3.coxa",
+     "from": [
+      -0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_l3.knee_servo"
+     ],
+     "on": "leg_l3.tibia",
+     "from": [
+      -0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_l3.foot",
+     "on": "leg_l3.tibia",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": [
+      "leg_l3.hip_horn",
+      "leg_l3.knee_horn"
+     ],
+     "on": "leg_l3.femur",
+     "from": [
+      0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_l3.femur",
+     "on": "leg_l3.hip_servo",
+     "from": [
+      -0.242,
+      -0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_l3.tibia",
+     "on": "leg_l3.femur",
+     "from": [
+      0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": "leg_l3.plate",
+     "on": "leg_l3.femur",
+     "from": [
+      0.242,
+      0.97,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_l3.hip_pivot",
+      "leg_l3.knee_pivot",
+      "leg_l3.plate_screw_a",
+      "leg_l3.plate_screw_b"
+     ],
+     "on": "leg_l3.plate",
+     "from": [
+      0.242,
+      0.97,
+      0
+     ],
+     "by": "screw"
+    },
+    {
+     "add": "leg_l4.bearing",
+     "on": "leg_l4.coxa",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": "leg_l4.hip_servo",
+     "on": "leg_l4.coxa",
+     "from": [
+      -0.719,
+      -0.695,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_l4.knee_servo"
+     ],
+     "on": "leg_l4.tibia",
+     "from": [
+      -0.719,
+      -0.695,
+      0
+     ]
+    },
+    {
+     "add": "leg_l4.foot",
+     "on": "leg_l4.tibia",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": [
+      "leg_l4.hip_horn",
+      "leg_l4.knee_horn"
+     ],
+     "on": "leg_l4.femur",
+     "from": [
+      0.719,
+      0.695,
+      0
+     ]
+    },
+    {
+     "add": "leg_l4.femur",
+     "on": "leg_l4.hip_servo",
+     "from": [
+      -0.719,
+      -0.695,
+      0
+     ]
+    },
+    {
+     "add": "leg_l4.tibia",
+     "on": "leg_l4.femur",
+     "from": [
+      0.719,
+      0.695,
+      0
+     ]
+    },
+    {
+     "add": "leg_l4.plate",
+     "on": "leg_l4.femur",
+     "from": [
+      0.719,
+      0.695,
+      0
+     ]
+    },
+    {
+     "add": [
+      "leg_l4.hip_pivot",
+      "leg_l4.knee_pivot",
+      "leg_l4.plate_screw_a",
+      "leg_l4.plate_screw_b"
+     ],
+     "on": "leg_l4.plate",
+     "from": [
+      0.719,
+      0.695,
+      0
+     ],
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "放螺母,装 8 个转向舵机",
+   "note": "每个舵机仓底先放 1 个 M3 普通螺母,点一点胶固定,别弄进螺纹。\n舵机线走出线槽,从朝里的窗口出来。\n每个舵机 2 颗 M2×8 自攻螺丝,在远离输出轴的一端。",
+   "moves": [
+    {
+     "add": [
+      "yaw_r1_servo",
+      "yaw_r2_servo",
+      "yaw_r3_servo",
+      "yaw_r4_servo",
+      "yaw_l1_servo",
+      "yaw_l2_servo",
+      "yaw_l3_servo",
+      "yaw_l4_servo"
+     ],
+     "on": "chassis",
+     "from": "+z",
+     "up": "+z"
+    }
+   ]
+  },
+  {
+   "title": "装 8 个转向舵盘",
+   "note": "舵机全部先回中(1500 µs)。\n单臂舵盘朝外,对准腿的方向,差半齿以内没关系,记下来由程序修正。\n拧紧中心螺丝。",
+   "moves": [
+    {
+     "add": "leg_r1.yaw_horn",
+     "on": "yaw_r1_servo",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "leg_r2.yaw_horn",
+     "on": "yaw_r2_servo",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "leg_r3.yaw_horn",
+     "on": "yaw_r3_servo",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "leg_r4.yaw_horn",
+     "on": "yaw_r4_servo",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "leg_l1.yaw_horn",
+     "on": "yaw_l1_servo",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "leg_l2.yaw_horn",
+     "on": "yaw_l2_servo",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "leg_l3.yaw_horn",
+     "on": "yaw_l3_servo",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "leg_l4.yaw_horn",
+     "on": "yaw_l4_servo",
+     "from": "+z",
+     "by": "press"
+    }
+   ]
+  },
+  {
+   "title": "装树莓派和总线转接板",
+   "note": "先在电脑上写好 microSD 卡的系统,设好无线网和远程登录(SSH)。\n给树莓派装好散热器和 microSD 卡。\n树莓派 4 颗、转接板 4 颗 M2.5×6 螺丝。\n转接板跳线帽放 B 位。",
+   "moves": [
+    {
+     "add": "computer",
+     "on": "chassis",
+     "from": "+z"
+    },
+    {
+     "add": "bus_adapter",
+     "on": "chassis",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "装 5 V 稳压和保险丝座",
+   "note": "稳压模块先拨到 5.0 V,滑动开关固定在 ON。\n用 1 根 4.8 mm 扎带扎紧,剪掉尾巴。\n保险丝座现在就插上 15 A,用 10 × 15 mm 的 1 mm 泡棉胶贴住,不要用扎带。\n它到 XT60 插头的线留 8 cm 以上:以后换保险丝,拆下电池,从电池仓开口把它拉出来。",
+   "moves": [
+    {
+     "add": "power_pi",
+     "on": "chassis",
+     "from": "+z"
+    },
+    {
+     "add": "power_tie",
+     "on": "power_pi",
+     "from": "+z"
+    },
+    {
+     "add": "fuse",
+     "on": "chassis",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "装 6 个桌边传感器",
+   "note": "支架各 2 颗 M2×6 自攻螺丝。\n传感器用泡棉胶贴在斜面上,镜头朝外朝下。\n线从旁边的孔穿进去。\n每根信号线并一个 10 kΩ 电阻到 3.3 V,焊在靠树莓派插头的一头:线断了会读成“没有桌面”。",
+   "moves": [
+    {
+     "add": [
+      "mount_fr",
+      "mount_fl"
+     ],
+     "on": "chassis",
+     "from": "-y",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "mount_br",
+      "mount_bl"
+     ],
+     "on": "chassis",
+     "from": "+y"
+    },
+    {
+     "add": "mount_r",
+     "on": "chassis",
+     "from": "+x"
+    },
+    {
+     "add": "mount_l",
+     "on": "chassis",
+     "from": "-x"
+    },
+    {
+     "add": "edge_fr",
+     "on": "mount_fr",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "edge_fl",
+     "on": "mount_fl",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "edge_br",
+     "on": "mount_br",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "edge_bl",
+     "on": "mount_bl",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "edge_r",
+     "on": "mount_r",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "edge_l",
+     "on": "mount_l",
+     "from": "-z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "装尾部开关",
+   "note": "开关从外面压入,拧紧背后的螺圈。\n两根 14 AWG 线焊好或压好端子,套热缩管。\n面板用 2 颗 M3×8 沉头螺丝固定,线从腹部上口引出来。",
+   "moves": [
+    {
+     "add": "power_switch",
+     "on": "tail_panel",
+     "from": [
+      0,
+      0.9903,
+      0.1392
+     ]
+    },
+    {
+     "add": "tail_panel",
+     "on": "belly_low",
+     "from": [
+      0,
+      0.9903,
+      0.1392
+     ]
+    },
+    {
+     "add": [
+      "tail_screw_a",
+      "tail_screw_b"
+     ],
+     "on": "tail_panel",
+     "from": [
+      0,
+      0.9903,
+      0.1392
+     ],
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "把两个 6 V 稳压扎在托盘下面",
+   "note": "先拨到 6.0 V,滑动开关固定在 ON。\n贴上“右”“左”。\n每个用 2 根 4.8 mm 扎带。\n四组线都引到托盘上面,装进腹部后就够不到了。",
+   "moves": [
+    {
+     "add": [
+      "power_r",
+      "power_l"
+     ],
+     "on": "tray",
+     "from": "-z",
+     "up": "-z"
+    },
+    {
+     "add": [
+      "tie_r1",
+      "tie_r2"
+     ],
+     "on": "power_r",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "tie_l1",
+      "tie_l2"
+     ],
+     "on": "power_l",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "装保险丝板和舵机驱动板",
+   "note": "两块板各 4 颗 M2×6 自攻螺丝。\n电平转换板用泡棉胶贴在驱动板旁边。\n驱动板的 V+ 端子一直空着。",
+   "moves": [
+    {
+     "add": "fuse_board",
+     "on": "tray",
+     "from": "+z",
+     "up": "+z"
+    },
+    {
+     "add": "driver",
+     "on": "tray",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "先在桌上接好托盘上的线",
+   "note": "两个 6 V 稳压的输出接保险丝板:右接右列,左接左列。\n接上 10 根四肢正极、2 根 14 AWG 负极回线、驱动板的 16 根信号线和电平转换板的线,都留够到胸部的长度。\n万用表蜂鸣档:每路输出到本列 6V 进,响;右列到左列,不响;每列 6V 进到 GND,不响。\n驱动板的 V+ 到两路 6 V,都不响。\n装进腹部后就够不到了,有一项不对先修好。",
+   "show": [
+    "tray",
+    "driver",
+    "fuse_board",
+    "power_r",
+    "power_l",
+    "tie_r1",
+    "tie_r2",
+    "tie_l1",
+    "tie_l2"
+   ],
+   "wires": [
+    {
+     "color": [
+      "orange",
+      "black"
+     ],
+     "d": "2.5 mm",
+     "ends": [
+      "attached",
+      "screw"
+     ],
+     "from": "power_r",
+     "to": "fuse_board"
+    },
+    {
+     "color": [
+      "orange",
+      "black"
+     ],
+     "d": "2.5 mm",
+     "ends": [
+      "attached",
+      "screw"
+     ],
+     "from": "power_l",
+     "to": "fuse_board"
+    }
+   ]
+  },
+  {
+   "title": "把托盘装进腹部下半",
+   "note": "4 根 M3×25+6 尼龙柱穿过托盘,拧进腹部立柱。\n用手拧紧就行,太紧会拧断。\n四肢的线朝细腰理好。两个 6 V 稳压的输入线和 5 V 支路从托盘边上引到最上面。",
+   "moves": [
+    {
+     "add": "tray",
+     "on": "belly_low",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "standoff_1",
+      "standoff_2",
+      "standoff_3",
+      "standoff_4"
+     ],
+     "on": "tray",
+     "from": "+z",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "盖上断电保护板",
+   "note": "先装板,再装上面的模块:有两颗螺丝会被模块挡住。\n4 颗 M3×8 沉头螺丝拧进尼龙柱。\n输入线从板子两侧和前面绕上来,不要压在板子下面。",
+   "moves": [
+    {
+     "add": "power_deck",
+     "on": "standoff_1",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "装断电保护板上的三个模块",
+   "note": "低压切断:4 颗 M3×6。\n继电器:4 颗 M3×6,确认印着 SLA-05VDC(30 A)。\n接收器:用泡棉胶贴在高台顶上,离两个 6 V 稳压 50 mm 以上。\n天线也不要靠近稳压和粗电源线。",
+   "moves": [
+    {
+     "add": "cutoff",
+     "on": "power_deck",
+     "from": "+z"
+    },
+    {
+     "add": "stop_relay",
+     "on": "power_deck",
+     "from": "+z"
+    },
+    {
+     "add": "stop_receiver",
+     "on": "power_deck",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "接好断电保护板上的线",
+   "note": "按接线图接 P1(3 孔)、P2 和 G(5 孔)。\n先接所有负极,再接正极。\n急停检测的 3 个电阻紧挨 P2 焊好:1.8 kΩ 和 1 kΩ 分压,再串 1 kΩ 到检测线。\n去胸部的 5 V 稳压正极线,先不插进 P1,线头缠绝缘胶带。",
+   "show": [
+    "cutoff",
+    "stop_relay",
+    "stop_receiver",
+    "power_deck",
+    "power_r",
+    "power_l"
+   ],
+   "wires": [
+    {
+     "color": [
+      "red"
+     ],
+     "d": "3.5 mm",
+     "ends": [
+      "attached",
+      "screw"
+     ],
+     "from": "power_switch",
+     "to": "cutoff"
+    },
+    {
+     "color": [
+      "red"
+     ],
+     "d": "3.5 mm",
+     "ends": [
+      "screw",
+      "screw"
+     ],
+     "from": "cutoff",
+     "to": [
+      "stop_relay",
+      "-4 mm",
+      "17.6 mm",
+      "10.6 mm"
+     ]
+    },
+    {
+     "color": [
+      "red",
+      "black"
+     ],
+     "d": "3.5 mm",
+     "ends": [
+      "screw",
+      "attached"
+     ],
+     "from": [
+      "stop_relay",
+      "4 mm",
+      "17.6 mm",
+      "10.6 mm"
+     ],
+     "to": "power_r",
+     "via": [
+      [
+       "56 mm",
+       "214 mm",
+       "118 mm"
+      ],
+      [
+       "57 mm",
+       "217 mm",
+       "97 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "red",
+      "black"
+     ],
+     "d": "3.5 mm",
+     "ends": [
+      "screw",
+      "attached"
+     ],
+     "from": [
+      "stop_relay",
+      "4 mm",
+      "17.6 mm",
+      "10.6 mm"
+     ],
+     "to": "power_l"
+    },
+    {
+     "color": [
+      "purple"
+     ],
+     "d": "1.3 mm",
+     "ends": [
+      "screw",
+      "screw"
+     ],
+     "from": "stop_receiver",
+     "to": [
+      "stop_relay",
+      0,
+      "-16.4 mm",
+      "10.6 mm"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "把细腰装到腹部",
+   "note": "2 颗 M3×12 圆头螺丝,从细腰下面往上拧进腹部。",
+   "moves": [
+    {
+     "add": "belly_low",
+     "on": "waist",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "把线一根一根穿过细腰",
+   "note": "插头太大,先穿线,后装插头。\n顺序:4 根 14 AWG,2 根 18 AWG,10 根 20 AWG,2 根 22 AWG,最后是 20 根 26 AWG。\n每根两头贴同样的编号。",
+   "show": [
+    "waist",
+    "belly_low"
+   ]
+  },
+  {
+   "title": "把细腰装到胸部",
+   "note": "4 颗 M3×6 圆头螺丝。\n弯管挡住直的螺丝刀:用 2 mm L 形内六角扳手,短边(约 16 mm)插进螺丝,长边朝外转。\n底盘壁薄,拧到贴紧就停。\n线不要夹在两个零件之间。",
+   "moves": [
+    {
+     "add": "waist",
+     "on": "chassis",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "接好胸部的线",
+   "note": "按接线图接保险丝座、5 V 稳压、树莓派、转接板和四肢接头。\n焊 10 个 XT30 的孔芯一半,红对 +,黑对 −。\n每侧 5 根负极先并在一起,量到 G:不响。再焊上这一侧的 14 AWG 回线,量到 G:响。\n转接板 DATA 分出 10 个小插头,每条四肢一个;GND 针空着。\n5 V 去腹部的线串一个 RUEF090,先不插进 P3,线头缠绝缘胶带。\n树莓派的 2 根 5 V 线也先不插进 P3,线头缠好:不然插头通电时会带电悬着。\nUSB 和 37 号针先不插。",
+   "show": [
+    "chassis",
+    "computer",
+    "bus_adapter",
+    "power_pi",
+    "fuse"
+   ],
+   "wires": [
+    {
+     "color": [
+      "red"
+     ],
+     "d": "3.5 mm",
+     "ends": [
+      "attached",
+      "attached"
+     ],
+     "from": "fuse",
+     "to": "power_switch"
+    },
+    {
+     "color": [
+      "red",
+      "black"
+     ],
+     "d": "2.3 mm",
+     "ends": [
+      "screw",
+      "attached"
+     ],
+     "from": "cutoff",
+     "to": "power_pi"
+    },
+    {
+     "color": [
+      "blue",
+      "blue"
+     ],
+     "d": "1.3 mm",
+     "ends": [
+      "plug",
+      "plug"
+     ],
+     "from": "computer",
+     "to": "driver"
+    },
+    {
+     "color": [
+      "green"
+     ],
+     "d": "3.5 mm",
+     "ends": [
+      "plug",
+      "plug"
+     ],
+     "from": "computer",
+     "to": "bus_adapter"
+    },
+    {
+     "color": [
+      "purple"
+     ],
+     "d": "1.3 mm",
+     "ends": [
+      "attached",
+      "plug"
+     ],
+     "from": "stop_relay",
+     "to": "computer"
+    }
+   ]
+  },
+  {
+   "title": "测试 1:没有电池,先量通断",
+   "note": "15 A 保险丝要插着。万用表打到蜂鸣档。\n电池插头 + 到低压切断 VIN+:主开关开时响,关时不响。\n主开关开着,下面几处都不能响:电池插头正负极之间,P1 到 P2,P1、P2 各到 G,P3 到 P4,右侧到左侧的 XT30 正极,每个 XT30 的正负极之间。\n每个 XT30 的负极到 G:都要响,扯一扯线也不断。\n有一项不对,就不要通电。",
+   "show": [
+    "fuse",
+    "power_switch",
+    "cutoff",
+    "power_pi"
+   ]
+  },
+  {
+   "title": "第一次通电:设低压切断,量 5 V",
+   "note": "用 8.0 V、限流 1 A 的电源;没有就用外面防火袋里的电池,接带 3 A 保险丝的 XT60 延长线。\n先只设低压切断:放电模式,dn 6.8 V,UP 7.4 V,退出设置。\n断电,把 5 V 稳压的正极线插进 P1。再通电,P3 到 P4 量到 4.9 到 5.2 V。\n断电,把 5 V 支路插进 P3。再通电,腹部 5V 处要在 4.75 V 以上。\n每次动线之前:关主开关,拔下电源,等 10 秒。拔下的线头先缠好绝缘胶带,再通电。",
+   "show": [
+    "cutoff",
+    "power_pi",
+    "power_switch"
+   ]
+  },
+  {
+   "title": "给遥控配对",
+   "note": "接收器有 5 V 才能配对。\n学习键按 8 次,清掉旧码。\n再按 1 次,灯灭后按一下遥控 A:点动模式。\n按住 A,继电器响一声吸合;松开,再响一声断开。",
+   "show": [
+    "stop_relay",
+    "stop_receiver"
+   ]
+  },
+  {
+   "title": "测试 2:空载量 6 V",
+   "note": "四肢都不接,树莓派也不接。\n按住 A,在 XT30 上量:右侧、左侧各要 5.8 到 6.3 V,极性也要对。\n超过 6.6 V 就停,不能接舵机。",
+   "show": [
+    "power_r",
+    "power_l",
+    "fuse_board"
+   ]
+  },
+  {
+   "title": "测试 3:低压切断和急停",
+   "note": "低压切断:6.8 V 断,7.4 V 通。dn 不能高过 UP,要试断开就先调高 UP;试完两个都改回来,再查一遍。\n不按 A,6 V 必须是 0 V;按住才有,松开就没有。重复 10 次。\n按住 A 走远,信号一断,6 V 也要断。\n分别拔下接收器和继电器的 5 V 线,线头缠好胶带再通电:按住 A 也必须是 0 V。\n急停检测线:按住时 2.3 到 3.1 V,松开后低于 0.5 V。",
+   "show": [
+    "cutoff",
+    "stop_relay",
+    "stop_receiver"
+   ]
+  },
+  {
+   "title": "急停以后怎么再通电",
+   "note": "装好四肢以后,松开 A,机器人就瘫软、塌下来,手里的东西会掉。\n再通电前:先关主开关,等 10 秒,手和东西都离开。\n然后开主开关,最后按住 A。\n每次插拔接头、伸手进去之前,也先松开 A、关主开关、等 10 秒。",
+   "show": [
+    "power_switch",
+    "stop_receiver"
+   ]
+  },
+  {
+   "title": "接上树莓派,试桌边传感器",
+   "note": "断电。转接板 GND 针到 G:不响。\n树莓派的 2 根 5 V 线插进 P3。插上 5 V 和 GND 插头、USB 线、I²C、传感器插头,最后插 37 号针。再量:响。\n树莓派开机电流大:限流电源调到 3 A。\n开机后,2 号和 6 号针之间要在 4.8 V 以上。\n每次开机先设成输入:sudo pinctrl set 17,22-25,27 ip pn,再 sudo pinctrl set 26 ip pd。\n运行 pinctrl get 17,22-25,27:下面有桌面是 lo,没有是 hi。显示 -- 是输入没打开,重新设一次。断电拔下 6 根信号线再开机,都要是 hi。\n运行 pinctrl get 26:按住 A 是 hi,松开是 lo。\n断电,拔下电源。摄像头排线先插在树莓派上,从前面的孔伸出来。",
+   "show": [
+    "chassis",
+    "computer",
+    "bus_adapter"
+   ]
+  },
+  {
+   "title": "给上臂装两个圆舵盘",
+   "note": "每个 4 颗 M2×8 机牙螺丝,从外侧拧。",
+   "moves": [
+    {
+     "add": [
+      "arm_r.shoulder_horn",
+      "arm_r.elbow_horn"
+     ],
+     "on": "arm_r.upper",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "arm_l.shoulder_horn",
+      "arm_l.elbow_horn"
+     ],
+     "on": "arm_l.upper",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "装肘部和手腕舵机",
+   "note": "每个 2 颗 M2×8 自攻螺丝。\n线从前臂下面的窗口出来。",
+   "moves": [
+    {
+     "add": "arm_r.elbow_servo",
+     "on": "arm_r.fore",
+     "from": "+x"
+    },
+    {
+     "add": "arm_l.elbow_servo",
+     "on": "arm_l.fore",
+     "from": "-x"
+    },
+    {
+     "add": "arm_r.wrist_servo",
+     "on": "arm_r.fore",
+     "from": "-y"
+    },
+    {
+     "add": "arm_l.wrist_servo",
+     "on": "arm_l.fore",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "装手掌",
+   "note": "圆舵盘贴在手掌底面,4 颗 M2×5 机牙螺丝从手掌里面拧。\n手腕回中,手掌套上花键。\n长螺丝刀从掌心的大孔伸进去,拧紧中心螺丝。",
+   "moves": [
+    {
+     "add": "arm_r.wrist_horn",
+     "on": "arm_r.hand",
+     "from": "+y"
+    },
+    {
+     "add": "arm_l.wrist_horn",
+     "on": "arm_l.hand",
+     "from": "+y"
+    },
+    {
+     "add": "arm_r.hand",
+     "on": "arm_r.wrist_servo",
+     "from": "-y"
+    },
+    {
+     "add": "arm_l.hand",
+     "on": "arm_l.wrist_servo",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "装抓取舵机",
+   "note": "舵机回中,圆舵盘先压到花键上。\n一起从侧面滑进手掌,露在外面的一端拧 2 颗 M2×8 自攻螺丝。\n再从掌心把 4 颗 M2×6 无头螺丝拧进舵盘,各露出约 4 mm。",
+   "moves": [
+    {
+     "add": "arm_r.grip_horn",
+     "on": "arm_r.grip_servo",
+     "from": "-y"
+    },
+    {
+     "add": "arm_l.grip_horn",
+     "on": "arm_l.grip_servo",
+     "from": "-y"
+    },
+    {
+     "add": "arm_r.grip_servo",
+     "on": "arm_r.hand",
+     "from": "+x"
+    },
+    {
+     "add": "arm_l.grip_servo",
+     "on": "arm_l.hand",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "装中心齿轮",
+   "note": "齿轮套在 4 个螺丝尖上。\n中间用 1 颗 M2.3×8 螺丝压紧,先和舵机原配螺丝比对螺纹。",
+   "moves": [
+    {
+     "add": "arm_r.sun",
+     "on": "arm_r.hand",
+     "from": "-y"
+    },
+    {
+     "add": "arm_l.sun",
+     "on": "arm_l.hand",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "装三根爪和软套",
+   "note": "三根爪同时对好齿,合拢时爪尖碰在一起。\n每根 1 颗 M3×12 沉头螺丝,拧到不晃,再退约八分之一圈。\n软套用柔性胶粘。",
+   "moves": [
+    {
+     "add": [
+      "arm_r.claw_1",
+      "arm_r.claw_2",
+      "arm_r.claw_3"
+     ],
+     "on": "arm_r.hand",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "arm_r.claw_pin_1",
+      "arm_r.claw_pin_2",
+      "arm_r.claw_pin_3"
+     ],
+     "on": "arm_r.hand",
+     "from": "-y",
+     "by": "screw"
+    },
+    {
+     "add": "arm_r.claw_cap_1",
+     "on": "arm_r.claw_1",
+     "from": "-y",
+     "glue": true
+    },
+    {
+     "add": "arm_r.claw_cap_2",
+     "on": "arm_r.claw_2",
+     "from": "-y",
+     "glue": true
+    },
+    {
+     "add": "arm_r.claw_cap_3",
+     "on": "arm_r.claw_3",
+     "from": "-y",
+     "glue": true
+    },
+    {
+     "add": [
+      "arm_l.claw_1",
+      "arm_l.claw_2",
+      "arm_l.claw_3"
+     ],
+     "on": "arm_l.hand",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "arm_l.claw_pin_1",
+      "arm_l.claw_pin_2",
+      "arm_l.claw_pin_3"
+     ],
+     "on": "arm_l.hand",
+     "from": "-y",
+     "by": "screw"
+    },
+    {
+     "add": "arm_l.claw_cap_1",
+     "on": "arm_l.claw_1",
+     "from": "-y",
+     "glue": true
+    },
+    {
+     "add": "arm_l.claw_cap_2",
+     "on": "arm_l.claw_2",
+     "from": "-y",
+     "glue": true
+    },
+    {
+     "add": "arm_l.claw_cap_3",
+     "on": "arm_l.claw_3",
+     "from": "-y",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "把前臂装到上臂",
+   "note": "肘部舵机回中,前臂和上臂成 90 度时套上。\n穿过大孔拧紧中心螺丝。",
+   "moves": [
+    {
+     "add": "arm_r.fore",
+     "on": "arm_r.elbow_horn",
+     "from": "-x"
+    },
+    {
+     "add": "arm_l.fore",
+     "on": "arm_l.elbow_horn",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "给转台装圆舵盘",
+   "note": "从舵盘背面拧 4 颗 M2×8 机牙螺丝,拧进转台。\n螺丝头高度不超过 1.6 mm。",
+   "moves": [
+    {
+     "add": "arm_r.turn_horn",
+     "on": "arm_r.turret",
+     "from": "-z"
+    },
+    {
+     "add": "arm_l.turn_horn",
+     "on": "arm_l.turret",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "装转台舵机,把手臂底板装到胸部",
+   "note": "舵机从上面放进底板,线从下面出来。每个 2 颗 M2×8 自攻螺丝。\n底板用 4 颗 M3×12 圆头螺丝装到胸部,前面两颗在深孔里。\n现在就要拧紧:压入大轴承以后,前面两颗就够不到了。\n每侧 5 个 XT30 和小插头,从底板外侧的长槽伸上来。",
+   "moves": [
+    {
+     "add": [
+      "turn_servo_r",
+      "turn_servo_l"
+     ],
+     "on": "arm_deck",
+     "from": "+z"
+    },
+    {
+     "add": "arm_deck",
+     "on": "chassis",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "压入大轴承,装上转台",
+   "note": "胸部平放在桌上。压入 6806 轴承,压外圈,不要压内圈。\n手臂的三芯线穿过转台和底板的孔,留 60 mm 松圈。\n转台舵机回中,盖子侧朝外,压到底。\n长螺丝刀从圆顶的孔伸进去,拧紧中心螺丝。",
+   "moves": [
+    {
+     "add": [
+      "turn_bearing_r",
+      "turn_bearing_l"
+     ],
+     "on": "arm_deck",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "arm_r.turret",
+     "on": "turn_bearing_r",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "arm_l.turret",
+     "on": "turn_bearing_l",
+     "from": "+z",
+     "by": "press"
+    }
+   ]
+  },
+  {
+   "title": "装肩部舵机",
+   "note": "一定在转台中心螺丝拧紧之后装。\n每个 2 颗 M2×8 自攻螺丝。\n线和手臂的三芯线在出线槽里接好。",
+   "moves": [
+    {
+     "add": "arm_r.shoulder_servo",
+     "on": "arm_r.turret",
+     "from": "+x"
+    },
+    {
+     "add": "arm_l.shoulder_servo",
+     "on": "arm_l.turret",
+     "from": "-x"
+    }
+   ]
+  },
+  {
+   "title": "把上臂装到肩部",
+   "note": "肩部舵机回中,上臂抬到约 55 度时套上。\n穿过大孔拧紧中心螺丝。\n再把手臂折平。\n三芯线和转台舵机的线从侧面长槽拉出来,红、黑各并成一根,焊 XT30 的针芯一半。先不要插。",
+   "moves": [
+    {
+     "add": "arm_r.upper",
+     "on": "arm_r.shoulder_servo",
+     "from": "+z",
+     "slide": [
+      "5 mm",
+      0,
+      0
+     ]
+    },
+    {
+     "add": "arm_l.upper",
+     "on": "arm_l.shoulder_servo",
+     "from": "+z",
+     "slide": [
+      "-5 mm",
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "把 8 条腿滑到舵盘上",
+   "note": "从外面水平推进去,舵盘进到支架上臂的槽里。\n每条腿 2 颗 M2×5 自攻螺丝,从上往下拧进舵盘。\n线进胸部后,从侧面的长槽拉出来,红线、黑线各并成一根,焊 XT30 的针芯一半。\nXT30 和信号插头都先不要插。",
+   "moves": [
+    {
+     "add": "leg_r1.coxa",
+     "on": "chassis",
+     "from": [
+      0.669,
+      -0.743,
+      0
+     ]
+    },
+    {
+     "add": "leg_r2.coxa",
+     "on": "chassis",
+     "from": [
+      0.97,
+      -0.242,
+      0
+     ]
+    },
+    {
+     "add": "leg_r3.coxa",
+     "on": "chassis",
+     "from": [
+      0.97,
+      0.242,
+      0
+     ]
+    },
+    {
+     "add": "leg_r4.coxa",
+     "on": "chassis",
+     "from": [
+      0.695,
+      0.719,
+      0
+     ]
+    },
+    {
+     "add": "leg_l1.coxa",
+     "on": "chassis",
+     "from": [
+      -0.669,
+      -0.743,
+      0
+     ]
+    },
+    {
+     "add": "leg_l2.coxa",
+     "on": "chassis",
+     "from": [
+      -0.97,
+      -0.242,
+      0
+     ]
+    },
+    {
+     "add": "leg_l3.coxa",
+     "on": "chassis",
+     "from": [
+      -0.97,
+      0.242,
+      0
+     ]
+    },
+    {
+     "add": "leg_l4.coxa",
+     "on": "chassis",
+     "from": [
+      -0.695,
+      0.719,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "拧 8 个下轴",
+   "note": "轴承和底盘之间放 3 个 M3 垫圈,螺丝头下放 1 个。\nM3×10 圆头螺丝从下面拧进螺母,点一滴中强度螺纹胶。\n螺丝不能顶到舵机。\n翻面时用软垫托住胸部两侧,不要压在折平的手臂上。",
+   "moves": [
+    {
+     "add": [
+      "pivot_r1_screw",
+      "pivot_r2_screw",
+      "pivot_r3_screw",
+      "pivot_r4_screw",
+      "pivot_l1_screw",
+      "pivot_l2_screw",
+      "pivot_l3_screw",
+      "pivot_l4_screw"
+     ],
+     "on": "chassis",
+     "from": "-z",
+     "by": "screw",
+     "up": "-z"
+    }
+   ]
+  },
+  {
+   "title": "装脖子",
+   "note": "4 颗 M3×6 圆头螺丝,拧到贴紧就停。\n2 mm 内六角扳手从脖子前面的 4 个孔伸进去拧,所以要在装头之前。\n摄像头排线卷成筒穿过去,不要折。",
+   "moves": [
+    {
+     "add": "neck",
+     "on": "chassis",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "装眼睛、摄像头和头",
+   "note": "眼睛从里面推入,用 2 滴胶。\n摄像头 4 颗 M2×6 自攻螺丝。\n接好排线,头和脖子用热熔胶点 4 处,以后还能撬开。",
+   "moves": [
+    {
+     "add": "eyes",
+     "on": "head",
+     "from": "+y"
+    },
+    {
+     "add": "camera",
+     "on": "head",
+     "from": "+y"
+    },
+    {
+     "add": "head",
+     "on": "neck",
+     "from": "-y",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "先看有没有控制程序",
+   "note": "测试 4 和 5 要用控制程序让舵机动,这个程序现在还没有写。\n没有程序就到此为止,跳过后面 4 步,不要给四肢通电。\n电池不装;四肢的 XT30 和信号插头都不插,针芯套上绝缘。\n装上空的底盖,盖上腹部上盖和背甲,主开关关着。\n以后有了程序,先拆下背甲、上盖和底盖,再从下一步接着做。",
+   "show": [
+    "chassis",
+    "computer"
+   ]
+  },
+  {
+   "title": "把机器人架到木块上",
+   "note": "电池不在机器人里,底盖不装,盖子也不盖。\n两块木块至少 12 cm 高:前块垫底盘最前面,后块不宽过 35 mm,垫细腰根部。\n8 只脚都碰不到桌面,再把机器人绑在木块上。\n带 3 A 保险丝的延长线从两块木块中间接上来。\n用手慢慢抬起两只手臂,就能从背上够到 XT30。",
+   "show": [
+    "chassis",
+    "waist"
+   ]
+  },
+  {
+   "title": "测试 4:先动一个舵机,再动一条腿",
+   "note": "电池还在外面的防火袋里,机器人在木块上。\n断电,先量右腿 1 的 XT30 针芯:+ 到 − 不响,红线在 +。再插 XT30、2 根 PWM 和总线小插头。\n一插 XT30,这条腿的 3 个舵机都有电:手离开整条腿,程序先只让抬腿舵机动。\n都对了,再让另外两个动。按住 A 才会动,不对劲就松手。\n断电后摸线、保险丝和舵机,发烫就停:MG92B 卡住时,保险丝不一定会断。",
+   "show": [
+    "leg_r1"
+   ]
+  },
+  {
+   "title": "装电池和底盖",
+   "note": "断电,拔下延长线,从木块上取下,翻过来,软垫托住胸部两侧,不要压着手臂。\n泡棉贴在底盖里面,底盖的两条护筋朝下。\n机器人里的保险丝是 15 A。主开关关着,再插 XT60。\n电池推到位,线不要压在电池下面。\n2 颗 M3×10 手拧螺丝都拧紧。",
+   "moves": [
+    {
+     "add": "battery_pad",
+     "on": "hatch",
+     "from": "+z",
+     "up": "-z",
+     "glue": true
+    },
+    {
+     "add": "battery",
+     "on": "chassis",
+     "from": "-z"
+    },
+    {
+     "add": "hatch",
+     "on": "chassis",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "hatch_screw_a",
+      "hatch_screw_b"
+     ],
+     "on": "hatch",
+     "from": "-z",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "测试 5:架空测整机,再放到地面",
+   "note": "重新架到木块上绑好。电池底盖要悬空,不能受力。\n腿:断电,一条一条插上,每条都重做测试 4。\n手臂一次一只:先抬肩到 78 度,再开肘 90 度,然后转底座,最后才是手腕和爪。折回去,再试另一只。\n腿在动时,再试一次急停的距离。\n底盖螺丝拧紧了,才放到地面。",
+   "show": [
+    "chassis",
+    "hatch",
+    "waist"
+   ]
+  },
+  {
+   "title": "盖上腹部上盖",
+   "note": "断电再盖,线不要碰到继电器。\n两侧共 4 颗 M3×12 圆头螺丝。",
+   "moves": [
+    {
+     "add": "belly_top",
+     "on": "belly_low",
+     "from": [
+      0,
+      -0.1392,
+      0.9903
+     ]
+    }
+   ]
+  },
+  {
+   "title": "盖上背甲",
+   "note": "6 颗 M3×12 圆头螺丝。\n手动把两只手臂抬起再放下,确认不碰。",
+   "moves": [
+    {
+     "add": "cap",
+     "on": "chassis",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "充电和存放",
+   "note": "每次用完都取下电池。取下来再充,用 2S 平衡充电器,电流不超过 2.2 A。\n放进防火袋,在不燃的台面上充,人不离开。\n不用时充放到约 7.6 V,拔下存放。\n鼓包、破皮、进水的电池不再用。",
+   "show": [
+    "battery"
+   ]
+  }
+ ]
+}

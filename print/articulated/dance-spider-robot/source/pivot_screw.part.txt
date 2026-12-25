@@ -1,15 +1,15 @@
 partdown 3
-part "沉头螺丝 M3x12" {
+part "圆头螺丝 M3x10(转向下轴)" {
   material "304 stainless"
   color "#c9ccd2"
   bought
-  designation "ISO 10642 M3 x 12 沉头螺丝,配 M3 防松螺母 ISO 7040"
+  designation "ISO 7380 M3 x 10 圆头内六角螺丝,配 1 个普通 M3 螺母(厚 2.4 mm)和 4 个 M3 小垫圈(外径 6 mm、厚 0.5 mm)"
 
-  // 沉头,朝上
-  sketch half on xz { shape = polygon([[0, 0], [2.9 mm, 0], [2.9 mm, -0.3 mm], [1.45 mm, -1.75 mm], [1.45 mm, -12 mm], [0, -12 mm]]) }
+  // 从下面往上拧:原点在轴承下端面,z 指向螺丝头
+  sketch half on xz { shape = polygon([[0, 2.2 mm], [2 mm, 2.2 mm], [2.85 mm, 1.2 mm], [2.85 mm, 0.5 mm], [3 mm, 0.5 mm], [3 mm, 0], [1.45 mm, 0], [1.45 mm, -4 mm], [3 mm, -4 mm], [3 mm, -5.5 mm], [1.45 mm, -5.5 mm], [1.45 mm, -9.5 mm], [0, -9.5 mm]]) }
   screw = revolve(half, axis: y)
-  // 防松螺母
-  sketch nut_plan on xy(-11.9 mm) { outline = ngon(6, across: 5.5 mm) }
-  nut = extrude(nut_plan, 3.6 mm)
+  // 螺母,放在舵机仓底的六角槽里
+  sketch nut_plan on xy(-9.7 mm) { outline = ngon(6, across: 5.5 mm) }
+  nut = extrude(nut_plan, 2.4 mm)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }
