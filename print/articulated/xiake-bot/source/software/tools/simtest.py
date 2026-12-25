@@ -42,13 +42,16 @@ def idle(c):
     return lambda: c.status.state == "stand" and not c.mix and not c.job
 
 
-def walk(seed, steps=14, push=0, **trouble):
+def walk(seed, steps=14, push=0, film=None, **trouble):
+    """film(c, body) 返回一个函数，每一步调用一次，用来录像。"""
     c, body = start(seed, **trouble)
-    ok = run(c, body, 1.0)
+    shoot = film(c, body) if film else lambda _: None
+    ok = run(c, body, 1.0, each=shoot)
     angle = body.rng.uniform(0, 2 * np.pi)
     when = body.time + 3 + body.rng.uniform(0, 3)
 
-    def each(_):
+    def each(i):
+        shoot(i)
         on = push and when < body.time < when + 0.1
         body.push = push * np.array([np.sin(angle), 0, np.cos(angle)]) * bool(on)
 
@@ -64,7 +67,7 @@ def walk(seed, steps=14, push=0, **trouble):
             e = [(com - feet[k])[[0, 2]] - ref[k] for k in (0, 1) if contact[k]]
             errors.append(np.mean(e, 0))
 
-    ok = ok and run(c, body, 30, idle(c), watch) and run(c, body, 1.5)
+    ok = ok and run(c, body, 30, idle(c), watch) and run(c, body, 1.5, each=shoot)
     rms = np.sqrt((np.clip(errors, -60, 60) ** 2).mean(0))
     x = body.d.body("pelvis").xpos
     load = np.sqrt((np.array(body.load)[:, LEGS] ** 2).mean(0)).max()

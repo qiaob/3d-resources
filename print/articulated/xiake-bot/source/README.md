@@ -23,5 +23,6 @@
 带 `0 1` 的脚本可以分组并行，例如 `0 2` 和 `1 2` 同时跑。
 
 - `shapes.py` 基本形和造型函数，`armp.py` 手臂和舵机座，`body.py` 其余零件，`bot.py` 关节表和舵机位置。
-- `video/` 演示视频的渲染页面。`server.py` 提供网页并接收逐帧图片，最后用 ffmpeg 合成。
+- `video/` 两段视频的渲染页面：`index.html` 是演示，`software.html` 是控制程序实录。`server.py` 提供网页并接收逐帧图片，最后用 ffmpeg 合成。
+- 控制程序实录的动作由 `software/tools/film.py` 录制，用法写在文件开头。`software.html` 要的文件放在 `out/`：`xiake-bot.glb`、`robot.json`（在 `software/data/`）和 `film/` 里的三份录像。
 - `arm/` 只做右臂那一版的脚本，`sim-results/` 是各项检查的原始输出。

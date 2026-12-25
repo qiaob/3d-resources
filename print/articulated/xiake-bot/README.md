@@ -4,7 +4,7 @@
 
 ![小侠客](preview/xiake-bot.jpg)
 
-**[看演示视频](preview/xiake-bot-demo.mp4)**（66 秒，电脑渲染） · **[零件清单](BOM.md)** · **[装配步骤](ASSEMBLY.md)**
+**[看演示视频](preview/xiake-bot-demo.mp4)**（66 秒，电脑渲染） · **[控制程序实录](preview/xiake-bot-software.mp4)**（49 秒，仿真录像：延迟对比、听指令做动作） · **[零件清单](BOM.md)** · **[装配步骤](ASSEMBLY.md)**
 
 **这是还没打印过的设计。** 所有结论都来自电脑计算。仓库里有图纸、清单、步骤，以及机器人的[控制程序和对话程序](source/software/README.md)。程序只在仿真和假硬件上测过。
 
