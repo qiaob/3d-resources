@@ -1,0 +1,17 @@
+partdown 3
+part "边缘传感器支架" {
+  material "PETG"
+  color "#4454ab"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // 原点贴着底盘侧壁,-y 朝外;传感器朝外斜 55 度看桌面,在脚的前面先看到边缘
+  sketch base_plan on xz { outline = rect(32 mm, 14 mm, corner: 2 mm) }
+  base = extrude(base_plan, 2.4 mm)
+  sketch wedge_plan on yz(11 mm) { outline = polygon([[0, -7 mm], [-2.400 mm, -7 mm], [-8.136 mm, 1.192 mm], [-2.4 mm, 6 mm], [0, 6 mm]]) }
+  wedge = extrude(wedge_plan, 22 mm, down: true)
+  screws = hole(base.end, at: [[13.7 mm, 0], [-13.7 mm, 0]], d: 2.2 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor = place(origin: [0, -5.268 mm, -2.904 mm], z: [0, -0.81915, -0.57358], x: [1, 0, 0])
+}

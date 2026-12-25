@@ -1,0 +1,16 @@
+partdown 3
+part "轴承 623ZZ" {
+  material "Chrome steel" (density: 7800 kg/m3)
+  mass 1.6 g
+  color "#c9ccd2"
+  bought
+  designation "623ZZ 深沟球轴承,3 x 10 x 4 mm"
+
+  // 标准 3 x 10 x 4 mm 轴承
+  sketch ring on xy { outline = circle(d: 10 mm) - circle(d: 3 mm) }
+  race = extrude(ring, 4 mm)
+  // 防尘盖凹槽
+  sketch shield on xy(4 mm) { outline = circle(d: 8.4 mm) - circle(d: 5 mm) }
+  shield_top = cut(shield, depth: 0.4 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

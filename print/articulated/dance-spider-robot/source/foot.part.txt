@@ -1,0 +1,15 @@
+partdown 3
+part "防滑脚套" {
+  material "TPU" (density: 1210 kg/m3)
+  color "#f2a01e"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "TPU" (density: 1210 kg/m3)
+
+  // 圆头锥形脚尖,z 指向地面
+  sketch half on xz { shape = path([0, 0], line([4.8 mm, 0]), line([3.2 mm, 8.8 mm]), arc([0, 12 mm], center: [0, 8.8 mm], way: ccw)) }
+  tip = revolve(half, axis: y)
+  // 套在小腿销上的孔
+  socket = hole(tip.bottom, at: [0, 0], d: 3.6 mm, depth: 6.4 mm)
+
+  frame top = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

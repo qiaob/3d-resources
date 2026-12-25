@@ -1,0 +1,26 @@
+{
+  "name": "蜘蛛跳舞机器人 Dance Spider Robot",
+  "summary": "可 3D 打印的八足蜘蛛机器人，34 个舵机，背上藏两只三爪机械臂，头部装摄像头",
+  "platforms": ["FDM 打印"],
+  "styles": ["硬表面"],
+  "themes": ["机械", "科幻"],
+  "status": "未实物打印",
+  "license": "MIT",
+  "cover": "preview/thumbs/dance-spider-robot.jpg",
+  "backdrop": "#d9dbde",
+  "specs": {
+    "尺寸": "约 32 × 43 × 15 厘米",
+    "打印件": "81 个，25 种，7 盘",
+    "材料": "PETG 约 1.04 千克，TPU 约 8 克（不含支撑）",
+    "舵机": "STS3032 18 个，MG92B 16 个"
+  },
+  "models": [
+    {
+      "id": "dance-spider-robot",
+      "name": "蜘蛛跳舞机器人",
+      "file": "preview/dance-spider-robot.glb",
+      "note": "仅供预览；打印请用 3MF",
+      "orbit": "-35deg 68deg 95%"
+    }
+  ]
+}

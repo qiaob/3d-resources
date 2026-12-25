@@ -1,0 +1,125 @@
+partdown 3
+part "胸部底盘" {
+  material "PETG"
+  color "#2f3a78"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // z = 0 是站立时的地面,正面朝 -Y
+  // 长八边形底盘,八个转向舵机沿两侧排开
+  sketch tub_plan on xy(46 mm) { outline = polygon([[-56 mm, -91.3 mm], [56 mm, -91.3 mm], [70 mm, -86 mm], [81 mm, -44 mm], [81 mm, 44 mm], [70 mm, 86 mm], [56 mm, 91.3 mm], [-56 mm, 91.3 mm], [-70 mm, 86 mm], [-81 mm, 44 mm], [-81 mm, -44 mm], [-70 mm, -86 mm]], corner: 9 mm) }
+  tub = extrude(tub_plan, 20 mm)
+  // 掏空内部,留下八个舵机座和立柱的位置
+  sketch hollow_plan on xy(66 mm) {
+    shape = polygon([[-56 mm, -91.3 mm], [56 mm, -91.3 mm], [70 mm, -86 mm], [81 mm, -44 mm], [81 mm, 44 mm], [70 mm, 86 mm], [56 mm, 91.3 mm], [-56 mm, 91.3 mm], [-70 mm, 86 mm], [-81 mm, 44 mm], [-81 mm, -44 mm], [-70 mm, -86 mm]], corner: 9 mm)
+    blocks = rect(17.4 mm, 37 mm, center: [60 mm, -72.6 mm]) + rect(17.4 mm, 37 mm, center: [72 mm, -21.6 mm]) + rect(17.4 mm, 37 mm, center: [72 mm, 32.4 mm]) + rect(17.4 mm, 37 mm, center: [60 mm, 72.6 mm]) + rect(17.4 mm, 37 mm, center: [-60 mm, -72.6 mm]) + rect(17.4 mm, 37 mm, center: [-72 mm, -21.6 mm]) + rect(17.4 mm, 37 mm, center: [-72 mm, 32.4 mm]) + rect(17.4 mm, 37 mm, center: [-60 mm, 72.6 mm])
+    pads = repeat(circle(d: 8 mm), at: [[44 mm, 72 mm], [-44 mm, 72 mm], [44 mm, -72 mm], [-44 mm, -72 mm]]) + repeat(circle(d: 8 mm), at: [[60 mm, 47 mm], [-60 mm, 47 mm], [60 mm, 0], [-60 mm, 0], [60 mm, -47 mm], [-60 mm, -47 mm]])
+    outline = offset(shape, -2.4 mm) - blocks - pads
+  }
+  hollow = cut(hollow_plan, depth: 17.6 mm)
+  // 转向舵机仓,舵机从上面放入
+  sketch bay_plan on xy(66 mm) { outline = rect(12.6 mm, 23.2 mm, center: [60 mm, -72.6 mm]) + rect(12.6 mm, 23.2 mm, center: [72 mm, -21.6 mm]) + rect(12.6 mm, 23.2 mm, center: [72 mm, 32.4 mm]) + rect(12.6 mm, 23.2 mm, center: [60 mm, 72.6 mm]) + rect(12.6 mm, 23.2 mm, center: [-60 mm, -72.6 mm]) + rect(12.6 mm, 23.2 mm, center: [-72 mm, -21.6 mm]) + rect(12.6 mm, 23.2 mm, center: [-72 mm, 32.4 mm]) + rect(12.6 mm, 23.2 mm, center: [-60 mm, 72.6 mm]) }
+  servo_bays = cut(bay_plan, depth: 16.2 mm)
+  // 舵机安装螺丝孔
+  sketch screw_plan on xy(66 mm) { outline = repeat(circle(d: 1.7 mm), at: [[60 mm, -86.5 mm], [72 mm, -35.5 mm], [72 mm, 18.5 mm], [60 mm, 86.5 mm], [-60 mm, -86.5 mm], [-72 mm, -35.5 mm], [-72 mm, 18.5 mm], [-60 mm, 86.5 mm], [60 mm, -58.7 mm], [72 mm, -7.7 mm], [72 mm, 46.3 mm], [60 mm, 58.7 mm], [-60 mm, -58.7 mm], [-72 mm, -7.7 mm], [-72 mm, 46.3 mm], [-60 mm, 58.7 mm]]) }
+  servo_screws = cut(screw_plan, depth: 9 mm)
+  // 底部轴承凸台,顶住轴承内圈
+  sketch spacer_plan on xy(46 mm) { outline = repeat(circle(d: 5 mm), at: [[60 mm, -78 mm], [72 mm, -27 mm], [72 mm, 27 mm], [60 mm, 78 mm], [-60 mm, -78 mm], [-72 mm, -27 mm], [-72 mm, 27 mm], [-60 mm, 78 mm]]) }
+  spacers = extrude(spacer_plan, 1.5 mm, down: true)
+  // 下轴螺丝孔,沉头从舵机仓里放入
+  sketch pivot_plan on xy(50 mm) { outline = repeat(circle(d: 3.1 mm), at: [[60 mm, -78 mm], [72 mm, -27 mm], [72 mm, 27 mm], [60 mm, 78 mm], [-60 mm, -78 mm], [-72 mm, -27 mm], [-72 mm, 27 mm], [-60 mm, 78 mm]]) }
+  pivot_holes = cut(pivot_plan, depth: 7 mm)
+  sketch head_plan on xy(50 mm) { outline = repeat(circle(d: 6.2 mm), at: [[60 mm, -78 mm], [72 mm, -27 mm], [72 mm, 27 mm], [60 mm, 78 mm], [-60 mm, -78 mm], [-72 mm, -27 mm], [-72 mm, 27 mm], [-60 mm, 78 mm]]) }
+  pivot_heads = cut(head_plan, depth: 3.2 mm)
+  // 电池从底部装入
+  // 后面多开一段放 XT60 插头,打开底盖就能拔插头、取电池
+  sketch battery_plan on xy(50 mm) { outline = rect(37 mm, 108 mm, center: [-29 mm, 0], corner: 2 mm) + rect(27 mm, 24 mm, center: [-24.5 mm, 61.5 mm], corner: 2 mm) }
+  battery_door = cut(battery_plan, depth: 6 mm)
+  sketch hatch_post_plan on xy(47 mm) { outline = repeat(circle(d: 7 mm), at: [[-24.5 mm, 79 mm], [-29 mm, -58 mm]]) }
+  hatch_posts = extrude(hatch_post_plan, 7 mm)
+  hatch_screws = hole(tub.start, at: [[-24.5 mm, -79 mm], [-29 mm, 58 mm]], d: 2.5 mm, depth: 7.5 mm)
+  // 电脑垫柱和散热孔
+  sketch pi_plan on xy(48 mm) { outline = repeat(circle(d: 6 mm), at: [[43.5 mm, -39 mm], [-5.5 mm, -39 mm], [43.5 mm, 19 mm], [-5.5 mm, 19 mm]]) }
+  pi_posts = extrude(pi_plan, 3 mm)
+  pi_screws = hole(pi_posts.end, at: [[43.5 mm, -39 mm], [-5.5 mm, -39 mm], [43.5 mm, 19 mm], [-5.5 mm, 19 mm]], d: 2.1 mm)
+  sketch vent_plan on xy(50 mm) { outline = repeat(slot(from: [6 mm, 0], to: [32 mm, 0], width: 3 mm), at: [[0, -28 mm], [0, -21 mm], [0, -14 mm], [0, -7 mm], [0, 0], [0, 7 mm]]) }
+  vents = cut(vent_plan, depth: 6 mm)
+  // 总线转接板的垫柱
+  sketch adapter_plan on xy(48 mm) { outline = repeat(circle(d: 5.5 mm), at: [[20.5 mm, -47.5 mm], [-7.5 mm, -47.5 mm], [20.5 mm, -84.5 mm], [-7.5 mm, -84.5 mm]]) }
+  adapter_posts = extrude(adapter_plan, 3 mm)
+  adapter_screws = hole(adapter_posts.end, at: [[20.5 mm, -47.5 mm], [-7.5 mm, -47.5 mm], [20.5 mm, -84.5 mm], [-7.5 mm, -84.5 mm]], d: 2.1 mm, depth: 5 mm)
+  // 5 V 稳压模块下面的散热孔,离电池远
+  sketch heat_plan on xy(50 mm) { outline = repeat(slot(from: [13 mm, 0], to: [34 mm, 0], width: 3 mm), at: [[0, 50 mm], [0, 66 mm], [0, 73 mm], [0, 80 mm]]) }
+  heat_vents = cut(heat_plan, depth: 6 mm)
+  // 扎带孔:固定 5 V 稳压模块和保险丝座
+  sketch strap_plan on xy(50 mm) { outline = repeat(rect(1.9 mm, 5.6 mm), at: [[6.4 mm, 58 mm], [40.2 mm, 58 mm]]) + repeat(rect(5.6 mm, 1.9 mm), at: [[-2.5 mm, 46.3 mm], [-2.5 mm, 75.7 mm]]) }
+  strap_slots = cut(strap_plan, depth: 6 mm)
+  // 边缘传感器支架的螺丝孔和出线孔
+  front_eye_screws = hole(tub.front, at: [[24.5 mm, 55 mm], [51.9 mm, 55 mm], [-24.5 mm, 55 mm], [-51.9 mm, 55 mm]], d: 1.7 mm, depth: 3 mm)
+  back_eye_screws = hole(tub.back, at: [[24.5 mm, 55 mm], [51.9 mm, 55 mm], [-24.5 mm, 55 mm], [-51.9 mm, 55 mm]], d: 1.7 mm, depth: 3 mm)
+  sketch side_eye_r on yz(81 mm) { outline = repeat(circle(d: 1.7 mm), at: [[13.7 mm, 55 mm], [-13.7 mm, 55 mm]]) + rect(5 mm, 6 mm, center: [0, 64.6 mm]) }
+  side_eyes_r = cut(side_eye_r, depth: 2.6 mm)
+  sketch side_eye_l on yz(-78.4 mm) { outline = repeat(circle(d: 1.7 mm), at: [[13.7 mm, 55 mm], [-13.7 mm, 55 mm]]) + rect(5 mm, 6 mm, center: [0, 64.6 mm]) }
+  side_eyes_l = cut(side_eye_l, depth: 2.6 mm)
+  sketch eye_wire_plan on xz { outline = repeat(rect(5 mm, 6 mm), at: [[38.2 mm, 64.6 mm], [-38.2 mm, 64.6 mm]]) }
+  eye_wires = cut(eye_wire_plan, depth: 190 mm, both: true)
+  // 支撑机械臂底板的立柱
+  sketch deck_plan on xy(62 mm) { outline = repeat(circle(d: 8 mm), at: [[44 mm, 72 mm], [-44 mm, 72 mm], [44 mm, -72 mm], [-44 mm, -72 mm]]) }
+  deck_posts = extrude(deck_plan, 6 mm)
+  deck_screws = hole(deck_posts.end, at: [[44 mm, 72 mm], [-44 mm, 72 mm], [44 mm, -72 mm], [-44 mm, -72 mm]], d: 2.5 mm, depth: 12 mm)
+  // 支撑背甲的立柱
+  sketch cap_plan on xy(62 mm) { outline = repeat(circle(d: 8 mm), at: [[60 mm, 47 mm], [-60 mm, 47 mm], [60 mm, 0], [-60 mm, 0], [60 mm, -47 mm], [-60 mm, -47 mm]]) }
+  cap_posts = extrude(cap_plan, 26 mm)
+  cap_screws = hole(cap_posts.end, at: [[60 mm, 47 mm], [-60 mm, 47 mm], [60 mm, 0], [-60 mm, 0], [60 mm, -47 mm], [-60 mm, -47 mm]], d: 2.5 mm, depth: 12 mm)
+  // 前后接口的螺丝孔和穿线孔
+  front_screws = hole(tub.front, at: grid(center: [0, 56 mm], count: [2, 2], step: [28 mm, 11 mm]), d: 2.5 mm, depth: 3 mm)
+  back_screws = hole(tub.back, at: grid(center: [0, 56 mm], count: [2, 2], step: [28 mm, 11 mm]), d: 2.5 mm, depth: 3 mm)
+  front_wire = hole(tub.front, at: [0, 56 mm], d: 12 mm, depth: 3 mm)
+  back_wire = hole(tub.back, at: [0, 56 mm], d: 15 mm, depth: 3 mm)
+
+  frame print_bed = place(origin: [0, 0, 44.5 mm], z: [0, 0, -1], x: [1, 0, 0])
+  frame ground = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_r1 = place(origin: [60 mm, -78 mm, 62 mm], z: [0, 0, 1], x: [0.66913, -0.74314, 0])
+  frame servo_r1 = place(origin: [60 mm, -78 mm, 66 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame pivot_r1 = place(origin: [60 mm, -78 mm, 48.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_l1 = place(origin: [-60 mm, -78 mm, 62 mm], z: [0, 0, 1], x: [-0.66913, -0.74314, 0])
+  frame servo_l1 = place(origin: [-60 mm, -78 mm, 66 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame pivot_l1 = place(origin: [-60 mm, -78 mm, 48.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_r2 = place(origin: [72 mm, -27 mm, 62 mm], z: [0, 0, 1], x: [0.97030, -0.24192, 0])
+  frame servo_r2 = place(origin: [72 mm, -27 mm, 66 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame pivot_r2 = place(origin: [72 mm, -27 mm, 48.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_l2 = place(origin: [-72 mm, -27 mm, 62 mm], z: [0, 0, 1], x: [-0.97030, -0.24192, 0])
+  frame servo_l2 = place(origin: [-72 mm, -27 mm, 66 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame pivot_l2 = place(origin: [-72 mm, -27 mm, 48.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_r3 = place(origin: [72 mm, 27 mm, 62 mm], z: [0, 0, 1], x: [0.97030, 0.24192, 0])
+  frame servo_r3 = place(origin: [72 mm, 27 mm, 66 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame pivot_r3 = place(origin: [72 mm, 27 mm, 48.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_l3 = place(origin: [-72 mm, 27 mm, 62 mm], z: [0, 0, 1], x: [-0.97030, 0.24192, 0])
+  frame servo_l3 = place(origin: [-72 mm, 27 mm, 66 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame pivot_l3 = place(origin: [-72 mm, 27 mm, 48.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_r4 = place(origin: [60 mm, 78 mm, 62 mm], z: [0, 0, 1], x: [0.69466, 0.71934, 0])
+  frame servo_r4 = place(origin: [60 mm, 78 mm, 66 mm], z: [0, 0, 1], x: [0, -1, 0])
+  frame pivot_r4 = place(origin: [60 mm, 78 mm, 48.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_l4 = place(origin: [-60 mm, 78 mm, 62 mm], z: [0, 0, 1], x: [-0.69466, 0.71934, 0])
+  frame servo_l4 = place(origin: [-60 mm, 78 mm, 66 mm], z: [0, 0, 1], x: [0, -1, 0])
+  frame pivot_l4 = place(origin: [-60 mm, 78 mm, 48.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame deck_seat = place(origin: [0, 0, 68 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame cap_seat = place(origin: [0, 0, 88 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame hatch_seat = place(origin: [-29 mm, 0, 46 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame pi_seat = place(origin: [19 mm, 0, 51 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame battery_seat = place(origin: [-29 mm, 0, 48 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame fuse = place(origin: [-2.5 mm, 61 mm, 48.4 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame fuse_tie = place(origin: [-2.5 mm, 61 mm, 46 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame power_pi = place(origin: [23.3 mm, 66.6 mm, 48.4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame power_tie = place(origin: [23.3 mm, 58 mm, 46 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame adapter = place(origin: [6.5 mm, -66 mm, 51 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame edge_fr = place(origin: [38.2 mm, -91.3 mm, 55 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame edge_fl = place(origin: [-38.2 mm, -91.3 mm, 55 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame edge_br = place(origin: [38.2 mm, 91.3 mm, 55 mm], z: [0, 0, 1], x: [-1, 0, 0])
+  frame edge_bl = place(origin: [-38.2 mm, 91.3 mm, 55 mm], z: [0, 0, 1], x: [-1, 0, 0])
+  frame edge_r = place(origin: [81 mm, 0, 55 mm], z: [0, 0, 1], x: [0, 1, 0])
+  frame edge_l = place(origin: [-81 mm, 0, 55 mm], z: [0, 0, 1], x: [0, -1, 0])
+  frame head_mount = place(origin: [0, -91.3 mm, 56 mm], z: [0, -1, 0], x: [1, 0, 0])
+  frame waist_mount = place(origin: [0, 91.3 mm, 56 mm], z: [0, 1, 0], x: [1, 0, 0])
+}

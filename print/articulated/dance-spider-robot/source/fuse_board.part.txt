@@ -1,0 +1,23 @@
+partdown 3
+part "自恢复保险丝板" {
+  material "FR4" (density: 1850 kg/m3)
+  mass 18 g
+  color "#2f7a3f"
+  bought
+  designation "4 x 6 cm 洞洞板,焊 8 个 RUEF185(每条腿一个,保持 1.85 A,动作 3.7 A)、2 个 RUEF250(每条机械臂一个,保持 2.5 A,动作 5 A)和接线端子"
+
+  // 左右两排各 5 个,左排接一个 6 V 稳压模块,右排接另一个
+  sketch board_plan on xy { outline = rect(40 mm, 60 mm, corner: 1.5 mm) - repeat(circle(d: 2.2 mm), at: [[18 mm, 28 mm], [-18 mm, 28 mm], [18 mm, -28 mm], [-18 mm, -28 mm]]) }
+  board = extrude(board_plan, 1.6 mm)
+  sketch disc_plan on board.top { outline = repeat(rect(10.2 mm, 3 mm, corner: 1 mm), at: [[-6 mm, -9 mm], [-6 mm, 0], [-6 mm, 9 mm], [-6 mm, 18 mm], [6 mm, -9 mm], [6 mm, 0], [6 mm, 9 mm], [6 mm, 18 mm]]) }
+  discs = extrude(disc_plan, 15.7 mm)
+  // 两条机械臂的保险丝大一号
+  sketch arm_disc_plan on board.top { outline = repeat(rect(11.4 mm, 3 mm, corner: 1 mm), at: [[-6 mm, -18 mm], [6 mm, -18 mm]]) }
+  arm_discs = extrude(arm_disc_plan, 18.3 mm)
+  sketch port_plan on board.top { outline = repeat(rect(6.5 mm, 44 mm), at: [[-15.5 mm, 0], [15.5 mm, 0]]) }
+  ports = extrude(port_plan, 9 mm)
+  color discs "#e0a020"
+  color arm_discs "#e0a020"
+  color ports "#3a9a5c"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

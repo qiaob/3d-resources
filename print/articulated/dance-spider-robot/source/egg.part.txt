@@ -1,0 +1,20 @@
+partdown 3
+part "腹部曲面" {
+  material "PETG"
+  // 前圆后尖的蛋形,y 指向尾部
+  sketch egg_plan on xy { outline = path([0, -54 mm], arc([54 mm, 0], center: [0, 0], way: ccw), arc([0, 108 mm], center: [-81 mm, 0], way: ccw)) }
+  egg = revolve(egg_plan, axis: y)
+  hollow = shell(wall: 1.8 mm)
+  // 尾端切平装开关板,里面留一圈加强环
+  sketch ring_plan on xy { outline = offset(path([0, -54 mm], arc([54 mm, 0], center: [0, 0], way: ccw), arc([0, 108 mm], center: [-81 mm, 0], way: ccw)), -0.9 mm) & rect(30 mm, 4.4 mm, center: [28 mm, 86 mm]) }
+  ring = revolve(ring_plan, axis: y)
+  sketch tail_plan on xy { outline = rect(60 mm, 40 mm, center: [30 mm, 108 mm]) }
+  tail_cut = cut(tail_plan, axis: y)
+  // 琥珀色条纹,浅槽
+  sketch stripe_plan on xy {
+    body = path([0, -54 mm], arc([54 mm, 0], center: [0, 0], way: ccw), arc([0, 108 mm], center: [-81 mm, 0], way: ccw))
+    bands = rect(60 mm, 7 mm, center: [36 mm, 11 mm]) + rect(60 mm, 6 mm, center: [36 mm, 34 mm]) + rect(60 mm, 5 mm, center: [36 mm, 54 mm]) + rect(60 mm, 4 mm, center: [36 mm, 72 mm])
+    outline = (body - offset(body, -0.7 mm)) & bands
+  }
+  stripes = cut(stripe_plan, axis: y)
+}

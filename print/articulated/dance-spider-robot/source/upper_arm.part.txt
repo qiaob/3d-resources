@@ -1,0 +1,47 @@
+partdown 3
+part "机械臂上臂和翅盖" {
+  material "PETG"
+  color "#28316b"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  param side: count = 1 in -1..1 "左右方向"
+  let s = side
+  // 原点在肩轴上,y 指向肘部,x 朝外侧
+  // 翅盖,收起时盖住整条机械臂,和背甲齐平
+  sketch lid_plan on xy(5 mm) { outline = rect(53 mm, 129.2 mm, center: [0, 90.9 mm], corner: 2 mm) }
+  lid = extrude(lid_plan, 32 mm)
+  let inner = plot(v, from: -1, to: 1, count: 7, at: plot(u, from: -1, to: 1, count: 7, at: [100 mm * u - 28 mm * s, 115 mm * v + 66 mm, 31 mm - 24 mm * u * u - 11.11 mm * v * v]))
+  underside = cut(surface: inner, toward: [0, 0, -1])
+  // 连杆,两端各接一个圆舵盘
+  sketch link_plan on yz(20.25 mm * s) {
+    bar = rect(132 mm, 11 mm, center: [66 mm, 0])
+    ends = repeat(circle(d: 20 mm), at: [[0, 0], [132 mm, 0]])
+    outline = round(bar + ends, 4 mm)
+  }
+  link = extrude(link_plan, 7.5 mm, both: true)
+  // 连接翅盖的筋
+  sketch web_plan on yz(18.5 mm * s) { outline = rect(8 mm, 33 mm, center: [40 mm, 15.5 mm]) + rect(8 mm, 33 mm, center: [78 mm, 15.5 mm]) + rect(8 mm, 33 mm, center: [112 mm, 15.5 mm]) }
+  webs = extrude(web_plan, 4 mm, both: true)
+  let outer = plot(v, from: -1, to: 1, count: 7, at: plot(u, from: -1, to: 1, count: 7, at: [100 mm * u - 28 mm * s, 115 mm * v + 66 mm, 33 mm - 24 mm * u * u - 11.11 mm * v * v]))
+  top_trim = cut(surface: outer, toward: [0, 0, 1])
+  // 翅盖外沿磨圆,合上时不刮手
+  lid_edge = fillet(edges(top_trim, lid.sides), 1.2 mm)
+  // 减重槽
+  sketch slot_plan on yz(20.25 mm * s) { outline = slot(from: [24 mm, 0], to: [108 mm, 0], width: 4.5 mm) }
+  light_slot = cut(slot_plan, depth: 9 mm, both: true)
+  color light_slot.walls "#f2a01e"
+  // 圆舵盘沉槽
+  sketch seat_plan on yz(17.4 mm * s) { outline = repeat(circle(d: 16.6 mm), at: [[0, 0], [132 mm, 0]]) }
+  horn_seats = cut(seat_plan, depth: 2.2 mm, both: true)
+  // 舵盘螺丝孔和中心工具孔
+  frame outer_face = place(origin: [24 mm * s, 0, 0], z: [s, 0, 0], x: [0, 1, 0])
+  horn_screws = hole(outer_face, at: [[5.5 mm, 0], [-5.5 mm, 0], [0, 5.5 mm], [0, -5.5 mm], [137.5 mm, 0], [126.5 mm, 0], [132 mm, 5.5 mm], [132 mm, -5.5 mm]], d: 2.1 mm, depth: 8 mm)
+  tool_holes = hole(outer_face, at: [[0, 0], [132 mm, 0]], d: 6 mm, depth: 8 mm)
+
+  frame shoulder = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame elbow = place(origin: [0, 132 mm, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame shoulder_horn = place(origin: [18.5 mm * s, 0, 0], z: [s, 0, 0], x: [0, 1, 0])
+  frame elbow_horn = place(origin: [18.5 mm * s, 132 mm, 0], z: [s, 0, 0], x: [0, 1, 0])
+}

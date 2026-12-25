@@ -1,0 +1,11 @@
+partdown 3
+part "沉头螺丝 M3x12(爪轴)" {
+  material "304 stainless"
+  color "#c9ccd2"
+  bought
+  designation "ISO 10642 M3 x 12 沉头螺丝"
+
+  sketch half on xz { shape = polygon([[0, 0], [2.9 mm, 0], [2.9 mm, -0.3 mm], [1.45 mm, -1.75 mm], [1.45 mm, -8.2 mm], [1.2 mm, -8.4 mm], [1.2 mm, -12 mm], [0, -12 mm]]) }
+  screw = revolve(half, axis: y)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

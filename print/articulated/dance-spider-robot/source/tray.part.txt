@@ -1,0 +1,33 @@
+partdown 3
+part "舵机电源托盘" {
+  material "PETG"
+  color "#4454ab"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // 上面放驱动板和保险丝板,下面用扎带吊两个 6 V 稳压模块
+  sketch plan on xy { outline = polygon([[-34 mm, -28 mm], [34 mm, -28 mm], [46 mm, -14 mm], [46 mm, 28 mm], [36 mm, 49 mm], [-36 mm, 49 mm], [-46 mm, 28 mm], [-46 mm, -14 mm]], corner: 4 mm) - rect(14 mm, 34 mm, center: [-20.5 mm, 4 mm], corner: 3 mm) - rect(22 mm, 34 mm, center: [18.5 mm, 11 mm], corner: 3 mm) }
+  plate = extrude(plan, 2.5 mm)
+  sketch boss_plan on xy(2 mm) { outline = repeat(circle(d: 5.5 mm), at: [[-11 mm, 32 mm], [-30 mm, 32 mm], [-11 mm, -24 mm], [-30 mm, -24 mm], [32.5 mm, 32 mm], [-3.5 mm, 32 mm], [32.5 mm, -24 mm], [-3.5 mm, -24 mm]]) }
+  bosses = extrude(boss_plan, 3.5 mm)
+  board_screws = hole(bosses.end, at: [[-11 mm, 32 mm], [-30 mm, 32 mm], [-11 mm, -24 mm], [-30 mm, -24 mm], [32.5 mm, 32 mm], [-3.5 mm, 32 mm], [32.5 mm, -24 mm], [-3.5 mm, -24 mm]], d: 1.7 mm, depth: 5 mm)
+  screws = hole(plate.end, at: [[39 mm, -10 mm], [-39 mm, -10 mm], [30 mm, 43 mm], [-30 mm, 43 mm]], d: 3.2 mm)
+  // 扎带孔
+  sketch strap_plan on xy(2.5 mm) { outline = repeat(rect(1.9 mm, 5.6 mm), at: [[1.6 mm, 0], [35.4 mm, 0], [-1.6 mm, 0], [-35.4 mm, 0], [1.6 mm, 20 mm], [35.4 mm, 20 mm], [-1.6 mm, 20 mm], [-35.4 mm, 20 mm]]) }
+  strap_slots = cut(strap_plan, depth: 4 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame driver = place(origin: [-20.5 mm, 4 mm, 5.5 mm], z: [0, 0, 1], x: [-1, 0, 0])
+  frame fuses = place(origin: [14.5 mm, 4 mm, 5.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame power_r = place(origin: [18.5 mm, 6 mm, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame power_l = place(origin: [-18.5 mm, 6 mm, 0], z: [0, 0, -1], x: [-1, 0, 0])
+  frame tie_r1 = place(origin: [18.5 mm, 0, 2.5 mm], z: [0, 0, -1], x: [1, 0, 0])
+  frame tie_r2 = place(origin: [18.5 mm, 20 mm, 2.5 mm], z: [0, 0, -1], x: [1, 0, 0])
+  frame tie_l1 = place(origin: [-18.5 mm, 0, 2.5 mm], z: [0, 0, -1], x: [-1, 0, 0])
+  frame tie_l2 = place(origin: [-18.5 mm, 20 mm, 2.5 mm], z: [0, 0, -1], x: [-1, 0, 0])
+  frame upper = place(origin: [0, 0, 27.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame post_1 = place(origin: [39 mm, -10 mm, 2.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame post_2 = place(origin: [-39 mm, -10 mm, 2.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame post_3 = place(origin: [30 mm, 43 mm, 2.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame post_4 = place(origin: [-30 mm, 43 mm, 2.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

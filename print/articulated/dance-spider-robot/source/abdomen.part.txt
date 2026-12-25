@@ -1,0 +1,62 @@
+partdown 3
+part "腹部外壳" {
+  material "PETG"
+  color "#28316b"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  param half: count = 0 in 0..1 "0 是下半,1 是上半"
+  // 扁一些的蛋形,比高度宽
+  egg = import("egg.part", scale: [1.38, 1, 1])
+  // 和细腰相接的底座
+  frame boss_frame = place(origin: [0, -43.250 mm, -27.026 mm], z: [0, -0.84805, -0.52992], x: [1, 0, 0])
+  sketch boss_plan on boss_frame { outline = circle(d: 32 mm) }
+  boss = extrude(boss_plan, 5 mm)
+  frame seat = place(origin: [0, -47.491 mm, -29.675 mm], z: [0, -0.84805, -0.52992], x: [1, 0, 0])
+  // 穿线孔和螺丝孔
+  sketch wire_plan on seat { outline = circle(d: 15 mm) + repeat(circle(d: 2.5 mm), at: [[12.5 mm, 0], [-12.5 mm, 0]]) }
+  wire_hole = cut(wire_plan, depth: 14 mm)
+  // 电路托盘的立柱
+  sketch front_post_plan on xy(-22 mm) { outline = repeat(circle(d: 7 mm), at: [[39 mm, -10 mm], [-39 mm, -10 mm]]) }
+  front_posts = extrude(front_post_plan, 21.7 mm, down: true)
+  sketch back_post_plan on xy(-22 mm) { outline = repeat(circle(d: 7 mm), at: [[30 mm, 43 mm], [-30 mm, 43 mm]]) }
+  back_posts = extrude(back_post_plan, 18.5 mm, down: true)
+  // 以后加东西用的 4 个 M3 螺丝柱,在上盖里面,间距 40 x 36 mm
+  sketch addon_plan on xy(42 mm) { outline = repeat(circle(d: 7 mm), at: [[20 mm, -14 mm], [-20 mm, -14 mm], [20 mm, 22 mm], [-20 mm, 22 mm]]) }
+  addon_posts = extrude(addon_plan, 7.2 mm)
+  sketch addon_hole_plan on xy(42 mm) { outline = repeat(circle(d: 2.5 mm), at: [[20 mm, -14 mm], [-20 mm, -14 mm], [20 mm, 22 mm], [-20 mm, 22 mm]]) }
+  addon_holes = cut(addon_hole_plan, depth: 6 mm, from: -6 mm)
+  // 尾部开关板的螺丝孔
+  sketch tail_screw_plan on xz(-88 mm) { outline = repeat(circle(d: 2.5 mm), at: [[21.5 mm, -8 mm], [-21.5 mm, -8 mm]]) }
+  tail_screws = cut(tail_screw_plan, depth: 12 mm, both: true)
+  // 条纹颜色
+  color egg.near([0, 11 mm, 52.85 mm * (2 * half - 1)]) "#f2a01e"
+  color egg.near([0, 34 mm, 48.95 mm * (2 * half - 1)]) "#f2a01e"
+  color egg.near([0, 54 mm, 42.03 mm * (2 * half - 1)]) "#f2a01e"
+  color egg.near([0, 72 mm, 32.50 mm * (2 * half - 1)]) "#f2a01e"
+  // 散热孔,正对下面两个 6 V 稳压模块
+  sketch vent_plan on xy { outline = repeat(slot(from: [-11 mm, 0], to: [11 mm, 0], width: 3 mm), at: [[18.5 mm, -5 mm], [-18.5 mm, -5 mm], [18.5 mm, 5 mm], [-18.5 mm, 5 mm], [18.5 mm, 15 mm], [-18.5 mm, 15 mm], [18.5 mm, 25 mm], [-18.5 mm, 25 mm]]) }
+  vents = cut(vent_plan, depth: 60 mm)
+  // 顶部的出风孔
+  sketch top_vent_plan on xy { outline = repeat(slot(from: [-10 mm, 0], to: [10 mm, 0], width: 2.5 mm), at: [[0, 41 mm], [0, 46 mm], [0, 61 mm], [0, 66 mm]]) }
+  top_vents = cut(top_vent_plan, depth: 60 mm, from: -60 mm)
+  // 从中间分成上下两半
+  seam = split(by: xy, half: half)
+  // 上盖可拆:下半的立耳和上半的垫块用 M3x12 螺丝从侧面锁住
+  let h = half
+  sketch lug_plan on xy(-10 mm + h * 13 mm) { outline = rect(8.5 mm - h * 3 mm, 10 mm, center: [64.65 mm + h * 3.25 mm, -10 mm]) + rect(8.5 mm - h * 3.5 mm, 10 mm, center: [63.4 mm + h * 3.25 mm, 24 mm]) }
+  lugs = extrude(lug_plan, 9.6 mm - h * 1.6 mm)
+  sketch ear_plan on xy(-10 mm + h * 13 mm) { outline = rect(4.5 mm - h * 2 mm, 10 mm, center: [62.65 mm + h * 4 mm, -10 mm]) + rect(4.5 mm - h * 2 mm, 10 mm, center: [61.4 mm + h * 4 mm, 24 mm]) }
+  lid_ears = extrude(ear_plan, 24 mm - h * 15.5 mm)
+  lugs_left = mirror(lugs, across: yz)
+  ears_left = mirror(lid_ears, across: yz)
+  frame lid_side = place(origin: [90 mm, 0, 7 mm], z: [1, 0, 0], x: [0, 1, 0])
+  sketch lid_screw_plan on lid_side { outline = repeat(circle(d: 2.5 mm + h * 0.7 mm), at: [[-10 mm, 0], [24 mm, 0]]) }
+  lid_screws = cut(lid_screw_plan, depth: 40 mm)
+  lid_screws_left = mirror(lid_screws, across: yz)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame tail = place(origin: [0, 88 mm, 0], z: [0, 1, 0], x: [-1, 0, 0])
+  frame tray = place(origin: [0, 0, -22 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

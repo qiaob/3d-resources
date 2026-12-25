@@ -1,0 +1,29 @@
+partdown 3
+part "微型舵机 MG92B" {
+  material "ABS"
+  mass 13.8 g
+  color "#39404f"
+  bought
+  designation "TowerPro MG92B 数字金属齿舵机,22.8 x 12 x 31 mm,自带舵盘和螺丝"
+
+  // rough: 外形取自商家的总尺寸,安装耳和孔位按 MG90S 同类舵机估计,买到后要量一下
+  // 舵机外壳,输出轴在原点
+  sketch case_plan on xy { outline = rect(22.8 mm, 12.2 mm, center: [5.4 mm, 0], corner: 0.8 mm) }
+  case = extrude(case_plan, 22.7 mm)
+  // 两侧安装耳
+  sketch tab_plan on xy(16 mm) { outline = rect(32.2 mm, 12.2 mm, center: [5.4 mm, 0], corner: 0.8 mm) }
+  tabs = extrude(tab_plan, 2.5 mm)
+  // 齿轮箱凸台
+  sketch turret_plan on xy(22 mm) { outline = circle(d: 11.8 mm) + circle(d: 5.6 mm, center: [6.4 mm, 0]) }
+  turret = extrude(turret_plan, 4.5 mm)
+  // 花键输出轴
+  sketch spline_plan on xy(26 mm) { outline = circle(d: 4.8 mm) }
+  spline = extrude(spline_plan, 4 mm)
+  // 安装螺丝孔
+  ears = hole(tabs.end, at: [[-8.5 mm, 0], [19.3 mm, 0]], d: 2.2 mm)
+  color spline "#d8b26a"
+  color turret "#8f96a3"
+
+  frame seat = place(origin: [0, 0, 16 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame shaft = place(origin: [0, 0, 31.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

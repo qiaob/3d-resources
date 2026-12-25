@@ -1,0 +1,13 @@
+partdown 3
+part "锂电池 2S 2200mAh" {
+  material "LiPo pack" (density: 2100 kg/m3)
+  mass 130 g
+  color "#c8452e"
+  bought
+  designation "2S 7.4 V 2200 mAh 25C 航模锂电池,XT60 插头,约 104 x 35 x 18 mm"
+
+  // 软包电池,四角圆滑
+  sketch plan on xy { outline = rect(35 mm, 104 mm, corner: 3 mm) }
+  pack = extrude(plan, 18 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

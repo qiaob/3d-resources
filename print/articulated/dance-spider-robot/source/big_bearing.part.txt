@@ -1,0 +1,12 @@
+partdown 3
+part "转台轴承 6806" {
+  material "Chrome steel" (density: 7810 kg/m3)
+  mass 26 g
+  color "#c9ccd2"
+  bought
+  designation "6806-2RS 深沟球轴承,30 x 42 x 7 mm"
+
+  sketch plan on xy { outline = circle(d: 42 mm) - circle(d: 30 mm) }
+  rings = extrude(plan, 7 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

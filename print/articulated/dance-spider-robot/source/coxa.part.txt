@@ -1,0 +1,53 @@
+partdown 3
+part "髋部支架" {
+  material "PETG"
+  color "#2f3a78"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  param side: count = 1 in -1..1 "左右方向"
+  param reach = 36 mm in 34..44 mm "转向轴到抬腿轴的距离"
+  let s = side
+  // 原点在转向轴上,z = 0 是抬腿轴的高度
+
+  // 立柱,抬腿舵机横着装在里面
+  sketch post_plan on xz(6.45 mm * s) { outline = rect(18.4 mm, 46.5 mm, center: [reach, 0.75 mm], corner: 4 mm) }
+  post = extrude(post_plan, 23.9 mm, both: true)
+  // 上臂,压在转向舵盘上
+  sketch top_plan on xy(19.5 mm) { outline = slot(from: [0, 0], to: [reach - 8 mm, -6.2 mm * s], width: 23 mm, end_width: 18 mm) }
+  top_arm = extrude(top_plan, 4.5 mm)
+  // 下臂,用轴承托住转向轴的下端,分担腿的弯矩
+  sketch low_plan on xy(-22.5 mm) { outline = slot(from: [0, 0], to: [reach - 8 mm, -6.2 mm * s], width: 17 mm, end_width: 18 mm) }
+  low_arm = extrude(low_plan, 5 mm)
+  // 舵机仓
+  sketch bay_plan on xz(2.6 mm * s) { outline = rect(12.6 mm, 23.6 mm, center: [reach, 5.4 mm]) }
+  bay = cut(bay_plan, depth: 16.2 mm, both: true)
+  frame hip_servo = place(origin: [reach, 5.5 mm * s, 0], z: [0, s, 0], x: [0, 0, 1])
+  // 舵机安装螺丝孔
+  servo_screws = hole(hip_servo, at: [[-8.5 mm, 0], [19.3 mm, 0]], d: 1.7 mm, depth: 9 mm)
+  // 出线口,朝身体一侧,不碰转动的大腿
+  sketch wire_plan on yz(reach - 8 mm) { outline = slot(from: [-6.5 mm * s, 7 mm], to: [-6.5 mm * s, 13 mm], width: 6 mm) }
+  wire_slot = cut(wire_plan, depth: 8 mm, both: true)
+  // 扎带孔:2.5 mm 扎带穿过去,把线固定在支架上,转动时不扯插头
+  sketch tie_plan on xz(6.45 mm * s) { outline = rect(1.8 mm, 3.4 mm, center: [reach - 6.6 mm, -11.5 mm]) }
+  tie_slot = cut(tie_plan, depth: 30 mm, both: true)
+  // 另一侧支撑片的转轴螺丝孔
+  frame pivot = place(origin: [reach, -18.4 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
+  pivot_hole = hole(pivot, at: [0, 0], d: 2.5 mm, depth: 6 mm)
+  // 舵盘沉槽
+  sketch horn_plan on xy(19.5 mm) { outline = slot(from: [0, 0], to: [14 mm, 0], width: 7.8 mm, end_width: 5 mm) }
+  horn_seat = cut(horn_plan, depth: 2.1 mm, from: -2.1 mm)
+  // 舵盘螺丝孔和中心工具孔
+  horn_screws = hole(top_arm.end, at: [[8 mm, 0], [12 mm, 0]], d: 2.1 mm, depth: 4.5 mm)
+  tool_hole = hole(top_arm.end, at: [0, 0], d: 6 mm, depth: 4.5 mm)
+  // 轴承座,放 623ZZ 轴承
+  bearing_seat = hole(low_arm.top, at: [0, 0], d: 10.1 mm, depth: 4 mm)
+  bearing_lip = hole(low_arm.start, at: [0, 0], d: 7.5 mm, depth: 2 mm)
+
+  frame print_bed = place(origin: [36 mm, -18.4 mm * s, -16 mm], z: [0, -s, 0], x: [1, 0, 0])
+  frame yaw = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame yaw_horn = place(origin: [0, 0, 21.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame bearing = place(origin: [0, 0, -21.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame hip = place(origin: [reach, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

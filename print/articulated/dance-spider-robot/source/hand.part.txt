@@ -1,0 +1,50 @@
+partdown 3
+part "机械手掌" {
+  material "PETG"
+  color "#2f3a78"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // 原点在手腕舵盘的上表面,z 是手的转轴,指向爪尖
+  // 接手腕舵盘的底板
+  sketch base_plan on xy { outline = circle(d: 32 mm) + rect(35.8 mm, 14.6 mm, center: [5.4 mm, -1 mm], corner: 2 mm) }
+  base = extrude(base_plan, 3.2 mm)
+  // 抓取舵机座,从 +y 一侧滑入
+  sketch box_plan on xy { outline = rect(35.8 mm, 14.6 mm, center: [5.4 mm, -1 mm], corner: 2 mm) }
+  box = extrude(box_plan, 19.2 mm)
+  // 背脊,连接底板和指座
+  sketch spine_plan on xy { outline = circle(d: 34 mm) & rect(40 mm, 12 mm, center: [0, -12.4 mm]) }
+  spine = extrude(spine_plan, 32 mm)
+  // 指座,三根爪的转轴装在上面
+  sketch palm_plan on xy(29 mm) { outline = circle(d: 34 mm) }
+  palm = extrude(palm_plan, 7.4 mm)
+  // 舵机仓,侧面敞开
+  sketch bay_plan on xy(35 mm) { outline = rect(23.6 mm, 20 mm, center: [5.4 mm, 3.7 mm]) & rect(60 mm, 40 mm, center: [0, 13.7 mm]) }
+  sketch bay_low_plan on xy(19.3 mm) { outline = rect(23.6 mm, 20 mm, center: [5.4 mm, 3.7 mm]) }
+  bay = cut(bay_low_plan, depth: 16.1 mm)
+  // 舵盘和齿轮箱从侧面滑入的槽
+  sketch slide_plan on xy(32.4 mm) { outline = circle(d: 16.8 mm) + rect(16.8 mm, 20 mm, center: [0, 10 mm]) }
+  slide = cut(slide_plan, depth: 4 mm)
+  // 中心齿轮的孔
+  sun_hole = hole(palm.end, at: [0, 0], d: 15 mm, depth: 8 mm)
+  // 三根爪的转轴螺丝孔
+  pins = hole(palm.end, at: [[9.0067 mm, 5.2000 mm], [-9.0067 mm, 5.2000 mm], [-0.0000 mm, -10.4000 mm]], d: 2.5 mm, depth: 4 mm)
+  // 舵机安装螺丝孔,从指座上的孔里拧
+  frame ears = place(origin: [0, 0, 19.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  ear_screws = hole(ears, at: [[-8.5 mm, 0], [19.3 mm, 0]], d: 1.7 mm, depth: 8 mm)
+  driver_way = hole(palm.end, at: [-8.5 mm, 0], d: 4.4 mm, depth: 8 mm)
+  // 手腕舵盘螺丝孔
+  sketch horn_screw_plan on xy(3.2 mm) { outline = repeat(circle(d: 2.1 mm), at: [[3.9 mm, 3.9 mm], [-3.9 mm, 3.9 mm], [3.9 mm, -3.9 mm], [-3.9 mm, -3.9 mm]]) }
+  horn_screws = cut(horn_screw_plan, depth: 3.2 mm)
+  sketch horn_head_plan on xy(3.2 mm) { outline = repeat(circle(d: 4.2 mm), at: [[3.9 mm, 3.9 mm], [-3.9 mm, 3.9 mm], [3.9 mm, -3.9 mm], [-3.9 mm, -3.9 mm]]) }
+  horn_heads = cut(horn_head_plan, depth: 1.5 mm)
+
+  frame horn = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0.70711, 0.70711, 0])
+  frame wrist = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame servo = place(origin: [0, 0, 19.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame drive = place(origin: [0, 0, 32.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame finger_1 = place(origin: [9.0067 mm, 5.2000 mm, 36.45 mm], z: [0, 0, 1], x: [-0.994522, -0.104528, 0])
+  frame finger_2 = place(origin: [-9.0067 mm, 5.2000 mm, 36.45 mm], z: [0, 0, 1], x: [0.587785, -0.809017, 0])
+  frame finger_3 = place(origin: [-0.0000 mm, -10.4000 mm, 36.45 mm], z: [0, 0, 1], x: [0.406737, 0.913545, 0])
+}

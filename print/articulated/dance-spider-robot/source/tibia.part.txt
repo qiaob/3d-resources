@@ -1,0 +1,48 @@
+partdown 3
+part "小腿" {
+  material "PETG"
+  color "#2f3a78"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  param side: count = 1 in -1..1 "左右方向"
+  param length = 88 mm in 80..125 mm "膝轴到脚套的距离"
+  let s = side
+  // 原点在膝轴上,x 指向脚尖
+
+  // 侧面轮廓:膝部装舵机,向下收成弯刀形
+  sketch side_plan on xz(6 mm * s) {
+    knee_box = rect(38 mm, 18.4 mm, center: [6 mm, 0], corner: 6 mm)
+    blade = path([12 mm, 9.2 mm], spline([[length * 0.43, 12.3 mm], [length * 0.755, 9 mm], [length, 3.6 mm]]), line([length, -3.6 mm]), spline([[length * 0.755, -0.8 mm], [length * 0.47, -1 mm], [20 mm, -8.8 mm]]))
+    window = slot(from: [length * 0.38, 4 mm], to: [length * 0.62, 5 mm], width: 4.6 mm, end_width: 3.4 mm)
+    outline = knee_box + blade - window
+  }
+  body = extrude(side_plan, 30 mm, both: true)
+  // 正面轮廓:从膝部向脚尖逐渐变薄
+  sketch front_plan on xy {
+    outline = polygon([[-20 mm, -18.4 mm * s], [13 mm, -18.4 mm * s], [25 mm, -15.4 mm * s], [length + 5 mm, -7 mm * s], [length + 5 mm, 1 mm * s], [24 mm, 3 mm * s], [-20 mm, 3 mm * s]])
+  }
+  taper = cut(front_plan, outside: true)
+  // 膝部舵机仓
+  sketch bay_plan on xz(5.1 mm * s) { outline = rect(23.2 mm, 12.6 mm, center: [5.4 mm, 0]) }
+  bay = cut(bay_plan, depth: 16.2 mm, both: true)
+  frame knee_servo = place(origin: [0, 3 mm * s, 0], z: [0, s, 0], x: [1, 0, 0])
+  // 舵机安装螺丝孔
+  servo_screws = hole(knee_servo, at: [[-8.5 mm, 0], [19.3 mm, 0]], d: 1.7 mm, depth: 9 mm)
+  // 出线口
+  sketch wire_plan on xy(8 mm) { outline = slot(from: [7 mm, -8 mm * s], to: [13 mm, -8 mm * s], width: 6 mm) }
+  wire_slot = cut(wire_plan, depth: 8 mm, both: true)
+  // 扎带孔:把膝部舵机的线固定在小腿上
+  sketch tie_plan on xz(6 mm * s) { outline = rect(3.4 mm, 1.8 mm, center: [21 mm, 6.4 mm]) }
+  tie_slot = cut(tie_plan, depth: 40 mm, both: true)
+  // 另一侧支撑片的转轴螺丝孔
+  frame pivot = place(origin: [0, -18.4 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
+  pivot_hole = hole(pivot, at: [0, 0], d: 2.5 mm, depth: 6 mm)
+  // 插进脚套的销
+  sketch pin_plan on yz(length - 1 mm) { outline = circle(d: 3.6 mm, center: [-3 mm * s, 0]) }
+  pin = extrude(pin_plan, 7 mm)
+
+  frame knee = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame ankle = place(origin: [length, -3 mm * s, 0], z: [1, 0, 0], x: [0, 0, 1])
+}

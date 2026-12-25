@@ -1,0 +1,355 @@
+{
+ "title": "Choreograph dance",
+ "about": "用滑块编排每条腿的舞步",
+ "show": "model",
+ "format": "4.156",
+ "headline": "第 {min(floor(count4), 3) + 1} 拍",
+ "note": "每条腿的数字是第几拍踢腿，0 为不踢，4 拍一循环。左右按正面看它时算。",
+ "look": [
+  -0.25,
+  -1,
+  0.75
+ ],
+ "let": {
+  "sx": "sway * sin(360 deg * beat / 4)",
+  "down": "crouch * (1 - cos(360 deg * beat)) / 2",
+  "spin_now": "twist * sin(360 deg * beat / 8)",
+  "cs": "cos(spin_now)",
+  "sn": "sin(spin_now)",
+  "count4": "mod(beat, 4)",
+  "up_l1": "if((go_l1 >= 0.5) * (count4 >= go_l1 - 1) * (count4 <= go_l1), kick * (1 - cos(360 deg * count4)) / 2, 0 mm)",
+  "dx_l1": "(-107.84407 mm - sx) * cs + (-153.65279 mm) * sn - (-60 mm)",
+  "dy_l1": "27 mm - (-107.84407 mm - sx) * sn + (-153.65279 mm) * cs - (-78 mm)",
+  "e_l1": "dx_l1 * (-0.66913) + dy_l1 * (-0.74314)",
+  "n_l1": "dy_l1 * (-0.66913) - dx_l1 * (-0.74314)",
+  "rr_l1": "sqrt(e_l1^2 + n_l1^2 - (3 mm)^2)",
+  "yaw_l1": "atan2(n_l1, e_l1) - atan2(-3 mm, rr_l1)",
+  "r_l1": "rr_l1 - 36 mm + 1.35 * up_l1",
+  "h_l1": "up_l1 + down - 58.81 mm",
+  "d_l1": "sqrt(r_l1^2 + h_l1^2)",
+  "leg_l1.hip": "atan2(h_l1, r_l1) + acos(((54 mm)^2 + d_l1^2 - (96.8 mm)^2) / (108 mm * d_l1))",
+  "leg_l1.knee": "-acos((d_l1^2 - (54 mm)^2 - (96.8 mm)^2) / (108 mm * 96.8 mm))",
+  "up_l2": "if((go_l2 >= 0.5) * (count4 >= go_l2 - 1) * (count4 <= go_l2), kick * (1 - cos(360 deg * count4)) / 2, 0 mm)",
+  "dx_l2": "(-138.87083 mm - sx) * cs + (-67.58093 mm) * sn - (-72 mm)",
+  "dy_l2": "27 mm - (-138.87083 mm - sx) * sn + (-67.58093 mm) * cs - (-27 mm)",
+  "e_l2": "dx_l2 * (-0.9703) + dy_l2 * (-0.24192)",
+  "n_l2": "dy_l2 * (-0.9703) - dx_l2 * (-0.24192)",
+  "rr_l2": "sqrt(e_l2^2 + n_l2^2 - (3 mm)^2)",
+  "yaw_l2": "atan2(n_l2, e_l2) - atan2(-3 mm, rr_l2)",
+  "r_l2": "rr_l2 - 36 mm + 1.35 * up_l2",
+  "h_l2": "up_l2 + down - 58.81 mm",
+  "d_l2": "sqrt(r_l2^2 + h_l2^2)",
+  "leg_l2.hip": "atan2(h_l2, r_l2) + acos(((54 mm)^2 + d_l2^2 - (96.8 mm)^2) / (108 mm * d_l2))",
+  "leg_l2.knee": "-acos((d_l2^2 - (54 mm)^2 - (96.8 mm)^2) / (108 mm * 96.8 mm))",
+  "up_l3": "if((go_l3 >= 0.5) * (count4 >= go_l3 - 1) * (count4 <= go_l3), kick * (1 - cos(360 deg * count4)) / 2, 0 mm)",
+  "dx_l3": "(-137.41929 mm - sx) * cs + (19.40270 mm) * sn - (-72 mm)",
+  "dy_l3": "27 mm - (-137.41929 mm - sx) * sn + (19.40270 mm) * cs - (27 mm)",
+  "e_l3": "dx_l3 * (-0.9703) + dy_l3 * (0.24192)",
+  "n_l3": "dy_l3 * (-0.9703) - dx_l3 * (0.24192)",
+  "rr_l3": "sqrt(e_l3^2 + n_l3^2 - (3 mm)^2)",
+  "yaw_l3": "atan2(n_l3, e_l3) - atan2(-3 mm, rr_l3)",
+  "r_l3": "rr_l3 - 36 mm + 1.35 * up_l3",
+  "h_l3": "up_l3 + down - 58.81 mm",
+  "d_l3": "sqrt(r_l3^2 + h_l3^2)",
+  "leg_l3.hip": "atan2(h_l3, r_l3) + acos(((54 mm)^2 + d_l3^2 - (96.8 mm)^2) / (108 mm * d_l3))",
+  "leg_l3.knee": "-acos((d_l3^2 - (54 mm)^2 - (96.8 mm)^2) / (108 mm * 96.8 mm))",
+  "up_l4": "if((go_l4 >= 0.5) * (count4 >= go_l4 - 1) * (count4 <= go_l4), kick * (1 - cos(360 deg * count4)) / 2, 0 mm)",
+  "dx_l4": "(-105.19684 mm - sx) * cs + (102.12137 mm) * sn - (-60 mm)",
+  "dy_l4": "27 mm - (-105.19684 mm - sx) * sn + (102.12137 mm) * cs - (78 mm)",
+  "e_l4": "dx_l4 * (-0.69466) + dy_l4 * (0.71934)",
+  "n_l4": "dy_l4 * (-0.69466) - dx_l4 * (0.71934)",
+  "rr_l4": "sqrt(e_l4^2 + n_l4^2 - (3 mm)^2)",
+  "yaw_l4": "atan2(n_l4, e_l4) - atan2(-3 mm, rr_l4)",
+  "r_l4": "rr_l4 - 36 mm + 1.35 * up_l4",
+  "h_l4": "up_l4 + down - 58.81 mm",
+  "d_l4": "sqrt(r_l4^2 + h_l4^2)",
+  "leg_l4.hip": "atan2(h_l4, r_l4) + acos(((54 mm)^2 + d_l4^2 - (96.8 mm)^2) / (108 mm * d_l4))",
+  "leg_l4.knee": "-acos((d_l4^2 - (54 mm)^2 - (96.8 mm)^2) / (108 mm * 96.8 mm))",
+  "up_r1": "if((go_r1 >= 0.5) * (count4 >= go_r1 - 1) * (count4 <= go_r1), kick * (1 - cos(360 deg * count4)) / 2, 0 mm)",
+  "dx_r1": "(107.84407 mm - sx) * cs + (-153.65279 mm) * sn - (60 mm)",
+  "dy_r1": "27 mm - (107.84407 mm - sx) * sn + (-153.65279 mm) * cs - (-78 mm)",
+  "e_r1": "dx_r1 * (0.66913) + dy_r1 * (-0.74314)",
+  "n_r1": "dy_r1 * (0.66913) - dx_r1 * (-0.74314)",
+  "rr_r1": "sqrt(e_r1^2 + n_r1^2 - (3 mm)^2)",
+  "yaw_r1": "atan2(n_r1, e_r1) - atan2(3 mm, rr_r1)",
+  "r_r1": "rr_r1 - 36 mm + 1.35 * up_r1",
+  "h_r1": "up_r1 + down - 58.81 mm",
+  "d_r1": "sqrt(r_r1^2 + h_r1^2)",
+  "leg_r1.hip": "atan2(h_r1, r_r1) + acos(((54 mm)^2 + d_r1^2 - (96.8 mm)^2) / (108 mm * d_r1))",
+  "leg_r1.knee": "-acos((d_r1^2 - (54 mm)^2 - (96.8 mm)^2) / (108 mm * 96.8 mm))",
+  "up_r2": "if((go_r2 >= 0.5) * (count4 >= go_r2 - 1) * (count4 <= go_r2), kick * (1 - cos(360 deg * count4)) / 2, 0 mm)",
+  "dx_r2": "(138.87083 mm - sx) * cs + (-67.58093 mm) * sn - (72 mm)",
+  "dy_r2": "27 mm - (138.87083 mm - sx) * sn + (-67.58093 mm) * cs - (-27 mm)",
+  "e_r2": "dx_r2 * (0.9703) + dy_r2 * (-0.24192)",
+  "n_r2": "dy_r2 * (0.9703) - dx_r2 * (-0.24192)",
+  "rr_r2": "sqrt(e_r2^2 + n_r2^2 - (3 mm)^2)",
+  "yaw_r2": "atan2(n_r2, e_r2) - atan2(3 mm, rr_r2)",
+  "r_r2": "rr_r2 - 36 mm + 1.35 * up_r2",
+  "h_r2": "up_r2 + down - 58.81 mm",
+  "d_r2": "sqrt(r_r2^2 + h_r2^2)",
+  "leg_r2.hip": "atan2(h_r2, r_r2) + acos(((54 mm)^2 + d_r2^2 - (96.8 mm)^2) / (108 mm * d_r2))",
+  "leg_r2.knee": "-acos((d_r2^2 - (54 mm)^2 - (96.8 mm)^2) / (108 mm * 96.8 mm))",
+  "up_r3": "if((go_r3 >= 0.5) * (count4 >= go_r3 - 1) * (count4 <= go_r3), kick * (1 - cos(360 deg * count4)) / 2, 0 mm)",
+  "dx_r3": "(137.41929 mm - sx) * cs + (19.40270 mm) * sn - (72 mm)",
+  "dy_r3": "27 mm - (137.41929 mm - sx) * sn + (19.40270 mm) * cs - (27 mm)",
+  "e_r3": "dx_r3 * (0.9703) + dy_r3 * (0.24192)",
+  "n_r3": "dy_r3 * (0.9703) - dx_r3 * (0.24192)",
+  "rr_r3": "sqrt(e_r3^2 + n_r3^2 - (3 mm)^2)",
+  "yaw_r3": "atan2(n_r3, e_r3) - atan2(3 mm, rr_r3)",
+  "r_r3": "rr_r3 - 36 mm + 1.35 * up_r3",
+  "h_r3": "up_r3 + down - 58.81 mm",
+  "d_r3": "sqrt(r_r3^2 + h_r3^2)",
+  "leg_r3.hip": "atan2(h_r3, r_r3) + acos(((54 mm)^2 + d_r3^2 - (96.8 mm)^2) / (108 mm * d_r3))",
+  "leg_r3.knee": "-acos((d_r3^2 - (54 mm)^2 - (96.8 mm)^2) / (108 mm * 96.8 mm))",
+  "up_r4": "if((go_r4 >= 0.5) * (count4 >= go_r4 - 1) * (count4 <= go_r4), kick * (1 - cos(360 deg * count4)) / 2, 0 mm)",
+  "dx_r4": "(105.19684 mm - sx) * cs + (102.12137 mm) * sn - (60 mm)",
+  "dy_r4": "27 mm - (105.19684 mm - sx) * sn + (102.12137 mm) * cs - (78 mm)",
+  "e_r4": "dx_r4 * (0.69466) + dy_r4 * (0.71934)",
+  "n_r4": "dy_r4 * (0.69466) - dx_r4 * (0.71934)",
+  "rr_r4": "sqrt(e_r4^2 + n_r4^2 - (3 mm)^2)",
+  "yaw_r4": "atan2(n_r4, e_r4) - atan2(3 mm, rr_r4)",
+  "r_r4": "rr_r4 - 36 mm + 1.35 * up_r4",
+  "h_r4": "up_r4 + down - 58.81 mm",
+  "d_r4": "sqrt(r_r4^2 + h_r4^2)",
+  "leg_r4.hip": "atan2(h_r4, r_r4) + acos(((54 mm)^2 + d_r4^2 - (96.8 mm)^2) / (108 mm * d_r4))",
+  "leg_r4.knee": "-acos((d_r4^2 - (54 mm)^2 - (96.8 mm)^2) / (108 mm * 96.8 mm))",
+  "m1": "steady(1 * (abs(go_l1 - 1) <= 0.5) + 2 * (abs(go_l2 - 1) <= 0.5) + 4 * (abs(go_l3 - 1) <= 0.5) + 8 * (abs(go_l4 - 1) <= 0.5) + 16 * (abs(go_r1 - 1) <= 0.5) + 32 * (abs(go_r2 - 1) <= 0.5) + 64 * (abs(go_r3 - 1) <= 0.5) + 128 * (abs(go_r4 - 1) <= 0.5), sway)",
+  "m2": "steady(1 * (abs(go_l1 - 2) <= 0.5) + 2 * (abs(go_l2 - 2) <= 0.5) + 4 * (abs(go_l3 - 2) <= 0.5) + 8 * (abs(go_l4 - 2) <= 0.5) + 16 * (abs(go_r1 - 2) <= 0.5) + 32 * (abs(go_r2 - 2) <= 0.5) + 64 * (abs(go_r3 - 2) <= 0.5) + 128 * (abs(go_r4 - 2) <= 0.5), sway)",
+  "m3": "steady(1 * (abs(go_l1 - 3) <= 0.5) + 2 * (abs(go_l2 - 3) <= 0.5) + 4 * (abs(go_l3 - 3) <= 0.5) + 8 * (abs(go_l4 - 3) <= 0.5) + 16 * (abs(go_r1 - 3) <= 0.5) + 32 * (abs(go_r2 - 3) <= 0.5) + 64 * (abs(go_r3 - 3) <= 0.5) + 128 * (abs(go_r4 - 3) <= 0.5), sway)",
+  "m4": "steady(1 * (abs(go_l1 - 4) <= 0.5) + 2 * (abs(go_l2 - 4) <= 0.5) + 4 * (abs(go_l3 - 4) <= 0.5) + 8 * (abs(go_l4 - 4) <= 0.5) + 16 * (abs(go_r1 - 4) <= 0.5) + 32 * (abs(go_r2 - 4) <= 0.5) + 64 * (abs(go_r3 - 4) <= 0.5) + 128 * (abs(go_r4 - 4) <= 0.5), sway)",
+  "left_over": "min(m1, m2, m3, m4)",
+  "any_up": "max(go_l1, go_l2, go_l3, go_l4, go_r1, go_r2, go_r3, go_r4) >= 0.5",
+  "fastest": "rate(if(any_up, kick, 0 mm), crouch, sway, twist) * bpm / (60 s)"
+ },
+ "moves": [
+  {
+   "parts": [
+    "all"
+   ],
+   "turn": "spin_now",
+   "axis": "z",
+   "about": [
+    "0 mm",
+    "27 mm",
+    "0 mm"
+   ]
+  },
+  {
+   "parts": [
+    "all"
+   ],
+   "by": [
+    "sx",
+    "0 mm",
+    "-down"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "name": "节拍",
+   "slider": "beat",
+   "range": [
+    0,
+    8
+   ],
+   "start": 0,
+   "play": true,
+   "loop": true
+  },
+  {
+   "name": "左 1",
+   "slider": "go_l1",
+   "range": [
+    0,
+    4
+   ],
+   "start": 1,
+   "step": 1,
+   "parts": [
+    "leg_l1"
+   ],
+   "color": "#e8590c",
+   "label": true,
+   "note": "选它在 4 拍里的第几拍踢腿。0 是一直站着。"
+  },
+  {
+   "name": "右 1",
+   "slider": "go_r1",
+   "range": [
+    0,
+    4
+   ],
+   "start": 2,
+   "step": 1,
+   "parts": [
+    "leg_r1"
+   ],
+   "color": "#d6336c",
+   "label": true,
+   "note": "选它在 4 拍里的第几拍踢腿。0 是一直站着。"
+  },
+  {
+   "name": "左 2",
+   "slider": "go_l2",
+   "range": [
+    0,
+    4
+   ],
+   "start": 3,
+   "step": 1,
+   "parts": [
+    "leg_l2"
+   ],
+   "color": "#e0a100",
+   "label": true,
+   "note": "选它在 4 拍里的第几拍踢腿。0 是一直站着。"
+  },
+  {
+   "name": "右 2",
+   "slider": "go_r2",
+   "range": [
+    0,
+    4
+   ],
+   "start": 4,
+   "step": 1,
+   "parts": [
+    "leg_r2"
+   ],
+   "color": "#9c36b5",
+   "label": true,
+   "note": "选它在 4 拍里的第几拍踢腿。0 是一直站着。"
+  },
+  {
+   "name": "左 3",
+   "slider": "go_l3",
+   "range": [
+    0,
+    4
+   ],
+   "start": 2,
+   "step": 1,
+   "parts": [
+    "leg_l3"
+   ],
+   "color": "#2f9e44",
+   "label": true,
+   "note": "选它在 4 拍里的第几拍踢腿。0 是一直站着。"
+  },
+  {
+   "name": "右 3",
+   "slider": "go_r3",
+   "range": [
+    0,
+    4
+   ],
+   "start": 1,
+   "step": 1,
+   "parts": [
+    "leg_r3"
+   ],
+   "color": "#4263eb",
+   "label": true,
+   "note": "选它在 4 拍里的第几拍踢腿。0 是一直站着。"
+  },
+  {
+   "name": "左 4",
+   "slider": "go_l4",
+   "range": [
+    0,
+    4
+   ],
+   "start": 4,
+   "step": 1,
+   "parts": [
+    "leg_l4"
+   ],
+   "color": "#1098ad",
+   "label": true,
+   "note": "选它在 4 拍里的第几拍踢腿。0 是一直站着。"
+  },
+  {
+   "name": "右 4",
+   "slider": "go_r4",
+   "range": [
+    0,
+    4
+   ],
+   "start": 3,
+   "step": 1,
+   "parts": [
+    "leg_r4"
+   ],
+   "color": "#868e96",
+   "label": true,
+   "note": "选它在 4 拍里的第几拍踢腿。0 是一直站着。"
+  },
+  {
+   "name": "重心离边缘",
+   "value": "{left_over as length:0}",
+   "warn": "20 mm - left_over",
+   "note": "最不稳的那一拍，重心到落地脚围成的边还剩多远。低于 20 mm 变红，负数就会翻。"
+  },
+  {
+   "name": "关节最快转速",
+   "value": "{fastest * 1 s / 1 deg:0}°/s",
+   "warn": "fastest - 375 deg / 1 s",
+   "note": "转向和膝部的 MG92B 在 6 V 空载标称约 750°/s（Adafruit），这里按一半 375°/s 设红线，因为腿带着负载。髋部的 STS3032 以实物规格为准。动画的快慢不随拍数变。"
+  },
+  {
+   "name": "踢腿高度",
+   "slider": "kick",
+   "range": [
+    0,
+    "60 mm"
+   ],
+   "start": "40 mm",
+   "step": "5 mm",
+   "shownAs": "length"
+  },
+  {
+   "name": "下蹲",
+   "slider": "crouch",
+   "range": [
+    0,
+    "10 mm"
+   ],
+   "start": "6 mm",
+   "step": "1 mm",
+   "shownAs": "length"
+  },
+  {
+   "name": "左右摇",
+   "slider": "sway",
+   "range": [
+    0,
+    "8 mm"
+   ],
+   "start": "6 mm",
+   "step": "1 mm",
+   "shownAs": "length"
+  },
+  {
+   "name": "扭身",
+   "slider": "twist",
+   "range": [
+    0,
+    "6 deg"
+   ],
+   "start": "5 deg",
+   "step": "1 deg",
+   "shownAs": "angle"
+  },
+  {
+   "name": "每分钟拍数",
+   "slider": "bpm",
+   "range": [
+    60,
+    180
+   ],
+   "start": 110,
+   "step": 5
+  }
+ ]
+}

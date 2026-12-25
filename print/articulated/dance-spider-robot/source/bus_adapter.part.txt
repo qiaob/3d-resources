@@ -1,0 +1,19 @@
+partdown 3
+part "总线舵机转接板" {
+  material "FR4" (density: 1850 kg/m3)
+  mass 12 g
+  color "#1f2a4d"
+  bought
+  designation "微雪 Bus Servo Adapter (A),42 x 33 mm,USB-C 接树莓派"
+
+  sketch board_plan on xy { outline = rect(42 mm, 33 mm, corner: 2 mm) - repeat(circle(d: 2.5 mm), at: [[18.5 mm, 14 mm], [-18.5 mm, 14 mm], [18.5 mm, -14 mm], [-18.5 mm, -14 mm]]) }
+  board = extrude(board_plan, 1.6 mm)
+  // rough: 接口位置是示意
+  sketch jack_plan on board.top { outline = rect(13 mm, 9 mm, center: [-12 mm, 5 mm]) }
+  jack = extrude(jack_plan, 11 mm)
+  sketch plug_plan on board.top { outline = rect(9 mm, 7.4 mm, center: [14 mm, 5 mm]) + rect(8 mm, 6 mm, center: [2 mm, -11 mm]) }
+  plugs = extrude(plug_plan, 3.4 mm)
+  color jack "#20242c"
+  color plugs "#d9dbe2"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

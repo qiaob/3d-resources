@@ -1,0 +1,15 @@
+partdown 3
+part "保险丝座 15A" {
+  material "ABS"
+  mass 8 g
+  color "#e2483d"
+  bought
+  designation "汽车中号刀片保险丝座(ATO)加 15 A 保险丝"
+
+  // rough: 防水型在线保险丝座,外形是常见尺寸的估计
+  sketch plan on xy { outline = rect(28 mm, 15 mm, corner: 3 mm) }
+  case = extrude(plan, 13 mm)
+  sketch lid_plan on case.top { outline = rect(22 mm, 10 mm, corner: 2 mm) }
+  lid = extrude(lid_plan, 3 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

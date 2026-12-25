@@ -1,0 +1,16 @@
+partdown 3
+part "尼龙扎带" {
+  material "Nylon 66"
+  color "#e8e6da"
+  bought
+  designation "4.8 x 200 mm 尼龙扎带(整包);另备 2.5 x 100 mm 扎带,每个关节固定线用"
+
+  // rough: 扎紧后的样子,锁头大小按常见尺寸
+  param w = 32.4 mm in 10..60 mm "里面的宽度"
+  param h = 15 mm in 8..40 mm "里面的高度"
+  sketch loop_plan on xz { outline = rect(w + 2.4 mm, h + 2.4 mm, center: [0, h / 2], corner: 1 mm) - rect(w, h, center: [0, h / 2]) }
+  loop = extrude(loop_plan, 4.8 mm, both: true)
+  sketch head_plan on xz { outline = rect(4.4 mm, 6 mm, center: [w / 2 + 3.2 mm, h / 2]) }
+  head = extrude(head_plan, 7 mm, both: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

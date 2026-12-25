@@ -1,0 +1,22 @@
+partdown 3
+part "尾部开关板" {
+  material "PETG"
+  color "#4454ab"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // 总开关装在尾巴末端,机械臂够不到
+  sketch plan on xy { outline = ellipse(59 mm, 42.6 mm) }
+  plate = extrude(plan, 3.8 mm)
+  soft_edge = chamfer(edges(plate.end), 1.5 mm)
+  switch_hole = hole(plate.end, at: [0, 0], d: 20.2 mm)
+  screws = hole(plate.end, at: [[21.5 mm, -8 mm], [-21.5 mm, -8 mm]], d: 3.3 mm, countersink_d: 6.4 mm)
+  // 出风孔
+  sketch vent_plan on xy(3.8 mm) { outline = repeat(slot(from: [-3 mm, 0], to: [3 mm, 0], width: 2.5 mm), at: [[18.5 mm, 6 mm], [-18.5 mm, 6 mm], [18.5 mm, 1 mm], [-18.5 mm, 1 mm]]) }
+  vents = cut(vent_plan, depth: 5 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame switch = place(origin: [0, 0, 3.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_a = place(origin: [21.5 mm, -8 mm, 3.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_b = place(origin: [-21.5 mm, -8 mm, 3.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

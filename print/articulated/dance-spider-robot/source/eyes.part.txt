@@ -1,0 +1,30 @@
+partdown 3
+part "发光眼睛" {
+  material "PETG"
+  color "#ffb52e"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // 半透明导光板,中间给摄像头让位,后面贴灯珠
+  sketch back_plan on xz(1.5 mm) { outline = ellipse(61 mm, 38 mm) - rect(28 mm, 27 mm, center: [0, 8.5 mm]) }
+  back = extrude(back_plan, 1.5 mm)
+  // 第 1 对眼睛
+  sketch eye1_plan on xz(2 mm) { outline = repeat(circle(d: 12 mm), at: [[21 mm, 2 mm], [-21 mm, 2 mm]]) }
+  eye1 = extrude(eye1_plan, 21.0 mm)
+  eye1_dome = fillet(edges(eye1.end), 3.6 mm)
+  // 第 2 对眼睛
+  sketch eye2_plan on xz(2 mm) { outline = repeat(circle(d: 8 mm), at: [[8 mm, -10 mm], [-8 mm, -10 mm]]) }
+  eye2 = extrude(eye2_plan, 22.3 mm)
+  eye2_dome = fillet(edges(eye2.end), 2.4 mm)
+  // 第 3 对眼睛
+  sketch eye3_plan on xz(2 mm) { outline = repeat(circle(d: 5 mm), at: [[18 mm, 14 mm], [-18 mm, 14 mm]]) }
+  eye3 = extrude(eye3_plan, 16.0 mm)
+  eye3_dome = fillet(edges(eye3.end), 1.5 mm)
+  // 第 4 对眼睛
+  sketch eye4_plan on xz(2 mm) { outline = repeat(circle(d: 5 mm), at: [[29 mm, -4 mm], [-29 mm, -4 mm]]) }
+  eye4 = extrude(eye4_plan, 13.8 mm)
+  eye4_dome = fillet(edges(eye4.end), 1.5 mm)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
