@@ -1,0 +1,61 @@
+# 复制成 config.toml 再改。密钥不写在这里，只写环境变量的名字。
+# 没写的项用默认值，全部默认值在 xiake/config.py。
+
+[robot]
+port = "/dev/serial0"        # 舵机驱动板的串口
+i2c = 1                      # 陀螺仪和手指小板
+hands = true                 # 没装手指小板就写 false
+calibration = "calibration.json"
+
+[web]
+host = "127.0.0.1"           # 要从别的电脑打开就写 "0.0.0.0"，并设好密码
+port = 8800
+password_env = "XIAKE_PASSWORD"
+
+# ── 大模型，任选一种 ──────────────────────────────
+# 要求：支持流式输出和工具调用。换完运行 python -m xiake.talk --config config.toml --check
+
+[llm]
+type = "openai"              # OpenAI 兼容接口，绝大多数服务和本地模型都能用
+base_url = "https://…/v1"    # 服务商给的地址；本机 Ollama 是 http://localhost:11434/v1
+model = ""                   # 服务商给的模型名
+key_env = "LLM_API_KEY"      # 本地模型不要密钥时写 ""
+# 传给接口的其他参数。值写成 "" 表示不发这一项，例如有的服务不认 max_tokens：
+# extra = { max_tokens = "", max_completion_tokens = 1024 }
+# 服务商自己加的参数（比如关闭思考）放在 extra_body 里：
+# extra = { extra_body = { enable_thinking = false } }
+
+# Claude 用自己的接口：
+# [llm]
+# type = "claude"
+# model = "claude-opus-5-6"
+# key_env = "ANTHROPIC_API_KEY"
+# extra = { output_config = { effort = "low" } }
+
+# ── 语音 ─────────────────────────────────────────
+# 走 OpenAI 兼容的 /audio/transcriptions 和 /audio/speech。
+
+[asr]
+base_url = "https://…/v1"
+model = ""
+key_env = "ASR_API_KEY"
+language = "zh"              # 服务不认这一项时写 ""
+
+[tts]
+base_url = "https://…/v1"
+model = ""
+voice = ""
+key_env = "TTS_API_KEY"
+rate = 24000                 # 服务返回的采样率，不对时声音会变调
+# extra = { sample_rate = 24000, stream = true }
+
+[wake]
+models = "models"
+words = ["小侠客"]
+stop = ["停下", "别动"]      # 本机识别，不经过大模型
+threshold = 0.2              # 越小越灵敏，也越容易误触发
+
+[talk]
+robot = "http://127.0.0.1:8800"
+follow = 8                   # 答完再听几秒，不用重新叫
+# persona = """你是……"""    # 不写就用自带的小侠客人设

@@ -17,6 +17,7 @@
 | | `gait.py 0 1 0 1 2 3` | 比较几种走法（后面的数字是随机种子），调步态时用 |
 | 8 | `export_print.py`、`export_glb.py` | 打印文件，带动作的 GLB |
 | | `check_export.py` | 核对成品：封闭、件数、尺寸、贴床、限位表 |
+| | [`software/`](software/README.md) | 装在机器人上的控制程序和对话程序 |
 | 9 | `steps.py`、`docs.py <目录>` | 装配步骤数据，`BOM.md` 和 `ASSEMBLY.md` |
 
 带 `0 1` 的脚本可以分组并行，例如 `0 2` 和 `1 2` 同时跑。

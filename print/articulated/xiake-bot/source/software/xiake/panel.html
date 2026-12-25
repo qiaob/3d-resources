@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小侠客 控制台</title>
+<style>
+  :root { --bg:#f6f5f1; --card:#fff; --ink:#22262b; --soft:#666d75; --line:#dcd9d0; --main:#1f5c4d; --bad:#b3261e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16181a; --card:#202326; --ink:#e9e7e1; --soft:#a0a6ac; --line:#383c40; --main:#6cc3a8; --bad:#ff8a80; }
+  }
+  * { box-sizing:border-box }
+  body { margin:0 auto; max-width:60rem; padding:1rem; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui,"PingFang SC",sans-serif }
+  h1 { font-size:1.25rem; margin:.2rem 0 1rem } h2 { font-size:1rem; margin:0 0 .6rem }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1rem; margin-bottom:1rem }
+  button, input, select { font:inherit; color:inherit; background:transparent; border:1px solid var(--line); border-radius:8px; padding:.4rem .8rem }
+  button { cursor:pointer } button:hover { border-color:var(--main) } button:disabled { opacity:.45; cursor:default }
+  :focus-visible { outline:2px solid var(--main); outline-offset:2px }
+  .row { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center }
+  .go { background:var(--main); color:var(--bg); border-color:var(--main) }
+  .stop { background:var(--bad); color:var(--bg); border-color:var(--bad); font-weight:600 }
+  .facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(8rem,1fr)); gap:.6rem; margin:0 0 .8rem }
+  .facts div { min-width:0 } dt { color:var(--soft); font-size:.85rem } dd { margin:0; font-size:1.1rem; font-variant-numeric:tabular-nums }
+  #say { min-height:1.6em; margin:.7rem 0 0 } .bad { color:var(--bad) } .soft { color:var(--soft) }
+  .joints { display:grid; grid-template-columns:repeat(auto-fill,minmax(10rem,1fr)); gap:.1rem 1rem; font-variant-numeric:tabular-nums }
+  .joints div { display:flex; justify-content:space-between; border-bottom:1px solid var(--line) }
+  input[type=number] { width:6rem } li { margin-bottom:.7rem }
+</style>
+<h1>小侠客 控制台</h1>
+<section>
+  <dl class="facts">
+    <div><dt>状态</dt><dd id="state">—</dd></div>
+    <div><dt>电压</dt><dd id="volts">—</dd></div>
+    <div><dt>最热的舵机</dt><dd id="hot">—</dd></div>
+    <div><dt>倾斜</dt><dd id="tilt">—</dd></div>
+    <div><dt>没赶上节拍</dt><dd id="late">—</dd></div>
+  </dl>
+  <div class="row">
+    <button class="stop" data-do="relax">卸力（会倒，先扶住）</button>
+    <button data-do="stop">停下</button>
+    <button class="go" data-do="stand">站起来（先扶正）</button>
+  </div>
+  <p id="say" role="status"></p>
+</section>
+<section>
+  <h2>动作</h2>
+  <div class="row" style="margin-bottom:.8rem">
+    <label>手里拿着
+      <select id="weapon">
+        <option value="">空手</option><option value="sword">剑</option><option value="dao">刀</option>
+        <option value="spear">枪</option><option value="staff">棍</option>
+      </select></label>
+    <label>走 <input id="steps" type="number" min="4" max="40" step="2" value="6"> 步</label>
+    <button id="walk">向前走</button>
+  </div>
+  <div class="row" id="actions"></div>
+</section>
+<section id="setup" hidden>
+  <h2>第一次使用的校准</h2>
+  <p id="missing"></p>
+  <p class="soft">把机器人架起来，脚离地，保持卸力，按顺序做。</p>
+  <ol>
+    <li>逐个试转关节，看转的方向和提示是否一致。
+      <div class="row"><select id="joint"></select><button id="nudge">试转</button>
+      <button id="right" disabled>一致</button><button id="wrong" disabled>相反</button></div>
+      <div id="hint" class="soft"></div></li>
+    <li>摆成站直、手臂伸直并往外张 10 度的姿势，记下零位。<br><button data-set="zero">记下零位</button></li>
+    <li>陀螺仪：放直不动记一次，整个前倾 30 度左右再记一次。
+      <div class="row"><button data-set="gyro_still">站直</button><button data-set="gyro_forward">前倾</button></div></li>
+    <li>手指：从中间开始慢慢调脉宽，记下刚好伸直和刚好握紧的位置，别顶死。
+      <div class="row"><select id="finger"></select>
+      <input id="micros" type="range" min="500" max="2500" step="10" value="1500" aria-label="脉宽"><output id="now">1500</output>
+      <button id="low">这是伸直</button><button id="high">这是握紧</button><button id="keep" disabled>保存</button>
+      <button id="rest">不出力</button></div></li>
+  </ol>
+</section>
+<section><h2>关节角度</h2><div class="joints" id="joints"></div></section>
+<script>
+const $ = id => document.getElementById(id);
+const STATES = {limp:'卸力', rise:'正在站起', stand:'站着', walk:'走路', act:'做动作', hold:'故障，保持不动'};
+const TURNS = {
+  x:['上端往前、下端往后', '上端往后、下端往前'],
+  y:['从头顶往下看逆时针转', '从头顶往下看顺时针转'],
+  z:['上端往它的右边、下端往它的左边', '上端往它的左边、下端往它的右边'],
+};
+let password = sessionStorage.getItem('password') || '';
+async function ask(path, body, again) {
+  const r = await fetch(path, {method: body ? 'POST' : 'GET', headers:{'X-Password':encodeURIComponent(password)}, body: body && JSON.stringify(body)});
+  if (r.status === 403) {
+    password = prompt('控制台密码') || '';
+    sessionStorage.setItem('password', password);
+    if (password && !again) return ask(path, body, true);
+    throw new Error('密码不对，请再试一次');
+  }
+  const out = await r.json();
+  if (!r.ok) throw new Error(out.error);
+  return out;
+}
+function say(text, bad) { $('say').textContent = text; $('say').className = bad ? 'bad' : ''; }
+async function send(path, body) {
+  try { const {text} = await ask(path, body); if (typeof text === 'string') say(text); return text; }
+  catch (e) { say(e.message, true); }
+}
+document.querySelectorAll('[data-do]').forEach(b => b.onclick = () => send('/command', {name:b.dataset.do}));
+document.querySelectorAll('[data-set]').forEach(b => b.onclick = () => send('/setup', {name:b.dataset.set}));
+$('walk').onclick = () => send('/command', {name:'walk', steps:+$('steps').value});
+$('weapon').onchange = () => send('/command', {name:'hold_weapon', weapon:$('weapon').value});
+let tried = null, low = null, high = null, shown = '';
+$('nudge').onclick = async () => {
+  $('hint').textContent = '正在转…';
+  const t = await send('/setup', {name:'nudge', joint:$('joint').value});
+  tried = t ? t.joint : null;
+  $('right').disabled = $('wrong').disabled = !t;
+  $('hint').textContent = t ? `应该看到被带动的那一节${TURNS[t.axis][t.way > 0 ? 0 : 1]}了 6 度，再转回来。` : '';
+};
+const confirmTurn = right => async () => {
+  if (await send('/setup', {name:'confirm', joint:tried, right})) $('joint').selectedIndex = Math.min($('joint').selectedIndex + 1, $('joint').length - 1);
+  $('right').disabled = $('wrong').disabled = true;
+};
+$('right').onclick = confirmTurn(true); $('wrong').onclick = confirmTurn(false);
+$('micros').oninput = () => $('now').value = $('micros').value;
+$('micros').onchange = () => send('/setup', {name:'finger', finger:$('finger').value, micros:+$('micros').value});
+$('rest').onclick = () => send('/setup', {name:'finger', finger:$('finger').value, micros:0});
+$('finger').onchange = () => { low = high = null; $('keep').disabled = true; };
+$('low').onclick = () => { low = +$('micros').value; $('keep').disabled = high === null; say(`伸直 ${low}`); };
+$('high').onclick = () => { high = +$('micros').value; $('keep').disabled = low === null; say(`握紧 ${high}`); };
+$('keep').onclick = () => send('/setup', {name:'finger_save', finger:$('finger').value, straight:low, closed:high});
+function options(box, names, mark, words) {
+  if (box.length !== names.length) box.replaceChildren(...names.map(n => new Option(n, n)));
+  names.forEach((n, i) => box.options[i].text = (mark.includes(n) ? '✓ ' : '') + words[n]);
+}
+let last = '';
+async function refresh() {
+  try {
+    const s = await ask('/state');
+    $('state').textContent = STATES[s.state] || s.state;
+    $('volts').textContent = s.volts.toFixed(1) + ' V';
+    $('hot').textContent = s.hottest[0] ? `${s.hottest[0]} ${s.hottest[1]} ℃` : '—';
+    $('tilt').textContent = s.tilt.toFixed(0) + '°';
+    $('late').textContent = s.late + ' 次';
+    if (s.message !== last) { last = s.message; if (last) say(last, true); }
+    if (document.activeElement !== $('weapon')) $('weapon').value = s.weapon || '';
+    const key = JSON.stringify(s.actions);
+    if (key !== shown) {
+      shown = key;
+      $('actions').replaceChildren(...Object.entries(s.actions).map(([n, t]) => {
+        const b = document.createElement('button');
+        b.textContent = t; b.onclick = () => send('/command', {name:'act', action:n});
+        return b;
+      }));
+    }
+    $('joints').replaceChildren(...Object.entries(s.angles).map(([n, a]) => {
+      const d = document.createElement('div'), v = document.createElement('span');
+      d.textContent = s.names[n]; v.textContent = a.toFixed(1) + '°'; d.append(v); return d;
+    }));
+    $('setup').hidden = !s.setup;
+    if (s.setup) {
+      $('missing').textContent = s.setup.missing.length ? '还差：' + s.setup.missing.join('，') : '都校好了';
+      options($('joint'), s.setup.joints, s.setup.checked, s.names);
+      options($('finger'), s.setup.fingers, [], s.names);
+    }
+  } catch (e) { $('state').textContent = '连不上'; if (e.message.includes('密码')) say(e.message, true); }
+  setTimeout(refresh, 500);
+}
+refresh();
+</script>
+</html>
