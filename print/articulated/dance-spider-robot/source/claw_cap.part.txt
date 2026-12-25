@@ -6,8 +6,8 @@ part "爪尖软套" {
   or made by print(process: "SLS"), material "TPU" (density: 1210 kg/m3)
 
   // 直径 7 mm,圆头半径 3.5 mm,套在爪芯上,点胶固定
-  sketch half on xz { shape = path([0, 0], line([3.5 mm, 0]), line([3.5 mm, 15.3 mm]), arc([0, 18.8 mm], center: [0, 15.3 mm], way: ccw)) }
+  sketch half on xz { shape = path([0, 0], line([3.5 mm, 0]), line([3.5 mm, 13.3 mm]), arc([0, 16.8 mm], center: [0, 13.3 mm], way: ccw)) }
   cap = revolve(half, axis: y)
-  socket = hole(cap.bottom, at: [0, 0], d: 4.5 mm, depth: 15.6 mm)
+  socket = hole(cap.bottom, at: [0, 0], d: 4.5 mm, depth: 13.6 mm)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

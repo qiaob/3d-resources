@@ -25,7 +25,7 @@ part "背甲" {
   sketch head_plan on xy(5 mm) { outline = repeat(circle(d: 6.2 mm), at: [[60 mm, 47 mm], [-60 mm, 47 mm], [60 mm, 0], [-60 mm, 0], [60 mm, -47 mm], [-60 mm, -47 mm]]) }
   screw_heads = cut(head_plan, depth: 45 mm, from: -45 mm)
   // 背部开口:两片翅盖和两个转台从这里露出,前面敞开,让机械臂能放低
-  sketch opening_plan on xy(40 mm) { outline = rect(110 mm, 200.5 mm, center: [0, -10 mm]) }
+  sketch opening_plan on xy(40 mm) { outline = rect(110.6 mm, 200.5 mm, center: [0, -10 mm]) }
   opening = cut(opening_plan, depth: 60 mm, from: -15 mm)
   // 开口边缘磨圆,减少夹手
   opening_edge = fillet(edges(dome, opening.walls), 1 mm)

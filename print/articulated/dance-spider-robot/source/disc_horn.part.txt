@@ -1,16 +1,16 @@
 partdown 3
-part "圆形舵盘" {
-  material "ABS"
-  color "#f4f1e6"
+part "金属圆舵盘" {
+  material "Aluminium"
+  color "#c9ccd2"
   bought
-  designation ""
+  designation "STS3032 用金属圆舵盘,25 齿(内径 4.95 mm),外径 18 mm、厚 2 mm,8 个 M2 螺纹孔分布在直径 12 mm 的圆上;有的套装附送,没附就另买"
 
-  // rough: 随 STS3032 附送的舵盘,直径、厚度和孔位是估计,买到后要量
-  sketch disc_plan on xy(-2 mm) { outline = circle(d: 16 mm) }
+  // 尺寸取自飞特规格书 STS3032 第 10 项
+  sketch disc_plan on xy(-2 mm) { outline = circle(d: 18 mm) }
   disc = extrude(disc_plan, 2 mm)
-  sketch hub_plan on xy(-3 mm) { outline = circle(d: 7.2 mm) }
-  hub = extrude(hub_plan, 1.2 mm)
-  bore = hole(hub.start, at: [0, 0], d: 4.9 mm, depth: 2.6 mm)
-  screws = hole(disc.end, at: [[0, 0], [5.5 mm, 0], [-5.5 mm, 0], [0, 5.5 mm], [0, -5.5 mm]], d: 1.8 mm)
+  sketch hub_plan on xy(-4.5 mm) { outline = circle(d: 7 mm) }
+  hub = extrude(hub_plan, 2.7 mm)
+  bore = hole(hub.start, at: [0, 0], d: 4.98 mm, depth: 3.3 mm)
+  screws = hole(disc.end, at: [[0, 0], [6 mm, 0], [-6 mm, 0], [0, 6 mm], [0, -6 mm], [4.243 mm, 4.243 mm], [-4.243 mm, 4.243 mm], [4.243 mm, -4.243 mm], [-4.243 mm, -4.243 mm]], d: 2 mm)
   frame face = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

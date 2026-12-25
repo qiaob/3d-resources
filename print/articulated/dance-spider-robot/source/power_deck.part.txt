@@ -7,14 +7,21 @@ part "断电保护板" {
   or made by print(process: "MJF"), material "PA12"
 
   // 放低电压切断模块、急停继电器和遥控接收器
-  sketch plan on xy { outline = polygon([[-37 mm, -26 mm], [37 mm, -26 mm], [47 mm, -14 mm], [47 mm, 47 mm], [38 mm, 56 mm], [-34 mm, 56 mm], [-47 mm, 32 mm], [-47 mm, -14 mm]], corner: 4 mm) - rect(38 mm, 42 mm, center: [-11.5 mm, 9 mm], corner: 4 mm) - rect(12 mm, 30 mm, center: [32 mm, 20 mm], corner: 3 mm) }
+  sketch plan on xy { outline = polygon([[-37 mm, -26 mm], [37 mm, -26 mm], [50 mm, -10 mm], [50 mm, 48 mm], [40 mm, 56 mm], [-34 mm, 56 mm], [-47 mm, 32 mm], [-47 mm, -14 mm]], corner: 4 mm) - rect(38 mm, 42 mm, center: [-11.5 mm, 9 mm], corner: 4 mm) - rect(20 mm, 36 mm, center: [32.5 mm, 22 mm], corner: 3 mm) }
   plate = extrude(plan, 2.5 mm)
-  sketch boss_plan on xy(2 mm) { outline = repeat(circle(d: 6 mm), at: [[13.5 mm, 36.5 mm], [-36.5 mm, 36.5 mm], [13.5 mm, -18.5 mm], [-36.5 mm, -18.5 mm], [42 mm, 44 mm], [22 mm, 44 mm], [42 mm, 0], [22 mm, 0]]) + rect(28 mm, 10 mm, center: [0, 48 mm]) }
+  sketch boss_plan on xy(2 mm) { outline = repeat(circle(d: 6 mm), at: [[11.5 mm, 36.5 mm], [-38.5 mm, 36.5 mm], [11.5 mm, -18.5 mm], [-38.5 mm, -18.5 mm]]) }
   bosses = extrude(boss_plan, 3.5 mm)
-  board_screws = hole(bosses.end, at: [[13.5 mm, 36.5 mm], [-36.5 mm, 36.5 mm], [13.5 mm, -18.5 mm], [-36.5 mm, -18.5 mm], [42 mm, 44 mm], [22 mm, 44 mm], [42 mm, 0], [22 mm, 0]], d: 2.5 mm)
+  // 继电器高,垫柱矮一些,上盖才盖得上
+  sketch relay_boss_plan on xy(2 mm) { outline = repeat(circle(d: 6 mm), at: [[46.25 mm, 44 mm], [18.75 mm, 44 mm], [46.25 mm, 0], [18.75 mm, 0]]) }
+  relay_bosses = extrude(relay_boss_plan, 2 mm)
+  // 遥控接收器的高台,让它离下面两个 6 V 稳压模块 50 mm 以上,少受干扰
+  sketch radio_plan on xy(2 mm) { outline = rect(24 mm, 8 mm, center: [-2 mm, 49.5 mm], corner: 1.5 mm) }
+  radio_stand = extrude(radio_plan, 21.5 mm)
+  board_screws = hole(bosses.end, at: [[11.5 mm, 36.5 mm], [-38.5 mm, 36.5 mm], [11.5 mm, -18.5 mm], [-38.5 mm, -18.5 mm]], d: 2.5 mm)
+  relay_screws = hole(relay_bosses.end, at: [[46.25 mm, 44 mm], [18.75 mm, 44 mm], [46.25 mm, 0], [18.75 mm, 0]], d: 2.5 mm)
   screws = hole(plate.end, at: [[39 mm, -10 mm], [-39 mm, -10 mm], [30 mm, 43 mm], [-30 mm, 43 mm]], d: 3.3 mm, countersink_d: 6.4 mm)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
-  frame cutoff = place(origin: [-11.5 mm, 9 mm, 5.5 mm], z: [0, 0, 1], x: [1, 0, 0])
-  frame relay = place(origin: [32 mm, 22 mm, 5.5 mm], z: [0, 0, 1], x: [1, 0, 0])
-  frame receiver = place(origin: [0, 48 mm, 5.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame cutoff = place(origin: [-13.5 mm, 9 mm, 5.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame relay = place(origin: [32.5 mm, 22 mm, 4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame receiver = place(origin: [-2 mm, 49.5 mm, 23.5 mm], z: [0, 0, 1], x: [1, 0, 0])
 }

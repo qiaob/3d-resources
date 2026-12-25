@@ -4,14 +4,14 @@ part "低电压切断模块 30A" {
   mass 51 g
   color "#1f2a4d"
   bought
-  designation "XY-CD63L 电池低压切断模块,6-60 V,30 A 继电器,约 62 x 57 x 22 mm;断开电压设 6.6 V"
+  designation "XY-CD63L 电池低压切断模块,6-60 V,30 A 继电器,约 62 x 57 x 26 mm;放电模式,断开 6.8 V,接通 7.4 V"
 
-  // rough: 各商家标的尺寸不一致(也有 62 x 57 x 26 mm),孔位是估计,买到后要量
+  // rough: 外形按厂家说明书 62 x 57 x 26 mm,也有商家标 22 mm;孔位是估计,买到后要量
   sketch board_plan on xy { outline = rect(57 mm, 62 mm, corner: 2 mm) - repeat(circle(d: 3 mm), at: [[25 mm, 27.5 mm], [-25 mm, 27.5 mm], [25 mm, -27.5 mm], [-25 mm, -27.5 mm]]) }
   board = extrude(board_plan, 1.6 mm)
   // 继电器、屏幕、接线端子
   sketch relay_plan on board.top { outline = rect(28 mm, 32 mm, center: [-11 mm, 5 mm], corner: 1 mm) }
-  relay = extrude(relay_plan, 20.4 mm)
+  relay = extrude(relay_plan, 24.4 mm)
   sketch screen_plan on board.top { outline = rect(17 mm, 34 mm, center: [16 mm, 5 mm]) }
   screen = extrude(screen_plan, 9 mm)
   sketch port_plan on board.top { outline = rect(40 mm, 11 mm, center: [0, -20 mm]) }

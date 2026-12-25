@@ -1,23 +1,26 @@
 partdown 3
 part "总线舵机 STS3032" {
-  material "ABS"
-  mass 20 g
+  material "Aluminium"
+  mass 20.6 g
   color "#23262e"
   bought
-  designation "Feetech STS3032(C001)总线舵机,6 V,4.5 kg·cm,360 度位置控制,约 23.2 x 12.1 x 28.5 mm,带舵盘和螺丝;软件里设扭矩上限:抓取舵机 20%,翅盖合上时 30%"
+  designation "Feetech STS3032(C001)总线舵机,6 V,4.5 kg·cm,360 度位置控制,外壳 23 x 12 x 27.5 mm;软件里设扭矩上限:抓取舵机 20%,翅盖合上时 30%"
 
-  // rough: 总尺寸取自商家,安装耳、孔位和输出轴位置是估计,买到后要量
+  // 尺寸取自飞特规格书 STS3032 A/0:安装耳底面离外壳底 20.5 mm,轴端总高 31.9 mm
   // 舵机外壳,输出轴在原点
-  sketch case_plan on xy { outline = rect(23.2 mm, 12.1 mm, center: [5.4 mm, 0], corner: 0.8 mm) }
-  case = extrude(case_plan, 22.7 mm)
-  sketch tab_plan on xy(16 mm) { outline = rect(32 mm, 12.1 mm, center: [5.4 mm, 0], corner: 0.8 mm) }
-  tabs = extrude(tab_plan, 2.5 mm)
-  sketch turret_plan on xy(22 mm) { outline = circle(d: 11.8 mm) }
-  turret = extrude(turret_plan, 3.6 mm)
-  sketch spline_plan on xy(25 mm) { outline = circle(d: 4.8 mm) }
-  spline = extrude(spline_plan, 3.5 mm)
-  ears = hole(tabs.end, at: [[-8.5 mm, 0], [19.3 mm, 0]], d: 2.2 mm)
+  sketch case_plan on xy { outline = rect(23 mm, 12 mm, center: [5.79 mm, 0], corner: 0.8 mm) }
+  case = extrude(case_plan, 27.5 mm)
+  sketch tab_plan on xy(20.5 mm) { outline = rect(32 mm, 12 mm, center: [5.79 mm, 0], corner: 2 mm) }
+  tabs = extrude(tab_plan, 1.5 mm)
+  sketch turret_plan on xy(27 mm) { outline = circle(d: 9 mm) }
+  turret = extrude(turret_plan, 1.5 mm)
+  sketch spline_plan on xy(28 mm) { outline = circle(d: 4.95 mm) }
+  spline = extrude(spline_plan, 3.9 mm)
+  ears = hole(tabs.end, at: [[-8.21 mm, 3.1 mm], [-8.21 mm, -3.1 mm], [19.79 mm, 3.1 mm], [19.79 mm, -3.1 mm]], d: 2.5 mm)
+  // rough: 出线口在靠近输出轴的一端,高度按规格书照片估计
+  sketch lead_plan on xy(8 mm) { outline = rect(3.2 mm, 5 mm, center: [-7.2 mm, 0], corner: 0.8 mm) }
+  lead = extrude(lead_plan, 5 mm)
   color spline "#d8b26a"
   color turret "#8f96a3"
-  frame seat = place(origin: [0, 0, 16 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame seat = place(origin: [0, 0, 20.5 mm], z: [0, 0, 1], x: [1, 0, 0])
 }

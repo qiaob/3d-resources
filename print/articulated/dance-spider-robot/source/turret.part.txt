@@ -10,29 +10,41 @@ part "机械臂转台" {
   let s = side
   // 原点在转台舵盘的上表面,z 是转轴,肩轴在 z = 12.5
   // 圆顶外形,里面横着装肩部舵机
-  sketch half on xz { shape = path([0, 1.4 mm], line([21.5 mm, 1.4 mm]), line([21.5 mm, 3.5 mm]), line([25.8 mm, 8 mm]), line([25.8 mm, 12.5 mm]), spline([[24.54 mm, 20.47 mm], [20.87 mm, 27.66 mm], [15.16 mm, 33.37 mm], [7.97 mm, 37.04 mm], [0, 38.3 mm]])) }
+  sketch half on xz { shape = path([0, 1.6 mm], line([21.5 mm, 1.6 mm]), line([21.5 mm, 3.5 mm]), line([25.8 mm, 8 mm]), line([25.8 mm, 12.5 mm]), spline([[24.54 mm, 20.47 mm], [20.87 mm, 27.66 mm], [15.16 mm, 33.37 mm], [7.97 mm, 37.04 mm], [0, 38.3 mm]])) }
   body = revolve(half, axis: y)
+  // 手臂折着抬起时,爪尖绕肩轴从前面转到顶上,削成圆柱面让位
+  sketch front_plan on yz { outline = polygon([[-15 mm, 12.5 mm], [-15 mm, 60 mm], [60 mm, 60 mm], [60 mm, 4 mm], [0, 4 mm], [0, 12.5 mm]]) - circle(d: 40.8 mm, center: [0, 12.5 mm]) }
+  front_cut = cut(front_plan, depth: 80 mm, both: true)
   // 插进 6806 轴承内圈的轴颈
   sketch ring_plan on xy(1 mm) { outline = circle(d: 34 mm) }
   ring = extrude(ring_plan, 1 mm)
-  sketch hub_plan on xy(-5.7 mm) { outline = circle(d: 29.9 mm) }
-  hub = extrude(hub_plan, 7.2 mm)
+  sketch hub_plan on xy(-2.5 mm) { outline = circle(d: 29.9 mm) }
+  hub = extrude(hub_plan, 4 mm)
   // 外侧留给上臂连杆
   sketch side_plan on xy(15 mm) { outline = rect(24 mm, 60 mm, center: [28 mm * s, 0]) }
   side_cut = cut(side_plan, depth: 60 mm, both: true)
   // 肩部舵机仓
-  sketch bay_plan on yz(2.7 mm * s) { outline = rect(23.6 mm, 12.6 mm, center: [-5.4 mm, 12.5 mm]) }
-  bay = cut(bay_plan, depth: 26.8 mm, both: true)
-  sketch ear_plan on yz(11.25 mm * s) { outline = rect(38.1 mm, 12.6 mm, center: [-7.95 mm, 12.5 mm]) }
+  sketch bay_plan on yz(0.45 mm * s) { outline = rect(23.5 mm, 12.5 mm, center: [-5.79 mm, 12.5 mm]) }
+  bay = cut(bay_plan, depth: 31.3 mm, both: true)
+  // 出线槽:肩部舵机的线和整条手臂的线从这里走
+  sketch lead_plan on yz(0.45 mm * s) { outline = rect(7.4 mm, 5.6 mm, center: [9.5 mm, 12.5 mm]) }
+  lead_way = cut(lead_plan, depth: 31.3 mm, both: true)
+  sketch ear_plan on yz(11.25 mm * s) { outline = rect(40.2 mm, 12.6 mm, center: [-6.9 mm, 12.5 mm]) }
   ear_bay = cut(ear_plan, depth: 11.5 mm, both: true)
   frame servo = place(origin: [5.5 mm * s, 0, 12.5 mm], z: [s, 0, 0], x: [0, -1, 0])
-  servo_screws = hole(servo, at: [[-8.5 mm, 0], [19.3 mm, 0]], d: 1.7 mm, depth: 8 mm)
+  servo_screws = hole(servo, at: [[19.79 mm, 3.1 mm], [19.79 mm, -3.1 mm]], d: 1.7 mm, depth: 8 mm)
   // 舵盘沉槽,在轴颈下端
-  sketch horn_plan on xy { outline = circle(d: 16.6 mm) }
+  sketch horn_plan on xy { outline = circle(d: 18.4 mm) }
   horn_seat = cut(horn_plan, depth: 6 mm)
-  // 舵盘螺丝孔、中心工具孔和穿线孔
-  sketch screw_plan on xy(6.5 mm) { outline = repeat(circle(d: 2.1 mm), at: [[5.5 mm, 0], [-5.5 mm, 0], [0, 5.5 mm], [0, -5.5 mm]]) + circle(d: 5 mm) + circle(d: 5 mm, center: [-3 mm * s, -11.3 mm]) }
-  horn_screws = cut(screw_plan, depth: 13 mm)
+  // 舵盘螺丝孔:M2 螺丝从舵盘背面拧进来
+  sketch screw_plan on xy(5 mm) { outline = repeat(circle(d: 1.7 mm), at: [[6 mm, 0], [-6 mm, 0], [0, 6 mm], [0, -6 mm]]) }
+  horn_screws = cut(screw_plan, depth: 6 mm)
+  // 中心工具孔,从圆顶一直通到舵盘
+  sketch tool_plan on xy(45 mm) { outline = circle(d: 6 mm) }
+  tool_way = cut(tool_plan, depth: 50 mm)
+  // 穿线孔,接出线槽
+  sketch wire_plan on xy(12.5 mm) { outline = circle(d: 4.6 mm, center: [-3 mm * s, 11.5 mm]) }
+  wire_way = cut(wire_plan, depth: 20 mm)
 
   frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   frame shoulder = place(origin: [0, 0, 12.5 mm], z: [1, 0, 0], x: [0, 1, 0])

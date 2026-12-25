@@ -16,6 +16,9 @@ part "脖子" {
   sketch flange_plan on xz(-22.7 mm) { outline = rect(37 mm, 18 mm, corner: 4 mm) }
   flange = extrude(flange_plan, 3 mm, down: true)
   screws = hole(flange.back, at: grid(center: [0, 0], count: [2, 2], step: [28 mm, 11 mm]), d: 3.2 mm, depth: 8 mm)
+  // 螺丝头和内六角扳手的通道:头装上之前,从前面伸进来拧
+  sketch tool_plan on xz(-22.7 mm) { outline = repeat(circle(d: 6.4 mm), at: [[14 mm, 5.5 mm], [-14 mm, 5.5 mm], [14 mm, -5.5 mm], [-14 mm, -5.5 mm]]) }
+  tool_ways = cut(tool_plan, depth: 30 mm, from: -30 mm)
   // 穿线孔
   wire_way = hole(flange.back, at: [0, 0], d: 12 mm)
 

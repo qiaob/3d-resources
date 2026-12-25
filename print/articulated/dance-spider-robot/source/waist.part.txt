@@ -20,6 +20,9 @@ part "细腰" {
   sketch pad_plan on saddle { outline = circle(d: 32 mm) }
   pad = extrude(pad_plan, 4 mm, down: true)
   pad_screws = hole(saddle, at: [[12.5 mm, 0], [-12.5 mm, 0]], d: 3.2 mm, depth: 5 mm)
+  // 给两颗螺丝的头让位,不碰弯管
+  sketch head_plan on saddle { outline = repeat(circle(d: 6.2 mm), at: [[12.5 mm, 0], [-12.5 mm, 0]]) }
+  head_ways = cut(head_plan, depth: 16 mm, from: 4 mm)
   // 穿线孔,直径 15 mm,放得下全部电源线和信号线
   wire_way = cut(along: [[0, -2 mm, 0], bend_point, [0, 41.532 mm, 7.159 mm]], d: 15 mm, bend: 11 mm)
 

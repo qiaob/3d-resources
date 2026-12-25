@@ -22,6 +22,9 @@ part "腹部外壳" {
   front_posts = extrude(front_post_plan, 21.7 mm, down: true)
   sketch back_post_plan on xy(-22 mm) { outline = repeat(circle(d: 7 mm), at: [[30 mm, 43 mm], [-30 mm, 43 mm]]) }
   back_posts = extrude(back_post_plan, 18.5 mm, down: true)
+  // 尼龙柱的螺丝孔,把托盘压在立柱上
+  sketch post_hole_plan on xy(-22 mm) { outline = repeat(circle(d: 2.5 mm), at: [[39 mm, -10 mm], [-39 mm, -10 mm], [30 mm, 43 mm], [-30 mm, 43 mm]]) }
+  post_holes = cut(post_hole_plan, depth: 8 mm)
   // 以后加东西用的 4 个 M3 螺丝柱,在上盖里面,间距 40 x 36 mm
   sketch addon_plan on xy(42 mm) { outline = repeat(circle(d: 7 mm), at: [[20 mm, -14 mm], [-20 mm, -14 mm], [20 mm, 22 mm], [-20 mm, 22 mm]]) }
   addon_posts = extrude(addon_plan, 7.2 mm)

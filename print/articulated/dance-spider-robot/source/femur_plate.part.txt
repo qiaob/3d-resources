@@ -11,20 +11,20 @@ part "大腿支撑片" {
   param rise = 10 mm in 4..14 mm "拱起高度"
   let s = side
   // 和大腿连杆一起,从两边夹住髋部和膝部,转轴是 M3 螺丝
-  sketch plate_plan on xz(20.9 mm * s) {
+  sketch plate_plan on xz(25.9 mm * s) {
     arch = stroke([0, 0], arc([length, 0], through: [length / 2, rise]), width: 13 mm)
     ends = repeat(circle(d: 17 mm), at: [[0, 0], [length, 0]])
     outline = round(arch + ends, 6 mm)
   }
   plate = extrude(plate_plan, 4 mm, both: true)
-  frame outer = place(origin: [0, -22.9 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
+  frame outer = place(origin: [0, -27.9 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
   // 转轴孔和横梁螺丝孔,都是 M3 沉头
   pivots = hole(outer, at: [[0, 0], [length, 0]], d: 3.3 mm, countersink_d: 6.4 mm)
   beam_screws = hole(outer, at: [[length / 2 + 3.25 mm, (rise + 4 mm) * s], [length / 2 + 3.25 mm, (rise - 2.5 mm) * s]], d: 3.3 mm, countersink_d: 6.4 mm)
 
-  frame seat = place(origin: [0, -18.9 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
-  frame hip_screw = place(origin: [0, -22.9 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
-  frame knee_screw = place(origin: [length, -22.9 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
-  frame beam_screw_a = place(origin: [length / 2 + 3.25 mm, -22.9 mm * s, rise + 4 mm], z: [0, -s, 0], x: [1, 0, 0])
-  frame beam_screw_b = place(origin: [length / 2 + 3.25 mm, -22.9 mm * s, rise - 2.5 mm], z: [0, -s, 0], x: [1, 0, 0])
+  frame seat = place(origin: [0, -23.9 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
+  frame hip_screw = place(origin: [0, -27.9 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
+  frame knee_screw = place(origin: [length, -27.9 mm * s, 0], z: [0, -s, 0], x: [1, 0, 0])
+  frame beam_screw_a = place(origin: [length / 2 + 3.25 mm, -27.9 mm * s, rise + 4 mm], z: [0, -s, 0], x: [1, 0, 0])
+  frame beam_screw_b = place(origin: [length / 2 + 3.25 mm, -27.9 mm * s, rise - 2.5 mm], z: [0, -s, 0], x: [1, 0, 0])
 }
